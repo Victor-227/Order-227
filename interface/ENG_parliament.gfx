@@ -1,0 +1,54 @@
+spriteTypes = {
+
+	### PARLIAMENT BUTTON ###
+	spriteType = {
+		name = "GFX_parliament_button_icon"
+		texturefile = "gfx/interface/parliament/parliament_button_icon.dds"
+	}
+
+	### SPEAKER'S CHAIR CENTERPIECE (PLACEHOLDER) ###
+	spriteType = {
+		name = "GFX_speaker_chair_placeholder"
+		texturefile = "gfx/interface/parliament/speaker_chair_placeholder.dds"
+	}
+
+	### SEAT DOT STRIP (5 FRAMES: Empty, Tory Est., Tory Hawks, Labour, Liberal) ###
+	spriteType = {
+		name = "GFX_parliament_seat_strip"
+		texturefile = "gfx/interface/parliament/parliament_seat_strip.dds"
+		noOfFrames = 5
+	}
+
+	### ACTION & ARCHIVE UI ELEMENTS ###
+	spriteType = {
+		name = "GFX_parliament_action_btn"
+		texturefile = "gfx/interface/parliament/parliament_action_btn.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_parliament_archive_entry_bg"
+		texturefile = "gfx/interface/parliament/parliament_archive_entry_bg.dds"
+	}
+
+	### PARTY SWATCHES ###
+	spriteType = {
+		name = "GFX_swatch_conservative"
+		texturefile = "gfx/interface/parliament/swatch_conservative.dds"
+	}
+
+	spriteType = {
+		name = "GFX_swatch_labour"
+		texturefile = "gfx/interface/parliament/swatch_labour.dds"
+	}
+
+	spriteType = {
+		name = "GFX_swatch_liberal"
+		texturefile = "gfx/interface/parliament/swatch_liberal.dds"
+	}
+
+	spriteType = {
+		name = "GFX_swatch_other"
+		texturefile = "gfx/interface/parliament/swatch_other.dds"
+	}
+}

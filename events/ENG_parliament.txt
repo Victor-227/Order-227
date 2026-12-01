@@ -1,0 +1,79 @@
+###################################
+### UK PARLIAMENT EVENTS        ###
+###################################
+
+add_namespace = ENG_parliament
+
+# Call Election
+country_event = {
+	id = ENG_parliament.1
+	title = ENG_parliament.1.t
+	desc = ENG_parliament.1.desc
+	picture = GFX_report_event_generic_parliament
+
+	is_triggered_only = yes
+
+	option = {
+		name = ENG_parliament.1.a
+		ai_chance = { factor = 50 }
+		add_political_power = -150
+		set_country_flag = { flag = ENG_election_called value = 1 days = 180 }
+		custom_effect_tooltip = ENG_CALL_ELECTION_EFFECT_TT
+	}
+
+	option = {
+		name = ENG_parliament.1.b
+		ai_chance = { factor = 50 }
+		# Cancel - do nothing
+	}
+}
+
+# Propose Bill
+country_event = {
+	id = ENG_parliament.2
+	title = ENG_parliament.2.t
+	desc = ENG_parliament.2.desc
+	picture = GFX_report_event_generic_parliament
+
+	is_triggered_only = yes
+
+	option = {
+		name = ENG_parliament.2.a
+		ai_chance = { factor = 50 }
+		add_political_power = -100
+		set_country_flag = { flag = ENG_bill_proposed value = 1 days = 90 }
+		add_stability = 0.03
+		custom_effect_tooltip = ENG_PROPOSE_BILL_EFFECT_TT
+	}
+
+	option = {
+		name = ENG_parliament.2.b
+		ai_chance = { factor = 50 }
+		# Cancel - do nothing
+	}
+}
+
+# Vote of Confidence
+country_event = {
+	id = ENG_parliament.3
+	title = ENG_parliament.3.t
+	desc = ENG_parliament.3.desc
+	picture = GFX_report_event_generic_parliament
+
+	is_triggered_only = yes
+
+	option = {
+		name = ENG_parliament.3.a
+		ai_chance = { factor = 50 }
+		add_political_power = -75
+		set_country_flag = { flag = ENG_confidence_vote_called value = 1 days = 120 }
+		add_stability = 0.05
+		custom_effect_tooltip = ENG_CONFIDENCE_VOTE_EFFECT_TT
+	}
+
+	option = {
+		name = ENG_parliament.3.b
+		ai_chance = { factor = 50 }
+		# Cancel - do nothing
+	}
+}

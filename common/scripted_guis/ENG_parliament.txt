@@ -1,0 +1,140 @@
+scripted_gui = {
+
+	###############################################
+	### PARLIAMENT BUTTON - ON THE POLITICAL TAB ###
+	###############################################
+
+	ENG_parliament_button = {
+		context_type = player_context
+		window_name = "ENG_parliament_button_container"
+		parent_window_name = countrypoliticsview
+
+		visible = {
+			original_tag = ENG
+			has_government = democratic
+		}
+
+		effects = {
+			parliament_open_btn_click = {
+				# Initialize 300 left + 300 right placeholder seats on first open
+				if = {
+					limit = {
+						check_variable = { ENG_left_seats^num < 300 }
+					}
+					clear_array = ENG_left_seats
+					clear_array = ENG_right_seats
+					# Left bench: 260 Tory Establishment (frame 2) + 40 Tory Hawks (frame 3) = 300
+					resize_array = {
+						array = ENG_left_seats
+						value = 2
+						size = 260
+					}
+					resize_array = {
+						array = ENG_left_seats
+						value = 3
+						size = 300
+					}
+					# Right bench: 160 Labour (frame 4) + 60 Liberal (frame 5) + 80 Empty/Other (frame 1) = 300
+					resize_array = {
+						array = ENG_right_seats
+						value = 4
+						size = 160
+					}
+					resize_array = {
+						array = ENG_right_seats
+						value = 5
+						size = 220
+					}
+					resize_array = {
+						array = ENG_right_seats
+						value = 1
+						size = 300
+					}
+				}
+
+				if = {
+					limit = {
+						NOT = { has_country_flag = ENG_parliament_open }
+					}
+					set_country_flag = ENG_parliament_open
+				}
+				else = {
+					clr_country_flag = ENG_parliament_open
+				}
+			}
+		}
+
+		triggers = {
+			parliament_open_btn_click_enabled = {
+				always = yes
+			}
+		}
+	}
+
+	########################################
+	### PARLIAMENT POPUP WINDOW          ###
+	########################################
+
+	ENG_parliament_gui = {
+		context_type = player_context
+		window_name = "ENG_parliament_window"
+
+		visible = {
+			original_tag = ENG
+			has_country_flag = ENG_parliament_open
+		}
+
+		dynamic_lists = {
+			left_seats_grid = {
+				array = ENG_left_seats
+				entry_container = "ENG_parliament_seat_entry"
+				change_scope = no
+			}
+			right_seats_grid = {
+				array = ENG_right_seats
+				entry_container = "ENG_parliament_seat_entry"
+				change_scope = no
+			}
+		}
+
+		effects = {
+			### CLOSE BUTTON ###
+			parliament_close_btn_click = {
+				clr_country_flag = ENG_parliament_open
+			}
+
+			### INCIDENT ACTION BUTTONS ###
+			incident_option_1_btn_click = {
+				country_event = { id = ENG_parliament.1 }
+			}
+
+			incident_option_2_btn_click = {
+				country_event = { id = ENG_parliament.2 }
+			}
+
+			incident_option_3_btn_click = {
+				country_event = { id = ENG_parliament.3 }
+			}
+		}
+
+		triggers = {
+			incident_option_1_btn_click_enabled = {
+				always = yes
+			}
+
+			incident_option_2_btn_click_enabled = {
+				has_political_power > 29
+			}
+
+			incident_option_3_btn_click_enabled = {
+				always = yes
+			}
+		}
+
+		properties = {
+			seat_icon = {
+				frame = v
+			}
+		}
+	}
+}

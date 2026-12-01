@@ -1,0 +1,240 @@
+characters = {
+
+    CZE_milan_hodza = {
+		name = CZE_milan_hodza
+		portraits ={
+			civilian = {
+				large = GFX_portrait_CZE_milan_hodza
+			}
+		}
+		country_leader={
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+    
+    POR_antonio_de_oliveira_salazar = {
+		name = POR_antonio_de_oliveira_salazar
+		portraits = {
+			civilian = {
+				large = GFX_portrait_POR_antonio_de_oliveira_salazar
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    TUR_mustafa_kemal_ataturk = {
+		name = TUR_mustafa_kemal_ataturk
+		portraits = {
+			civilian = {
+				large = GFX_portrait_TUR_mustafa_kemal_ataturk
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    GRE_konstantinos_demertzis={
+		name = GRE_konstantinos_demertzis
+		portraits = {
+			civilian = {
+				large = GFX_portrait_gre_konstantinos_demertzis
+			}
+		}
+		country_leader={
+			ideology = centrism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    ALB_king_zog = {
+		name = ALB_king_zog
+		portraits = {
+			civilian = {
+				large = GFX_portrait_King_Zog
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    AUS_kurt_schuschnigg = {
+		name = AUS_kurt_schuschnigg
+		portraits = {
+			civilian = {
+				large = GFX_portrait_AUS_kurt_schuschnigg
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    DEN_thorvald_stauning = {
+		name = DEN_thorvald_stauning
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Thorvald_Stauning
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    BEL_paul_van_zeeland = {
+		name = BEL_paul_van_zeeland
+		portraits = {
+			civilian = {
+				large = GFX_portrait_BEL_paul_van_zeeland
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    CHI_chiang_kaishek = {
+		name = CHI_chiang_kaishek
+		portraits = {
+			civilian = {
+				large = GFX_portrait_CHI_chiang_kai_shek
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    FIN_pehr_evind_svinhufvud = {
+		name = FIN_pehr_evind_svinhufvud
+		portraits = {
+			civilian = {
+				large = GFX_portrait_FIN_pehr_evind_svinhufvud
+			}
+		}
+		country_leader = {
+			ideology = moderatism #National Coalition Party
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    HOL_hendrikus_colijn = {
+		name = HOL_hendrikus_colijn
+		portraits = {
+			civilian = {
+				large = GFX_portrait_holland_hendrikus_colijn
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    NOR_johan_nygaardsvold = {
+		name = NOR_johan_nygaardsvold
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Johan_Nygaardsvold
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+    PER_reza_shah_pahlavi = {
+		name = PER_reza_shah_pahlavi
+		portraits = {
+			civilian = {
+				large = GFX_portrait_PER_reza_shah_pahlavi
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	SWE_per_albin_hansson = {
+		name = SWE_per_albin_hansson
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWE_per_albin_hansson
+			}
+		}
+		country_leader = {
+			ideology = socialism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	YUG_prince_paul = {
+		name = YUG_prince_paul
+		portraits = {
+			civilian = {
+				large = GFX_portrait_YUG_prince_paul
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	POL_ignacy_moscicki = {
+		name = POL_ignacy_moscicki
+		portraits = {
+			civilian = {
+				large = GFX_portrait_POL_ignacy_moscicki
+			}
+		}
+		country_leader = {
+			ideology = oligarchism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	SWI_federal_assembly = {
+		name = SWI_federal_assembly
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SWI_federal_assembly
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+}

@@ -4,6 +4,7 @@ tags={
 }
 picture="thumbnail.png"
 name="Order 227"
+replace_path="common/characters"
 replace_path="history/general"
 supported_version="1.19.0.1"
 remote_file_id="3730224366"

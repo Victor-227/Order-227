@@ -8,6 +8,8 @@ set_technology = {
 }	
 oob = "DEN_1936"
 
+recruit_character = DEN_thorvald_stauning
+
 set_politics = {
 	ruling_party = democratic
 	last_election = "1935.10.22"
@@ -23,8 +25,3 @@ set_popularities = {
 
 set_stability = 0.70
 set_war_support = 0.50
-
-recruit_character = DEN_benjamin_netanyahu
-#	recruit_character = DEN_thorvald_stauning
-
-

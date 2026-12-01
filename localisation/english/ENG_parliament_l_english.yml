@@ -1,0 +1,59 @@
+l_english:
+
+ ### PARLIAMENT BUTTON ###
+ ENG_PARLIAMENT_BUTTON_TT:0 "Â§YHouse of CommonsÂ§!\nOpen the Parliament of the United Kingdom."
+ ENG_PARLIAMENT_BUTTON_TT_DELAYED:0 "View the composition of the House of Commons, respond to active parliamentary incidents, and review past proceedings."
+ ENG_PARLIAMENT_BTN_LABEL:0 "Parliament"
+
+ ### PARLIAMENT WINDOW HEADER ###
+ ENG_PARLIAMENT_TITLE:0 "House of Commons"
+ ENG_SEATS_HEADER:0 "Â§YSEATS:Â§! Â§GGovernment 300Â§! | Â§ROpposition 300Â§!"
+ ENG_GOVERNMENT_CONFIDENCE:0 "Â§YGOVERNMENT CONFIDENCE:Â§! 72%"
+ ENG_SPEAKER_CHAIR_TT:0 "Â§YThe Speaker's ChairÂ§!\nThe Speaker presides over debates in the House of Commons, maintaining order between the Government benches on the left and the Opposition benches on the right."
+
+ ### PARTY LEGEND ###
+ ENG_PARTY_CONSERVATIVE:0 "Â§BTory EstablishmentÂ§!"
+ ENG_PARTY_TORY_HAWKS:0 "Â§RTory HawksÂ§!"
+ ENG_PARTY_LABOUR:0 "Â§RLabourÂ§!"
+ ENG_PARTY_LIBERAL:0 "Â§YLiberalsÂ§!"
+ ENG_CHAMBER_TOTAL_SEATS:0 "Â§7Total Chamber: 600 Seats\n(300 Left / 300 Right)Â§!"
+
+ ### ACTIVE INCIDENT BANNER ###
+ ENG_ACTIVE_INCIDENT_TITLE:0 "Â§YPARLIAMENTARY INCIDENT:Â§! The Munich Crisis (Placeholder)"
+ ENG_ACTIVE_INCIDENT_DAYS:0 "Days remaining: Â§Y42Â§!"
+
+ ### BOTTOM MIDDLE: ACTIVE INCIDENT ###
+ ENG_ACTIVE_INCIDENT_QUESTION:0 "How shall His Majesty's Government respond to the current crisis?"
+ ENG_INCIDENT_OPT_1_TEXT:0 "Â§YOption I: Chamberlain's PathÂ§!\nÂ§G+10% ConfidenceÂ§!, Â§R-15 Tory HawksÂ§!"
+ ENG_INCIDENT_OPT_1_TT:0 "Â§YChamberlain's PathÂ§!\nSeek a negotiated settlement and preserve the peace."
+ ENG_INCIDENT_OPT_2_TEXT:0 "Â§YOption II: The Churchill CompromiseÂ§!\nÂ§R-30 PPÂ§!, Â§G+5% War SupportÂ§!"
+ ENG_INCIDENT_OPT_2_TT:0 "Â§YThe Churchill CompromiseÂ§!\nPrepare the Royal Navy and strengthen deterrence."
+ ENG_INCIDENT_OPT_3_TEXT:0 "Â§YOption III: Opposition MotionÂ§!\nÂ§R-10% ConfidenceÂ§!, Â§G+15 LabourÂ§!"
+ ENG_INCIDENT_OPT_3_TT:0 "Â§YOpposition MotionÂ§!\nDemand a collective response through the League of Nations."
+
+ ### BOTTOM RIGHT: INCIDENT ARCHIVE (DISPLAY ONLY) ###
+ ENG_INCIDENT_ARCHIVE_HEADER:0 "Incident Archive"
+ ENG_ARCHIVE_ENTRY_1:0 "Â§Y1935: Rhineland CrisisÂ§!\nÂ§7Action:Â§! Â§Y[COMPROMISE]Â§!"
+ ENG_ARCHIVE_ENTRY_2:0 "Â§Y1936: Abdication CrisisÂ§!\nÂ§7Action:Â§! Â§R[FORCED ABDICATION]Â§!"
+ ENG_ARCHIVE_ENTRY_3:0 "Â§Y1937: Rearmament BillÂ§!\nÂ§7Action:Â§! Â§G[PASSED]Â§!"
+
+ ### CUSTOM TOOLTIPS ###
+ ENG_CALL_ELECTION_EFFECT_TT:0 "A general election will be held. Political landscape may shift."
+ ENG_PROPOSE_BILL_EFFECT_TT:0 "A bill has been proposed to the House of Commons."
+ ENG_CONFIDENCE_VOTE_EFFECT_TT:0 "A vote of confidence is being held in the government."
+
+ ### EVENTS ###
+ ENG_parliament.1.t:0 "Chamberlain's Path"
+ ENG_parliament.1.desc:0 "The Government has chosen to pursue diplomacy and preserve the peace. Placeholder event for Parliamentary Incident Option I."
+ ENG_parliament.1.a:0 "Very well."
+ ENG_parliament.1.b:0 "Reconsider."
+
+ ENG_parliament.2.t:0 "The Churchill Compromise"
+ ENG_parliament.2.desc:0 "The Government has moved to prepare the fleet and bolster national readiness. Placeholder event for Parliamentary Incident Option II."
+ ENG_parliament.2.a:0 "Very well."
+ ENG_parliament.2.b:0 "Reconsider."
+
+ ENG_parliament.3.t:0 "The Opposition Path"
+ ENG_parliament.3.desc:0 "The House has backed the Opposition's call for a collective response. Placeholder event for Parliamentary Incident Option III."
+ ENG_parliament.3.a:0 "Very well."
+ ENG_parliament.3.b:0 "Reconsider."

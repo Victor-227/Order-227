@@ -1,0 +1,450 @@
+guiTypes = {
+
+	######################################################
+	### PARLIAMENT BUTTON - Placed in the Political Tab ###
+	### Next to the faction widget (Allies area)        ###
+	######################################################
+
+	containerWindowType = {
+		name = "ENG_parliament_button_container"
+		position = { x = 450 y = 215 }
+		size = { width = 46 height = 46 }
+
+		buttonType = {
+			name = "parliament_open_btn"
+			quadTextureSprite = "GFX_parliament_button_icon"
+			position = { x = 0 y = 0 }
+			pdx_tooltip = "ENG_PARLIAMENT_BUTTON_TT"
+			pdx_tooltip_delayed = "ENG_PARLIAMENT_BUTTON_TT_DELAYED"
+			clicksound = click_ok
+			oversound = ui_menu_over
+		}
+
+		instantTextboxType = {
+			name = "parliament_btn_label"
+			position = { x = -7 y = 42 }
+			font = "hoi_16mbs"
+			text = "ENG_PARLIAMENT_BTN_LABEL"
+			maxWidth = 60
+			maxHeight = 15
+			format = center
+			alwaystransparent = yes
+		}
+	}
+
+	########################################
+	### SEAT ENTRY (Used in both 300-seat grids) ###
+	########################################
+
+	containerWindowType = {
+		name = "ENG_parliament_seat_entry"
+		position = { x = 0 y = 0 }
+		size = { width = 12 height = 12 }
+
+		iconType = {
+			name = "seat_icon"
+			spriteType = "GFX_parliament_seat_strip"
+			position = { x = 1 y = 1 }
+			frame = 1
+		}
+	}
+
+	########################################
+	### PARLIAMENT POPUP WINDOW          ###
+	########################################
+
+	containerWindowType = {
+		name = "ENG_parliament_window"
+		position = { x = 0 y = 0 }
+		size = { width = 960 height = 620 }
+		orientation = center
+		origo = center
+		moveable = yes
+		fade_time = 200
+		fade_type = linear
+		click_to_front = yes
+		clipping = no
+
+		### BACKGROUND ###
+		background = {
+			name = "background"
+			quadTextureSprite = "GFX_tiled_window_1b_border"
+		}
+
+		### CLOSE BUTTON ###
+		buttonType = {
+			name = "parliament_close_btn"
+			position = { x = -38 y = 8 }
+			quadTextureSprite = "GFX_closebutton"
+			buttonFont = "Main_14_black"
+			shortcut = "ESCAPE"
+			Orientation = "UPPER_RIGHT"
+			clicksound = click_close
+			pdx_tooltip = "CLOSE"
+		}
+
+		### TITLE ###
+		instantTextBoxType = {
+			name = "parliament_title"
+			position = { x = 30 y = 10 }
+			font = "hoi_36header"
+			text = "ENG_PARLIAMENT_TITLE"
+			maxWidth = 900
+			maxHeight = 36
+			format = center
+		}
+
+		### SEATS & CONFIDENCE SUBHEADER ###
+		instantTextBoxType = {
+			name = "seats_header"
+			position = { x = 30 y = 46 }
+			font = "hoi_18mbs"
+			text = "ENG_SEATS_HEADER"
+			maxWidth = 900
+			maxHeight = 20
+			format = center
+		}
+
+		instantTextBoxType = {
+			name = "confidence_label"
+			position = { x = 30 y = 66 }
+			font = "hoi_18mbs"
+			text = "ENG_GOVERNMENT_CONFIDENCE"
+			maxWidth = 900
+			maxHeight = 20
+			format = center
+		}
+
+		### DIVIDER UNDER HEADER ###
+		iconType = {
+			name = "title_divider"
+			spriteType = "GFX_line_long_opaque"
+			position = { x = 25 y = 86 }
+			scale = 1.25
+		}
+
+		#############################################
+		### CHAMBER: 300 LEFT | CHAIR | 300 RIGHT ###
+		#############################################
+
+		### LEFT BENCH (300 SEATS: 20x15) ###
+		gridBoxType = {
+			name = "left_seats_grid"
+			position = { x = 25 y = 98 }
+			size = { width = 240 height = 180 }
+			format = "UPPER_LEFT"
+			slotsize = { width = 12 height = 12 }
+			max_slots_horizontal = 20
+			max_slots_vertical = 15
+		}
+
+		### CENTERPIECE: SPEAKER'S CHAIR (PLACEHOLDER) ###
+		iconType = {
+			name = "speaker_chair_icon"
+			spriteType = "GFX_speaker_chair_placeholder"
+			position = { x = 285 y = 92 }
+			pdx_tooltip = "ENG_SPEAKER_CHAIR_TT"
+		}
+
+		### RIGHT BENCH (300 SEATS: 20x15) ###
+		gridBoxType = {
+			name = "right_seats_grid"
+			position = { x = 505 y = 98 }
+			size = { width = 240 height = 180 }
+			format = "UPPER_LEFT"
+			slotsize = { width = 12 height = 12 }
+			max_slots_horizontal = 20
+			max_slots_vertical = 15
+		}
+
+		### PARTY LEGEND (FAR RIGHT) ###
+		containerWindowType = {
+			name = "party_legend"
+			position = { x = 760 y = 102 }
+			size = { width = 180 height = 175 }
+
+			# Tory Establishment
+			iconType = {
+				name = "swatch_con"
+				spriteType = "GFX_swatch_conservative"
+				position = { x = 0 y = 0 }
+			}
+			instantTextBoxType = {
+				name = "label_con"
+				position = { x = 26 y = 1 }
+				font = "hoi_16mbs"
+				text = "ENG_PARTY_CONSERVATIVE"
+				maxWidth = 152
+				maxHeight = 20
+				format = left
+			}
+
+			# Tory Hawks
+			iconType = {
+				name = "swatch_hawks"
+				spriteType = "GFX_swatch_other"
+				position = { x = 0 y = 30 }
+			}
+			instantTextBoxType = {
+				name = "label_hawks"
+				position = { x = 26 y = 31 }
+				font = "hoi_16mbs"
+				text = "ENG_PARTY_TORY_HAWKS"
+				maxWidth = 152
+				maxHeight = 20
+				format = left
+			}
+
+			# Labour
+			iconType = {
+				name = "swatch_lab"
+				spriteType = "GFX_swatch_labour"
+				position = { x = 0 y = 60 }
+			}
+			instantTextBoxType = {
+				name = "label_lab"
+				position = { x = 26 y = 61 }
+				font = "hoi_16mbs"
+				text = "ENG_PARTY_LABOUR"
+				maxWidth = 152
+				maxHeight = 20
+				format = left
+			}
+
+			# Liberal
+			iconType = {
+				name = "swatch_lib"
+				spriteType = "GFX_swatch_liberal"
+				position = { x = 0 y = 90 }
+			}
+			instantTextBoxType = {
+				name = "label_lib"
+				position = { x = 26 y = 91 }
+				font = "hoi_16mbs"
+				text = "ENG_PARTY_LIBERAL"
+				maxWidth = 152
+				maxHeight = 20
+				format = left
+			}
+
+			# Total Seats note
+			instantTextBoxType = {
+				name = "legend_total_seats"
+				position = { x = 0 y = 130 }
+				font = "hoi_16mbs"
+				text = "ENG_CHAMBER_TOTAL_SEATS"
+				maxWidth = 175
+				maxHeight = 36
+				format = left
+			}
+		}
+
+		########################################
+		### ACTIVE INCIDENT BANNER           ###
+		########################################
+
+		iconType = {
+			name = "incident_top_divider"
+			spriteType = "GFX_line_long_opaque"
+			position = { x = 25 y = 290 }
+			scale = 1.25
+		}
+
+		instantTextBoxType = {
+			name = "active_incident_title"
+			position = { x = 30 y = 301 }
+			font = "hoi_20bs"
+			text = "ENG_ACTIVE_INCIDENT_TITLE"
+			maxWidth = 680
+			maxHeight = 24
+			format = left
+		}
+
+		instantTextBoxType = {
+			name = "active_incident_days"
+			position = { x = 720 y = 302 }
+			font = "hoi_18mbs"
+			text = "ENG_ACTIVE_INCIDENT_DAYS"
+			maxWidth = 210
+			maxHeight = 22
+			format = right
+		}
+
+		iconType = {
+			name = "incident_bottom_divider"
+			spriteType = "GFX_line_long_opaque"
+			position = { x = 25 y = 328 }
+			scale = 1.25
+		}
+
+		########################################
+		### BOTTOM LEFT (EMPTY FOR NOW)      ###
+		########################################
+
+		containerWindowType = {
+			name = "bottom_left_empty_section"
+			position = { x = 20 y = 340 }
+			size = { width = 260 height = 260 }
+
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_tiled_window_1b_thin_border"
+			}
+		}
+
+		########################################
+		### BOTTOM MIDDLE: ACTIVE INCIDENT   ###
+		########################################
+
+		containerWindowType = {
+			name = "active_incident_section"
+			position = { x = 290 y = 340 }
+			size = { width = 380 height = 260 }
+
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_tiled_window_1b_thin_border"
+			}
+
+			instantTextBoxType = {
+				name = "active_incident_question"
+				position = { x = 15 y = 10 }
+				font = "hoi_16mbs"
+				text = "ENG_ACTIVE_INCIDENT_QUESTION"
+				maxWidth = 350
+				maxHeight = 32
+				format = center
+			}
+
+			# Action Button 1
+			buttonType = {
+				name = "incident_option_1_btn"
+				position = { x = 10 y = 44 }
+				quadTextureSprite = "GFX_parliament_action_btn"
+				pdx_tooltip = "ENG_INCIDENT_OPT_1_TT"
+				clicksound = click_ok
+			}
+			instantTextBoxType = {
+				name = "incident_option_1_text"
+				position = { x = 22 y = 50 }
+				font = "hoi_16mbs"
+				text = "ENG_INCIDENT_OPT_1_TEXT"
+				maxWidth = 336
+				maxHeight = 50
+				format = left
+				alwaystransparent = yes
+			}
+
+			# Action Button 2
+			buttonType = {
+				name = "incident_option_2_btn"
+				position = { x = 10 y = 114 }
+				quadTextureSprite = "GFX_parliament_action_btn"
+				pdx_tooltip = "ENG_INCIDENT_OPT_2_TT"
+				clicksound = click_ok
+			}
+			instantTextBoxType = {
+				name = "incident_option_2_text"
+				position = { x = 22 y = 120 }
+				font = "hoi_16mbs"
+				text = "ENG_INCIDENT_OPT_2_TEXT"
+				maxWidth = 336
+				maxHeight = 50
+				format = left
+				alwaystransparent = yes
+			}
+
+			# Action Button 3
+			buttonType = {
+				name = "incident_option_3_btn"
+				position = { x = 10 y = 184 }
+				quadTextureSprite = "GFX_parliament_action_btn"
+				pdx_tooltip = "ENG_INCIDENT_OPT_3_TT"
+				clicksound = click_ok
+			}
+			instantTextBoxType = {
+				name = "incident_option_3_text"
+				position = { x = 22 y = 190 }
+				font = "hoi_16mbs"
+				text = "ENG_INCIDENT_OPT_3_TEXT"
+				maxWidth = 336
+				maxHeight = 50
+				format = left
+				alwaystransparent = yes
+			}
+		}
+
+		########################################
+		### BOTTOM RIGHT: INCIDENT HISTORY   ###
+		########################################
+
+		containerWindowType = {
+			name = "incident_history_section"
+			position = { x = 680 y = 340 }
+			size = { width = 260 height = 260 }
+
+			background = {
+				name = "bg"
+				quadTextureSprite = "GFX_tiled_window_1b_thin_border"
+			}
+
+			instantTextBoxType = {
+				name = "incident_archive_header"
+				position = { x = 10 y = 10 }
+				font = "hoi_20bs"
+				text = "ENG_INCIDENT_ARCHIVE_HEADER"
+				maxWidth = 240
+				maxHeight = 26
+				format = center
+			}
+
+			# History Entry 1 (display only)
+			iconType = {
+				name = "archive_entry_1_bg"
+				spriteType = "GFX_parliament_archive_entry_bg"
+				position = { x = 8 y = 44 }
+			}
+			instantTextBoxType = {
+				name = "archive_entry_1_text"
+				position = { x = 16 y = 50 }
+				font = "hoi_16mbs"
+				text = "ENG_ARCHIVE_ENTRY_1"
+				maxWidth = 228
+				maxHeight = 46
+				format = left
+			}
+
+			# History Entry 2 (display only)
+			iconType = {
+				name = "archive_entry_2_bg"
+				spriteType = "GFX_parliament_archive_entry_bg"
+				position = { x = 8 y = 110 }
+			}
+			instantTextBoxType = {
+				name = "archive_entry_2_text"
+				position = { x = 16 y = 116 }
+				font = "hoi_16mbs"
+				text = "ENG_ARCHIVE_ENTRY_2"
+				maxWidth = 228
+				maxHeight = 46
+				format = left
+			}
+
+			# History Entry 3 (display only)
+			iconType = {
+				name = "archive_entry_3_bg"
+				spriteType = "GFX_parliament_archive_entry_bg"
+				position = { x = 8 y = 176 }
+			}
+			instantTextBoxType = {
+				name = "archive_entry_3_text"
+				position = { x = 16 y = 182 }
+				font = "hoi_16mbs"
+				text = "ENG_ARCHIVE_ENTRY_3"
+				maxWidth = 228
+				maxHeight = 46
+				format = left
+			}
+		}
+	}
+}

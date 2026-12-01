@@ -1,4 +1,9 @@
 ﻿l_english:
+ROM_increase_state_category_infra_tt:0 "Every §YCore State§! with an §YInfrastructure§! level of §Y8§! or higher will have its §YState Category§! increased, unlocking additional building slots.\n\nStates currently at level §Y7 Infrastructure§! will first be upgraded to level §Y8§!, automatically qualifying them for the tier upgrade."
+ROM_carpathian_coal_mines:0 "Carpathian Bauxite Mines"
+ROM_carpathian_coal_mines_desc:0 "The rugged peaks of Transylvania conceal rich bauxite deposits vital to modern aircraft production. By expanding our Carpathian mining operations and establishing new smelting facilities, we can supply our domestic aviation industry and become a key supplier of aluminium to our allies."
+ROM_more_resources_from_balkan_industrialist:0 "Grants §Gadditional resources§! if §YBalkan Industrialist§! has been completed."
+################# dont forget to remove these
  ROM_use_polish_gold:0 "Polish Gold"
  ROM_legionary_integration:0 "Integrate Legionary Elements Into the Army"
  ROM_agrarian_development:0 "Agrarian Development"
