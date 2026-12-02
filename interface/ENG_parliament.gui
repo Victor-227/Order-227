@@ -7,7 +7,7 @@ guiTypes = {
 
 	containerWindowType = {
 		name = "ENG_parliament_button_container"
-		position = { x = 450 y = 215 }
+		position = { x = 450 y = 250 }
 		size = { width = 46 height = 46 }
 
 		buttonType = {
@@ -22,11 +22,11 @@ guiTypes = {
 
 		instantTextboxType = {
 			name = "parliament_btn_label"
-			position = { x = -7 y = 42 }
+			position = { x = -17 y = 40 }
 			font = "hoi_16mbs"
 			text = "ENG_PARLIAMENT_BTN_LABEL"
-			maxWidth = 60
-			maxHeight = 15
+			maxWidth = 80
+			maxHeight = 18
 			format = center
 			alwaystransparent = yes
 		}
@@ -44,7 +44,7 @@ guiTypes = {
 		iconType = {
 			name = "seat_icon"
 			spriteType = "GFX_parliament_seat_strip"
-			position = { x = 1 y = 1 }
+			position = { x = 0 y = 0 }
 			frame = 1
 		}
 	}
@@ -94,20 +94,10 @@ guiTypes = {
 			format = center
 		}
 
-		### SEATS & CONFIDENCE SUBHEADER ###
-		instantTextBoxType = {
-			name = "seats_header"
-			position = { x = 30 y = 46 }
-			font = "hoi_18mbs"
-			text = "ENG_SEATS_HEADER"
-			maxWidth = 900
-			maxHeight = 20
-			format = center
-		}
-
+		### CONFIDENCE SUBHEADER ###
 		instantTextBoxType = {
 			name = "confidence_label"
-			position = { x = 30 y = 66 }
+			position = { x = 30 y = 52 }
 			font = "hoi_18mbs"
 			text = "ENG_GOVERNMENT_CONFIDENCE"
 			maxWidth = 900
@@ -118,16 +108,22 @@ guiTypes = {
 		### DIVIDER UNDER HEADER ###
 		iconType = {
 			name = "title_divider"
-			spriteType = "GFX_line_long_opaque"
-			position = { x = 25 y = 86 }
-			scale = 1.25
+			spriteType = "GFX_parliament_divider"
+			position = { x = 30 y = 82 }
 		}
 
 		#############################################
 		### CHAMBER: 300 LEFT | CHAIR | 300 RIGHT ###
 		#############################################
 
-		### LEFT BENCH (300 SEATS: 20x15) ###
+		### LEFT BENCH BACKING + GRID (300 SEATS: 20x15) ###
+		iconType = {
+			name = "left_bench_bg"
+			spriteType = "GFX_parliament_bench_bg"
+			position = { x = 19 y = 92 }
+			alwaystransparent = yes
+		}
+
 		gridBoxType = {
 			name = "left_seats_grid"
 			position = { x = 25 y = 98 }
@@ -146,7 +142,14 @@ guiTypes = {
 			pdx_tooltip = "ENG_SPEAKER_CHAIR_TT"
 		}
 
-		### RIGHT BENCH (300 SEATS: 20x15) ###
+		### RIGHT BENCH BACKING + GRID (300 SEATS: 20x15) ###
+		iconType = {
+			name = "right_bench_bg"
+			spriteType = "GFX_parliament_bench_bg"
+			position = { x = 499 y = 92 }
+			alwaystransparent = yes
+		}
+
 		gridBoxType = {
 			name = "right_seats_grid"
 			position = { x = 505 y = 98 }
@@ -160,8 +163,8 @@ guiTypes = {
 		### PARTY LEGEND (FAR RIGHT) ###
 		containerWindowType = {
 			name = "party_legend"
-			position = { x = 760 y = 102 }
-			size = { width = 180 height = 175 }
+			position = { x = 760 y = 96 }
+			size = { width = 185 height = 185 }
 
 			# Tory Establishment
 			iconType = {
@@ -174,7 +177,7 @@ guiTypes = {
 				position = { x = 26 y = 1 }
 				font = "hoi_16mbs"
 				text = "ENG_PARTY_CONSERVATIVE"
-				maxWidth = 152
+				maxWidth = 158
 				maxHeight = 20
 				format = left
 			}
@@ -182,15 +185,15 @@ guiTypes = {
 			# Tory Hawks
 			iconType = {
 				name = "swatch_hawks"
-				spriteType = "GFX_swatch_other"
-				position = { x = 0 y = 30 }
+				spriteType = "GFX_swatch_tory_hawks"
+				position = { x = 0 y = 26 }
 			}
 			instantTextBoxType = {
 				name = "label_hawks"
-				position = { x = 26 y = 31 }
+				position = { x = 26 y = 27 }
 				font = "hoi_16mbs"
 				text = "ENG_PARTY_TORY_HAWKS"
-				maxWidth = 152
+				maxWidth = 158
 				maxHeight = 20
 				format = left
 			}
@@ -199,14 +202,14 @@ guiTypes = {
 			iconType = {
 				name = "swatch_lab"
 				spriteType = "GFX_swatch_labour"
-				position = { x = 0 y = 60 }
+				position = { x = 0 y = 52 }
 			}
 			instantTextBoxType = {
 				name = "label_lab"
-				position = { x = 26 y = 61 }
+				position = { x = 26 y = 53 }
 				font = "hoi_16mbs"
 				text = "ENG_PARTY_LABOUR"
-				maxWidth = 152
+				maxWidth = 158
 				maxHeight = 20
 				format = left
 			}
@@ -215,14 +218,30 @@ guiTypes = {
 			iconType = {
 				name = "swatch_lib"
 				spriteType = "GFX_swatch_liberal"
-				position = { x = 0 y = 90 }
+				position = { x = 0 y = 78 }
 			}
 			instantTextBoxType = {
 				name = "label_lib"
-				position = { x = 26 y = 91 }
+				position = { x = 26 y = 79 }
 				font = "hoi_16mbs"
 				text = "ENG_PARTY_LIBERAL"
-				maxWidth = 152
+				maxWidth = 158
+				maxHeight = 20
+				format = left
+			}
+
+			# Others / Independents
+			iconType = {
+				name = "swatch_oth"
+				spriteType = "GFX_swatch_other"
+				position = { x = 0 y = 104 }
+			}
+			instantTextBoxType = {
+				name = "label_oth"
+				position = { x = 26 y = 105 }
+				font = "hoi_16mbs"
+				text = "ENG_PARTY_OTHER"
+				maxWidth = 158
 				maxHeight = 20
 				format = left
 			}
@@ -230,11 +249,11 @@ guiTypes = {
 			# Total Seats note
 			instantTextBoxType = {
 				name = "legend_total_seats"
-				position = { x = 0 y = 130 }
+				position = { x = 0 y = 136 }
 				font = "hoi_16mbs"
 				text = "ENG_CHAMBER_TOTAL_SEATS"
-				maxWidth = 175
-				maxHeight = 36
+				maxWidth = 180
+				maxHeight = 40
 				format = left
 			}
 		}
@@ -245,9 +264,8 @@ guiTypes = {
 
 		iconType = {
 			name = "incident_top_divider"
-			spriteType = "GFX_line_long_opaque"
-			position = { x = 25 y = 290 }
-			scale = 1.25
+			spriteType = "GFX_parliament_divider"
+			position = { x = 30 y = 290 }
 		}
 
 		instantTextBoxType = {
@@ -255,9 +273,19 @@ guiTypes = {
 			position = { x = 30 y = 301 }
 			font = "hoi_20bs"
 			text = "ENG_ACTIVE_INCIDENT_TITLE"
-			maxWidth = 680
+			maxWidth = 550
 			maxHeight = 24
 			format = left
+		}
+
+		buttonType = {
+			name = "finalize_vote_btn"
+			position = { x = 590 y = 295 }
+			quadTextureSprite = "GFX_button_123x34"
+			buttonText = "ENG_FINALIZE_VOTE_BTN"
+			buttonFont = "hoi_16mbs"
+			pdx_tooltip = "ENG_FINALIZE_VOTE_TT"
+			clicksound = click_ok
 		}
 
 		instantTextBoxType = {
@@ -272,23 +300,108 @@ guiTypes = {
 
 		iconType = {
 			name = "incident_bottom_divider"
-			spriteType = "GFX_line_long_opaque"
-			position = { x = 25 y = 328 }
-			scale = 1.25
+			spriteType = "GFX_parliament_divider"
+			position = { x = 30 y = 328 }
 		}
 
 		########################################
-		### BOTTOM LEFT (EMPTY FOR NOW)      ###
+		### BOTTOM LEFT: VOTE TALLY & SWAY   ###
 		########################################
 
 		containerWindowType = {
-			name = "bottom_left_empty_section"
+			name = "voting_forecast_section"
 			position = { x = 20 y = 340 }
 			size = { width = 260 height = 260 }
 
 			background = {
 				name = "bg"
 				quadTextureSprite = "GFX_tiled_window_1b_thin_border"
+			}
+
+			instantTextBoxType = {
+				name = "voting_tally_header"
+				position = { x = 10 y = 8 }
+				font = "hoi_18mbs"
+				text = "ENG_VOTING_TALLY_HEADER"
+				maxWidth = 240
+				maxHeight = 20
+				format = center
+			}
+
+			instantTextBoxType = {
+				name = "voting_tally_numbers"
+				position = { x = 10 y = 28 }
+				font = "hoi_18mbs"
+				text = "ENG_VOTE_TALLY_TEXT"
+				maxWidth = 240
+				maxHeight = 22
+				format = center
+			}
+
+			instantTextBoxType = {
+				name = "voting_threshold_status"
+				position = { x = 10 y = 48 }
+				font = "hoi_16mbs"
+				text = "ENG_VOTE_THRESHOLD_TEXT"
+				maxWidth = 240
+				maxHeight = 20
+				format = center
+			}
+
+			instantTextBoxType = {
+				name = "party_vote_breakdown"
+				position = { x = 12 y = 70 }
+				font = "hoi_16mbs"
+				text = "ENG_PARTY_VOTE_BREAKDOWN"
+				maxWidth = 236
+				maxHeight = 40
+				format = center
+			}
+
+			instantTextBoxType = {
+				name = "sway_actions_header"
+				position = { x = 10 y = 114 }
+				font = "hoi_16mbs"
+				text = "ENG_SWAY_ACTIONS_HEADER"
+				maxWidth = 240
+				maxHeight = 18
+				format = center
+			}
+
+			# Sway Decision Button 1: Whip Tories
+			buttonType = {
+				name = "sway_tories_btn"
+				position = { x = 19 y = 136 }
+				quadTextureSprite = "GFX_button_221x34"
+				buttonText = "ENG_SWAY_TORIES_BTN"
+				buttonFont = "hoi_16mbs"
+				pdx_tooltip = "ENG_SWAY_TORIES_TT"
+				pdx_tooltip_delayed = "ENG_SWAY_TORIES_TT_DELAYED"
+				clicksound = click_ok
+			}
+
+			# Sway Decision Button 2: Concessions to Labour
+			buttonType = {
+				name = "sway_labour_btn"
+				position = { x = 19 y = 174 }
+				quadTextureSprite = "GFX_button_221x34"
+				buttonText = "ENG_SWAY_LABOUR_BTN"
+				buttonFont = "hoi_16mbs"
+				pdx_tooltip = "ENG_SWAY_LABOUR_TT"
+				pdx_tooltip_delayed = "ENG_SWAY_LABOUR_TT_DELAYED"
+				clicksound = click_ok
+			}
+
+			# Sway Decision Button 3: Lobby Liberals & Independents
+			buttonType = {
+				name = "sway_liberals_btn"
+				position = { x = 19 y = 212 }
+				quadTextureSprite = "GFX_button_221x34"
+				buttonText = "ENG_SWAY_LIBERALS_BTN"
+				buttonFont = "hoi_16mbs"
+				pdx_tooltip = "ENG_SWAY_LIBERALS_TT"
+				pdx_tooltip_delayed = "ENG_SWAY_LIBERALS_TT_DELAYED"
+				clicksound = click_ok
 			}
 		}
 

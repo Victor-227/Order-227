@@ -1,0 +1,231 @@
+###########################################
+### UK PARLIAMENT - SCRIPTED LOCALISATION #
+###########################################
+
+defined_text = {
+	name = ENG_GetActiveIncidentTitle
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_RHINELAND
+	}
+	text = {
+		localization_key = ENG_INCIDENT_TITLE_NONE
+	}
+}
+
+defined_text = {
+	name = ENG_GetActiveIncidentDays
+	text = {
+		trigger = {
+			has_active_mission = ENG_rhineland_mission
+		}
+		localization_key = ENG_INCIDENT_DAYS_RHINELAND
+	}
+	text = {
+		localization_key = ENG_INCIDENT_DAYS_NONE
+	}
+}
+
+defined_text = {
+	name = ENG_GetActiveIncidentQuestion
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_INCIDENT_Q_RHINELAND
+	}
+	text = {
+		localization_key = ENG_INCIDENT_Q_NONE
+	}
+}
+
+defined_text = {
+	name = ENG_GetStance1Text
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_RHINELAND_STANCE_1_TEXT
+	}
+	text = {
+		localization_key = ENG_STANCE_NONE_TEXT
+	}
+}
+
+defined_text = {
+	name = ENG_GetStance2Text
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_RHINELAND_STANCE_2_TEXT
+	}
+	text = {
+		localization_key = ENG_STANCE_NONE_TEXT
+	}
+}
+
+defined_text = {
+	name = ENG_GetStance3Text
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_RHINELAND_STANCE_3_TEXT
+	}
+	text = {
+		localization_key = ENG_STANCE_NONE_TEXT
+	}
+}
+
+defined_text = {
+	name = ENG_GetStance1TT
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_RHINELAND_STANCE_1_TT
+	}
+	text = {
+		localization_key = ENG_STANCE_NONE_TT
+	}
+}
+
+defined_text = {
+	name = ENG_GetStance2TT
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_RHINELAND_STANCE_2_TT
+	}
+	text = {
+		localization_key = ENG_STANCE_NONE_TT
+	}
+}
+
+defined_text = {
+	name = ENG_GetStance3TT
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 1 }
+		}
+		localization_key = ENG_RHINELAND_STANCE_3_TT
+	}
+	text = {
+		localization_key = ENG_STANCE_NONE_TT
+	}
+}
+
+defined_text = {
+	name = ENG_GetVoteStatus
+	text = {
+		trigger = {
+			NOT = { has_country_flag = ENG_incident_active }
+		}
+		localization_key = ENG_VOTE_STATUS_IDLE
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			NOT = { has_country_flag = ENG_stance_chosen }
+		}
+		localization_key = ENG_VOTE_STATUS_AWAITING
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_stance_chosen
+			check_variable = { ENG_total_aye > 307 }
+		}
+		localization_key = ENG_VOTE_STATUS_PASSED
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_stance_chosen
+			check_variable = { ENG_total_aye > 249 }
+		}
+		localization_key = ENG_VOTE_STATUS_MINORITY
+	}
+	text = {
+		localization_key = ENG_VOTE_STATUS_FAILING
+	}
+}
+
+defined_text = {
+	name = ENG_GetArchive1Text
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 1 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_RHINELAND_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 1 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_RHINELAND_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 1 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_RHINELAND_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 1 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_RHINELAND_FAIL
+	}
+	text = {
+		localization_key = ENG_ARCHIVE_EMPTY
+	}
+}
+
+defined_text = {
+	name = ENG_GetArchive2Text
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 1 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_RHINELAND_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 1 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_RHINELAND_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 1 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_RHINELAND_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 1 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_RHINELAND_FAIL
+	}
+	text = {
+		localization_key = ENG_ARCHIVE_EMPTY
+	}
+}
+
+defined_text = {
+	name = ENG_GetArchive3Text
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 1 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_RHINELAND_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 1 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_RHINELAND_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 1 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_RHINELAND_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 1 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_RHINELAND_FAIL
+	}
+	text = {
+		localization_key = ENG_ARCHIVE_EMPTY
+	}
+}

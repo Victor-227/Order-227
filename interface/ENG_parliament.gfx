@@ -12,6 +12,17 @@ spriteTypes = {
 		texturefile = "gfx/interface/parliament/speaker_chair_placeholder.dds"
 	}
 
+	### CHAMBER PANELS & DIVIDERS ###
+	spriteType = {
+		name = "GFX_parliament_bench_bg"
+		texturefile = "gfx/interface/parliament/parliament_bench_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_parliament_divider"
+		texturefile = "gfx/interface/parliament/parliament_divider.dds"
+	}
+
 	### SEAT DOT STRIP (5 FRAMES: Empty, Tory Est., Tory Hawks, Labour, Liberal) ###
 	spriteType = {
 		name = "GFX_parliament_seat_strip"
@@ -35,6 +46,11 @@ spriteTypes = {
 	spriteType = {
 		name = "GFX_swatch_conservative"
 		texturefile = "gfx/interface/parliament/swatch_conservative.dds"
+	}
+
+	spriteType = {
+		name = "GFX_swatch_tory_hawks"
+		texturefile = "gfx/interface/parliament/swatch_tory_hawks.dds"
 	}
 
 	spriteType = {

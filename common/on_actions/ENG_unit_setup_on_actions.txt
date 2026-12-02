@@ -1,0 +1,106 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			ENG = {
+				# Disband all starting UK army divisions so equipment returns to stockpile
+				if = {
+					limit = { has_template = "Infantry Division" }
+					delete_unit_template_and_units = {
+						division_template = "Infantry Division"
+						disband = yes
+					}
+				}
+				if = {
+					limit = { has_template = "Cavalry Brigade" }
+					delete_unit_template_and_units = {
+						division_template = "Cavalry Brigade"
+						disband = yes
+					}
+				}
+				if = {
+					limit = { has_template = "Tank Brigade" }
+					delete_unit_template_and_units = {
+						division_template = "Tank Brigade"
+						disband = yes
+					}
+				}
+				if = {
+					limit = { has_template = "Motorised Division" }
+					delete_unit_template_and_units = {
+						division_template = "Motorised Division"
+						disband = yes
+					}
+				}
+				if = {
+					limit = { has_template = "Armoured Car Company" }
+					delete_unit_template_and_units = {
+						division_template = "Armoured Car Company"
+						disband = yes
+					}
+				}
+				if = {
+					limit = { has_template = "Colonial Garrison" }
+					delete_unit_template_and_units = {
+						division_template = "Colonial Garrison"
+						disband = yes
+					}
+				}
+				if = {
+					limit = { has_template = "Armour Division" }
+					delete_unit_template_and_units = {
+						division_template = "Armour Division"
+						disband = yes
+					}
+				}
+				if = {
+					limit = { has_template = "Infantry Division (ME)" }
+					delete_unit_template_and_units = {
+						division_template = "Infantry Division (ME)"
+						disband = yes
+					}
+				}
+
+				# 40-width pure infantry template with engineer support
+				division_template = {
+					name = "Infantry Division"
+					division_names_group = ENG_INF_01
+
+					regiments = {
+						infantry = { x = 0 y = 0 }
+						infantry = { x = 0 y = 1 }
+						infantry = { x = 0 y = 2 }
+						infantry = { x = 0 y = 3 }
+						infantry = { x = 1 y = 0 }
+						infantry = { x = 1 y = 1 }
+						infantry = { x = 1 y = 2 }
+						infantry = { x = 1 y = 3 }
+						infantry = { x = 2 y = 0 }
+						infantry = { x = 2 y = 1 }
+						infantry = { x = 2 y = 2 }
+						infantry = { x = 2 y = 3 }
+						infantry = { x = 3 y = 0 }
+						infantry = { x = 3 y = 1 }
+						infantry = { x = 3 y = 2 }
+						infantry = { x = 3 y = 3 }
+						infantry = { x = 4 y = 0 }
+						infantry = { x = 4 y = 1 }
+						infantry = { x = 4 y = 2 }
+						infantry = { x = 4 y = 3 }
+					}
+					support = {
+						engineer = { x = 0 y = 0 }
+					}
+				}
+
+				# Spawn 1 division in London (state 126, province 6103)
+				126 = {
+					create_unit = {
+						division = "division_template = \"Infantry Division\" start_experience_factor = 0.3"
+						owner = ENG
+						prioritize_location = 6103
+					}
+				}
+			}
+		}
+	}
+}

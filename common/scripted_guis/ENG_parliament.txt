@@ -16,40 +16,11 @@ scripted_gui = {
 
 		effects = {
 			parliament_open_btn_click = {
-				# Initialize 300 left + 300 right placeholder seats on first open
 				if = {
 					limit = {
 						check_variable = { ENG_left_seats^num < 300 }
 					}
-					clear_array = ENG_left_seats
-					clear_array = ENG_right_seats
-					# Left bench: 260 Tory Establishment (frame 2) + 40 Tory Hawks (frame 3) = 300
-					resize_array = {
-						array = ENG_left_seats
-						value = 2
-						size = 260
-					}
-					resize_array = {
-						array = ENG_left_seats
-						value = 3
-						size = 300
-					}
-					# Right bench: 160 Labour (frame 4) + 60 Liberal (frame 5) + 80 Empty/Other (frame 1) = 300
-					resize_array = {
-						array = ENG_right_seats
-						value = 4
-						size = 160
-					}
-					resize_array = {
-						array = ENG_right_seats
-						value = 5
-						size = 220
-					}
-					resize_array = {
-						array = ENG_right_seats
-						value = 1
-						size = 300
-					}
+					ENG_sync_chamber_visuals = yes
 				}
 
 				if = {
@@ -103,31 +74,150 @@ scripted_gui = {
 				clr_country_flag = ENG_parliament_open
 			}
 
-			### INCIDENT ACTION BUTTONS ###
+			### FINALIZE DIVISION EARLY (AFTER 30 DAYS & >= 308 AYES) ###
+			finalize_vote_btn_click = {
+				ENG_resolve_active_incident = yes
+			}
+
+			### STANCE OPTIONS (FREE INITIAL PICK; SWAP COSTS 20 PP, -2 CONF., 30D LOCK) ###
 			incident_option_1_btn_click = {
-				country_event = { id = ENG_parliament.1 }
+				if = {
+					limit = { has_country_flag = ENG_stance_chosen }
+					add_political_power = -20
+					subtract_from_variable = { ENG_government_confidence = 2 }
+					ENG_update_confidence_modifier = yes
+				}
+				set_country_flag = { flag = ENG_stance_change_cd value = 1 days = 30 }
+				ENG_select_stance_1 = yes
 			}
 
 			incident_option_2_btn_click = {
-				country_event = { id = ENG_parliament.2 }
+				if = {
+					limit = { has_country_flag = ENG_stance_chosen }
+					add_political_power = -20
+					subtract_from_variable = { ENG_government_confidence = 2 }
+					ENG_update_confidence_modifier = yes
+				}
+				set_country_flag = { flag = ENG_stance_change_cd value = 1 days = 30 }
+				ENG_select_stance_2 = yes
 			}
 
 			incident_option_3_btn_click = {
-				country_event = { id = ENG_parliament.3 }
+				if = {
+					limit = { has_country_flag = ENG_stance_chosen }
+					add_political_power = -20
+					subtract_from_variable = { ENG_government_confidence = 2 }
+					ENG_update_confidence_modifier = yes
+				}
+				set_country_flag = { flag = ENG_stance_change_cd value = 1 days = 30 }
+				ENG_select_stance_3 = yes
+			}
+
+			### SWAY / REROLL NAYS (ONCE PER INCIDENT) ###
+			sway_tories_btn_click = {
+				add_political_power = -25
+				subtract_from_variable = { ENG_government_confidence = 1 }
+				ENG_update_confidence_modifier = yes
+				set_country_flag = ENG_sway_tories_used
+				ENG_reroll_tory_nays = yes
+			}
+
+			sway_labour_btn_click = {
+				add_political_power = -40
+				subtract_from_variable = { ENG_government_confidence = 1 }
+				ENG_update_confidence_modifier = yes
+				add_timed_idea = {
+					idea = ENG_labour_concessions_idea
+					days = 90
+				}
+				set_country_flag = ENG_sway_labour_used
+				ENG_reroll_labour_nays = yes
+			}
+
+			sway_liberals_btn_click = {
+				add_political_power = -20
+				subtract_from_variable = { ENG_government_confidence = 1 }
+				ENG_update_confidence_modifier = yes
+				set_country_flag = ENG_sway_liberals_used
+				ENG_reroll_liberal_other_nays = yes
 			}
 		}
 
 		triggers = {
+			finalize_vote_btn_visible = {
+				has_country_flag = ENG_incident_active
+				has_country_flag = ENG_stance_chosen
+			}
+
+			finalize_vote_btn_click_enabled = {
+				check_variable = { ENG_total_aye > 249 }
+				check_variable = { days_mission_timeout@ENG_rhineland_mission < 61 }
+			}
+
 			incident_option_1_btn_click_enabled = {
-				always = yes
+				has_country_flag = ENG_incident_active
+				NOT = { check_variable = { ENG_selected_stance = 1 } }
+				OR = {
+					NOT = { has_country_flag = ENG_stance_chosen }
+					AND = {
+						NOT = { has_country_flag = ENG_stance_change_cd }
+						has_political_power > 19
+					}
+				}
 			}
 
 			incident_option_2_btn_click_enabled = {
-				has_political_power > 29
+				has_country_flag = ENG_incident_active
+				NOT = { check_variable = { ENG_selected_stance = 2 } }
+				OR = {
+					NOT = { has_country_flag = ENG_stance_chosen }
+					AND = {
+						NOT = { has_country_flag = ENG_stance_change_cd }
+						has_political_power > 19
+					}
+				}
 			}
 
 			incident_option_3_btn_click_enabled = {
-				always = yes
+				has_country_flag = ENG_incident_active
+				NOT = { check_variable = { ENG_selected_stance = 3 } }
+				OR = {
+					NOT = { has_country_flag = ENG_stance_chosen }
+					AND = {
+						NOT = { has_country_flag = ENG_stance_change_cd }
+						has_political_power > 19
+					}
+				}
+			}
+
+			sway_tories_btn_click_enabled = {
+				has_country_flag = ENG_incident_active
+				has_country_flag = ENG_stance_chosen
+				has_political_power > 24
+				NOT = { has_country_flag = ENG_sway_tories_used }
+				OR = {
+					check_variable = { ENG_tory_est_nay > 0 }
+					check_variable = { ENG_tory_hawks_nay > 0 }
+				}
+			}
+
+			sway_labour_btn_click_enabled = {
+				has_country_flag = ENG_incident_active
+				has_country_flag = ENG_stance_chosen
+				has_political_power > 39
+				NOT = { has_country_flag = ENG_sway_labour_used }
+				check_variable = { ENG_labour_nay > 0 }
+			}
+
+			sway_liberals_btn_click_enabled = {
+				has_country_flag = ENG_incident_active
+				has_country_flag = ENG_stance_chosen
+				has_political_power > 19
+				NOT = { has_country_flag = ENG_sway_liberals_used }
+				OR = {
+					check_variable = { ENG_liberal_nay > 0 }
+					check_variable = { ENG_other_nay > 0 }
+				}
 			}
 		}
 

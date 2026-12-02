@@ -1,0 +1,519 @@
+###########################################
+### UK PARLIAMENT - SCRIPTED EFFECTS    ###
+###########################################
+
+# Updates the Government Confidence dynamic modifier from ENG_government_confidence (0..100, neutral at 50)
+ENG_update_confidence_modifier = {
+	clamp_variable = { var = ENG_government_confidence min = 0 max = 100 }
+
+	# scale = (confidence - 50) / 50 -> [-1.0 .. +1.0]
+	set_temp_variable = { conf_scale = ENG_government_confidence }
+	subtract_from_temp_variable = { conf_scale = 50 }
+	divide_temp_variable = { conf_scale = 50 }
+
+	# Max at 100: +10% Stab, +0.10% Weekly Stab, +0.05% Weekly WS, +25% PP Gain, +25% Drift Defense
+	set_variable = { ENG_conf_mod_stability = conf_scale }
+	multiply_variable = { ENG_conf_mod_stability = 0.10 }
+
+	set_variable = { ENG_conf_mod_stability_weekly = conf_scale }
+	multiply_variable = { ENG_conf_mod_stability_weekly = 0.001 }
+
+	set_variable = { ENG_conf_mod_war_support_weekly = conf_scale }
+	multiply_variable = { ENG_conf_mod_war_support_weekly = 0.0005 }
+
+	set_variable = { ENG_conf_mod_pp_factor = conf_scale }
+	multiply_variable = { ENG_conf_mod_pp_factor = 0.25 }
+
+	set_variable = { ENG_conf_mod_drift_defence = conf_scale }
+	multiply_variable = { ENG_conf_mod_drift_defence = 0.25 }
+
+	force_update_dynamic_modifier = { modifier = ENG_parliament_confidence_modifier }
+}
+
+# Ensures the UK economic dynamic modifier is attached and refreshed
+ENG_ensure_economy_modifier = {
+	if = {
+		limit = {
+			NOT = { has_dynamic_modifier = { modifier = ENG_parliament_economy_modifier } }
+		}
+		add_dynamic_modifier = { modifier = ENG_parliament_economy_modifier }
+	}
+	force_update_dynamic_modifier = { modifier = ENG_parliament_economy_modifier }
+}
+
+# Maps party seats onto the 300-left (Government) + 300-right (Opposition) visual chamber grids
+# Frame 1 = Other/Empty, Frame 2 = Tory Est., Frame 3 = Tory Hawks, Frame 4 = Labour, Frame 5 = Liberal
+ENG_sync_chamber_visuals = {
+	clear_array = ENG_left_seats
+	clear_array = ENG_right_seats
+
+	# Left bench (300 seats): Tory Est. + Tory Hawks scaled to 300
+	set_temp_variable = { gov_total = ENG_tory_est_seats }
+	add_to_temp_variable = { gov_total = ENG_tory_hawks_seats }
+	if = {
+		limit = { check_variable = { gov_total < 1 } }
+		set_temp_variable = { gov_total = 1 }
+	}
+	set_temp_variable = { left_tory_est = ENG_tory_est_seats }
+	multiply_temp_variable = { left_tory_est = 300 }
+	divide_temp_variable = { left_tory_est = gov_total }
+	round_temp_variable = left_tory_est
+	clamp_temp_variable = { var = left_tory_est min = 0 max = 300 }
+
+	resize_array = {
+		array = ENG_left_seats
+		value = 2
+		size = left_tory_est
+	}
+	resize_array = {
+		array = ENG_left_seats
+		value = 3
+		size = 300
+	}
+
+	# Right bench (300 seats): Labour + Liberals + Others scaled to 300
+	set_temp_variable = { opp_total = ENG_labour_seats }
+	add_to_temp_variable = { opp_total = ENG_liberal_seats }
+	add_to_temp_variable = { opp_total = ENG_other_seats }
+	if = {
+		limit = { check_variable = { opp_total < 1 } }
+		set_temp_variable = { opp_total = 1 }
+	}
+	set_temp_variable = { right_labour = ENG_labour_seats }
+	multiply_temp_variable = { right_labour = 300 }
+	divide_temp_variable = { right_labour = opp_total }
+	round_temp_variable = right_labour
+	clamp_temp_variable = { var = right_labour min = 0 max = 300 }
+
+	set_temp_variable = { right_liberal = ENG_liberal_seats }
+	multiply_temp_variable = { right_liberal = 300 }
+	divide_temp_variable = { right_liberal = opp_total }
+	round_temp_variable = right_liberal
+	add_to_temp_variable = { right_liberal = right_labour }
+	clamp_temp_variable = { var = right_liberal min = 0 max = 300 }
+
+	resize_array = {
+		array = ENG_right_seats
+		value = 4
+		size = right_labour
+	}
+	resize_array = {
+		array = ENG_right_seats
+		value = 5
+		size = right_liberal
+	}
+	resize_array = {
+		array = ENG_right_seats
+		value = 1
+		size = 300
+	}
+}
+
+# Recalculates total Ayes, Nays, and combined display counters
+ENG_recalculate_vote_totals = {
+	set_variable = { ENG_total_aye = ENG_tory_est_aye }
+	add_to_variable = { ENG_total_aye = ENG_tory_hawks_aye }
+	add_to_variable = { ENG_total_aye = ENG_labour_aye }
+	add_to_variable = { ENG_total_aye = ENG_liberal_aye }
+	add_to_variable = { ENG_total_aye = ENG_other_aye }
+
+	set_variable = { ENG_total_nay = ENG_tory_est_nay }
+	add_to_variable = { ENG_total_nay = ENG_tory_hawks_nay }
+	add_to_variable = { ENG_total_nay = ENG_labour_nay }
+	add_to_variable = { ENG_total_nay = ENG_liberal_nay }
+	add_to_variable = { ENG_total_nay = ENG_other_nay }
+
+	set_variable = { ENG_lib_oth_aye = ENG_liberal_aye }
+	add_to_variable = { ENG_lib_oth_aye = ENG_other_aye }
+
+	set_variable = { ENG_lib_oth_seats = ENG_liberal_seats }
+	add_to_variable = { ENG_lib_oth_seats = ENG_other_seats }
+}
+
+# Runs seat-by-seat RNG roll for every party based on ENG_<party>_aye_weight (0-100)
+ENG_roll_all_parties_votes = {
+	# 1. Tory Establishment
+	set_variable = { ENG_tory_est_aye = 0 }
+	set_variable = { ENG_tory_est_nay = 0 }
+	set_temp_variable = { seats_left = ENG_tory_est_seats }
+	while_loop_effect = {
+		limit = { check_variable = { seats_left > 0 } }
+		subtract_from_temp_variable = { seats_left = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_tory_est_aye_weight } }
+			add_to_variable = { ENG_tory_est_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_tory_est_nay = 1 }
+		}
+	}
+
+	# 2. Tory Hawks
+	set_variable = { ENG_tory_hawks_aye = 0 }
+	set_variable = { ENG_tory_hawks_nay = 0 }
+	set_temp_variable = { seats_left = ENG_tory_hawks_seats }
+	while_loop_effect = {
+		limit = { check_variable = { seats_left > 0 } }
+		subtract_from_temp_variable = { seats_left = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_tory_hawks_aye_weight } }
+			add_to_variable = { ENG_tory_hawks_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_tory_hawks_nay = 1 }
+		}
+	}
+
+	# 3. Labour
+	set_variable = { ENG_labour_aye = 0 }
+	set_variable = { ENG_labour_nay = 0 }
+	set_temp_variable = { seats_left = ENG_labour_seats }
+	while_loop_effect = {
+		limit = { check_variable = { seats_left > 0 } }
+		subtract_from_temp_variable = { seats_left = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_labour_aye_weight } }
+			add_to_variable = { ENG_labour_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_labour_nay = 1 }
+		}
+	}
+
+	# 4. Liberals
+	set_variable = { ENG_liberal_aye = 0 }
+	set_variable = { ENG_liberal_nay = 0 }
+	set_temp_variable = { seats_left = ENG_liberal_seats }
+	while_loop_effect = {
+		limit = { check_variable = { seats_left > 0 } }
+		subtract_from_temp_variable = { seats_left = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_liberal_aye_weight } }
+			add_to_variable = { ENG_liberal_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_liberal_nay = 1 }
+		}
+	}
+
+	# 5. Others / Independents
+	set_variable = { ENG_other_aye = 0 }
+	set_variable = { ENG_other_nay = 0 }
+	set_temp_variable = { seats_left = ENG_other_seats }
+	while_loop_effect = {
+		limit = { check_variable = { seats_left > 0 } }
+		subtract_from_temp_variable = { seats_left = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_other_aye_weight } }
+			add_to_variable = { ENG_other_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_other_nay = 1 }
+		}
+	}
+
+	ENG_recalculate_vote_totals = yes
+}
+
+# Sway Action 1: Whip Conservative Rebels (+10% weight, rerolls Tory Est + Tory Hawks Nays)
+ENG_reroll_tory_nays = {
+	add_to_variable = { ENG_tory_est_aye_weight = 10 }
+	clamp_variable = { var = ENG_tory_est_aye_weight min = 5 max = 95 }
+	add_to_variable = { ENG_tory_hawks_aye_weight = 10 }
+	clamp_variable = { var = ENG_tory_hawks_aye_weight min = 5 max = 95 }
+
+	set_temp_variable = { nay_pool = ENG_tory_est_nay }
+	set_variable = { ENG_tory_est_nay = 0 }
+	while_loop_effect = {
+		limit = { check_variable = { nay_pool > 0 } }
+		subtract_from_temp_variable = { nay_pool = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_tory_est_aye_weight } }
+			add_to_variable = { ENG_tory_est_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_tory_est_nay = 1 }
+		}
+	}
+
+	set_temp_variable = { nay_pool = ENG_tory_hawks_nay }
+	set_variable = { ENG_tory_hawks_nay = 0 }
+	while_loop_effect = {
+		limit = { check_variable = { nay_pool > 0 } }
+		subtract_from_temp_variable = { nay_pool = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_tory_hawks_aye_weight } }
+			add_to_variable = { ENG_tory_hawks_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_tory_hawks_nay = 1 }
+		}
+	}
+
+	ENG_recalculate_vote_totals = yes
+}
+
+# Sway Action 2: Concessions to Labour (+20% weight, rerolls Labour Nays)
+ENG_reroll_labour_nays = {
+	add_to_variable = { ENG_labour_aye_weight = 20 }
+	clamp_variable = { var = ENG_labour_aye_weight min = 5 max = 95 }
+
+	set_temp_variable = { nay_pool = ENG_labour_nay }
+	set_variable = { ENG_labour_nay = 0 }
+	while_loop_effect = {
+		limit = { check_variable = { nay_pool > 0 } }
+		subtract_from_temp_variable = { nay_pool = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_labour_aye_weight } }
+			add_to_variable = { ENG_labour_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_labour_nay = 1 }
+		}
+	}
+
+	ENG_recalculate_vote_totals = yes
+}
+
+# Sway Action 3: Lobby Liberals & Independents (+25% weight, rerolls Liberal + Other Nays)
+ENG_reroll_liberal_other_nays = {
+	add_to_variable = { ENG_liberal_aye_weight = 25 }
+	clamp_variable = { var = ENG_liberal_aye_weight min = 5 max = 95 }
+	add_to_variable = { ENG_other_aye_weight = 25 }
+	clamp_variable = { var = ENG_other_aye_weight min = 5 max = 95 }
+
+	set_temp_variable = { nay_pool = ENG_liberal_nay }
+	set_variable = { ENG_liberal_nay = 0 }
+	while_loop_effect = {
+		limit = { check_variable = { nay_pool > 0 } }
+		subtract_from_temp_variable = { nay_pool = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_liberal_aye_weight } }
+			add_to_variable = { ENG_liberal_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_liberal_nay = 1 }
+		}
+	}
+
+	set_temp_variable = { nay_pool = ENG_other_nay }
+	set_variable = { ENG_other_nay = 0 }
+	while_loop_effect = {
+		limit = { check_variable = { nay_pool > 0 } }
+		subtract_from_temp_variable = { nay_pool = 1 }
+		set_temp_variable_to_random = { var = roll min = 0 max = 100 integer = yes }
+		if = {
+			limit = { check_variable = { roll < ENG_other_aye_weight } }
+			add_to_variable = { ENG_other_aye = 1 }
+		}
+		else = {
+			add_to_variable = { ENG_other_nay = 1 }
+		}
+	}
+
+	ENG_recalculate_vote_totals = yes
+}
+
+# ==================================================
+# INCIDENT #1: THE RHINELAND CRISIS
+# ==================================================
+ENG_start_rhineland_incident = {
+	set_country_flag = ENG_incident_active
+	clr_country_flag = ENG_stance_chosen
+	clr_country_flag = ENG_stance_change_cd
+	clr_country_flag = ENG_sway_tories_used
+	clr_country_flag = ENG_sway_labour_used
+	clr_country_flag = ENG_sway_liberals_used
+
+	set_variable = { ENG_active_incident_id = 1 }
+	set_variable = { ENG_selected_stance = 0 }
+	activate_mission = ENG_rhineland_mission
+
+	# Reset vote tallies
+	set_variable = { ENG_tory_est_aye = 0 }
+	set_variable = { ENG_tory_est_nay = 0 }
+	set_variable = { ENG_tory_hawks_aye = 0 }
+	set_variable = { ENG_tory_hawks_nay = 0 }
+	set_variable = { ENG_labour_aye = 0 }
+	set_variable = { ENG_labour_nay = 0 }
+	set_variable = { ENG_liberal_aye = 0 }
+	set_variable = { ENG_liberal_nay = 0 }
+	set_variable = { ENG_other_aye = 0 }
+	set_variable = { ENG_other_nay = 0 }
+	ENG_recalculate_vote_totals = yes
+}
+
+# Stance Selection Effects
+ENG_select_stance_1 = {
+	set_country_flag = ENG_stance_chosen
+	set_variable = { ENG_selected_stance = 1 }
+
+	if = {
+		limit = { check_variable = { ENG_active_incident_id = 1 } }
+		# Rhineland Stance 1: Acquiesce to Berlin
+		set_variable = { ENG_tory_est_aye_weight = 80 }
+		set_variable = { ENG_tory_hawks_aye_weight = 10 }
+		set_variable = { ENG_labour_aye_weight = 30 }
+		set_variable = { ENG_liberal_aye_weight = 35 }
+		set_variable = { ENG_other_aye_weight = 30 }
+	}
+
+	ENG_roll_all_parties_votes = yes
+}
+
+ENG_select_stance_2 = {
+	set_country_flag = ENG_stance_chosen
+	set_variable = { ENG_selected_stance = 2 }
+
+	if = {
+		limit = { check_variable = { ENG_active_incident_id = 1 } }
+		# Rhineland Stance 2: Formal League Protest
+		set_variable = { ENG_tory_est_aye_weight = 55 }
+		set_variable = { ENG_tory_hawks_aye_weight = 55 }
+		set_variable = { ENG_labour_aye_weight = 45 }
+		set_variable = { ENG_liberal_aye_weight = 60 }
+		set_variable = { ENG_other_aye_weight = 40 }
+	}
+
+	ENG_roll_all_parties_votes = yes
+}
+
+ENG_select_stance_3 = {
+	set_country_flag = ENG_stance_chosen
+	set_variable = { ENG_selected_stance = 3 }
+
+	if = {
+		limit = { check_variable = { ENG_active_incident_id = 1 } }
+		# Rhineland Stance 3: League Sanctions & Staff Talks
+		set_variable = { ENG_tory_est_aye_weight = 20 }
+		set_variable = { ENG_tory_hawks_aye_weight = 80 }
+		set_variable = { ENG_labour_aye_weight = 20 }
+		set_variable = { ENG_liberal_aye_weight = 35 }
+		set_variable = { ENG_other_aye_weight = 20 }
+	}
+
+	ENG_roll_all_parties_votes = yes
+}
+
+# Resolves active incident after 90 days (or early finalization after 30+ days if >= 250 Ayes)
+ENG_resolve_active_incident = {
+	if = {
+		limit = { has_country_flag = ENG_incident_active }
+
+		# Push archive slots down
+		set_variable = { ENG_archive_3_id = ENG_archive_2_id }
+		set_variable = { ENG_archive_3_result = ENG_archive_2_result }
+		set_variable = { ENG_archive_2_id = ENG_archive_1_id }
+		set_variable = { ENG_archive_2_result = ENG_archive_1_result }
+		set_variable = { ENG_archive_1_id = ENG_active_incident_id }
+
+		if = {
+			limit = {
+				has_country_flag = ENG_stance_chosen
+				check_variable = { ENG_total_aye > 249 }
+			}
+
+			set_variable = { ENG_archive_1_result = ENG_selected_stance }
+
+			# Apply chosen stance rewards (requires at least 250 Ayes to pass)
+			if = {
+				limit = { check_variable = { ENG_active_incident_id = 1 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					add_stability = 0.05
+					add_political_power = 50
+					random_owned_controlled_state = {
+						limit = {
+							is_core_of = ENG
+							free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = industrial_complex
+							level = 1
+							instant_build = yes
+						}
+					}
+					add_to_variable = { ENG_econ_civ_speed = 0.05 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					add_war_support = 0.03
+					add_stability = 0.03
+					add_political_power = 30
+					random_owned_controlled_state = {
+						limit = {
+							is_core_of = ENG
+							is_coastal = yes
+							free_building_slots = { building = dockyard size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = dockyard
+							level = 1
+							instant_build = yes
+						}
+					}
+					navy_experience = 30
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 3 } }
+					add_war_support = 0.07
+					add_stability = -0.05
+					random_owned_controlled_state = {
+						limit = {
+							is_core_of = ENG
+							free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+						}
+						add_extra_state_shared_building_slots = 1
+						add_building_construction = {
+							type = arms_factory
+							level = 1
+							instant_build = yes
+						}
+					}
+					army_experience = 15
+					add_to_variable = { ENG_econ_mil_speed = 0.04 }
+					ENG_ensure_economy_modifier = yes
+				}
+			}
+
+			# Passing with 250-307 (below 308 majority) costs -5 Government Confidence
+			if = {
+				limit = { check_variable = { ENG_total_aye < 308 } }
+				subtract_from_variable = { ENG_government_confidence = 5 }
+				ENG_update_confidence_modifier = yes
+			}
+		}
+		else = {
+			# Motion failed (< 250 Ayes or no stance picked within 90 days)
+			set_variable = { ENG_archive_1_result = 99 }
+			subtract_from_variable = { ENG_government_confidence = 5 }
+			ENG_update_confidence_modifier = yes
+		}
+
+		# Clear active incident and remove active mission if finalized early
+		clr_country_flag = ENG_incident_active
+		clr_country_flag = ENG_stance_chosen
+		clr_country_flag = ENG_stance_change_cd
+		clr_country_flag = ENG_sway_tories_used
+		clr_country_flag = ENG_sway_labour_used
+		clr_country_flag = ENG_sway_liberals_used
+		if = {
+			limit = { has_active_mission = ENG_rhineland_mission }
+			remove_mission = ENG_rhineland_mission
+		}
+		set_variable = { ENG_active_incident_id = 0 }
+		set_variable = { ENG_selected_stance = 0 }
+	}
+}

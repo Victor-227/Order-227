@@ -1,0 +1,1102 @@
+focus_tree = {
+	id = new_uk_tree
+
+	country = {
+		factor = 0
+
+		modifier = {
+			add = 100
+			tag = ENG
+		}
+	}
+
+	default = no
+
+	continuous_focus_position = { x = 450 y = 1900 }
+
+	# ==========================================
+	# ROOT
+	# ==========================================
+
+	focus = {
+		id = ENG_state_of_the_realm
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 20
+		y = 0
+
+		cost = 5
+
+		completion_reward = {
+
+		}
+	}
+
+	# ==========================================
+	# LEFT BRANCH
+	# ==========================================
+
+	focus = {
+		id = uk_left_1
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 5
+		y = 1
+
+		cost = 5
+
+		prerequisite = { focus = ENG_state_of_the_realm }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_2a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 1
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_1 }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_2b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 5
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_1 }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_2c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 9
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_1 }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_3a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 1
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_2a }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_3b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 5
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_2b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_3c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 9
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_2c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_4
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 6
+		y = 4
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_3b focus = uk_left_3c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_left_5
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 6
+		y = 5
+
+		cost = 5
+
+		prerequisite = { focus = uk_left_4 }
+
+		completion_reward = {
+
+		}
+	}
+
+	# ==========================================
+	# PARLIAMENT MECHANICS & SWAY SUB-BRANCH
+	# ==========================================
+
+	focus = {
+		id = ENG_parliament_whips_office
+		icon = GFX_focus_generic_self_management
+
+		x = 14
+		y = 1
+
+		cost = 5
+
+		prerequisite = { focus = ENG_state_of_the_realm }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_parliament_court_tories
+		icon = GFX_focus_generic_diplomatic_treaty
+
+		x = 12
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = ENG_parliament_whips_office }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_parliament_cross_bench
+		icon = GFX_goal_generic_national_unity
+
+		x = 16
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = ENG_parliament_whips_office }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_parliament_standing_orders
+		icon = GFX_focus_generic_treaty
+
+		x = 14
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = ENG_parliament_court_tories }
+		prerequisite = { focus = ENG_parliament_cross_bench }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_parliament_command_the_commons
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 14
+		y = 4
+
+		cost = 5
+
+		prerequisite = { focus = ENG_parliament_standing_orders }
+
+		completion_reward = {
+
+		}
+	}
+
+	# ==========================================
+	# CENTER BRANCH - PARLIAMENT INCIDENTS & ECONOMY
+	# ==========================================
+
+	focus = {
+		id = ENG_incident_rhineland
+		icon = GFX_goal_generic_forceful_treaty
+
+		x = 20
+		y = 1
+
+		cost = 5
+
+		prerequisite = { focus = ENG_state_of_the_realm }
+
+		completion_reward = {
+			custom_effect_tooltip = ENG_START_RHINELAND_INCIDENT_TT
+			ENG_start_rhineland_incident = yes
+		}
+	}
+
+	focus = {
+		id = ENG_incident_abdication
+		icon = GFX_focus_eng_the_kings_party
+
+		x = 20
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_rhineland }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_econ_trunk_roads_act
+		icon = GFX_goal_generic_construct_infrastructure
+
+		x = 23
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_rhineland }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_incident_spanish_civil_war
+		icon = GFX_goal_generic_position_armies
+
+		x = 20
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_abdication }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_econ_special_areas_act
+		icon = GFX_goal_generic_construct_civ_factory
+
+		x = 23
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = ENG_econ_trunk_roads_act }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_econ_holidays_with_pay_act
+		icon = GFX_goal_generic_consumer_goods
+
+		x = 17
+		y = 4
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_spanish_civil_war }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_incident_inskip_report
+		icon = GFX_focus_eng_chiefs_of_staff_committee
+
+		x = 20
+		y = 4
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_spanish_civil_war }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_incident_anschluss
+		icon = GFX_goal_generic_dangerous_deal
+
+		x = 20
+		y = 5
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_inskip_report }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_econ_anglo_american_trade
+		icon = GFX_goal_generic_positive_trade_relations
+
+		x = 23
+		y = 5
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_inskip_report }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_incident_munich
+		icon = GFX_focus_generic_diplomatic_treaty
+
+		x = 20
+		y = 6
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_anschluss }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_sway_whip_the_backbenchers
+		icon = GFX_focus_generic_strike_at_democracy1
+
+		x = 17
+		y = 7
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_munich }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_incident_defence_white_paper
+		icon = GFX_goal_generic_defence
+
+		x = 20
+		y = 7
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_munich }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_incident_danzig
+		icon = GFX_goal_generic_demand_territory
+
+		x = 20
+		y = 8
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_defence_white_paper }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_econ_defence_loans_act
+		icon = GFX_focus_generic_industry_investment
+
+		x = 23
+		y = 8
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_defence_white_paper }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_econ_shadow_factories_bill
+		icon = GFX_goal_generic_air_production
+
+		x = 26
+		y = 8
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_defence_white_paper }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_wartime_coalition_talks
+		icon = GFX_goal_generic_national_unity
+
+		x = 18
+		y = 9
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_danzig }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_incident_norway
+		icon = GFX_focus_eng_motion_of_no_confidence
+
+		x = 22
+		y = 9
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_danzig }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_econ_ministry_of_supply
+		icon = GFX_goal_generic_construct_mil_factory
+
+		x = 26
+		y = 9
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_danzig }
+		prerequisite = { focus = ENG_econ_defence_loans_act }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_sway_trade_union_pact
+		icon = GFX_focus_generic_industry_2
+
+		x = 16
+		y = 10
+
+		cost = 5
+
+		prerequisite = { focus = ENG_wartime_coalition_talks }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_sway_appease_the_critics
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 25
+		y = 10
+
+		cost = 5
+
+		prerequisite = { focus = ENG_incident_norway }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_emergency_powers_act
+		icon = GFX_goal_generic_construct_military
+
+		x = 18
+		y = 11
+
+		cost = 5
+
+		prerequisite = { focus = ENG_sway_trade_union_pact focus = ENG_wartime_coalition_talks focus = ENG_incident_norway }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_national_government_reformed
+		icon = GFX_focus_eng_the_sun_never_sets
+
+		x = 22
+		y = 11
+
+		cost = 5
+
+		prerequisite = { focus = ENG_wartime_coalition_talks focus = ENG_incident_norway }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_war_budget_and_rationing
+		icon = GFX_goal_generic_consumer_goods
+
+		x = 18
+		y = 12
+
+		cost = 5
+
+		prerequisite = { focus = ENG_emergency_powers_act }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = ENG_total_war_economy
+		icon = GFX_focus_generic_industry_3
+
+		x = 22
+		y = 12
+
+		cost = 5
+
+		prerequisite = { focus = ENG_national_government_reformed }
+
+		completion_reward = {
+
+		}
+	}
+
+	# ==========================================
+	# RIGHT BRANCH
+	# ==========================================
+
+	focus = {
+		id = uk_right_1
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 36
+		y = 1
+
+		cost = 5
+
+		prerequisite = { focus = ENG_state_of_the_realm }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_2a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 31
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_1 }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_2b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 36
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_1 }
+		mutually_exclusive = { focus = uk_right_2c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_2c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 42
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_1 }
+		mutually_exclusive = { focus = uk_right_2b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_3a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 31
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_2b }
+		mutually_exclusive = { focus = uk_right_3b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_3b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 36
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_2b }
+		mutually_exclusive = { focus = uk_right_3a focus = uk_right_3c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_3c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 41
+		y = 3
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_2b }
+		mutually_exclusive = { focus = uk_right_3b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_4a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 36
+		y = 4
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_3b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_4b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 40
+		y = 4
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_3c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_4c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 44
+		y = 4
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_3c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_5a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 33
+		y = 5
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_4a }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_5b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 41
+		y = 5
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_4c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_5c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 45
+		y = 5
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_4c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_6_left
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 32
+		y = 6
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_5a }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_6a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 36
+		y = 6
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_4a }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_6b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 44
+		y = 6
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_5c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_6c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 49
+		y = 6
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_5c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_7a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 33
+		y = 7
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_6a }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_7b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 37
+		y = 7
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_6a }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_7c
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 42
+		y = 7
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_6b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_7d
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 46
+		y = 7
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_6b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_8a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 36
+		y = 8
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_7b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_8b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 44
+		y = 8
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_7c focus = uk_right_7d focus = uk_right_6c }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_9a
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 44
+		y = 9
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_8b }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_right_9b
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 49
+		y = 9
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_8b }
+
+		completion_reward = {
+
+		}
+	}
+
+	# ==========================================
+	# BOTTOM CONVERGENCE
+	# ==========================================
+
+	focus = {
+		id = uk_bottom_mid
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 39
+		y = 13
+
+		cost = 5
+
+		prerequisite = { focus = ENG_total_war_economy focus = uk_right_8a }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_bottom_right
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 49
+		y = 14
+
+		cost = 5
+
+		prerequisite = { focus = uk_right_9b focus = uk_bottom_mid }
+
+		completion_reward = {
+
+		}
+	}
+}

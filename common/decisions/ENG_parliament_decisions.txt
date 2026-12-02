@@ -1,0 +1,26 @@
+ENG_parliament_decisions_cat = {
+
+	ENG_rhineland_mission = {
+		icon = generic_political_actions
+
+		allowed = {
+			original_tag = ENG
+		}
+
+		available = {
+			hidden_trigger = { always = no }
+		}
+
+		cancel_trigger = {
+			NOT = { has_country_flag = ENG_incident_active }
+		}
+
+		days_mission_timeout = 90
+		is_good = no
+		fire_only_once = yes
+
+		timeout_effect = {
+			ENG_resolve_active_incident = yes
+		}
+	}
+}

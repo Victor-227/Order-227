@@ -1,0 +1,15 @@
+ENG_parliament_decisions_cat = {
+	icon = generic_political_actions
+
+	allowed = {
+		original_tag = ENG
+	}
+
+	visible = {
+		has_country_flag = ENG_incident_active
+	}
+
+	priority = {
+		base = 10
+	}
+}

@@ -1,59 +1,106 @@
 l_english:
 
  ### PARLIAMENT BUTTON ###
- ENG_PARLIAMENT_BUTTON_TT:0 "Â§YHouse of CommonsÂ§!\nOpen the Parliament of the United Kingdom."
- ENG_PARLIAMENT_BUTTON_TT_DELAYED:0 "View the composition of the House of Commons, respond to active parliamentary incidents, and review past proceedings."
+ ENG_PARLIAMENT_BUTTON_TT:0 "§YHouse of Commons§!\nOpen the Parliament of the United Kingdom."
+ ENG_PARLIAMENT_BUTTON_TT_DELAYED:0 "View the composition of the House of Commons, respond to active parliamentary incidents, and sway MPs before divisions close."
  ENG_PARLIAMENT_BTN_LABEL:0 "Parliament"
 
  ### PARLIAMENT WINDOW HEADER ###
  ENG_PARLIAMENT_TITLE:0 "House of Commons"
- ENG_SEATS_HEADER:0 "Â§YSEATS:Â§! Â§GGovernment 300Â§! | Â§ROpposition 300Â§!"
- ENG_GOVERNMENT_CONFIDENCE:0 "Â§YGOVERNMENT CONFIDENCE:Â§! 72%"
- ENG_SPEAKER_CHAIR_TT:0 "Â§YThe Speaker's ChairÂ§!\nThe Speaker presides over debates in the House of Commons, maintaining order between the Government benches on the left and the Opposition benches on the right."
+ ENG_GOVERNMENT_CONFIDENCE:0 "§YGOVERNMENT CONFIDENCE:§! [?ENG_government_confidence]"
+ ENG_SPEAKER_CHAIR_TT:0 "§YThe Speaker's Chair§!\nThe Speaker presides over debates in the House of Commons, maintaining order between the Government benches on the left and the Opposition benches on the right."
 
- ### PARTY LEGEND ###
- ENG_PARTY_CONSERVATIVE:0 "Â§BTory EstablishmentÂ§!"
- ENG_PARTY_TORY_HAWKS:0 "Â§RTory HawksÂ§!"
- ENG_PARTY_LABOUR:0 "Â§RLabourÂ§!"
- ENG_PARTY_LIBERAL:0 "Â§YLiberalsÂ§!"
- ENG_CHAMBER_TOTAL_SEATS:0 "Â§7Total Chamber: 600 Seats\n(300 Left / 300 Right)Â§!"
+ ### PARTY LEGEND (LIVE VARIABLES) ###
+ ENG_PARTY_CONSERVATIVE:0 "§BTory Est. ([?ENG_tory_est_seats])§!"
+ ENG_PARTY_TORY_HAWKS:0 "§RTory Hawks ([?ENG_tory_hawks_seats])§!"
+ ENG_PARTY_LABOUR:0 "§RLabour ([?ENG_labour_seats])§!"
+ ENG_PARTY_LIBERAL:0 "§YLiberals ([?ENG_liberal_seats])§!"
+ ENG_PARTY_OTHER:0 "§7Others / Ind. ([?ENG_other_seats])§!"
+ ENG_CHAMBER_TOTAL_SEATS:0 "§7Total: 615 Seats\nMajority Needed: 308§!"
+
+ ### DYNAMIC MODIFIERS & IDEAS ###
+ ENG_parliament_confidence_modifier:0 "Confidence in His Majesty's Government"
+ ENG_parliament_confidence_modifier_desc:0 "Reflects the House of Commons' current confidence in the Government (§Y[?ENG_government_confidence]§! / 100). Above 50 grants positive stability, weekly stability & war support, political power gain, and drift defense; below 50 imposes scaling penalties."
+ ENG_parliament_economy_modifier:0 "Westminster Economic Legislation"
+ ENG_parliament_economy_modifier_desc:0 "Cumulative industrial and fiscal policy passed through the House of Commons."
+ ENG_labour_concessions_idea:0 "Concessions to the Labour Benches"
+ ENG_labour_concessions_idea_desc:0 "Temporary welfare and wage concessions granted to win Labour votes in the House of Commons."
 
  ### ACTIVE INCIDENT BANNER ###
- ENG_ACTIVE_INCIDENT_TITLE:0 "Â§YPARLIAMENTARY INCIDENT:Â§! The Munich Crisis (Placeholder)"
- ENG_ACTIVE_INCIDENT_DAYS:0 "Days remaining: Â§Y42Â§!"
+ ENG_ACTIVE_INCIDENT_TITLE:0 "[ENG_GetActiveIncidentTitle]"
+ ENG_INCIDENT_TITLE_RHINELAND:0 "§YPARLIAMENTARY INCIDENT:§! The Rhineland Crisis (1936)"
+ ENG_INCIDENT_TITLE_NONE:0 "§7PARLIAMENTARY INCIDENT: None Active§!"
 
- ### BOTTOM MIDDLE: ACTIVE INCIDENT ###
- ENG_ACTIVE_INCIDENT_QUESTION:0 "How shall His Majesty's Government respond to the current crisis?"
- ENG_INCIDENT_OPT_1_TEXT:0 "Â§YOption I: Chamberlain's PathÂ§!\nÂ§G+10% ConfidenceÂ§!, Â§R-15 Tory HawksÂ§!"
- ENG_INCIDENT_OPT_1_TT:0 "Â§YChamberlain's PathÂ§!\nSeek a negotiated settlement and preserve the peace."
- ENG_INCIDENT_OPT_2_TEXT:0 "Â§YOption II: The Churchill CompromiseÂ§!\nÂ§R-30 PPÂ§!, Â§G+5% War SupportÂ§!"
- ENG_INCIDENT_OPT_2_TT:0 "Â§YThe Churchill CompromiseÂ§!\nPrepare the Royal Navy and strengthen deterrence."
- ENG_INCIDENT_OPT_3_TEXT:0 "Â§YOption III: Opposition MotionÂ§!\nÂ§R-10% ConfidenceÂ§!, Â§G+15 LabourÂ§!"
- ENG_INCIDENT_OPT_3_TT:0 "Â§YOpposition MotionÂ§!\nDemand a collective response through the League of Nations."
+ ENG_ACTIVE_INCIDENT_DAYS:0 "[ENG_GetActiveIncidentDays]"
+ ENG_INCIDENT_DAYS_RHINELAND:0 "Days remaining: §Y[?days_mission_timeout@ENG_rhineland_mission]§!"
+ ENG_INCIDENT_DAYS_NONE:0 "§7In Recess§!"
+
+ ### PARLIAMENT MISSIONS ###
+ ENG_parliament_decisions_cat:0 "House of Commons"
+ ENG_parliament_decisions_cat_desc:0 "Active parliamentary divisions and incident countdowns."
+ ENG_rhineland_mission:0 "Division: The Rhineland Crisis"
+ ENG_rhineland_mission_desc:0 "The House of Commons is debating Britain's response to the remilitarisation of the Rhineland. Open the Parliament menu from the Political tab to choose a stance and sway MPs before the division closes."
+
+ ENG_FINALIZE_VOTE_BTN:0 "Pass Motion"
+ ENG_FINALIZE_VOTE_TT:0 "§YCall the Division Early§!\n\nRequires at least §Y250§! Aye votes and §Y30 days§! of debate (<= 60 days remaining).\n- §G308+ Ayes:§! Passes cleanly.\n- §Y250-307 Ayes:§! Minority pass (§R-5 Confidence§!).\n- §RBelow 250 Ayes:§! Motion fails if unresolved at timeout (§R-5 Confidence§!, no reward)."
+
+ ### BOTTOM LEFT: VOTE TALLY & SWAY DECISIONS ###
+ ENG_VOTING_TALLY_HEADER:0 "§YVOTING TALLY§!"
+ ENG_VOTE_TALLY_TEXT:0 "§GAYE: [?ENG_total_aye]§!  |  §RNAY: [?ENG_total_nay]§!"
+ ENG_VOTE_THRESHOLD_TEXT:0 "Min §Y250§! / Maj §G308§! - [ENG_GetVoteStatus]"
+ ENG_VOTE_STATUS_IDLE:0 "§7No Vote§!"
+ ENG_VOTE_STATUS_AWAITING:0 "§YPick a Stance§!"
+ ENG_VOTE_STATUS_PASSED:0 "§GMAJORITY REACHED§!"
+ ENG_VOTE_STATUS_MINORITY:0 "§YMINORITY (-5 Conf.)§!"
+ ENG_VOTE_STATUS_FAILING:0 "§RBELOW 250 MIN.§!"
+
+ ENG_PARTY_VOTE_BREAKDOWN:0 "§BTory:§! [?ENG_tory_est_aye]/[?ENG_tory_est_seats]  §RHawks:§! [?ENG_tory_hawks_aye]/[?ENG_tory_hawks_seats]\n§RLabour:§! [?ENG_labour_aye]/[?ENG_labour_seats]  §YLib/Oth:§! [?ENG_lib_oth_aye]/[?ENG_lib_oth_seats]"
+
+ ENG_SWAY_ACTIONS_HEADER:0 "§YSWAY & WHIP ACTIONS§!"
+ ENG_SWAY_TORIES_BTN:0 "Whip Tories"
+ ENG_SWAY_TORIES_TT:0 "§YWhip Conservative Rebels§!\n§RCost: §Y25§R PP, -1 Confidence§!\n§7Limit: Once per incident§!"
+ ENG_SWAY_TORIES_TT_DELAYED:0 "Raises Tory Establishment & Tory Hawks support by §G+10%§! and §Yrerolls all current Tory Nays§!."
+
+ ENG_SWAY_LABOUR_BTN:0 "Concede to Labour"
+ ENG_SWAY_LABOUR_TT:0 "§YOffer Concessions to Labour§!\n§RCost: §Y40§R PP, -1 Confidence, +3% Consumer Goods (90 days)§!\n§7Limit: Once per incident§!"
+ ENG_SWAY_LABOUR_TT_DELAYED:0 "Raises Labour support by §G+20%§! and §Yrerolls all current Labour Nays§!."
+
+ ENG_SWAY_LIBERALS_BTN:0 "Lobby Libs & Ind."
+ ENG_SWAY_LIBERALS_TT:0 "§YLobby Liberals & Independents§!\n§RCost: §Y20§R PP, -1 Confidence§!\n§7Limit: Once per incident§!"
+ ENG_SWAY_LIBERALS_TT_DELAYED:0 "Raises Liberal & Independent support by §G+25%§! and §Yrerolls all current Liberal & Independent Nays§!."
+
+ ### BOTTOM MIDDLE: ACTIVE INCIDENT STANCE OPTIONS ###
+ ENG_ACTIVE_INCIDENT_QUESTION:0 "[ENG_GetActiveIncidentQuestion]"
+ ENG_INCIDENT_Q_RHINELAND:0 "German troops have entered the Rhineland. Choose your stance (swapping later: 20 PP, -2 Conf., 30d lock):"
+ ENG_INCIDENT_Q_NONE:0 "Complete an Incident focus in the National Focus tree to trigger a debate in the House."
+
+ ENG_INCIDENT_OPT_1_TEXT:0 "[ENG_GetStance1Text]"
+ ENG_INCIDENT_OPT_2_TEXT:0 "[ENG_GetStance2Text]"
+ ENG_INCIDENT_OPT_3_TEXT:0 "[ENG_GetStance3Text]"
+ ENG_INCIDENT_OPT_1_TT:0 "[ENG_GetStance1TT]"
+ ENG_INCIDENT_OPT_2_TT:0 "[ENG_GetStance2TT]"
+ ENG_INCIDENT_OPT_3_TT:0 "[ENG_GetStance3TT]"
+
+ ENG_STANCE_NONE_TEXT:0 "§7No active parliamentary motion§!"
+ ENG_STANCE_NONE_TT:0 "Start an incident focus to debate a motion here."
+
+ ENG_RHINELAND_STANCE_1_TEXT:0 "§YStance I: Acquiesce to Berlin§!\n§G+5% Stab, +50 PP, +1 Civ, +5% Civ Speed§!"
+ ENG_RHINELAND_STANCE_1_TT:0 "§YAcquiesce to Berlin§!\nTreat the Rhineland as Germany's own backyard and preserve peacetime business confidence.\n\n§GOn Resolution:§! +5% Stability, +50 PP, +1 Civilian Factory, +5% Civ Factory Construction Speed\n§7Support: Tory Est. 80%, Labour 30%, Libs 35%, Hawks 10%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_RHINELAND_STANCE_2_TEXT:0 "§YStance II: Formal League Protest§!\n§G+3% WS, +3% Stab, +30 PP, +1 Dock, +30 Naval XP§!"
+ ENG_RHINELAND_STANCE_2_TT:0 "§YFirm Diplomatic Protest & Fleet Readiness§!\nCondemn the treaty breach at the League of Nations while placing the Royal Navy on readiness.\n\n§GOn Resolution:§! +3% War Support, +3% Stability, +30 PP, +1 Dockyard, +30 Naval XP\n§7Support: Tory Est. 55%, Hawks 55%, Libs 60%, Labour 45%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_RHINELAND_STANCE_3_TEXT:0 "§YStance III: League Sanctions & Staff Talks§!\n§G+7% WS, +1 Mil, +15 Army XP, +4% Mil Speed§!, §R-5% Stab§!"
+ ENG_RHINELAND_STANCE_3_TT:0 "§YLeague Sanctions & Anglo-French Staff Talks§!\nPush for economic sanctions and open joint staff planning with Paris.\n\n§GOn Resolution:§! +7% War Support, +1 Military Factory, +15 Army XP, +4% Mil Factory Construction Speed, §R-5% Stability§!\n§7Support: Hawks 80%, Libs 35%, Tory Est. 20%, Labour 20%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
 
  ### BOTTOM RIGHT: INCIDENT ARCHIVE (DISPLAY ONLY) ###
  ENG_INCIDENT_ARCHIVE_HEADER:0 "Incident Archive"
- ENG_ARCHIVE_ENTRY_1:0 "Â§Y1935: Rhineland CrisisÂ§!\nÂ§7Action:Â§! Â§Y[COMPROMISE]Â§!"
- ENG_ARCHIVE_ENTRY_2:0 "Â§Y1936: Abdication CrisisÂ§!\nÂ§7Action:Â§! Â§R[FORCED ABDICATION]Â§!"
- ENG_ARCHIVE_ENTRY_3:0 "Â§Y1937: Rearmament BillÂ§!\nÂ§7Action:Â§! Â§G[PASSED]Â§!"
+ ENG_ARCHIVE_ENTRY_1:0 "[ENG_GetArchive1Text]"
+ ENG_ARCHIVE_ENTRY_2:0 "[ENG_GetArchive2Text]"
+ ENG_ARCHIVE_ENTRY_3:0 "[ENG_GetArchive3Text]"
 
- ### CUSTOM TOOLTIPS ###
- ENG_CALL_ELECTION_EFFECT_TT:0 "A general election will be held. Political landscape may shift."
- ENG_PROPOSE_BILL_EFFECT_TT:0 "A bill has been proposed to the House of Commons."
- ENG_CONFIDENCE_VOTE_EFFECT_TT:0 "A vote of confidence is being held in the government."
-
- ### EVENTS ###
- ENG_parliament.1.t:0 "Chamberlain's Path"
- ENG_parliament.1.desc:0 "The Government has chosen to pursue diplomacy and preserve the peace. Placeholder event for Parliamentary Incident Option I."
- ENG_parliament.1.a:0 "Very well."
- ENG_parliament.1.b:0 "Reconsider."
-
- ENG_parliament.2.t:0 "The Churchill Compromise"
- ENG_parliament.2.desc:0 "The Government has moved to prepare the fleet and bolster national readiness. Placeholder event for Parliamentary Incident Option II."
- ENG_parliament.2.a:0 "Very well."
- ENG_parliament.2.b:0 "Reconsider."
-
- ENG_parliament.3.t:0 "The Opposition Path"
- ENG_parliament.3.desc:0 "The House has backed the Opposition's call for a collective response. Placeholder event for Parliamentary Incident Option III."
- ENG_parliament.3.a:0 "Very well."
- ENG_parliament.3.b:0 "Reconsider."
+ ENG_ARCHIVE_EMPTY:0 "§7No recorded division yet.§!"
+ ENG_ARCH_RHINELAND_1:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[ACQUIESCENCE]§!"
+ ENG_ARCH_RHINELAND_2:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[LEAGUE PROTEST]§!"
+ ENG_ARCH_RHINELAND_3:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[SANCTIONS & TALKS]§!"
+ ENG_ARCH_RHINELAND_FAIL:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §R[DEFEATED]§!"
