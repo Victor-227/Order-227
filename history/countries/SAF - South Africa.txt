@@ -1,4 +1,4 @@
-﻿set_variable = { SAF_segregation_dissatisfaction = 40 }
+set_variable = { SAF_segregation_dissatisfaction = 40 }
 clamp_variable = { var = SAF_segregation_dissatisfaction min = 0 max = 100 }
 
 add_ideas = SAF_unrest_level_4

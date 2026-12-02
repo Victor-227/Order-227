@@ -1,4 +1,4 @@
-﻿capital = 37
+capital = 37
 add_ideas= { ai_nation_that_has_war }
 set_research_slots = 3
 set_technology = {

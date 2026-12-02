@@ -1,4 +1,4 @@
-﻿capital = 266
+capital = 266
 add_ideas= {ai_nation}
 recruit_character = PER_reza_shah_pahlavi
 set_politics = {

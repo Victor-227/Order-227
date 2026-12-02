@@ -1,4 +1,4 @@
-﻿capital = 812
+capital = 812
 set_convoys = 20
 add_ideas= {ai_nation}
 

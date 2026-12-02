@@ -1,4 +1,4 @@
-﻿capital = 3
+capital = 3
 add_ideas= { ai_nation }
 recruit_character = SWI_federal_assembly
 set_politics = {

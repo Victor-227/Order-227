@@ -1,4 +1,4 @@
-﻿capital = 112
+capital = 112
 add_ideas= {ai_nation}
 recruit_character = POR_antonio_de_oliveira_salazar
 

@@ -1,4 +1,4 @@
-﻿capital = 111
+capital = 111
 add_ideas= {ai_nation}
 recruit_character = FIN_pehr_evind_svinhufvud
 set_politics = {

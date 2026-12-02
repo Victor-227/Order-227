@@ -1,4 +1,4 @@
-﻿capital = 7
+capital = 7
 add_ideas= {ai_nation_that_has_war}
 
 oob = "HOL_1936"

@@ -1,4 +1,4 @@
-﻿capital = 1035 # Nanjing
+capital = 1035 # Nanjing
 add_ideas= {ai_nation}
 recruit_character = CHI_chiang_kaishek
 set_politics = {

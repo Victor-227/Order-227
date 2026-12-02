@@ -83,12 +83,12 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = GFX_HUN_unteryj_ee
-		texturefile = "gfx/interface/ideas/HUN/HUN_unteryj_ee.png"
+		texturefile = "gfx/interface/ideas/HUN/HUN_unteryj_ee.dds"
 	}
 
 	SpriteType = {
 		name = GFX_HUN_unteryj_ee_small
-		texturefile = "gfx/interface/ideas/HUN/HUN_unteryj_ee_small.png"
+		texturefile = "gfx/interface/ideas/HUN/HUN_unteryj_ee_small.dds"
 	}
 
 	SpriteType = {

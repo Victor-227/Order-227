@@ -1,4 +1,4 @@
-﻿capital = 6 # Brussels
+capital = 6 # Brussels
 set_oob = "BEL_WW_1936_lar_ncns"
 add_ideas= {ai_nation_that_has_war}
 set_research_slots = 3	

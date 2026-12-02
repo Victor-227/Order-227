@@ -1,4 +1,4 @@
-﻿capital = 16 # Paris/Ile de France
+capital = 16 # Paris/Ile de France
 
 set_oob = "FRA_1936_nsb"
 set_naval_oob = "FRA_1936_naval_mtg"

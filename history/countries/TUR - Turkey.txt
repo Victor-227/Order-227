@@ -1,4 +1,4 @@
-﻿capital = 49
+capital = 49
 recruit_character = TUR_mustafa_kemal_ataturk
 set_politics = {
 	ruling_party = neutrality

@@ -1,4 +1,4 @@
-﻿capital = 4 # Vienna
+capital = 4 # Vienna
 recruit_character = AUS_kurt_schuschnigg
 add_ideas= {ai_nation}
 set_politics = {

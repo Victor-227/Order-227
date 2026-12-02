@@ -1,4 +1,4 @@
-﻿capital = 110 # Oslo
+capital = 110 # Oslo
 add_ideas= { ai_nation_that_has_war }
 oob = "NOR_1936"
 set_research_slots = 3
