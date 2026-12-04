@@ -1,7 +1,24 @@
 SpriteTypes = {
 
 	### NEW UK ICONS
+	### new new uk icons
 
+	SpriteType = {
+		name = "GFX_focus_ENG_develop_canada"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_canada.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_develop_saf"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_abdication_incident"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_abdication_incident.dds"
+	}
+
+	###################
 	SpriteType = {
 		name = "GFX_focus_ENG_steady_as_she_goes"
 		texturefile = "gfx/interface/goals/ENG/focus_ENG_steady_as_she_goes.dds"

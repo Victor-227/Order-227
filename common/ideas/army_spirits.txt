@@ -714,7 +714,8 @@ ideas = {
 				new_mobile_warfare_mastery_gain_factor = 0.1
 				superior_firepower_mastery_gain_factor = 0.1
 				grand_battleplan_mastery_gain_factor = 0.1
-				mass_assault_mastery_gain_factor = 0.1 		  			    			    			 			    			 				
+				mass_assault_mastery_gain_factor = 0.1
+				army_experience_from_volunteers = 0.5
 			}
 
 			ai_will_do = {

@@ -6,7 +6,7 @@ ENG_parliament_confidence_modifier = {
 	stability_weekly = ENG_conf_mod_stability_weekly
 	war_support_weekly = ENG_conf_mod_war_support_weekly
 	political_power_factor = ENG_conf_mod_pp_factor
-	drift_defence_factor = ENG_conf_mod_drift_defence
+	political_advisor_cost_factor = ENG_conf_mod_advisor_cost
 }
 
 ENG_parliament_economy_modifier = {
@@ -16,5 +16,6 @@ ENG_parliament_economy_modifier = {
 	production_speed_industrial_complex_factor = ENG_econ_civ_speed
 	production_speed_arms_factory_factor = ENG_econ_mil_speed
 	production_speed_dockyard_factor = ENG_econ_dockyard_speed
-	consumer_goods_factor = ENG_econ_consumer_goods
+	consumer_goods_expected_value = ENG_econ_consumer_goods
+	military_industrial_organization_funds_gain = ENG_econ_mio_funds_gain
 }

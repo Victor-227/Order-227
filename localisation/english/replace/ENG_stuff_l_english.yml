@@ -1,1 +1,204 @@
 ﻿l_english:
+
+ ### PARLIAMENT BUTTON ###
+ ENG_PARLIAMENT_BUTTON_TT:0 "§YHouse of Commons§!\nOpen the Parliament of the United Kingdom."
+ ENG_PARLIAMENT_BUTTON_TT_DELAYED:0 "View the composition of the House of Commons, respond to active parliamentary incidents, and sway MPs before divisions close."
+ ENG_PARLIAMENT_BTN_LABEL:0 "Parliament"
+
+ ### PARLIAMENT WINDOW HEADER ###
+ ENG_PARLIAMENT_TITLE:0 "House of Commons"
+ ENG_GOVERNMENT_CONFIDENCE:0 "§YGOVERNMENT CONFIDENCE:§! [?ENG_government_confidence]"
+ ENG_SPEAKER_CHAIR_TT:0 "§YThe Speaker's Chair§!\nThe Speaker presides over debates in the House of Commons, maintaining order between the Government benches on the left and the Opposition benches on the right."
+
+ ### PARTY LEGEND (LIVE VARIABLES) ###
+ ENG_PARTY_CONSERVATIVE:0 "§BTory Est. ([?ENG_tory_est_seats])§!"
+ ENG_PARTY_TORY_HAWKS:0 "§RTory Hawks ([?ENG_tory_hawks_seats])§!"
+ ENG_PARTY_LABOUR:0 "§RLabour ([?ENG_labour_seats])§!"
+ ENG_PARTY_LIBERAL:0 "§YLiberals ([?ENG_liberal_seats])§!"
+ ENG_PARTY_OTHER:0 "§7Others / Ind. ([?ENG_other_seats])§!"
+ ENG_CHAMBER_TOTAL_SEATS:0 "§7Total: 615 Seats\nMajority Needed: 308§!"
+
+ ### DYNAMIC MODIFIERS & IDEAS ###
+ ENG_parliament_confidence_modifier:0 "Confidence in His Majesty's Government"
+ ENG_parliament_confidence_modifier_desc:0 "Reflects the House of Commons' current confidence in the Government (§Y[?ENG_government_confidence]§! / 100). Above 50 grants positive stability, weekly stability & war support, political power gain, and lower political advisor cost; below 50 imposes scaling penalties."
+ ENG_parliament_economy_modifier:0 "Westminster Economic Legislation"
+ ENG_parliament_economy_modifier_desc:0 "Reflects Special Areas relief spending, pre-war Treasury austerity keeping defense firms under-funded, and cumulative economic legislation passed through the House of Commons."
+ ENG_labour_concessions_idea:0 "Concessions to the Labour Benches"
+ ENG_labour_concessions_idea_desc:0 "Temporary welfare and wage concessions granted to win Labour votes in the House of Commons."
+
+ ### ACTIVE INCIDENT BANNER ###
+ ENG_ACTIVE_INCIDENT_TITLE:0 "[ENG_GetActiveIncidentTitle]"
+ ENG_INCIDENT_TITLE_RHINELAND:0 "§YPARLIAMENTARY INCIDENT:§! The Rhineland Crisis (1936)"
+ ENG_INCIDENT_TITLE_NONE:0 "§7PARLIAMENTARY INCIDENT: None Active§!"
+
+ ENG_ACTIVE_INCIDENT_DAYS:0 "[ENG_GetActiveIncidentDays]"
+ ENG_INCIDENT_DAYS_RHINELAND:0 "Days remaining: §Y[?days_mission_timeout@ENG_rhineland_mission]§!"
+ ENG_INCIDENT_DAYS_NONE:0 "§7In Recess§!"
+
+ ### PARLIAMENT MISSIONS ###
+ ENG_parliament_decisions_cat:0 "House of Commons"
+ ENG_parliament_decisions_cat_desc:0 "Active parliamentary divisions and incident countdowns."
+ ENG_rhineland_mission:0 "Division: The Rhineland Crisis"
+ ENG_rhineland_mission_desc:0 "The House of Commons is debating Britain's response to the remilitarisation of the Rhineland. Open the Parliament menu from the Political tab to choose a stance and sway MPs before the division closes."
+
+ ENG_FINALIZE_VOTE_BTN:0 "Pass Motion"
+ ENG_FINALIZE_VOTE_TT:0 "§YCall the Division Early§!\n\nRequires at least §Y250§! Aye votes and §Y30 days§! of debate (<= 60 days remaining).\n- §G308+ Ayes:§! Passes cleanly.\n- §Y250-307 Ayes:§! Minority pass (§R-5 Confidence§!).\n- §RBelow 250 Ayes:§! Motion fails if unresolved at timeout (§R-5 Confidence§!, no reward)."
+
+ ### BOTTOM LEFT: VOTE TALLY & SWAY DECISIONS ###
+ ENG_VOTING_TALLY_HEADER:0 "§YVOTING TALLY§!"
+ ENG_VOTE_TALLY_TEXT:0 "§GAYE: [?ENG_total_aye]§!  |  §RNAY: [?ENG_total_nay]§!"
+ ENG_VOTE_THRESHOLD_TEXT:0 "Min §Y250§! / Maj §G308§! - [ENG_GetVoteStatus]"
+ ENG_VOTE_STATUS_IDLE:0 "§7No Vote§!"
+ ENG_VOTE_STATUS_AWAITING:0 "§YPick a Stance§!"
+ ENG_VOTE_STATUS_PASSED:0 "§GMAJORITY REACHED§!"
+ ENG_VOTE_STATUS_MINORITY:0 "§YMINORITY (-5 Conf.)§!"
+ ENG_VOTE_STATUS_FAILING:0 "§RBELOW 250 MIN.§!"
+
+ ENG_PARTY_VOTE_BREAKDOWN:0 "§BTory:§! [?ENG_tory_est_aye]/[?ENG_tory_est_seats]  §RHawks:§! [?ENG_tory_hawks_aye]/[?ENG_tory_hawks_seats]\n§RLabour:§! [?ENG_labour_aye]/[?ENG_labour_seats]  §YLib/Oth:§! [?ENG_lib_oth_aye]/[?ENG_lib_oth_seats]"
+
+ ENG_SWAY_ACTIONS_HEADER:0 "§YSWAY & WHIP ACTIONS§!"
+ ENG_SWAY_TORIES_BTN:0 "Whip Tories"
+ ENG_SWAY_TORIES_TT:0 "§YWhip Conservative Rebels§!\n§RCost: §Y25§R PP, -1 Confidence§!\n§7Limit: Once per incident§!"
+ ENG_SWAY_TORIES_TT_DELAYED:0 "Raises Tory Establishment & Tory Hawks support by §G+10%§! and §Yrerolls all current Tory Nays§!."
+
+ ENG_SWAY_LABOUR_BTN:0 "Concede to Labour"
+ ENG_SWAY_LABOUR_TT:0 "§YOffer Concessions to Labour§!\n§RCost: §Y40§R PP, -1 Confidence, +3% Consumer Goods (90 days)§!\n§7Limit: Once per incident§!"
+ ENG_SWAY_LABOUR_TT_DELAYED:0 "Raises Labour support by §G+20%§! and §Yrerolls all current Labour Nays§!."
+
+ ENG_SWAY_LIBERALS_BTN:0 "Lobby Libs & Ind."
+ ENG_SWAY_LIBERALS_TT:0 "§YLobby Liberals & Independents§!\n§RCost: §Y20§R PP, -1 Confidence§!\n§7Limit: Once per incident§!"
+ ENG_SWAY_LIBERALS_TT_DELAYED:0 "Raises Liberal & Independent support by §G+25%§! and §Yrerolls all current Liberal & Independent Nays§!."
+
+ ### BOTTOM MIDDLE: ACTIVE INCIDENT STANCE OPTIONS ###
+ ENG_ACTIVE_INCIDENT_QUESTION:0 "[ENG_GetActiveIncidentQuestion]"
+ ENG_INCIDENT_Q_RHINELAND:0 "German troops have entered the Rhineland. Choose your stance (swapping later: 20 PP, -2 Conf., 30d lock):"
+ ENG_INCIDENT_Q_NONE:0 "Complete an Incident focus in the National Focus tree to trigger a debate in the House."
+
+ ENG_INCIDENT_OPT_1_TEXT:0 "[ENG_GetStance1Text]"
+ ENG_INCIDENT_OPT_2_TEXT:0 "[ENG_GetStance2Text]"
+ ENG_INCIDENT_OPT_3_TEXT:0 "[ENG_GetStance3Text]"
+ ENG_INCIDENT_OPT_1_TT:0 "[ENG_GetStance1TT]"
+ ENG_INCIDENT_OPT_2_TT:0 "[ENG_GetStance2TT]"
+ ENG_INCIDENT_OPT_3_TT:0 "[ENG_GetStance3TT]"
+
+ ENG_STANCE_NONE_TEXT:0 "§7No active parliamentary motion§!"
+ ENG_STANCE_NONE_TT:0 "Start an incident focus to debate a motion here."
+
+ ENG_RHINELAND_STANCE_1_TEXT:0 "§YStance I: Acquiesce to Berlin§!\n§G+5% Stab, +50 PP, +1 Civ, +5% Civ Speed§!"
+ ENG_RHINELAND_STANCE_1_TT:0 "§YAcquiesce to Berlin§!\nTreat the Rhineland as Germany's own backyard and preserve peacetime business confidence.\n\n§GOn Resolution:§! +5% Stability, +50 PP, +1 Civilian Factory, +5% Civ Factory Construction Speed\n§7Support: Tory Est. 80%, Labour 30%, Libs 35%, Hawks 10%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_RHINELAND_STANCE_2_TEXT:0 "§YStance II: Formal League Protest§!\n§G+3% WS, +3% Stab, +30 PP, +1 Dock, +30 Naval XP§!"
+ ENG_RHINELAND_STANCE_2_TT:0 "§YFirm Diplomatic Protest & Fleet Readiness§!\nCondemn the treaty breach at the League of Nations while placing the Royal Navy on readiness.\n\n§GOn Resolution:§! +3% War Support, +3% Stability, +30 PP, +1 Dockyard, +30 Naval XP\n§7Support: Tory Est. 55%, Hawks 55%, Libs 60%, Labour 45%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_RHINELAND_STANCE_3_TEXT:0 "§YStance III: League Sanctions & Staff Talks§!\n§G+7% WS, +1 Mil, +15 Army XP, +4% Mil Speed§!, §R-5% Stab§!"
+ ENG_RHINELAND_STANCE_3_TT:0 "§YLeague Sanctions & Anglo-French Staff Talks§!\nPush for economic sanctions and open joint staff planning with Paris.\n\n§GOn Resolution:§! +7% War Support, +1 Military Factory, +15 Army XP, +4% Mil Factory Construction Speed, §R-5% Stability§!\n§7Support: Hawks 80%, Libs 35%, Tory Est. 20%, Labour 20%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ### BOTTOM RIGHT: INCIDENT ARCHIVE (DISPLAY ONLY) ###
+ ENG_INCIDENT_ARCHIVE_HEADER:0 "Incident Archive"
+ ENG_ARCHIVE_ENTRY_1:0 "[ENG_GetArchive1Text]"
+ ENG_ARCHIVE_ENTRY_2:0 "[ENG_GetArchive2Text]"
+ ENG_ARCHIVE_ENTRY_3:0 "[ENG_GetArchive3Text]"
+
+ ENG_ARCHIVE_EMPTY:0 "§7No recorded division yet.§!"
+ ENG_ARCH_RHINELAND_1:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[ACQUIESCENCE]§!"
+ ENG_ARCH_RHINELAND_2:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[LEAGUE PROTEST]§!"
+ ENG_ARCH_RHINELAND_3:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[SANCTIONS & TALKS]§!"
+ ENG_ARCH_RHINELAND_FAIL:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §R[DEFEATED]§!"
+
+
+ ### ROOT FOCUS ###
+ ENG_general_election:0 "The 1935 General Election"
+ ENG_general_election_desc:0 "Armed with a commanding parliamentary majority from the November 1935 General Election, Baldwin's National Government addresses the newly convened House of Commons to consolidate its authority and set Britain's legislative agenda."
+ ENG_ADD_5_CONFIDENCE_TT:0 "Government Confidence: §G+5§!"
+ ENG_SUB_3_CONFIDENCE_TT:0 "Government Confidence: §R-3§!"
+
+ ### PARLIAMENT MECHANICS & SWAY SUB-BRANCH ###
+ ENG_parliament_whips_office:0 "Strengthen the Whips' Office"
+ ENG_parliament_whips_office_desc:0 "By reorganizing the Government Chief Whip's office and party discipline in Westminster, the Prime Minister gains greater leverage over parliamentary votes and backbench rebellions."
+
+ ENG_parliament_court_tories:0 "Court the Conservative Benches"
+ ENG_parliament_court_tories_desc:0 "Quiet dinners at the Carlton Club and targeted patronage help keep both Tory Establishment loyalists and restless Tory Hawks aligned behind the Government."
+
+ ENG_parliament_cross_bench:0 "Cross-Bench Conciliation"
+ ENG_parliament_cross_bench_desc:0 "Opening backchannel consultations with Labour and Liberal leadership makes it easier to secure opposition support - or at least abstentions - during critical divisions."
+
+ ENG_parliament_standing_orders:0 "Standing Orders Reform"
+ ENG_parliament_standing_orders_desc:0 "Updating the procedural rules of the House of Commons streamlines debate schedules, reduces filibustering, and stabilizes Government Confidence."
+
+ ENG_parliament_command_the_commons:0 "Command the Commons"
+ ENG_parliament_command_the_commons_desc:0 "With the Whips, backbenches, and procedural machinery working in concert, His Majesty's Government can weather major crises with decisive authority."
+
+ ### CENTER BRANCH - PARLIAMENTARY INCIDENTS & ECONOMY ###
+ ENG_incident_rhineland:0 "The Rhineland Question"
+ ENG_incident_rhineland_desc:0 "German troops have marched into the demilitarized Rhineland. Westminster is divided between those who urge immediate firmness alongside France and those who fear dragging the Empire into another European war."
+ ENG_START_RHINELAND_INCIDENT_TT:0 "Triggers the §YRhineland§! incident in the §YHouse of Commons§! (lasts §Y90 days§!)."
+
+ ENG_incident_abdication:0 "The Abdication Crisis"
+ ENG_incident_abdication_desc:0 "King Edward VIII's intention to marry Wallis Simpson has sparked a constitutional crisis. Parliament, the Dominions, and the Cabinet must resolve the succession without fracturing national unity."
+
+ ENG_econ_trunk_roads_act:0 "The Trunk Roads Act"
+ ENG_econ_trunk_roads_act_desc:0 "Placing Britain's major arterial highways under central Ministry of Transport control accelerates national road modernization and military logistics across the Home Islands."
+
+ ENG_incident_spanish_civil_war:0 "The Spanish Civil War Crisis"
+ ENG_incident_spanish_civil_war_desc:0 "As civil war engulfs Spain, Labour MPs demand aid for the Republic while Conservatives fear broader ideological entanglement. Parliament must set Britain's policy on non-intervention."
+
+ ENG_econ_special_areas_act:0 "Special Areas Reconstruction Act"
+ ENG_econ_special_areas_act_desc:0 "Targeted Treasury loans and tax incentives revive depressed industrial regions in Wales, Scotland, and Northern England - boosting civilian output while winning grateful MPs in the Commons."
+
+ ENG_incident_inskip_report:0 "The Inskip Report"
+ ENG_incident_inskip_report_desc:0 "Sir Thomas Inskip's defense review forces Parliament to choose between long-term financial endurance - preserving civilian industry as the Fourth Arm of Defence - and a crash short-term rearmament program."
+
+ ENG_incident_anschluss:0 "The Anschluss Crisis"
+ ENG_incident_anschluss_desc:0 "Germany has annexed Austria in open defiance of the Treaty of Versailles. The House of Commons demands clarity on whether Britain will draw a line in Central Europe."
+
+ ENG_econ_holidays_with_pay_act:0 "Coal & Holidays with Pay Acts"
+ ENG_econ_holidays_with_pay_act_desc:0 "Nationalizing coal mining royalties while guaranteeing paid annual leave for workers delivers a landmark domestic reform that earns crucial goodwill across the Labour and Liberal benches."
+
+ ENG_incident_munich:0 "The Munich Conference"
+ ENG_incident_munich_desc:0 "Europe stands on the brink of war over the Sudetenland. Parliament must decide whether to back a negotiated settlement at Munich or stand firm in defense of Czechoslovakia."
+
+ ENG_econ_anglo_american_trade:0 "Anglo-American Trade Agreement"
+ ENG_econ_anglo_american_trade_desc:0 "Lowering tariffs between the United Kingdom and the United States opens vital transatlantic commerce, though Imperial Preference traditionalists on the Tory benches grumble at the concessions."
+
+ ENG_sway_whip_the_backbenchers:0 "Whip the Backbenchers"
+ ENG_sway_whip_the_backbenchers_desc:0 "Pointing to German aggression across Europe, the Whips press hesitant Tory backbenchers to wake up to the danger and rally behind urgent defense legislation."
+
+ ENG_incident_defence_white_paper:0 "The Defence White Paper"
+ ENG_incident_defence_white_paper_desc:0 "Shaken by events at Munich, Parliament finally confronts the reality of coming war - debating massive defense loans, rearmament priorities, and industrial mobilization."
+
+ ENG_incident_danzig:0 "Danzig or War"
+ ENG_incident_danzig_desc:0 "Berlin's ultimatum to Poland leaves no room for illusions. Parliament must ratify the British guarantee and prepare the nation for the outbreak of general war."
+
+ ENG_econ_defence_loans_act:0 "The Defence Loans Act"
+ ENG_econ_defence_loans_act_desc:0 "Overcoming Treasury orthodoxy on balanced budgets, Parliament authorizes large-scale defense borrowing to finance rapid military construction and rearmament."
+
+ ENG_econ_shadow_factories_bill:0 "The Shadow Factories Scheme"
+ ENG_econ_shadow_factories_bill_desc:0 "By bringing private automotive and engineering firms into a state-backed aircraft and munitions program, the Government rapidly expands war industry."
+
+ ENG_wartime_coalition_talks:0 "All-Party Coalition Talks"
+ ENG_wartime_coalition_talks_desc:0 "With the Empire at war, cross-bench negotiations begin with Labour and the Liberals to forge a unified Parliamentary front."
+
+ ENG_incident_norway:0 "The Fall of Norway"
+ ENG_incident_norway_desc:0 "Disastrous setbacks in the Norwegian campaign have ignited fury on the Commons floor. A fateful debate threatens to topple the Prime Minister in a vote of confidence."
+
+ ENG_econ_ministry_of_supply:0 "Establish the Ministry of Supply"
+ ENG_econ_ministry_of_supply_desc:0 "Following fierce pressure from Tory Hawks and Labour alike, Parliament creates a dedicated Ministry of Supply to coordinate raw materials, munitions contracts, and war production."
+
+ ENG_sway_trade_union_pact:0 "The Trade Union Compact"
+ ENG_sway_trade_union_pact_desc:0 "Securing the backing of the Trades Union Congress wins crucial Labour support in the Commons and unlocks full industrial cooperation for the war effort."
+
+ ENG_sway_appease_the_critics:0 "Rally the Conservative Whip"
+ ENG_sway_appease_the_critics_desc:0 "Through backroom concessions and ministerial reshuffles, the Government seeks to appease Tory Hawks and stabilize its parliamentary majority."
+
+ ENG_emergency_powers_act:0 "Emergency Powers (Defence) Act"
+ ENG_emergency_powers_act_desc:0 "With Parliament's backing, sweeping emergency powers place British manpower, industry, and civil defense on a full wartime footing."
+
+ ENG_national_government_reformed:0 "A New National Mandate"
+ ENG_national_government_reformed_desc:0 "A reconstituted National Government takes office with renewed authority across all benches of the House of Commons."
+
+ ENG_war_budget_and_rationing:0 "The Emergency War Budget"
+ ENG_war_budget_and_rationing_desc:0 "Wartime taxation, war bonds, and strict consumer rationing redirect the British economy toward sustained total war."
+
+ ENG_total_war_economy:0 "Mobilize the Home Front"
+ ENG_total_war_economy_desc:0 "Every workshop, shipyard, and factory in the United Kingdom is marshaled for peak military output."
+

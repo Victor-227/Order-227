@@ -11,7 +11,7 @@ ENG_update_confidence_modifier = {
 	subtract_from_temp_variable = { conf_scale = 50 }
 	divide_temp_variable = { conf_scale = 50 }
 
-	# Max at 100: +10% Stab, +0.10% Weekly Stab, +0.05% Weekly WS, +25% PP Gain, +25% Drift Defense
+	# Max at 100: +10% Stab, +0.10% Weekly Stab, +0.05% Weekly WS, +25% PP Gain, -20% Political Advisor Cost
 	set_variable = { ENG_conf_mod_stability = conf_scale }
 	multiply_variable = { ENG_conf_mod_stability = 0.10 }
 
@@ -24,8 +24,8 @@ ENG_update_confidence_modifier = {
 	set_variable = { ENG_conf_mod_pp_factor = conf_scale }
 	multiply_variable = { ENG_conf_mod_pp_factor = 0.25 }
 
-	set_variable = { ENG_conf_mod_drift_defence = conf_scale }
-	multiply_variable = { ENG_conf_mod_drift_defence = 0.25 }
+	set_variable = { ENG_conf_mod_advisor_cost = conf_scale }
+	multiply_variable = { ENG_conf_mod_advisor_cost = -0.20 }
 
 	force_update_dynamic_modifier = { modifier = ENG_parliament_confidence_modifier }
 }

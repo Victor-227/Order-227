@@ -5,7 +5,7 @@ focus_tree = {
 		factor = 0
 
 		modifier = {
-			add = 100
+			add = 1000
 			tag = ENG
 		}
 	}
@@ -19,8 +19,8 @@ focus_tree = {
 	# ==========================================
 
 	focus = {
-		id = ENG_state_of_the_realm
-		icon = GFX_focus_eng_imperial_federation
+		id = ENG_general_election
+		icon = GFX_focus_generic_election 
 
 		x = 20
 		y = 0
@@ -28,7 +28,13 @@ focus_tree = {
 		cost = 5
 
 		completion_reward = {
-
+			add_political_power = 75
+			add_stability = 0.03
+			custom_effect_tooltip = ENG_ADD_5_CONFIDENCE_TT
+			hidden_effect = {
+				add_to_variable = { ENG_government_confidence = 5 }
+				ENG_update_confidence_modifier = yes
+			}
 		}
 	}
 
@@ -37,15 +43,15 @@ focus_tree = {
 	# ==========================================
 
 	focus = {
-		id = uk_left_1
+		id = ENG_something_something_imperial
 		icon = GFX_focus_eng_imperial_federation
 
-		x = 5
+		x = 9
 		y = 1
 
 		cost = 5
 
-		prerequisite = { focus = ENG_state_of_the_realm }
+		prerequisite = { focus = ENG_general_election }
 
 		completion_reward = {
 
@@ -53,7 +59,77 @@ focus_tree = {
 	}
 
 	focus = {
-		id = uk_left_2a
+		id = ENG_develop_canada
+		icon = GFX_focus_ENG_develop_canada
+
+		x = 8
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = ENG_something_something_imperial }
+
+		completion_reward = {
+			CAN = {
+				add_political_power = 100
+				random_owned_controlled_state = {
+					priroitize = { 276 }
+					add_extra_state_shared_building_slots = 4
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = ENG_develop_saf
+		icon = GFX_focus_ENG_develop_saf
+
+		x = 10
+		y = 2
+
+		cost = 5
+
+		prerequisite = { focus = ENG_something_something_imperial }
+
+		completion_reward = {
+			SAF = {
+				add_political_power = 100
+				random_owned_controlled_state = {
+					priroitize = { 275 }
+					add_extra_state_shared_building_slots = 4
+					add_building_construction = {
+						type = industrial_complex
+						level = 3
+						instant_build = yes
+					}
+				}
+			}
+		}
+	}
+
+	focus = {
+		id = uk_navy
+		icon = GFX_focus_eng_imperial_federation
+
+		x = 5
+		y = 1
+
+		cost = 5
+
+		prerequisite = { focus = ENG_general_election }
+
+		completion_reward = {
+
+		}
+	}
+
+	focus = {
+		id = uk_med
 		icon = GFX_focus_eng_imperial_federation
 
 		x = 1
@@ -61,7 +137,7 @@ focus_tree = {
 
 		cost = 5
 
-		prerequisite = { focus = uk_left_1 }
+		prerequisite = { focus = uk_navy }
 
 		completion_reward = {
 
@@ -72,12 +148,12 @@ focus_tree = {
 		id = uk_left_2b
 		icon = GFX_focus_eng_imperial_federation
 
-		x = 5
+		x = 4
 		y = 2
 
 		cost = 5
 
-		prerequisite = { focus = uk_left_1 }
+		prerequisite = { focus = uk_navy }
 
 		completion_reward = {
 
@@ -88,12 +164,12 @@ focus_tree = {
 		id = uk_left_2c
 		icon = GFX_focus_eng_imperial_federation
 
-		x = 9
+		x = 6
 		y = 2
 
 		cost = 5
 
-		prerequisite = { focus = uk_left_1 }
+		prerequisite = { focus = uk_navy }
 
 		completion_reward = {
 
@@ -109,7 +185,7 @@ focus_tree = {
 
 		cost = 5
 
-		prerequisite = { focus = uk_left_2a }
+		prerequisite = { focus = uk_med }
 
 		completion_reward = {
 
@@ -120,7 +196,7 @@ focus_tree = {
 		id = uk_left_3b
 		icon = GFX_focus_eng_imperial_federation
 
-		x = 5
+		x = 4
 		y = 3
 
 		cost = 5
@@ -136,7 +212,7 @@ focus_tree = {
 		id = uk_left_3c
 		icon = GFX_focus_eng_imperial_federation
 
-		x = 9
+		x = 6
 		y = 3
 
 		cost = 5
@@ -193,7 +269,7 @@ focus_tree = {
 
 		cost = 5
 
-		prerequisite = { focus = ENG_state_of_the_realm }
+		prerequisite = { focus = ENG_general_election }
 
 		completion_reward = {
 
@@ -271,24 +347,36 @@ focus_tree = {
 
 	focus = {
 		id = ENG_incident_rhineland
-		icon = GFX_goal_generic_forceful_treaty
+		icon = GFX_focus_GER_remilitarize_the_rhineland        
 
 		x = 20
 		y = 1
 
 		cost = 5
 
-		prerequisite = { focus = ENG_state_of_the_realm }
+		prerequisite = { focus = ENG_general_election }
+
+		available = {
+			GER = {
+				has_completed_focus = GER_remilitarize_the_rhineland
+			}
+		}
 
 		completion_reward = {
+			add_political_power = 30
+			custom_effect_tooltip = ENG_SUB_3_CONFIDENCE_TT
 			custom_effect_tooltip = ENG_START_RHINELAND_INCIDENT_TT
-			ENG_start_rhineland_incident = yes
+			hidden_effect = {
+				subtract_from_variable = { ENG_government_confidence = 3 }
+				ENG_update_confidence_modifier = yes
+				ENG_start_rhineland_incident = yes
+			}
 		}
 	}
 
 	focus = {
 		id = ENG_incident_abdication
-		icon = GFX_focus_eng_the_kings_party
+		icon = GFX_focus_ENG_abdication_incident
 
 		x = 20
 		y = 2
@@ -668,7 +756,7 @@ focus_tree = {
 
 		cost = 5
 
-		prerequisite = { focus = ENG_state_of_the_realm }
+		prerequisite = { focus = ENG_general_election }
 
 		completion_reward = {
 
