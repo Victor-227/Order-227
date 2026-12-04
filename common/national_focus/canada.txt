@@ -1,4 +1,4 @@
-focus_tree = {
+﻿focus_tree = {
 	id = canadian_focus
 	
 	country = {
@@ -61,6 +61,19 @@ focus_tree = {
 		completion_reward = {
 			add_political_power = 100
 			add_ideas = low_economic_mobilisation
+
+			# Economic Recovery Ledger minigame: initial company solvency
+			set_country_flag = CAN_minigame_active
+			activate_mission = CAN_house_of_commons_36
+			set_variable = { CAN_minigame_phase = 1 }
+			set_variable = { CAN_mg_selected_company = 1 }
+			set_variable = { CAN_cpr_score = 50 }
+			set_variable = { CAN_dsc_score = 50 }
+			set_variable = { CAN_pgc_score = 50 }
+			set_variable = { CAN_ntc_score = 50 }
+			set_variable = { CAN_dmw_score = 50 }
+			set_variable = { CAN_mtc_score = 50 }
+			add_to_variable = { CAN_recovery_ui_tick = 1 }
 		}
 	}
 
@@ -584,9 +597,9 @@ focus_tree = {
 	focus = {
 		id = CAN_defence_of_canada_regulations
 		icon = GFX_goal_generic_construct_military
-		prerequisite = {focus = CAN_rowell_sirois_commission focus = CAN_new_deal}
+		prerequisite = {focus = CAN_rowell_sirois_commission focus = CAN_stay_the_course}
 		x = 18
-		y = 1
+		y = 4
 
 		cost = 5
 
@@ -655,7 +668,7 @@ focus_tree = {
 		id = CAN_department_of_munitions_and_supply
 		icon = GFX_goal_generic_build_tank
 		prerequisite = { focus = CAN_defence_of_canada_regulations }
-		prerequisite = { focus = CAN_rowell_sirois_commission }
+		
 		x = -2
 		y = 1
 		relative_position_id = CAN_defence_of_canada_regulations
@@ -785,7 +798,7 @@ focus_tree = {
 		id = CAN_wartime_prices_and_trade_board
 		icon = GFX_goal_generic_positive_trade_relations
 		prerequisite = { focus = CAN_defence_of_canada_regulations }
-		prerequisite = { focus = CAN_new_deal }
+		
 		x = 2
 		y = 1
 		relative_position_id = CAN_defence_of_canada_regulations
@@ -1392,7 +1405,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_independent_command
-		icon = GFX_goal_generic_army_doctrines
+		icon = GFX_focus_eng_chiefs_of_staff_committee
 		prerequisite = { focus = CAN_red_deer_training_camp }
 		x = 0
 		y = 1
@@ -1562,8 +1575,8 @@ focus_tree = {
 
 	focus = {
 		id = CAN_army_modernization
-		icon = GFX_goal_generic_army_doctrines
-		x = 50
+		icon = GFX_focus_generic_military_academy
+		x = 100
 		y = 4
 
 		cost = 5
@@ -1606,7 +1619,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_canadian_infantry_corps
-		icon = GFX_goal_generic_allies_build_infantry
+		icon = GFX_focus_generic_commonwealth_build_infantry
 		prerequisite = { focus = CAN_army_modernization }
 		mutually_exclusive = {focus = CAN_cmp_truck}
 		x = -6
@@ -1645,7 +1658,7 @@ focus_tree = {
 
 		focus = {
 		id = CAN_motofreaks
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_focus_generic_truck
 		prerequisite = { focus = CAN_canadian_infantry_corps }
 		mutually_exclusive = { focus = CAN_best_of_the_best}
 		x = -6
@@ -1679,7 +1692,7 @@ focus_tree = {
 
 			focus = {
 		id = CAN_motorized
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_focus_generic_motor_cycle
 		prerequisite = { focus = CAN_motofreaks }
 		x = 1
 		y = 1
@@ -1712,7 +1725,7 @@ focus_tree = {
 
 				focus = {
 		id = CAN_motorized1
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_focus_generic_supply_line
 		prerequisite = { focus = CAN_motorized }
 		x = 1
 		y = 2
@@ -1748,7 +1761,7 @@ focus_tree = {
 
 					focus = {
 		id = CAN_motorized2
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_focus_generic_mechanized
 		prerequisite = { focus = CAN_motofreaks }
 		x = -1
 		y = 1
@@ -1786,7 +1799,7 @@ focus_tree = {
 
 						focus = {
 		id = CAN_motorized3
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_focus_generic_purchase_mechanized_equipment
 		prerequisite = { focus = CAN_motorized2 }
 		x = -1
 		y = 2
@@ -1818,7 +1831,7 @@ focus_tree = {
 
 						focus = {
 		id = CAN_motorized4
-		icon = GFX_goal_generic_army_motorized
+		icon = GFX_focus_generic_tankette
 		prerequisite = { focus = CAN_motorized3 }
 		x = -1
 		y = 3
@@ -1896,7 +1909,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_the_walkie_talkie
-		icon = GFX_goal_generic_radar
+		icon = GFX_focus_generic_radio_communication
 		prerequisite = { focus = CAN_canadian_infantry_corps focus = CAN_cmp_truck }
 		x = 0
 		y = 2
@@ -1986,7 +1999,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_infshared1
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_focus_generic_army_attack
 		prerequisite = { focus = CAN_infshared }
 		x = -8
 		y = 4
@@ -2027,7 +2040,7 @@ focus_tree = {
 
 		focus = {
 		id = CAN_infshared2
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_focus_generic_army_doctrines_2
 		prerequisite = { focus = CAN_infshared1  }
 		prerequisite = { focus = CAN_motorized1 focus = CAN_specops1}
 		x = -8
@@ -2067,7 +2080,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_specops
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_goal_generic_special_forces
 		prerequisite = { focus = CAN_best_of_the_best }
 		x = -5
 		y = 3
@@ -2104,7 +2117,7 @@ focus_tree = {
 
 		focus = {
 		id = CAN_specops3
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_focus_generic_mountain_troops
 		prerequisite = { focus = CAN_best_of_the_best }
 		x = -3
 		y = 3
@@ -2149,7 +2162,7 @@ focus_tree = {
 
 			focus = {
 		id = CAN_AT
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_focus_generic_anti_tank_guns
 		prerequisite = { focus = CAN_specops3 }
 		mutually_exclusive = {focus =  CAN_FORT_BUSTERS}
 		x = -2
@@ -2183,7 +2196,7 @@ focus_tree = {
 
 			focus = {
 		id = CAN_FORT_BUSTERS
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_goal_generic_army_artillery
 		prerequisite = { focus = CAN_specops3 }
 		mutually_exclusive = { focus =  CAN_AT }
 		x = -4
@@ -2218,7 +2231,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_specops1
-		icon = GFX_goal_generic_army_artillery2
+		icon = GFX_focus_generic_desert_training
 		prerequisite = { focus = CAN_specops }
 		x = -5
 		y = 4
@@ -2296,7 +2309,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_a_motorized_army
-		icon = GFX_goal_generic_build_tank
+		icon = GFX_focus_generic_reinforcing_the_supply_network
 		prerequisite = { focus = CAN_cmp_truck }
 		x = 4
 		y = 2
@@ -2334,7 +2347,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_red_deer_training_camp
-		icon = GFX_goal_generic_military_sphere
+		icon = GFX_focus_BEL_junior_officer_training
 		prerequisite = { focus = CAN_the_walkie_talkie }
 		x = 0
 		y = 3
@@ -2373,7 +2386,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_the_valentine_tank
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_generic_tank_production
 		prerequisite = { focus = CAN_cmp_truck }
 		x = 1
 		y = 1
@@ -2421,7 +2434,7 @@ focus_tree = {
 
 	focus = {
 		id = CAN_tankograd1
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_generic_tank_assembly
 		prerequisite = { focus = CAN_the_valentine_tank  }
 		prerequisite = { focus = CAN_a_motorized_army}
 		x = 0
@@ -2457,7 +2470,7 @@ focus_tree = {
 
 focus = {
 		id = CAN_Iwantmech
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_generic_tank_air_support
 		prerequisite = { focus = CAN_tankograd1  }
 		mutually_exclusive = {focus = CAN_Iwanttanks}
 
@@ -2494,7 +2507,7 @@ focus = {
 
 focus = {
 		id = CAN_Iwantmech1
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_generic_armored_air_support
 		prerequisite = { focus = CAN_Iwantmech  }
 
 		x = -1
@@ -2529,7 +2542,7 @@ focus = {
 
 	focus = {
 		id = CAN_Iwanttanks
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_generic_tank_assault
 		prerequisite = { focus = CAN_tankograd1  }
 		mutually_exclusive = {focus = CAN_Iwantmech}
 		x = 1
@@ -2564,7 +2577,7 @@ focus = {
 
 		focus = {
 		id = CAN_Iwanttanks1
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_generic_heavy_tank
 		prerequisite = { focus = CAN_Iwanttanks }
 		x = 1
 		y = 4
@@ -2599,7 +2612,7 @@ focus = {
 
 		focus = {
 		id = CAN_fast
-		icon = GFX_goal_generic_army_tanks
+		icon = GFX_focus_generic_army_tanks2
 		prerequisite = { focus = CAN_Iwanttanks1 focus = CAN_Iwantmech1 }
 		x = 0
 		y = 5
@@ -2650,8 +2663,10 @@ focus = {
 	focus = {
 		id = CAN_strengthen_the_commonwealth_ties
 		icon = GFX_goal_tfv_strengthen_commonwealth_ties
-		x = 14
-		y = 8
+		prerequisite = {focus = CAN_new_deal_complete}
+		x = 0
+		y = 1
+		relative_position_id = CAN_new_deal_complete 
 
 		cost = 5
 
@@ -3090,28 +3105,27 @@ focus = {
 		}
 	}
 
+	############################
+	#### POLITICAL BRANCH ######
+	############################
+
 	focus = {
-		id = CAN_ride_dih 
-		icon = GFX_focus_eng_decolonization
-		x = 10
-		y = 1
-		relative_position_id = CAN_supply_the_empire
-		mutually_exclusive = { focus = CAN_impeach_mackenzie }
+		id = CAN_stay_the_course
+		icon = GFX_focus_eng_the_kings_party
+		mutually_exclusive = { focus = CAN_rowell_sirois_commission }
+		x = 0
+		y = -3
+		relative_position_id = CAN_new_deal
 
 		cost = 5
 
 		ai_will_do = {
-			factor = 10
-			modifier = {
-				factor = 5
-				is_subject = no 
-			}
+			factor = 90
 		}
 
 		available = {
-
 		}
-		
+
 		bypass = {
 
 		}
@@ -3119,34 +3133,503 @@ focus = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
 
 		completion_reward = {
-			
-
+			add_political_power = 100
+			add_stability = 0.05
+			set_country_flag = CAN_king_stays
 		}
 	}
+
+	focus = {
+		id = CAN_The_conservative_candidate
+		icon = GFX_focus_generic_vote
+		prerequisite = { focus = CAN_stay_the_course }
+		mutually_exclusive = {focus = CAN_the_liberal_candidate }
+		x = -6
+		y = 2
+		relative_position_id = CAN_stay_the_course
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_ideas = CAN_king_unity_government
+			custom_effect_tooltip = CAN_The_conservative_candidate_tt
+			hidden_effect = {
+				add_country_leader_role = {
+					character = CAN_r_b_bennett
+					promote_leader = yes
+					country_leader = {
+						ideology = conservatism
+						expire = "1965.1.1.1"
+						traits = { conservative_grandee }
+					}
+				}
+			}
+		}
+	}
+
 		focus = {
-		id = CAN_impeach_mackenzie 
-		icon = GFX_focus_eng_decolonization
+		id = CAN_Assure_the_aristocracy
+		icon = GFX_focus_generic_court
+		prerequisite = { focus = CAN_The_conservative_candidate }
+		x = 2
+		y = 1
+		relative_position_id = CAN_The_conservative_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 75 
+			custom_effect_tooltip = CAN_Assure_the_aristocracy_tt
+			hidden_effect = {
+				add_to_variable = { Can_stability_factor = 0.15 }
+			}
+		}
+	}
+
+
+			focus = {
+		id = CAN_calm_and_prosperity
+		icon = GFX_focus_generic_welfare
+		prerequisite = { focus = CAN_Assure_the_aristocracy }
+		x = 1
+		y = 2
+		relative_position_id = CAN_The_conservative_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_calm_and_prosperity_tt
+			hidden_effect = {
+				add_to_variable = { Can_stability_factor = 0.05 }
+				add_to_variable = { Can_consumer_goods = -0.05 }
+			}
+		}
+	}
+
+
+				focus = {
+		id = CAN_ready_and_willing
+		icon = GFX_focus_generic_soldier_salute
+		prerequisite = { focus = CAN_join_the_shadow_scheme }
+		prerequisite = { focus = CAN_patriots_in_charge }
+
+		x = -6
+		y = 6
+		relative_position_id = CAN_stay_the_course
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+			date > 1941.06.01
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_ideas = tot_Economic_mobilisation
+		}
+	}
+
+		focus = {
+		id = CAN_homeland_security_act
+		icon = GFX_focus_generic_national_security
+		prerequisite = { focus = CAN_The_conservative_candidate}
+		x = -1
+		y = 1
+		relative_position_id = CAN_The_conservative_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		threat > 0.15
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_war_support = 0.10
+			custom_effect_tooltip = CAN_homeland_security_act_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.10 }
+			}
+		}
+	}
+
+		focus = {
+		id = CAN_join_the_shadow_scheme
+		icon = GFX_focus_generic_conspiracy
+		prerequisite = { focus = CAN_homeland_security_act}
+		x = -1
+		y = 3
+		relative_position_id = CAN_The_conservative_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		has_War = yes 
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+						276 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+				type = arms_factory
+				level = 3
+				instant_build = yes
+				}
+				}
+
+			473 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+				type = arms_factory
+				level = 3
+				instant_build = yes
+				}
+				}
+		}
+	}
+
+			focus = {
+		id = CAN_patriots_in_charge
+		icon = GFX_focus_generic_public_meetings
+		prerequisite = { focus = CAN_calm_and_prosperity}
+		x = -5
+		y = 5
+		relative_position_id = CAN_stay_the_course
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 75
+			custom_effect_tooltip = CAN_patriots_in_charge_tt
+			hidden_effect = {
+				add_to_variable = { Can_stability_factor = 0.05 }
+			}
+		}
+	}
+
+
+		focus = {
+		id = CAN_the_liberal_candidate
+		icon = GFX_focus_generic_election
+		prerequisite = { focus = CAN_stay_the_course }
+		x = 6
+		y = 1
+		relative_position_id = CAN_stay_the_course
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_stability = 0.05
+		}
+	}
+			focus = {
+		id = CAN_calm_the_markets
+		icon = GFX_focus_generic_currency_reforms
+		prerequisite = { focus = CAN_the_liberal_candidate}
+		x = -2
+		y = 1
+		relative_position_id = CAN_the_liberal_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = -50 
+			add_stability = 0.10
+		}
+	}
+
+		focus = {
+		id = CAN_secure_the_banks
+		icon = GFX_focus_generic_stockpile_currency
+		prerequisite = { focus = CAN_calm_the_markets }
+		x = -2
+		y = 2
+		relative_position_id = CAN_the_liberal_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			#Will unlock a decision that allows you to trade stability for war support
+		}
+	}
+
+			focus = {
+		id = CAN_11_million_fed_mouths
+		icon = GFX_focus_generic_population_growth
+		prerequisite = { focus = CAN_new_deal_act }
+		prerequisite = { focus = CAN_a_sigh_of_relief }
+		x = 0
+		y = 6
+		relative_position_id = CAN_the_liberal_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		date < 1939.01.01
+		has_stability > 0.75
+	    num_of_factories > 70
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_ideas = CAN_a_great_leader
+		}
+	}
+
+			focus = {
+		id = CAN_domestic_relief_act
+		icon = GFX_focus_generic_public_works
+		prerequisite = { focus = CAN_the_liberal_candidate }
+		x = 1
+		y = 2
+		relative_position_id = CAN_the_liberal_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_stability = 0.05
+		add_dynamic_modifier = { modifier = CAN_domesticreliefact
+		days = 180 
+		}
+		}
+	}
+	
+
+		focus = {
+		id = CAN_a_sigh_of_relief
+		icon = GFX_focus_generic_happy_cheer
+		prerequisite = { focus = CAN_domestic_relief_act }
+		x = 1
+		y = 4
+		relative_position_id = CAN_the_liberal_candidate
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+		num_of_civilian_factories > 30
+		has_stability > 0.50
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_stability = 0.10
+		}
+	}
+
+	focus = {
+		id = CAN_impeach_mackenzie
+		icon = GFX_goal_generic_dangerous_deal
+		mutually_exclusive = { focus = CAN_ride_dih }
 		x = 12
 		y = 1
 		relative_position_id = CAN_supply_the_empire
-		mutually_exclusive = { focus = CAN_ride_dih }
 
 		cost = 5
 
 		ai_will_do = {
-			factor = 10
-			modifier = {
-				factor = 5
-				is_subject = no 
-			}
+			factor = 3
 		}
 
 		available = {
-
+			has_political_power > 99
+			has_country_leader = {
+				character = CAN_mackenzie_king
+				ruling_only = yes
+			}
 		}
-		
+
 		bypass = {
 
 		}
@@ -3154,10 +3637,212 @@ focus = {
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
 
 		completion_reward = {
-			
+			add_political_power = -100
+			add_stability = -0.05
+			add_timed_idea = { idea = CAN_impeachment_turmoil days = 120 }
+			set_country_flag = CAN_king_impeached
+		}
+	}
 
+	focus = {
+		id = CAN_call_stevens
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = CAN_impeach_mackenzie }
+		mutually_exclusive = { focus = CAN_call_aberhart }
+		x = -1
+		y = 1
+		relative_position_id = CAN_impeach_mackenzie
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			promote_character = CAN_hh_stevens
+			add_ideas = CAN_stevens_reconstruction_mandate
+			set_country_flag = CAN_stevens_in_power
+		}
+	}
+
+	focus = {
+		id = CAN_stevens_price_spreads
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = CAN_call_stevens }
+		x = 0
+		y = 1
+		relative_position_id = CAN_call_stevens
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_ideas = CAN_stevens_price_spreads
+		}
+	}
+
+	focus = {
+		id = CAN_stevens_economic_nationalism
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = CAN_stevens_price_spreads }
+		x = 0
+		y = 2
+		relative_position_id = CAN_call_stevens
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_ideas = CAN_stevens_economic_nationalism
+			add_tech_bonus = {
+				name = CAN_stevens_economic_nationalism
+				bonus = 1.0
+				uses = 1
+				category = industry
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_call_aberhart
+		icon = GFX_goal_generic_propaganda
+		prerequisite = { focus = CAN_impeach_mackenzie }
+		mutually_exclusive = { focus = CAN_call_stevens }
+		x = 1
+		y = 1
+		relative_position_id = CAN_impeach_mackenzie
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 5
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			promote_character = CAN_william_aberhart
+			add_ideas = CAN_aberhart_social_credit_mandate
+			set_country_flag = CAN_aberhart_in_power
+		}
+	}
+
+	focus = {
+		id = CAN_aberhart_social_credit_dividends
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = CAN_call_aberhart }
+		x = 0
+		y = 1
+		relative_position_id = CAN_call_aberhart
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_ideas = CAN_aberhart_social_credit_dividends
+		}
+	}
+
+	focus = {
+		id = CAN_aberhart_alberta_plan
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = CAN_aberhart_social_credit_dividends }
+		x = 0
+		y = 2
+		relative_position_id = CAN_call_aberhart
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 20
+		}
+
+		available = {
+		}
+
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_ideas = CAN_aberhart_alberta_plan
+			add_political_power = 50
 		}
 	}
 
@@ -3208,7 +3893,7 @@ focus = {
 	focus = {
 		id = CAN_halifax_shipyards
 		icon = GFX_goal_generic_construct_naval_dockyard
-		x = 50
+		x = 100
 		y = 0
 		cost = 5
 
@@ -3360,10 +4045,11 @@ focus = {
 
 		focus = {
 		id = CAN_new_deal
-		icon = GFX_goal_generic_construct_civ_factory
-			mutually_exclusive = {focus = CAN_rowell_sirois_commission}
-		x = 20
-		y = 0
+		icon = GFX_focus_generic_economic_recovery
+		mutually_exclusive = {focus = CAN_rowell_sirois_commission}
+		prerequisite = { focus = CAN_stay_the_course }
+		x = 40
+		y = 5
 		relative_position_id = CAN_rowell_sirois_commission
 
 		cost = 5
@@ -3389,7 +4075,12 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-         swap_ideas = { remove_idea = CAN_great_depression_1 add_idea = CAN_new_deal_relief}
+			custom_effect_tooltip = CAN_new_deal_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_buildings_factor = 0.15 }
+				add_to_variable = { Can_production_speed_infrastructure_factor = 0.10 }
+				add_to_variable = { Can_resource_gain_efficiency = 0.05 }
+			}
 		}
 	}
 
@@ -3397,11 +4088,11 @@ focus = {
 
 			focus = {
 		id = CAN_new_deal_2
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_military_industry
         prerequisite = {focus = CAN_new_deal_save_heavy_industry}
 
 		x = -4
-		y = 2
+		y = 3
 		relative_position_id = CAN_new_deal
 
 		cost = 5
@@ -3415,6 +4106,7 @@ focus = {
 		}
 
 		available = {
+			arms_factory > 14
 
 		}
 		
@@ -3427,14 +4119,18 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			custom_effect_tooltip = available_industrial_output
-			show_ideas_tooltip = CAN_Defense_Industry_Limited
+			custom_effect_tooltip = CAN_new_deal_2_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_factory_efficiency_gain_factor = 0.025 }
+				add_to_variable = { Can_production_factory_max_efficiency_factor = 0.05 }
+				add_to_variable = { Can_production_factory_start_efficiency_factor = 0.05 }
+			}
 		}
 	}
 
 			focus = {
 		id = CAN_new_deal_act
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_public_works
         prerequisite = {focus = CAN_new_deal_1}
 
 		x = 4
@@ -3468,7 +4164,7 @@ focus = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 				type = industrial_complex
-				level = 1
+				level = 2
 				instant_build = yes
 				}
 				}
@@ -3477,7 +4173,7 @@ focus = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 				type = industrial_complex
-				level = 2
+				level = 3
 				instant_build = yes
 				}
 				}
@@ -3494,14 +4190,14 @@ focus = {
 
 			focus = {
 		id = CAN_new_deal_4
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_railroad
         prerequisite = {focus = CAN_new_deal_2}
 
 		x = 0
 		y = 1
 		relative_position_id = CAN_new_deal_2
 
-		cost = 5s
+		cost = 5
 
 		ai_will_do = {
 			factor = 25
@@ -3512,6 +4208,7 @@ focus = {
 		}
 
 		available = {
+			threat > 0.10
 
 		}
 		
@@ -3525,27 +4222,27 @@ focus = {
 
 		completion_reward = {
 		       			468 = {
-				add_extra_state_shared_building_slots = 4
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
-				type = infrastructure
-				level = 1
+				type = arms_factory
+				level = 3
 				instant_build = yes
 				}
 				}
 
-				       			863 = {
-				add_extra_state_shared_building_slots = 4
+				863 = {
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
-				type = infrastructure
-				level = 1
+				type = arms_factory
+				level = 3
 				instant_build = yes
 				}
 				}
 				       			862 = {
 				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
-				type = infrastructure
-				level = 2
+				type = arms_factory
+				level = 4
 				instant_build = yes
 				}
 				}
@@ -3553,7 +4250,7 @@ focus = {
 	}
 			focus = {
 		id = CAN_new_deal_5
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_industry_2
         prerequisite = {focus = CAN_new_deal_act}
 
 		x = 4
@@ -3585,7 +4282,7 @@ focus = {
 		completion_reward = {
 
 					
-					       			276 = {
+			276 = {
 				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 				type = arms_factory
@@ -3594,7 +4291,7 @@ focus = {
 				}
 				}
 
-				       			473 = {
+			473 = {
 				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 				type = arms_factory
@@ -3602,7 +4299,7 @@ focus = {
 				instant_build = yes
 				}
 				}
-				       			469 = {
+			469 = {
 				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 				type = arms_factory
@@ -3615,9 +4312,9 @@ focus = {
 		}
 	}
 
-				focus = {
+	focus = {
 		id = CAN_Invigorate_the_war_economy
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_full_social_mobilization
         prerequisite = {focus = CAN_new_deal_5 focus = CAN_new_deal_bail_out_light_industry4}
 
 		x = 3
@@ -3651,9 +4348,45 @@ focus = {
 		}
 	}
 
+		focus = {
+		id = CAN_Minister_of_war
+		icon = GFX_focus_generic_full_social_mobilization
+        prerequisite = {focus = CAN_Invigorate_the_war_economy}
+
+		x = 3
+		y = 6
+		relative_position_id = CAN_new_deal
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+			modifier = {
+				factor = 3
+				has_completed_focus = CAN_rowell_sirois_commission
+			}
+		}
+
+		available = {
+        
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+
+		completion_reward = {
+        
+		}
+	}
+
 			focus = {
 		id = CAN_new_deal_6
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_electrification
         prerequisite = {focus = CAN_new_deal_4}
 
 		x = 0
@@ -3671,7 +4404,7 @@ focus = {
 		}
 
 		available = {
-
+         threat > 0.15
 		}
 		
 		bypass = {
@@ -3684,11 +4417,17 @@ focus = {
 
 	
 		completion_reward = {
+			custom_effect_tooltip = CAN_new_deal_6_tt
+			hidden_effect = {
+				add_to_variable = { Can_line_change_production_efficiency_factor = 0.05 }
+				add_to_variable = { Can_industrial_capacity_factory = 0.05 }
+			}
+
 		       			468 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
-				type = industrial_complex
-				level = 1
+				type = arms_factory
+				level = 2
 				instant_build = yes
 				}
 				}
@@ -3696,8 +4435,8 @@ focus = {
 				       			863 = {
 				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
-				type = industrial_complex
-				level = 1
+				type = arms_factory
+				level = 2
 				instant_build = yes
 				}
 				}
@@ -3715,7 +4454,7 @@ focus = {
 
 			focus = {
 		id = CAN_new_deal_1
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_industrial_experts
         prerequisite = {focus = CAN_new_deal_bail_out_light_industry}
 
 		x = 4
@@ -3751,9 +4490,10 @@ focus = {
 	}
 			focus = {
 		id = CAN_new_deal_save_heavy_industry
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_steel
 		mutually_exclusive = {focus = CAN_new_deal_bail_out_light_industry}
         prerequisite = {focus = CAN_new_deal}
+		prerequisite = {focus = CAN_The_conservative_candidate}
 
 		x = -2
 		y = 1
@@ -3782,14 +4522,21 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas  = { remove_idea = CAN_new_deal_relief add_idea = CAN_heavy_industry_reliefs }
+			custom_effect_tooltip = CAN_new_deal_save_heavy_industry_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.15 }
+				add_to_variable = { Can_local_building_slots_factor = 0.05 }
+			}
 		}
 	}
 			focus = {
 		id = CAN_new_deal_bail_out_light_industry
 		mutually_exclusive = {focus = CAN_new_deal_save_heavy_industry}
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_industry_1
         prerequisite = {focus = CAN_new_deal}
+		prerequisite = {focus = CAN_the_liberal_candidate}
+
 
 		x = 2
 		y = 1
@@ -3818,12 +4565,17 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas = { remove_idea = CAN_new_deal_relief add_idea = CAN_light_Industry }
+			custom_effect_tooltip = CAN_new_deal_bail_out_light_industry_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = 0.05 }
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.10 }
+				add_to_variable = { Can_resource_gain_efficiency = 0.05 }
+			}
 		}
 	}
 				focus = {
 		id = CAN_new_deal_save_heavy_industry2
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_industry_investment
         prerequisite = {focus = CAN_new_deal_save_heavy_industry}
 
 		x = -2
@@ -3853,31 +4605,32 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-
-           add_timed_idea = {  idea = CAN_heavy_industry_prioritized
-		   days = 635 
+			custom_effect_tooltip = CAN_new_deal_save_heavy_industry2_tt
+			hidden_effect = {
+				add_to_variable = { Can_stability_factor = -0.05 }
+			}
 		   
-		    }
+		    
 
-					       			470 = {
-				add_extra_state_shared_building_slots = 1
+			470 = {
+				add_extra_state_shared_building_slots = 6
 				add_building_construction = {
 				type = industrial_complex
-				level = 1
+				level = 4
 				instant_build = yes
 				}
 				}
 
-				       			473 = {
-				add_extra_state_shared_building_slots = 1
+			473 = {
+				add_extra_state_shared_building_slots = 6
 				add_building_construction = {
 				type = industrial_complex
-				level = 1
+				level = 3
 				instant_build = yes
 				}
 				}
-				       			331 = {
-				add_extra_state_shared_building_slots = 2
+			331 = {
+				add_extra_state_shared_building_slots = 5
 				add_building_construction = {
 				type = industrial_complex
 				level = 2
@@ -3889,7 +4642,7 @@ focus = {
 
 				focus = {
 		id = CAN_new_deal_save_heavy_industry3
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_money_for_equipment
         prerequisite = {focus = CAN_new_deal_save_heavy_industry2}
 
 		x = -2
@@ -3907,7 +4660,7 @@ focus = {
 		}
 
 		available = {
-       num_of_factories > 40
+       num_of_civilian_factories > 30
 		}
 		
 		bypass = {
@@ -3919,13 +4672,19 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas  = { remove_idea = CAN_heavy_industry_reliefs add_idea = CAN_heavy_industry_reliefs2}
+			custom_effect_tooltip = CAN_new_deal_save_heavy_industry3_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+				add_to_variable = { Can_industrial_capacity_factory = 0.05 }
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.15 }
+				add_to_variable = { Can_local_building_slots_factor = 0.05 }
+			}
 		}
 	}
 
 				focus = {
 		id = CAN_new_deal_save_heavy_industry4
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_land_reclamation
         prerequisite = {focus = CAN_new_deal_save_heavy_industry3}
 
 		x = -2
@@ -3955,27 +4714,32 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
+			custom_effect_tooltip = CAN_new_deal_save_heavy_industry4_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = 0.025 }
+			}
+
 					       			468 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
-				type = infrastructure
-				level = 1
+				type = industrial_complex
+				level = 3
 				instant_build = yes
 				}
 				}
 
 				       			863 = {
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
-				type = infrastructure
-				level = 1
+				type = industrial_complex
+				level = 2
 				instant_build = yes
 				}
 				}
 				       			862 = {
 				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
-				type = infrastructure
+				type = industrial_complex
 				level = 2
 				instant_build = yes
 				}
@@ -3985,7 +4749,7 @@ focus = {
 
 				focus = {
 		id = CAN_new_deal_save_heavy_industry5
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_total_war
         prerequisite = {focus = CAN_new_deal_save_heavy_industry4}
 
 		x = -1
@@ -4015,13 +4779,20 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas  = { remove_idea = CAN_heavy_industry_reliefs2 add_idea = CAN_heavy_industry_reliefs3}
+			custom_effect_tooltip = CAN_new_deal_save_heavy_industry5_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = 0.05 }
+				add_to_variable = { Can_production_factory_efficiency_gain_factor = 0.025 }
+				add_to_variable = { Can_industrial_capacity_factory = 0.1 }
+				add_to_variable = { Can_local_building_slots_factor = 0.05 }
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.05 }
+			}
 		}
 	}
 	
 				focus = {
 		id = CAN_new_deal_big_bucks
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_usa_reestablish_the_gold_standard
         prerequisite = {focus = CAN_new_deal_save_heavy_industry2 focus = CAN_new_deal_bail_out_light_industry2}
 
 		x = 0
@@ -4060,7 +4831,7 @@ focus = {
 
 				focus = {
 		id = CAN_big_bucks_2
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_currency_reforms
         prerequisite = {focus = CAN_new_deal_big_bucks}
 
 		x = 0
@@ -4095,9 +4866,9 @@ focus = {
 	}
 
 
-					focus = {
+	focus = {
 		id = CAN_new_deal_bail_out_light_industry3
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_generic_consumer_goods
         prerequisite = {focus = CAN_new_deal_bail_out_light_industry2}
 
 		x = 2
@@ -4127,12 +4898,18 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas = {remove_idea = CAN_light_Industry add_idea = CAN_light_Industry2}
+			custom_effect_tooltip = CAN_new_deal_bail_out_light_industry3_tt
+			hidden_effect = {
+				add_to_variable = { Can_stability_factor = 0.15 }
+				add_to_variable = { Can_consumer_goods = 0.05 }
+				add_to_variable = { Can_production_factory_max_efficiency_factor = 0.05 }
+				add_to_variable = { Can_industrial_capacity_factory = 0.10 }
+			}
 		}
 	}
-					focus = {
+focus = {
 		id = CAN_new_deal_bail_out_light_industry4
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_limited_social_mobilization
         prerequisite = {focus = CAN_new_deal_bail_out_light_industry3}
 
 		x = 2
@@ -4162,12 +4939,17 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			swap_ideas  = {add_Idea = CAN_light_Industrymobilizing remove_idea = CAN_light_Industry2}
+			custom_effect_tooltip = CAN_new_deal_bail_out_light_industry4_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.35 }
+				add_to_variable = { Can_consumer_goods = 0.05 }
+				add_to_variable = { Can_industrial_capacity_factory = 0.125 }
+			}
 		}
 	}
-					focus = {
+	focus = {
 		id = CAN_Compensate_veterans
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_welfare
         prerequisite = {focus = CAN_new_deal_bail_out_light_industry4}
 
 		x = 1
@@ -4197,13 +4979,19 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-        recruit_character = CAN_Guy_Simmonds
+			recruit_character = CAN_Guy_Simmonds
+			every_army_leader = {
+				add_attack = 1
+				add_defense = 1
+				add_planning = 1
+				add_logistics = 1
+			}
 		}
 	}
 
-					focus = {
+		focus = {
 		id = CAN_new_deal_bail_out_light_industry2
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_workers
         prerequisite = {focus = CAN_new_deal_bail_out_light_industry}
 
 		x = 2
@@ -4233,22 +5021,36 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-			add_war_support = 0.15
 			276 = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 8
 				add_building_construction = {
-				type = arms_factory
+				type = industrial_complex
 				level = 2
 				instant_build = yes
 				}
 				}
-			add_ideas = {CAN_compass_fiend}
+
+			473 = {
+				add_extra_state_shared_building_slots = 8
+				add_building_construction = {
+				type = industrial_complex
+				level = 3
+				instant_build = yes
+				}
+				}
+				473 = {
+				add_building_construction = {
+				type = dam
+				level = 1
+				instant_build = yes
+				}
+				}
 		}
 	}
 
 					focus = {
 		id = CAN_new_deal_complete
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_goal_generic_national_unity
         prerequisite = {focus = CAN_big_bucks_2}
 		prerequisite = {focus = CAN_new_deal_save_heavy_industry5 focus = CAN_Compensate_veterans}
 

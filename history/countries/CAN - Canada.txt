@@ -1,4 +1,4 @@
-capital = 276
+﻿capital = 276
 set_oob = "CAN_1936"
 if = {
 	limit = { has_dlc = "Man the Guns" }
@@ -115,7 +115,8 @@ if = {
 }
 if = {
 	limit = { has_dlc = "Together for Victory" }
-	add_ideas = CAN_great_depression_1
+	add_dynamic_modifier = { modifier = CAN_great_depression }
+	force_update_dynamic_modifier
 	add_ideas = CAN_conscription_crisis
 	set_cosmetic_tag = CAN_UK
 
@@ -212,10 +213,20 @@ if = {
 	}	
 }
 
-set_variable = { unemployment = 30 }
-set_variable = { fiscal_health = 25}
-set_variable = { quebec = 10}
-set_variable = { east = 10}
-set_variable = { west = 10}
-set_variable = { north = 10}
-set_variable = { south = 30}
+
+Set_variable = {Can_consumer_goods = 0.20}
+Set_variable = {Can_industrial_capacity_factory = -0.15}
+Set_variable = {Can_industrial_capacity_dockyard = -0.30}
+Set_variable = {Can_production_speed_arms_factory_factor = -0.20}
+Set_variable = {Can_production_speed_industrial_complex_factor = -0.10}
+Set_variable = {Can_production_factory_efficiency_gain_factor = -0.05}
+Set_variable = {Can_production_factory_max_efficiency_factor = 0.025}
+Set_variable = {Can_production_factory_start_efficiency_factor = 0.00}
+Set_variable = {Can_line_change_production_efficiency_factor = 0.00}
+Set_variable = {Can_production_lack_of_resource_penalty_factor = 0.00}
+Set_variable = {Can_production_speed_buildings_factor = 0.00}
+Set_variable = {Can_production_speed_infrastructure_factor = 0.05}
+Set_variable = {Can_resource_gain_efficiency = 0.00}
+Set_variable = {Can_extra_trade_to_overlord_factor = 0.50}
+Set_variable = {Can_stability_factor = -0.50}
+Set_variable = {Can_local_building_slots_factor = 0.00}

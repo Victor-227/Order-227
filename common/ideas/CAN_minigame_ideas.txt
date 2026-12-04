@@ -1,0 +1,523 @@
+ideas = {
+
+	country = {
+
+		CAN_mg_cpr_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_infrastructure_factor = 0.10
+				production_speed_rail_way_factor = 0.10
+			}
+		}
+
+		CAN_mg_cpr_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_infrastructure_factor = -0.10
+				production_speed_rail_way_factor = -0.10
+			}
+		}
+
+		CAN_mg_dsc_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_arms_factory_factor = 0.10
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+
+		CAN_mg_dsc_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_arms_factory_factor = -0.10
+				production_speed_industrial_complex_factor = -0.05
+			}
+		}
+
+		CAN_mg_pgc_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.05
+				stability_factor = 0.05
+			}
+		}
+
+		CAN_mg_pgc_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.08
+				political_power_gain = -0.5
+			}
+		}
+
+		CAN_mg_ntc_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = 0.05
+				consumer_goods_factor = -0.03
+			}
+		}
+
+		CAN_mg_ntc_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_buildings_factor = -0.05
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		CAN_mg_dmw_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_arms_factory_factor = 0.08
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+		CAN_mg_dmw_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_arms_factory_factor = -0.08
+				industrial_capacity_factory = -0.05
+			}
+		}
+
+		CAN_mg_mtc_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.05
+				stability_factor = 0.03
+			}
+		}
+
+		CAN_mg_mtc_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = 0.05
+				stability_factor = -0.05
+			}
+		}
+
+		CAN_recovery_factory_lease = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = -0.05
+			}
+		}
+
+		CAN_recovery_consumer_drag = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = 0.05
+			}
+		}
+
+		# ---- Phase I: stability and market confidence ----
+		CAN_mg_confidence_bonus = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_gain = 0.5
+			}
+		}
+
+		# ---- Phase II: reconstruction projects ----
+		CAN_mg_power_project = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				production_speed_infrastructure_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+		CAN_mg_industrial_reset = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+
+		# ---- Phase III: rearmed firms ----
+		CAN_mg_vickers_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_armor_attack_factor = 0.05
+				production_speed_arms_factory_factor = 0.06
+			}
+		}
+
+		CAN_mg_vickers_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_armor_attack_factor = -0.05
+				production_speed_arms_factory_factor = -0.06
+			}
+		}
+
+		CAN_mg_small_arms_solvent = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_infantry_attack_factor = 0.04
+				army_artillery_attack_factor = 0.04
+			}
+		}
+
+		CAN_mg_small_arms_collapse = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_infantry_attack_factor = -0.04
+				army_artillery_attack_factor = -0.04
+			}
+		}
+
+		CAN_mg_vickers_bonus = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_armor_attack_factor = 0.05
+				production_speed_arms_factory_factor = 0.08
+			}
+		}
+
+		CAN_mg_small_arms_bonus = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_infantry_attack_factor = 0.05
+				army_artillery_attack_factor = 0.05
+			}
+		}
+
+		# ---- Phase IV: equipment production ----
+		CAN_mg_armoured_output = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_armor_attack_factor = 0.05
+				production_speed_arms_factory_factor = 0.10
+			}
+		}
+
+		CAN_mg_infantry_output = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				army_infantry_attack_factor = 0.05
+				army_artillery_attack_factor = 0.05
+				production_speed_arms_factory_factor = 0.05
+			}
+		}
+
+
+        # ---------------- House of Commons outcomes ----------------
+        CAN_House_sucess_36 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = 0.03
+                political_power_gain = 0.25
+            }
+        }
+
+        CAN_House_failure_36 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = -0.05
+                political_power_gain = -0.25
+            }
+        }
+
+        CAN_House_sucess_37 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = 0.03
+                political_power_gain = 0.25
+            }
+        }
+
+        CAN_House_failure_37 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = -0.05
+                political_power_gain = -0.25
+            }
+        }
+
+        CAN_House_sucess_38 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = 0.03
+                political_power_gain = 0.25
+            }
+        }
+
+        CAN_House_failure_38 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = -0.05
+                political_power_gain = -0.25
+            }
+        }
+
+        CAN_House_sucess_39 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = 0.03
+                political_power_gain = 0.25
+            }
+        }
+
+        CAN_House_failure_39 = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = -0.05
+                political_power_gain = -0.25
+            }
+        }
+
+        CAN_mg_boost_construction = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                production_speed_infrastructure_factor = 0.15
+                production_speed_buildings_factor = 0.10
+            }
+        }
+
+        CAN_mg_boost_industry = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                industrial_capacity_factory = 0.10
+                production_speed_industrial_complex_factor = 0.10
+            }
+        }
+
+        CAN_mg_boost_armour = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                army_armor_attack_factor = 0.10
+                production_speed_arms_factory_factor = 0.15
+            }
+        }
+
+        CAN_mg_boost_infantry = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                army_infantry_attack_factor = 0.08
+                army_artillery_attack_factor = 0.08
+                production_speed_arms_factory_factor = 0.10
+            }
+        }
+
+        CAN_mg_boost_stability = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = 0.10
+                political_power_gain = 0.75
+            }
+        }
+
+        CAN_mg_boost_war = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                war_support_factor = 0.10
+                political_power_gain = 0.50
+            }
+        }
+
+        CAN_mg_fail_construction = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                production_speed_infrastructure_factor = -0.15
+                production_speed_buildings_factor = -0.10
+            }
+        }
+
+        CAN_mg_fail_arms = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                production_speed_arms_factory_factor = -0.15
+                industrial_capacity_factory = -0.05
+            }
+        }
+
+        CAN_mg_fail_consumer = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                consumer_goods_factor = 0.15
+                stability_factor = -0.10
+            }
+        }
+
+        CAN_mg_fail_pp = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                political_power_gain = -1.0
+                stability_factor = -0.05
+            }
+        }
+
+        CAN_mg_fail_factory = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                industrial_capacity_factory = -0.15
+                production_speed_industrial_complex_factor = -0.10
+            }
+        }
+
+        CAN_mg_fail_armour = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                army_armor_attack_factor = -0.15
+                production_speed_arms_factory_factor = -0.15
+            }
+        }
+
+        CAN_mg_fail_infantry = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                army_infantry_attack_factor = -0.12
+                army_artillery_attack_factor = -0.12
+                consumer_goods_factor = 0.10
+            }
+        }
+
+        CAN_mg_fail_stability = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = -0.15
+                political_power_gain = -1.0
+            }
+        }
+
+        CAN_mg_fail_war = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                war_support_factor = -0.10
+                political_power_gain = -0.5
+            }
+        }
+
+        CAN_mg_scar_steel = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                production_speed_arms_factory_factor = -0.05
+                industrial_capacity_factory = -0.03
+            }
+        }
+
+        CAN_mg_scar_export = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                consumer_goods_factor = 0.05
+                production_speed_buildings_factor = -0.03
+            }
+        }
+
+        CAN_mg_scar_unrest = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                stability_factor = -0.05
+                political_power_gain = -0.30
+            }
+        }
+
+        CAN_mg_scar_rail = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                production_speed_infrastructure_factor = -0.05
+                production_speed_rail_way_factor = -0.03
+            }
+        }
+
+        CAN_mg_scar_motor = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                industrial_capacity_factory = -0.05
+                production_speed_arms_factory_factor = -0.03
+            }
+        }
+
+        CAN_mg_scar_armour = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                army_armor_attack_factor = -0.05
+                production_speed_arms_factory_factor = -0.05
+            }
+        }
+
+        CAN_mg_scar_infantry = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                army_infantry_attack_factor = -0.05
+                army_artillery_attack_factor = -0.05
+            }
+        }
+
+        CAN_mg_scar_consumer = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                consumer_goods_factor = 0.04
+            }
+        }
+
+        CAN_mg_scar_pp = {
+            picture = generic_pp_unity
+            allowed = { always = no }
+            modifier = {
+                political_power_gain = -0.30
+            }
+        }
+	}
+}

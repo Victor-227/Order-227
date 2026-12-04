@@ -1,46 +1,103 @@
 scripted_gui = {
-  new_scripted_gui = {
-    window_name = "CAN_yngeco"
-    context_type = player_context
 
-    visible = {
-		always = no
-    }
+	CAN_gui = {
+		context_type = decision_category
+		window_name = "CAN_recovery_ui_window"
 
-    effects = {
-    }
-
-    triggers = {
-		test1_visible = {
-		south = <25
+		visible = {
+			tag = CAN
+			has_completed_focus = CAN_rowell_sirois_commission
 		}
 
-		south_visible1 = {
-		south = >25
+		# Clicking a company square changes which company the ledger is showing.
+		# The same variable filters the decisions listed below the panel.
+		effects = {
+			CAN_mg_select_cpr_click = {
+				set_variable = { CAN_mg_selected_company = 1 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
+			CAN_mg_select_dsc_click = {
+				set_variable = { CAN_mg_selected_company = 2 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
+			CAN_mg_select_pgc_click = {
+				set_variable = { CAN_mg_selected_company = 3 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
+			CAN_mg_select_ntc_click = {
+				set_variable = { CAN_mg_selected_company = 4 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
+			CAN_mg_select_dmw_click = {
+				set_variable = { CAN_mg_selected_company = 5 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
+			CAN_mg_select_mtc_click = {
+				set_variable = { CAN_mg_selected_company = 6 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
+			CAN_mg_select_vickers_click = {
+				set_variable = { CAN_mg_selected_company = 4 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
+			CAN_mg_select_small_arms_click = {
+				set_variable = { CAN_mg_selected_company = 6 }
+				add_to_variable = { CAN_recovery_ui_tick = 1 }
+			}
 		}
 
-    }
+		triggers = {
+			CAN_recovery_locked_visible = {
+				NOT = { has_completed_focus = CAN_rowell_sirois_commission }
+			}
+			CAN_recovery_active_visible = {
+				has_completed_focus = CAN_rowell_sirois_commission
+				NOT = { has_country_flag = CAN_minigame_finished }
+			}
+			CAN_recovery_finished_visible = {
+				has_country_flag = CAN_minigame_finished
+			}
+			CAN_mg_select_ntc_visible = {
+				NOT = { has_country_flag = CAN_mg_vickers_active }
+			}
+			CAN_mg_select_vickers_visible = {
+				has_country_flag = CAN_mg_vickers_active
+			}
+			CAN_mg_select_mtc_visible = {
+				NOT = { has_country_flag = CAN_mg_small_arms_active }
+			}
+			CAN_mg_select_small_arms_visible = {
+				has_country_flag = CAN_mg_small_arms_active
+			}
+		}
 
-    dynamic_lists = {
+		# Bar frames are driven directly by solvency variables.
+		# No numbers are drawn; the player only sees relative company health.
+		properties = {
+			CAN_mg_graph_cpr = {
+				frame = CAN_cpr_score
+			}
+			CAN_mg_graph_dsc = {
+				frame = CAN_dsc_score
+			}
+			CAN_mg_graph_pgc = {
+				frame = CAN_pgc_score
+			}
+			CAN_mg_graph_ntc = {
+				frame = CAN_ntc_score
+			}
+			CAN_mg_graph_dmw = {
+				frame = CAN_dmw_score
+			}
+			CAN_mg_graph_mtc = {
+				frame = CAN_mtc_score
+			}
+		}
+
+		dirty = CAN_recovery_ui_tick
+
+		ai_enabled = {
+			always = no
+		}
 	}
-
-    properties = {
-    }
-
-    ai_enabled = {
-		always = no
-    }
-
-    ai_test_interval = 290  # The higher, the long it takes the ai to do actions
-	ai_test_variance = 0.5
-
-    ai_check = {
-    }
-
-    ai_check_scope = {
-    }
-
-    ai_weights = {
-    }
-  }
 }

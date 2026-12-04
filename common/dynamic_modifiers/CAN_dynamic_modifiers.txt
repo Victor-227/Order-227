@@ -1,0 +1,141 @@
+# Canada - Great Depression dynamic modifier chain
+#Evo aids bro
+
+CAN_great_depression = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = CAN_consumer_goods
+	industrial_capacity_factory = Can_industrial_capacity_factory
+	industrial_capacity_dockyard = Can_industrial_capacity_dockyard
+	production_speed_arms_factory_factor = Can_production_speed_arms_factory_factor
+	production_speed_industrial_complex_factor = Can_production_speed_industrial_complex_factor
+	production_speed_infrastructure_factor = Can_production_speed_infrastructure_factor
+	production_factory_efficiency_gain_factor = Can_production_factory_efficiency_gain_factor
+	production_factory_max_efficiency_factor = Can_production_factory_max_efficiency_factor
+	production_factory_start_efficiency_factor = Can_production_factory_start_efficiency_factor
+	line_change_production_efficiency_factor = Can_line_change_production_efficiency_factor
+	production_lack_of_resource_penalty_factor = Can_production_lack_of_resource_penalty_factor
+	extra_trade_to_overlord_factor = Can_extra_trade_to_overlord_factor
+    production_speed_buildings_factor = Can_production_speed_buildings_factor
+    stability_factor  = Can_stability_factor
+	local_building_slots_factor  = Can_local_building_slots_factor
+}
+
+# Dormant second-tier depression state retained for script compatibility.
+CAN_great_depression_2 = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.10
+	industrial_capacity_factory = -0.10
+	industrial_capacity_dockyard = -0.10
+}
+
+# Child of CAN_great_depression: the New Deal softens the worst penalties.
+CAN_new_deal_relief = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.25
+	industrial_capacity_factory = -0.175
+	industrial_capacity_dockyard = -0.175
+	production_speed_buildings_factor = 0.05
+	production_speed_arms_factory_factor = -0.70
+	production_speed_industrial_complex_factor = -0.20
+}
+
+# Heavy-industry relief branch.
+CAN_heavy_industry_reliefs = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.225
+	industrial_capacity_factory = -0.175
+	industrial_capacity_dockyard = -0.175
+	production_speed_buildings_factor = 0.10
+	production_cost_industrial_complex_factor = -0.075
+	production_cost_arms_factory_factor = 0.30
+	local_building_slots_factor = 0.05
+	local_resources_factor = 0.05
+}
+
+CAN_heavy_industry_reliefs2 = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.150
+	industrial_capacity_factory = -0.10
+	industrial_capacity_dockyard = -0.10
+	production_speed_buildings_factor = 0.10
+	production_cost_industrial_complex_factor = -0.10
+	production_cost_arms_factory_factor = 0.15
+	local_building_slots_factor = 0.05
+	local_resources_factor = 0.10
+}
+
+CAN_heavy_industry_reliefs3 = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.125
+	industrial_capacity_factory = -0.05
+	industrial_capacity_dockyard = -0.05
+	production_speed_buildings_factor = 0.10
+	production_cost_arms_factory_factor = 0.05
+	local_building_slots_factor = 0.05
+	local_resources_factor = 0.10
+}
+
+# Light-industry relief branch.
+CAN_light_Industry = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.15
+	industrial_capacity_factory = -0.10
+	industrial_capacity_dockyard = -0.10
+	production_speed_buildings_factor = 0.05
+	production_speed_arms_factory_factor = -0.50
+	production_speed_industrial_complex_factor = 0.10
+}
+
+CAN_light_Industry2 = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.10
+	industrial_capacity_factory = 0.05
+	industrial_capacity_dockyard = 0.05
+	production_speed_buildings_factor = 0.075
+	production_speed_arms_factory_factor = -0.15
+	production_speed_industrial_complex_factor = 0.10
+}
+
+CAN_light_Industrymobilizing = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	consumer_goods_expected_value = 0.05
+	industrial_capacity_factory = 0.10
+	industrial_capacity_dockyard = 0.05
+	production_speed_buildings_factor = 0.075
+	production_speed_arms_factory_factor = 0.15
+	production_speed_industrial_complex_factor = -0.25
+}
+
+CAN_domesticreliefact = {
+	enable = {always = yes }
+	icon = GFX_idea_great_depression 
+
+	consumer_goods_expected_value = -0.05 
+}
+
+# Timed penalty from the "Redirect Production to Consumer Needs" New Deal act.
+CAN_new_deal_redirect_production = {
+	enable = { always = yes }
+	icon = GFX_idea_great_depression
+
+	industrial_capacity_factory = -0.10
+	production_factory_efficiency_gain_factor = -0.05
+}

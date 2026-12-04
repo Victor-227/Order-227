@@ -1,0 +1,482 @@
+defined_text = {
+	name = CAN_GET_PHASE
+	text = {
+		trigger = { check_variable = { var = CAN_minigame_phase value = 1 compare = equals } }
+		localization_key = CAN_mg_phase_1
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_minigame_phase value = 2 compare = equals } }
+		localization_key = CAN_mg_phase_2
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_minigame_phase value = 3 compare = equals } }
+		localization_key = CAN_mg_phase_3
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_minigame_phase value = 4 compare = equals } }
+		localization_key = CAN_mg_phase_4
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CAN_mg_phase_5
+	}
+}
+
+defined_text = {
+	name = CAN_GET_CPR_STATUS
+	text = {
+		trigger = { check_variable = { var = CAN_cpr_score value = 30 compare = less_than } }
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_cpr_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_cpr_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_cpr_score value = 60 compare = greater_than_or_equals } }
+		localization_key = CAN_mg_status_sound
+	}
+}
+
+defined_text = {
+	name = CAN_GET_DSC_STATUS
+	text = {
+		trigger = { check_variable = { var = CAN_dsc_score value = 30 compare = less_than } }
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_dsc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_dsc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_dsc_score value = 60 compare = greater_than_or_equals } }
+		localization_key = CAN_mg_status_sound
+	}
+}
+
+defined_text = {
+	name = CAN_GET_PGC_STATUS
+	text = {
+		trigger = { check_variable = { var = CAN_pgc_score value = 30 compare = less_than } }
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_pgc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_pgc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_pgc_score value = 60 compare = greater_than_or_equals } }
+		localization_key = CAN_mg_status_sound
+	}
+}
+
+defined_text = {
+	name = CAN_GET_NTC_STATUS
+	text = {
+		trigger = { check_variable = { var = CAN_ntc_score value = 30 compare = less_than } }
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_ntc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_ntc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_ntc_score value = 60 compare = greater_than_or_equals } }
+		localization_key = CAN_mg_status_sound
+	}
+}
+
+defined_text = {
+	name = CAN_GET_DMW_STATUS
+	text = {
+		trigger = { check_variable = { var = CAN_dmw_score value = 30 compare = less_than } }
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_dmw_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_dmw_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_dmw_score value = 60 compare = greater_than_or_equals } }
+		localization_key = CAN_mg_status_sound
+	}
+}
+
+defined_text = {
+	name = CAN_GET_MTC_STATUS
+	text = {
+		trigger = { check_variable = { var = CAN_mtc_score value = 30 compare = less_than } }
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mtc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_mtc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mtc_score value = 60 compare = greater_than_or_equals } }
+		localization_key = CAN_mg_status_sound
+	}
+}
+
+# ---- Selected company detail (driven by CAN_mg_selected_company) ----
+defined_text = {
+	name = CAN_GET_SELECTED_NAME
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+			has_country_flag = CAN_mg_vickers_active
+		}
+		localization_key = CAN_mg_company_vickers
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+			has_country_flag = CAN_mg_small_arms_active
+		}
+		localization_key = CAN_mg_company_small_arms
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 1 compare = equals } }
+		localization_key = CAN_mg_company_cpr
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 2 compare = equals } }
+		localization_key = CAN_mg_company_dsc
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 3 compare = equals } }
+		localization_key = CAN_mg_company_pgc
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 4 compare = equals } }
+		localization_key = CAN_mg_company_ntc
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 5 compare = equals } }
+		localization_key = CAN_mg_company_dmw
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 6 compare = equals } }
+		localization_key = CAN_mg_company_mtc
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CAN_mg_company_cpr
+	}
+}
+
+defined_text = {
+	name = CAN_GET_SELECTED_SECTOR
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+			has_country_flag = CAN_mg_vickers_active
+		}
+		localization_key = CAN_mg_sector_armour
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+			has_country_flag = CAN_mg_small_arms_active
+		}
+		localization_key = CAN_mg_sector_small_arms
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 1 compare = equals } }
+		localization_key = CAN_mg_sector_transport
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 2 compare = equals } }
+		localization_key = CAN_mg_sector_heavy
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 3 compare = equals } }
+		localization_key = CAN_mg_sector_agriculture
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 4 compare = equals } }
+		localization_key = CAN_mg_sector_forestry
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 5 compare = equals } }
+		localization_key = CAN_mg_sector_automotive
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 6 compare = equals } }
+		localization_key = CAN_mg_sector_consumer
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CAN_mg_sector_transport
+	}
+}
+
+defined_text = {
+	name = CAN_GET_SELECTED_DESC
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+			has_country_flag = CAN_mg_vickers_active
+		}
+		localization_key = CAN_mg_vickers_tt
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+			has_country_flag = CAN_mg_small_arms_active
+		}
+		localization_key = CAN_mg_small_arms_tt
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 1 compare = equals } }
+		localization_key = CAN_mg_cpr_tt
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 2 compare = equals } }
+		localization_key = CAN_mg_dsc_tt
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 3 compare = equals } }
+		localization_key = CAN_mg_pgc_tt
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 4 compare = equals } }
+		localization_key = CAN_mg_ntc_tt
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 5 compare = equals } }
+		localization_key = CAN_mg_dmw_tt
+	}
+	text = {
+		trigger = { check_variable = { var = CAN_mg_selected_company value = 6 compare = equals } }
+		localization_key = CAN_mg_mtc_tt
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CAN_mg_cpr_tt
+	}
+}
+
+defined_text = {
+	name = CAN_GET_SELECTED_STATUS
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+			check_variable = { var = CAN_cpr_score value = 30 compare = less_than }
+		}
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+			check_variable = { var = CAN_cpr_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_cpr_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+			check_variable = { var = CAN_cpr_score value = 60 compare = greater_than_or_equals }
+		}
+		localization_key = CAN_mg_status_sound
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+			check_variable = { var = CAN_dsc_score value = 30 compare = less_than }
+		}
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+			check_variable = { var = CAN_dsc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_dsc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+			check_variable = { var = CAN_dsc_score value = 60 compare = greater_than_or_equals }
+		}
+		localization_key = CAN_mg_status_sound
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+			check_variable = { var = CAN_pgc_score value = 30 compare = less_than }
+		}
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+			check_variable = { var = CAN_pgc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_pgc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+			check_variable = { var = CAN_pgc_score value = 60 compare = greater_than_or_equals }
+		}
+		localization_key = CAN_mg_status_sound
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+			check_variable = { var = CAN_ntc_score value = 30 compare = less_than }
+		}
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+			check_variable = { var = CAN_ntc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_ntc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+			check_variable = { var = CAN_ntc_score value = 60 compare = greater_than_or_equals }
+		}
+		localization_key = CAN_mg_status_sound
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+			check_variable = { var = CAN_dmw_score value = 30 compare = less_than }
+		}
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+			check_variable = { var = CAN_dmw_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_dmw_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+			check_variable = { var = CAN_dmw_score value = 60 compare = greater_than_or_equals }
+		}
+		localization_key = CAN_mg_status_sound
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+			check_variable = { var = CAN_mtc_score value = 30 compare = less_than }
+		}
+		localization_key = CAN_mg_status_critical
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+			check_variable = { var = CAN_mtc_score value = 30 compare = greater_than_or_equals }
+			check_variable = { var = CAN_mtc_score value = 60 compare = less_than }
+		}
+		localization_key = CAN_mg_status_strained
+	}
+	text = {
+		trigger = {
+			check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+			check_variable = { var = CAN_mtc_score value = 60 compare = greater_than_or_equals }
+		}
+		localization_key = CAN_mg_status_sound
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CAN_mg_status_sound
+	}
+}
+# ---- Dynamic company button labels and tooltips ----
+defined_text = {
+	name = CAN_GET_SHORT_1
+	text = { trigger = { always = yes } localization_key = CAN_mg_short_cpr }
+}
+defined_text = {
+	name = CAN_GET_SHORT_2
+	text = { trigger = { always = yes } localization_key = CAN_mg_short_dsc }
+}
+defined_text = {
+	name = CAN_GET_SHORT_3
+	text = { trigger = { always = yes } localization_key = CAN_mg_short_pgc }
+}
+defined_text = {
+	name = CAN_GET_SHORT_4
+	text = {
+		trigger = { has_country_flag = CAN_mg_vickers_active }
+		localization_key = CAN_mg_short_vickers
+	}
+	text = { trigger = { always = yes } localization_key = CAN_mg_short_ntc }
+}
+defined_text = {
+	name = CAN_GET_SHORT_5
+	text = { trigger = { always = yes } localization_key = CAN_mg_short_dmw }
+}
+defined_text = {
+	name = CAN_GET_SHORT_6
+	text = {
+		trigger = { has_country_flag = CAN_mg_small_arms_active }
+		localization_key = CAN_mg_short_small_arms
+	}
+	text = { trigger = { always = yes } localization_key = CAN_mg_short_mtc }
+}
+
+defined_text = {
+	name = CAN_GET_NAME_1
+	text = { trigger = { always = yes } localization_key = CAN_mg_company_cpr }
+}
+defined_text = {
+	name = CAN_GET_NAME_2
+	text = { trigger = { always = yes } localization_key = CAN_mg_company_dsc }
+}
+defined_text = {
+	name = CAN_GET_NAME_3
+	text = { trigger = { always = yes } localization_key = CAN_mg_company_pgc }
+}
+defined_text = {
+	name = CAN_GET_NAME_4
+	text = {
+		trigger = { has_country_flag = CAN_mg_vickers_active }
+		localization_key = CAN_mg_company_vickers
+	}
+	text = { trigger = { always = yes } localization_key = CAN_mg_company_ntc }
+}
+defined_text = {
+	name = CAN_GET_NAME_5
+	text = { trigger = { always = yes } localization_key = CAN_mg_company_dmw }
+}
+defined_text = {
+	name = CAN_GET_NAME_6
+	text = {
+		trigger = { has_country_flag = CAN_mg_small_arms_active }
+		localization_key = CAN_mg_company_small_arms
+	}
+	text = { trigger = { always = yes } localization_key = CAN_mg_company_mtc }
+}

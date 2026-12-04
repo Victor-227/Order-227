@@ -2,6 +2,93 @@ ideas = {
 
 	country = {
 
+				CAN_king_unity_government = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.10
+				political_power_factor = 0.10
+			}
+		}
+
+			CAN_king_unity_government_2 = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.15
+				political_power_factor = 0.10
+				consumer_goods_factor = -0.05 
+			}
+		}
+
+					CAN_king_unity_government_3 = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.25
+				political_power_factor = 0.30
+				consumer_goods_factor = -0.05 
+			}
+		}
+
+		CAN_impeachment_turmoil = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = -0.10
+				political_power_gain = -0.5
+			}
+		}
+		CAN_stevens_reconstruction_mandate = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				political_power_factor = 0.05
+			}
+		}
+		CAN_stevens_price_spreads = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				consumer_goods_factor = -0.05
+				production_speed_buildings_factor = 0.05
+			}
+		}
+		CAN_stevens_economic_nationalism = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_factory_max_efficiency_factor = 0.05
+			}
+		}
+		CAN_aberhart_social_credit_mandate = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				war_support_factor = 0.10
+				political_power_factor = 0.05
+			}
+		}
+		CAN_aberhart_social_credit_dividends = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				stability_factor = 0.05
+				consumer_goods_factor = -0.10
+			}
+		}
+		CAN_aberhart_alberta_plan = {
+			picture = generic_pp_unity
+			allowed = { always = no }
+			modifier = {
+				local_resources_factor = 0.10
+				industrial_capacity_factory = 0.05
+			}
+		}
+
+
 				CAN_tankograd_sexy = {
 
 			allowed = {
@@ -482,78 +569,6 @@ ideas = {
 		}
 
 
-        CAN_light_Industrymobilizing = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.05
-				industrial_capacity_factory = 0.10
-				industrial_capacity_dockyard = 0.05
-				production_speed_buildings_factor = 0.075
-				production_speed_arms_factory_factor = 0.15
-				production_speed_industrial_complex_factor = -0.25
-			}
-		}
-
-
-        CAN_light_Industry2 = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.10
-				industrial_capacity_factory = 0.05
-				industrial_capacity_dockyard = 0.05
-				production_speed_buildings_factor = 0.075
-				production_speed_arms_factory_factor = -0.15
-				production_speed_industrial_complex_factor = 0.10
-			}
-		}
-
-		        CAN_light_Industry = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.15
-				industrial_capacity_factory = -0.10
-				industrial_capacity_dockyard = -0.10
-				production_speed_buildings_factor = 0.05
-				production_speed_arms_factory_factor = -0.50
-				production_speed_industrial_complex_factor = 0.10 
-			}
-		}
 
 
 
@@ -563,31 +578,6 @@ ideas = {
 
 
 
-
-		CAN_heavy_industry_reliefs3 = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.125
-				industrial_capacity_factory = -0.05
-				industrial_capacity_dockyard = -0.05
-				production_speed_buildings_factor = 0.10
-				production_cost_arms_factory_factor = 0.05
-				local_building_slots_factor = 0.05
-				local_resources_factor = 0.10
-			}
-		}
 
 
 		CAN_BIG_MONEY = {
@@ -634,83 +624,8 @@ ideas = {
 		}
 
 
-		CAN_heavy_industry_reliefs2 = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.150
-				industrial_capacity_factory = -0.10
-				industrial_capacity_dockyard = -0.10
-				production_speed_buildings_factor = 0.10
-				production_cost_industrial_complex_factor = -0.10
-				production_cost_arms_factory_factor = 0.15
-				local_building_slots_factor = 0.05
-				local_resources_factor = 0.10
-			}
-		}
-
-
-		        		CAN_heavy_industry_reliefs = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.225
-				industrial_capacity_factory = -0.175
-				industrial_capacity_dockyard = -0.175
-				production_speed_buildings_factor = 0.1
-				production_cost_industrial_complex_factor = -0.075
-				production_cost_arms_factory_factor = 0.30
-				local_building_slots_factor = 0.05
-				local_resources_factor = 0.05
-			}
-		}
 
             
-        CAN_new_deal_relief = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.25
-				industrial_capacity_factory = -0.175
-				industrial_capacity_dockyard = -0.175
-				production_speed_buildings_factor = 0.05
-				production_speed_arms_factory_factor = -0.70
-				production_speed_industrial_complex_factor = -0.20 
-			}
-		}
 
 
 
@@ -718,51 +633,6 @@ ideas = {
 
 
 
-
-
-		CAN_great_depression_1 = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.35
-				industrial_capacity_factory = -0.25
-				industrial_capacity_dockyard = -0.40
-				production_speed_arms_factory_factor = -0.75
-				production_speed_industrial_complex_factor = -0.40
-			}
-		}
-
-		CAN_great_depression_2 = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-				consumer_goods_expected_value = 0.10
-				industrial_capacity_factory = -0.10
-				industrial_capacity_dockyard = -0.10
-			}
-		}
 
 		CAN_patriation = {
 
@@ -1339,6 +1209,49 @@ ideas = {
 				consumer_goods_expected_value = -0.05
 			}
 		}
+
+		CAN_homeland_security_act = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_exploit_mines
+
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_speed_arms_factory_factor = 0.10
+
+
+			}
+		}
+
+
+					CAN_a_great_leader = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_exploit_mines
+
+			modifier = {
+				consumer_goods_expected_value = -0.05
+				stability = 0.10
+				industrial_capacity_factory = 0.05 
+			}
+		}
+
 
 		CAN_canadian_citizenship = {
 

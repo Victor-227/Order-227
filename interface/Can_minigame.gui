@@ -1,48 +1,451 @@
 guiTypes = {
 
 	containerWindowType = {
-		name = "CAN_yngeco"
-		position = { x = 0 y = 0}	
-		size = { width = 700 height= 600 }
-		orientation = center
-		origo = center
-		fade_time = 100
-		moveable = yes
-		fade_type = linear
-		click_to_front = no
+		name = "CAN_recovery_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 520 height = 420 }
 		clipping = no
-		
+
 		background = {
-			name = "background"
-			quadTextureSprite="GFX_can_background"
+			name = "CAN_recovery_paper"
+			quadTextureSprite = "GFX_tiled_window_transparent"
+			alwaystransparent = yes
 		}
 
-		iconType ={
-			name ="production_header_bg"
-			spriteType = "GFX_can_map"
-			position = { x= 160 y = 7 }
-			Orientation = "UPPER_LEFT"
-		}	
+		# ---------------- HEADER ----------------
+		instantTextBoxType = {
+			name = "CAN_mg_masthead"
+			position = { x = 10 y = 6 }
+			font = "hoi_16b"
+			text = "CAN_mg_masthead"
+			format = left
+			maxWidth = 280
+			maxHeight = 22
+			alwaystransparent = yes
+		}
 
+		instantTextBoxType = {
+			name = "CAN_mg_phase"
+			orientation = upper_right
+			position = { x = -10 y = 7 }
+			font = "hoi_14mbs"
+			context_aware_text = "[CAN_GET_PHASE]"
+			format = right
+			maxWidth = 190
+			maxHeight = 20
+			alwaystransparent = yes
+		}
 
-		iconType ={
-			name ="test1"
-			spriteType = "GFX_test1"
-			position = { x= 206 y = 200}
-			Orientation = "UPPER_LEFT"
-		}	
+		instantTextBoxType = {
+			name = "CAN_mg_subtitle"
+			position = { x = 10 y = 28 }
+			font = "hoi_12mbs"
+			text = "CAN_mg_subtitle"
+			format = left
+			maxWidth = 500
+			maxHeight = 16
+			alwaystransparent = yes
+		}
 
-		#instantTextboxType = {
-		#	name = "political_title"
-		#	position = { x = 45 y = 8 }
-		#	font = "hoi_36header"
-		#	borderSize = {x = 0 y = 0}
-		#	text = "POLITICAL_POLITICAL"
-		#	maxWidth = 400
-		#	maxHeight = 20
-		#	fixedsize = yes
-		#}
+				# ---------------- COMPANY SELECTION BUTTONS ----------------
+		buttonType = {
+			name = "CAN_mg_select_cpr"
+			position = { x = 10 y = 50 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_cpr"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_1]"
+		}
+
+		buttonType = {
+			name = "CAN_mg_select_dsc"
+			position = { x = 114 y = 50 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_dsc"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_2]"
+		}
+
+		buttonType = {
+			name = "CAN_mg_select_pgc"
+			position = { x = 10 y = 152 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_pgc"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_3]"
+		}
+
+		buttonType = {
+			name = "CAN_mg_select_ntc"
+			position = { x = 114 y = 152 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_ntc"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_4]"
+		}
+
+		buttonType = {
+			name = "CAN_mg_select_vickers"
+			position = { x = 114 y = 152 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_vickers"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_4]"
+		}
+
+		buttonType = {
+			name = "CAN_mg_select_dmw"
+			position = { x = 10 y = 254 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_dmw"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_5]"
+		}
+
+		buttonType = {
+			name = "CAN_mg_select_mtc"
+			position = { x = 114 y = 254 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_mtc"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_6]"
+		}
+
+		buttonType = {
+			name = "CAN_mg_select_small_arms"
+			position = { x = 114 y = 254 }
+			spriteType = "GFX_generic_box_96"
+			buttonText = "CAN_mg_short_small_arms"
+			buttonFont = "hoi_14mbs"
+			format = center
+			clicksound = click_default
+			context_aware_tooltip = "[CAN_GET_NAME_6]"
+		}
+# ---------------- SELECTED COMPANY DETAIL + GRAPH ----------------
+		containerWindowType = {
+			name = "CAN_mg_detail_panel"
+			position = { x = 232 y = 50 }
+			size = { width = 278 height = 320 }
+			clipping = no
+
+			background = {
+				name = "CAN_mg_detail_bg"
+				spriteType = "GFX_tiled_window_transparent"
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_detail_header"
+				position = { x = 8 y = 6 }
+				font = "hoi_12mbs"
+				text = "CAN_mg_detail_header"
+				format = left
+				maxWidth = 262
+				maxHeight = 16
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_detail_name"
+				position = { x = 8 y = 24 }
+				font = "hoi_18mbs"
+				context_aware_text = "[CAN_GET_SELECTED_NAME]"
+				format = left
+				maxWidth = 262
+				maxHeight = 28
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_detail_sector"
+				position = { x = 8 y = 54 }
+				font = "hoi_14mbs"
+				context_aware_text = "[CAN_GET_SELECTED_SECTOR]"
+				format = left
+				maxWidth = 262
+				maxHeight = 18
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_detail_status"
+				position = { x = 8 y = 72 }
+				font = "hoi_14mbs"
+				context_aware_text = "[CAN_GET_SELECTED_STATUS]"
+				format = left
+				maxWidth = 262
+				maxHeight = 18
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_detail_desc"
+				position = { x = 8 y = 94 }
+				font = "hoi_12mbs"
+				context_aware_text = "[CAN_GET_SELECTED_DESC]"
+				format = left
+				maxWidth = 262
+				maxHeight = 65
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_graph_title"
+				position = { x = 8 y = 168 }
+				font = "hoi_12mbs"
+				text = "CAN_mg_outlook_title"
+				format = left
+				maxWidth = 262
+				maxHeight = 16
+				alwaystransparent = yes
+			}
+
+			# Minimal non-numeric graph: track + fill + frame + right endpoint tick.
+			instantTextBoxType = {
+				name = "CAN_mg_graph_label_cpr"
+				position = { x = 8 y = 190 }
+				font = "hoi_12mbs"
+				context_aware_text = "[CAN_GET_SHORT_1]"
+				format = left
+				maxWidth = 34
+				maxHeight = 14
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_track_cpr"
+				position = { x = 45 y = 190 }
+				spriteType = "GFX_progress_bar_background"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_cpr"
+				position = { x = 45 y = 190 }
+				spriteType = "GFX_efficiency_progressbar"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_frame_cpr"
+				position = { x = 45 y = 190 }
+				spriteType = "GFX_efficiency_progressbar_frame"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_end_cpr"
+				position = { x = 139 y = 189 }
+				spriteType = "GFX_progress_marker"
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_graph_label_dsc"
+				position = { x = 8 y = 205 }
+				font = "hoi_12mbs"
+				context_aware_text = "[CAN_GET_SHORT_2]"
+				format = left
+				maxWidth = 34
+				maxHeight = 14
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_track_dsc"
+				position = { x = 45 y = 205 }
+				spriteType = "GFX_progress_bar_background"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_dsc"
+				position = { x = 45 y = 205 }
+				spriteType = "GFX_efficiency_progressbar"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_frame_dsc"
+				position = { x = 45 y = 205 }
+				spriteType = "GFX_efficiency_progressbar_frame"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_end_dsc"
+				position = { x = 139 y = 204 }
+				spriteType = "GFX_progress_marker"
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_graph_label_pgc"
+				position = { x = 8 y = 220 }
+				font = "hoi_12mbs"
+				context_aware_text = "[CAN_GET_SHORT_3]"
+				format = left
+				maxWidth = 34
+				maxHeight = 14
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_track_pgc"
+				position = { x = 45 y = 220 }
+				spriteType = "GFX_progress_bar_background"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_pgc"
+				position = { x = 45 y = 220 }
+				spriteType = "GFX_efficiency_progressbar"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_frame_pgc"
+				position = { x = 45 y = 220 }
+				spriteType = "GFX_efficiency_progressbar_frame"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_end_pgc"
+				position = { x = 139 y = 219 }
+				spriteType = "GFX_progress_marker"
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_graph_label_ntc"
+				position = { x = 8 y = 235 }
+				font = "hoi_12mbs"
+				context_aware_text = "[CAN_GET_SHORT_4]"
+				format = left
+				maxWidth = 34
+				maxHeight = 14
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_track_ntc"
+				position = { x = 45 y = 235 }
+				spriteType = "GFX_progress_bar_background"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_ntc"
+				position = { x = 45 y = 235 }
+				spriteType = "GFX_efficiency_progressbar"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_frame_ntc"
+				position = { x = 45 y = 235 }
+				spriteType = "GFX_efficiency_progressbar_frame"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_end_ntc"
+				position = { x = 139 y = 234 }
+				spriteType = "GFX_progress_marker"
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_graph_label_dmw"
+				position = { x = 8 y = 250 }
+				font = "hoi_12mbs"
+				context_aware_text = "[CAN_GET_SHORT_5]"
+				format = left
+				maxWidth = 34
+				maxHeight = 14
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_track_dmw"
+				position = { x = 45 y = 250 }
+				spriteType = "GFX_progress_bar_background"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_dmw"
+				position = { x = 45 y = 250 }
+				spriteType = "GFX_efficiency_progressbar"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_frame_dmw"
+				position = { x = 45 y = 250 }
+				spriteType = "GFX_efficiency_progressbar_frame"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_end_dmw"
+				position = { x = 139 y = 249 }
+				spriteType = "GFX_progress_marker"
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_graph_label_mtc"
+				position = { x = 8 y = 265 }
+				font = "hoi_12mbs"
+				context_aware_text = "[CAN_GET_SHORT_6]"
+				format = left
+				maxWidth = 34
+				maxHeight = 14
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_track_mtc"
+				position = { x = 45 y = 265 }
+				spriteType = "GFX_progress_bar_background"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_mtc"
+				position = { x = 45 y = 265 }
+				spriteType = "GFX_efficiency_progressbar"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_frame_mtc"
+				position = { x = 45 y = 265 }
+				spriteType = "GFX_efficiency_progressbar_frame"
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "CAN_mg_graph_end_mtc"
+				position = { x = 139 y = 264 }
+				spriteType = "GFX_progress_marker"
+				alwaystransparent = yes
+			}
+
+			instantTextBoxType = {
+				name = "CAN_mg_graph_note"
+				position = { x = 8 y = 286 }
+				font = "hoi_12mbs"
+				text = "CAN_mg_graph_note"
+				format = left
+				maxWidth = 262
+				maxHeight = 14
+				alwaystransparent = yes
+			}
+		}
+
+		instantTextBoxType = {
+			name = "CAN_mg_footer"
+			position = { x = 10 y = 390 }
+			font = "hoi_12mbs"
+			text = "CAN_mg_footer"
+			format = left
+			maxWidth = 500
+			maxHeight = 26
+			alwaystransparent = yes
+		}
 	}
 }
-
-

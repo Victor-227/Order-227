@@ -1,0 +1,211 @@
+# Canada - The New Deal Acts
+# Unlocked by completing CAN_new_deal. Each act can be repeated every 180 days.
+
+CAN_new_deal_acts = {
+    CAN_redirect_production_to_consumer_needs = {
+        icon = GFX_decision_generic_consumer_goods
+
+        visible = {
+            has_completed_focus = CAN_new_deal
+        }
+        available = {
+            has_completed_focus = CAN_new_deal
+        }
+
+        cost = 0
+        days_re_enable = 180
+
+        complete_effect = {
+            custom_effect_tooltip = CAN_redirect_production_to_consumer_needs_tt
+            hidden_effect = {
+                add_to_variable = { Can_consumer_goods = -0.05 }
+                add_dynamic_modifier = { modifier = CAN_new_deal_redirect_production days = 365 }
+            }
+        }
+    }
+
+    CAN_emergency_price_controls = {
+        icon = GFX_decision_generic_political_address
+
+        visible = {
+            has_completed_focus = CAN_new_deal
+        }
+        available = {
+            has_completed_focus = CAN_new_deal
+        }
+
+        cost = 0
+        days_re_enable = 180
+
+        complete_effect = {
+            custom_effect_tooltip = CAN_emergency_price_controls_tt
+            hidden_effect = {
+                add_to_variable = { Can_stability_factor = -0.10 }
+                add_to_variable = { Can_consumer_goods = -0.05 }
+            }
+        }
+    }
+
+    CAN_expand_consumer_subsidies = {
+        icon = GFX_decision_generic_fundraising
+
+        visible = {
+            has_completed_focus = CAN_new_deal
+        }
+        available = {
+            has_completed_focus = CAN_new_deal
+        }
+
+        cost = 0
+        days_re_enable = 180
+
+        complete_effect = {
+            custom_effect_tooltip = CAN_expand_consumer_subsidies_tt
+            hidden_effect = {
+                add_to_variable = { Can_consumer_goods = 0.05 }
+                add_war_support = -0.05
+                add_to_variable = { Can_stability_factor = 0.15 }
+            }
+        }
+    }
+
+    # Unlocked by CAN_new_deal_1 - The Minister of Industry.
+    CAN_vancouver_investment_funds = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            has_completed_focus = CAN_new_deal_1
+        }
+        available = {
+            has_completed_focus = CAN_new_deal_1
+            num_of_civilian_factories_available_for_projects > 5
+        }
+
+        cost = 150
+        fire_only_once = yes
+        days_remove = 240
+
+        modifier = {
+            civilian_factory_use = 6
+        }
+
+        complete_effect = {
+            custom_effect_tooltip = CAN_vancouver_investment_funds_tt
+            hidden_effect = {
+                add_to_variable = { Can_consumer_goods = 0.10 }
+            }
+        }
+
+        remove_effect = {
+            473 = {
+                # State 473 is already at its six-slot cap, so make room for the new works.
+                add_extra_state_shared_building_slots = 7
+                add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 4 instant_build = yes }
+                add_building_construction = { type = dockyard level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_infrastructure level = 1 instant_build = yes }
+            }
+            471 = {
+                add_extra_state_shared_building_slots = 8
+                add_building_construction = { type = infrastructure level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 3 instant_build = yes }
+                add_building_construction = { type = dockyard level = 1 instant_build = yes }
+                add_building_construction = { type = industrial_infrastructure level = 1 instant_build = yes }
+                add_resource = { type = steel amount = 60 }
+                add_resource = { type = chromium amount = 40 }
+                add_resource = { type = aluminium amount = 20 }
+            }
+        }
+    }
+
+    CAN_alberta_modernization_programs = {
+        icon = GFX_decision_generic_industry
+
+        visible = {
+            has_completed_focus = CAN_new_deal_1
+        }
+        available = {
+            has_completed_focus = CAN_new_deal_1
+            num_of_civilian_factories_available_for_projects > 2
+        }
+
+        cost = 75
+        fire_only_once = yes
+        days_remove = 180
+
+        modifier = {
+            civilian_factory_use = 3
+        }
+
+        complete_effect = {
+            custom_effect_tooltip = CAN_alberta_modernization_programs_tt
+        }
+
+        remove_effect = {
+            470 = {
+                add_building_construction = { type = infrastructure level = 2 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+                add_resource = { type = oil amount = 8 }
+                add_resource = { type = aluminium amount = 30 }
+            }
+        }
+    }
+
+    CAN_saskatchewan_infrastructure_bond = {
+        icon = GFX_decision_generic_fundraising
+
+        visible = {
+            has_completed_focus = CAN_new_deal_1
+        }
+        available = {
+            has_completed_focus = CAN_new_deal_1
+            num_of_civilian_factories_available_for_projects > 3
+        }
+
+        cost = 75
+        fire_only_once = yes
+        days_remove = 180
+
+        modifier = {
+            civilian_factory_use = 4
+        }
+
+        complete_effect = {
+            custom_effect_tooltip = CAN_saskatchewan_infrastructure_bond_tt
+            hidden_effect = {
+                add_to_variable = { Can_consumer_goods = 0.025 }
+            }
+        }
+
+        remove_effect = {
+            469 = {
+                add_extra_state_shared_building_slots = 5
+                add_building_construction = { type = infrastructure level = 3 instant_build = yes }
+                add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+            }
+        }
+    }
+
+    # Unlocked by CAN_new_deal_bail_out_light_industry4 - Mobilizing Light Industry.
+    CAN_light_industry_war_drive = {
+        icon = GFX_decision_generic_speech
+
+        visible = {
+            has_completed_focus = CAN_new_deal_bail_out_light_industry4
+        }
+        available = {
+            has_completed_focus = CAN_new_deal_bail_out_light_industry4
+        }
+
+        cost = 50
+        days_re_enable = 90
+
+        complete_effect = {
+            custom_effect_tooltip = CAN_light_industry_war_drive_tt
+            hidden_effect = {
+                add_war_support = 0.05
+                add_to_variable = { Can_consumer_goods = 0.025 }
+            }
+        }
+    }
+}

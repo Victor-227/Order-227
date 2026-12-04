@@ -1,0 +1,32 @@
+add_namespace = CAN_minigame
+
+country_event = {
+	id = CAN_minigame.10
+	title = CAN_mg_rearm_event_title
+	desc = CAN_mg_rearm_event_desc
+	picture = GFX_news_event_generic_parliament
+	major = yes
+	is_triggered_only = yes
+
+	option = {
+		name = CAN_mg_rearm_event_timber
+		set_country_flag = CAN_mg_vickers_active
+		set_country_flag = CAN_mg_ntc_sacrificed
+		set_country_flag = CAN_mg_rearm_choice_made
+		set_variable = { CAN_ntc_score = 50 }
+		remove_idea = CAN_mg_ntc_solvent
+		remove_idea = CAN_mg_ntc_collapse
+		add_to_variable = { CAN_recovery_ui_tick = 1 }
+	}
+
+	option = {
+		name = CAN_mg_rearm_event_textile
+		set_country_flag = CAN_mg_small_arms_active
+		set_country_flag = CAN_mg_mtc_sacrificed
+		set_country_flag = CAN_mg_rearm_choice_made
+		set_variable = { CAN_mtc_score = 50 }
+		remove_idea = CAN_mg_mtc_solvent
+		remove_idea = CAN_mg_mtc_collapse
+		add_to_variable = { CAN_recovery_ui_tick = 1 }
+	}
+}

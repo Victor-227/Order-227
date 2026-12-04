@@ -5,4 +5,23 @@ CAN_young_economists = {
         tag  =  CAN 
     }
     priority = { base = 5 }
+    visible_when_empty = no
+
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+    }
+}
+
+CAN_new_deal_acts = {
+    icon = generic_political_actions
+    picture = GFX_decision_cat_picture_concessions_to_the_trade_unions
+    allowed = {
+        tag = CAN
+    }
+    priority = 4
+    visible_when_empty = no
+
+    visible = {
+        has_completed_focus = CAN_new_deal
+    }
 }

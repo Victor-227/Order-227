@@ -1,0 +1,75 @@
+on_actions = {
+	
+	on_monthly = {
+		effect = {
+
+			if = {
+				limit = {
+					tag = CAN
+					has_country_flag = CAN_minigame_active
+					check_variable = { var = CAN_minigame_phase value = 1 compare = equals }
+					OR = {
+						has_country_flag = CAN_hoc_36_done
+						date > 1937.12.31
+					}
+				}
+				CAN_mg_expire_contracts_p1_effect = yes
+				CAN_mg_resolve_companies_effect = yes
+				set_variable = { CAN_minigame_phase = 2 }
+			}
+
+			if = {
+				limit = {
+					tag = CAN
+					has_country_flag = CAN_minigame_active
+					check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+					OR = {
+						has_country_flag = CAN_hoc_37_done
+						date > 1938.12.31
+					}
+				}
+				CAN_mg_expire_contracts_p2_effect = yes
+				CAN_mg_resolve_companies_effect = yes
+				set_variable = { CAN_minigame_phase = 3 }
+				if = {
+					limit = { NOT = { has_country_flag = CAN_mg_rearm_event_fired } }
+					set_country_flag = CAN_mg_rearm_event_fired
+					country_event = { id = CAN_minigame.10 days = 1 }
+				}
+			}
+
+			if = {
+				limit = {
+					tag = CAN
+					has_country_flag = CAN_minigame_active
+					check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+					OR = {
+						has_country_flag = CAN_hoc_38_done
+						date > 1939.12.31
+					}
+				}
+				CAN_mg_expire_contracts_p3_effect = yes
+				CAN_mg_resolve_companies_effect = yes
+				set_variable = { CAN_minigame_phase = 4 }
+			}
+
+			if = {
+				limit = {
+					tag = CAN
+					has_country_flag = CAN_minigame_active
+					check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+					OR = {
+						has_country_flag = CAN_hoc_39_done
+						date > 1940.12.31
+					}
+				}
+				CAN_mg_expire_contracts_p4_effect = yes
+				CAN_mg_resolve_companies_effect = yes
+				set_variable = { CAN_minigame_phase = 5 }
+				set_country_flag = CAN_minigame_finished
+				clr_country_flag = CAN_minigame_active
+			}
+
+		}
+	}
+}

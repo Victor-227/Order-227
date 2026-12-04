@@ -1,6 +1,9 @@
 SpriteTypes = {
 
-
+	SpriteType = {
+		name = "GFX_portrait_CAN_r_b_bennett"
+		texturefile = "gfx/leaders/CAN/CAN_r_b_bennett.png"
+	}
 
 	SpriteType = {
 		name = "GFX_can_map"
@@ -21,5 +24,5 @@ SpriteTypes = {
             SpriteType = {
 		name = "GFX_test1"
 		texturefile = "gfx/interface/decisions/CAN/test1.dds"
-=	}
+	}
 }

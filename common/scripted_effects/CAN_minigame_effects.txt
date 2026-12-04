@@ -1,0 +1,619 @@
+CAN_mg_resolve_companies_effect = {
+
+	if = {
+		limit = {
+			check_variable = { var = CAN_cpr_score value = 70 compare = greater_than_or_equals }
+			NOT = { has_idea = CAN_mg_cpr_solvent }
+		}
+		add_timed_idea = { idea = CAN_mg_cpr_solvent days = 1825 }
+		add_to_variable = { CAN_cpr_score = 10 }
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = { var = CAN_cpr_score value = 30 compare = less_than }
+				NOT = { has_idea = CAN_mg_cpr_collapse }
+			}
+			add_timed_idea = { idea = CAN_mg_cpr_collapse days = 1825 }
+			add_to_variable = { CAN_cpr_score = -10 }
+		}
+	}
+
+	if = {
+		limit = {
+			check_variable = { var = CAN_dsc_score value = 70 compare = greater_than_or_equals }
+			NOT = { has_idea = CAN_mg_dsc_solvent }
+		}
+		add_timed_idea = { idea = CAN_mg_dsc_solvent days = 1825 }
+		add_to_variable = { CAN_dsc_score = 10 }
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = { var = CAN_dsc_score value = 30 compare = less_than }
+				NOT = { has_idea = CAN_mg_dsc_collapse }
+			}
+			add_timed_idea = { idea = CAN_mg_dsc_collapse days = 1825 }
+			add_to_variable = { CAN_dsc_score = -10 }
+		}
+	}
+
+	if = {
+		limit = {
+			check_variable = { var = CAN_pgc_score value = 70 compare = greater_than_or_equals }
+			NOT = { has_idea = CAN_mg_pgc_solvent }
+		}
+		add_timed_idea = { idea = CAN_mg_pgc_solvent days = 1825 }
+		add_to_variable = { CAN_pgc_score = 10 }
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = { var = CAN_pgc_score value = 30 compare = less_than }
+				NOT = { has_idea = CAN_mg_pgc_collapse }
+			}
+			add_timed_idea = { idea = CAN_mg_pgc_collapse days = 1825 }
+			add_to_variable = { CAN_pgc_score = -10 }
+		}
+	}
+
+	if = {
+		limit = { has_country_flag = CAN_mg_vickers_active }
+		if = {
+			limit = {
+				check_variable = { var = CAN_ntc_score value = 70 compare = greater_than_or_equals }
+				NOT = { has_idea = CAN_mg_vickers_solvent }
+			}
+			add_timed_idea = { idea = CAN_mg_vickers_solvent days = 1825 }
+			add_to_variable = { CAN_ntc_score = 10 }
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = { var = CAN_ntc_score value = 30 compare = less_than }
+					NOT = { has_idea = CAN_mg_vickers_collapse }
+				}
+				add_timed_idea = { idea = CAN_mg_vickers_collapse days = 1825 }
+				add_to_variable = { CAN_ntc_score = -10 }
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = { var = CAN_ntc_score value = 70 compare = greater_than_or_equals }
+				NOT = { has_idea = CAN_mg_ntc_solvent }
+			}
+			add_timed_idea = { idea = CAN_mg_ntc_solvent days = 1825 }
+			add_to_variable = { CAN_ntc_score = 10 }
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = { var = CAN_ntc_score value = 30 compare = less_than }
+					NOT = { has_idea = CAN_mg_ntc_collapse }
+				}
+				add_timed_idea = { idea = CAN_mg_ntc_collapse days = 1825 }
+				add_to_variable = { CAN_ntc_score = -10 }
+			}
+		}
+	}
+
+	if = {
+		limit = {
+			check_variable = { var = CAN_dmw_score value = 70 compare = greater_than_or_equals }
+			NOT = { has_idea = CAN_mg_dmw_solvent }
+		}
+		add_timed_idea = { idea = CAN_mg_dmw_solvent days = 1825 }
+		add_to_variable = { CAN_dmw_score = 10 }
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = { var = CAN_dmw_score value = 30 compare = less_than }
+				NOT = { has_idea = CAN_mg_dmw_collapse }
+			}
+			add_timed_idea = { idea = CAN_mg_dmw_collapse days = 1825 }
+			add_to_variable = { CAN_dmw_score = -10 }
+		}
+	}
+
+	if = {
+		limit = { has_country_flag = CAN_mg_small_arms_active }
+		if = {
+			limit = {
+				check_variable = { var = CAN_mtc_score value = 70 compare = greater_than_or_equals }
+				NOT = { has_idea = CAN_mg_small_arms_solvent }
+			}
+			add_timed_idea = { idea = CAN_mg_small_arms_solvent days = 1825 }
+			add_to_variable = { CAN_mtc_score = 10 }
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = { var = CAN_mtc_score value = 30 compare = less_than }
+					NOT = { has_idea = CAN_mg_small_arms_collapse }
+				}
+				add_timed_idea = { idea = CAN_mg_small_arms_collapse days = 1825 }
+				add_to_variable = { CAN_mtc_score = -10 }
+			}
+		}
+	}
+	else = {
+		if = {
+			limit = {
+				check_variable = { var = CAN_mtc_score value = 70 compare = greater_than_or_equals }
+				NOT = { has_idea = CAN_mg_mtc_solvent }
+			}
+			add_timed_idea = { idea = CAN_mg_mtc_solvent days = 1825 }
+			add_to_variable = { CAN_mtc_score = 10 }
+		}
+		else = {
+			if = {
+				limit = {
+					check_variable = { var = CAN_mtc_score value = 30 compare = less_than }
+					NOT = { has_idea = CAN_mg_mtc_collapse }
+				}
+				add_timed_idea = { idea = CAN_mg_mtc_collapse days = 1825 }
+				add_to_variable = { CAN_mtc_score = -10 }
+			}
+		}
+	}
+
+	add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_cpr_p1_success_effect = {
+    add_to_variable = { CAN_cpr_score = 12 }
+    add_timed_idea = { idea = CAN_mg_boost_construction days = 180 }
+    add_stability = 0.02
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_cpr_p1_fail_effect = {
+    add_to_variable = { CAN_cpr_score = -10 }
+    add_timed_idea = { idea = CAN_mg_fail_construction days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dsc_p1_success_effect = {
+    add_to_variable = { CAN_dsc_score = 12 }
+    add_timed_idea = { idea = CAN_mg_boost_industry days = 180 }
+    add_political_power = 15
+    add_war_support = 0.02
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dsc_p1_fail_effect = {
+    add_to_variable = { CAN_dsc_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_arms days = 180 }
+    add_ideas = CAN_mg_scar_steel
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_pgc_p1_success_effect = {
+    add_to_variable = { CAN_pgc_score = 12 }
+    add_timed_idea = { idea = CAN_mg_boost_stability days = 180 }
+    add_stability = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_pgc_p1_fail_effect = {
+    add_to_variable = { CAN_pgc_score = -10 }
+    add_timed_idea = { idea = CAN_mg_fail_consumer days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_ntc_p1_success_effect = {
+    add_to_variable = { CAN_ntc_score = 12 }
+    add_timed_idea = { idea = CAN_mg_boost_stability days = 180 }
+    add_stability = 0.02
+    add_political_power = 10
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_ntc_p1_fail_effect = {
+    add_to_variable = { CAN_ntc_score = -10 }
+    add_timed_idea = { idea = CAN_mg_fail_pp days = 180 }
+    add_ideas = CAN_mg_scar_export
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dmw_p1_success_effect = {
+    add_to_variable = { CAN_dmw_score = 12 }
+    add_timed_idea = { idea = CAN_mg_boost_industry days = 180 }
+    add_war_support = 0.02
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dmw_p1_fail_effect = {
+    add_to_variable = { CAN_dmw_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_factory days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_mtc_p1_success_effect = {
+    add_to_variable = { CAN_mtc_score = 12 }
+    add_timed_idea = { idea = CAN_mg_boost_stability days = 180 }
+    add_stability = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_mtc_p1_fail_effect = {
+    add_to_variable = { CAN_mtc_score = -10 }
+    add_timed_idea = { idea = CAN_mg_fail_stability days = 180 }
+    add_ideas = CAN_mg_scar_unrest
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_cpr_p2_success_effect = {
+    add_to_variable = { CAN_cpr_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_construction days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_cpr_p2_fail_effect = {
+    add_to_variable = { CAN_cpr_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_construction days = 180 }
+    add_ideas = CAN_mg_scar_rail
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dsc_p2_success_effect = {
+    add_to_variable = { CAN_dsc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_industry days = 180 }
+    random_owned_controlled_state = { limit = { free_building_slots = { building = arms_factory size > 0 } } add_building_construction = { type = arms_factory level = 1 instant_build = yes } }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dsc_p2_fail_effect = {
+    add_to_variable = { CAN_dsc_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_arms days = 180 }
+    add_ideas = CAN_mg_scar_steel
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_pgc_p2_success_effect = {
+    add_to_variable = { CAN_pgc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_stability days = 180 }
+    add_stability = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_pgc_p2_fail_effect = {
+    add_to_variable = { CAN_pgc_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_consumer days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_ntc_p2_success_effect = {
+    add_to_variable = { CAN_ntc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_stability days = 180 }
+    add_political_power = 15
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_ntc_p2_fail_effect = {
+    add_to_variable = { CAN_ntc_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_pp days = 180 }
+    add_ideas = CAN_mg_scar_export
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dmw_p2_success_effect = {
+    add_to_variable = { CAN_dmw_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_industry days = 180 }
+    random_owned_controlled_state = { limit = { free_building_slots = { building = industrial_complex size > 0 } } add_building_construction = { type = industrial_complex level = 1 instant_build = yes } }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dmw_p2_fail_effect = {
+    add_to_variable = { CAN_dmw_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_factory days = 180 }
+    add_ideas = CAN_mg_scar_motor
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_mtc_p2_success_effect = {
+    add_to_variable = { CAN_mtc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_war days = 180 }
+    add_war_support = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_mtc_p2_fail_effect = {
+    add_to_variable = { CAN_mtc_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_stability days = 180 }
+    add_ideas = CAN_mg_scar_unrest
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_cpr_p3_success_effect = {
+    add_to_variable = { CAN_cpr_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_construction days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_cpr_p3_fail_effect = {
+    add_to_variable = { CAN_cpr_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_construction days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dsc_p3_success_effect = {
+    add_to_variable = { CAN_dsc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_armour days = 180 }
+    add_war_support = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dsc_p3_fail_effect = {
+    add_to_variable = { CAN_dsc_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_arms days = 180 }
+    add_ideas = CAN_mg_scar_steel
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_pgc_p3_success_effect = {
+    add_to_variable = { CAN_pgc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_stability days = 180 }
+    add_stability = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_pgc_p3_fail_effect = {
+    add_to_variable = { CAN_pgc_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_consumer days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_vickers_p3_success_effect = {
+    add_to_variable = { CAN_ntc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_armour days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_vickers_p3_fail_effect = {
+    add_to_variable = { CAN_ntc_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_armour days = 180 }
+    add_ideas = CAN_mg_scar_armour
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dmw_p3_success_effect = {
+    add_to_variable = { CAN_dmw_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_industry days = 180 }
+    add_war_support = 0.02
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dmw_p3_fail_effect = {
+    add_to_variable = { CAN_dmw_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_factory days = 180 }
+    add_ideas = CAN_mg_scar_motor
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_smallarms_p3_success_effect = {
+    add_to_variable = { CAN_mtc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_infantry days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_smallarms_p3_fail_effect = {
+    add_to_variable = { CAN_mtc_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_infantry days = 180 }
+    add_ideas = CAN_mg_scar_infantry
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_cpr_p4_success_effect = {
+    add_to_variable = { CAN_cpr_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_construction days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_cpr_p4_fail_effect = {
+    add_to_variable = { CAN_cpr_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_construction days = 180 }
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dsc_p4_success_effect = {
+    add_to_variable = { CAN_dsc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_armour days = 180 }
+    add_war_support = 0.04
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dsc_p4_fail_effect = {
+    add_to_variable = { CAN_dsc_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_arms days = 180 }
+    add_ideas = CAN_mg_scar_steel
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_pgc_p4_success_effect = {
+    add_to_variable = { CAN_pgc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_stability days = 180 }
+    add_stability = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_pgc_p4_fail_effect = {
+    add_to_variable = { CAN_pgc_score = -12 }
+    add_timed_idea = { idea = CAN_mg_fail_consumer days = 180 }
+    add_ideas = CAN_mg_scar_unrest
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_vickers_p4_success_effect = {
+    add_to_variable = { CAN_ntc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_armour days = 180 }
+    add_war_support = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_vickers_p4_fail_effect = {
+    add_to_variable = { CAN_ntc_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_armour days = 180 }
+    add_ideas = CAN_mg_scar_armour
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_dmw_p4_success_effect = {
+    add_to_variable = { CAN_dmw_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_industry days = 180 }
+    add_war_support = 0.04
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_dmw_p4_fail_effect = {
+    add_to_variable = { CAN_dmw_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_factory days = 180 }
+    add_ideas = CAN_mg_scar_motor
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_contract_smallarms_p4_success_effect = {
+    add_to_variable = { CAN_mtc_score = 15 }
+    add_timed_idea = { idea = CAN_mg_boost_infantry days = 180 }
+    add_war_support = 0.03
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+
+CAN_mg_contract_smallarms_p4_fail_effect = {
+    add_to_variable = { CAN_mtc_score = -15 }
+    add_timed_idea = { idea = CAN_mg_fail_infantry days = 180 }
+    add_ideas = CAN_mg_scar_infantry
+    add_to_variable = { CAN_recovery_ui_tick = 1 }
+}
+CAN_mg_expire_contracts_p1_effect = {
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_cpr_p1_active }
+        CAN_mg_contract_cpr_p1_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_cpr_p1_active
+        set_country_flag = CAN_mg_contract_cpr_p1_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dsc_p1_active }
+        CAN_mg_contract_dsc_p1_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dsc_p1_active
+        set_country_flag = CAN_mg_contract_dsc_p1_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_pgc_p1_active }
+        CAN_mg_contract_pgc_p1_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_pgc_p1_active
+        set_country_flag = CAN_mg_contract_pgc_p1_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_ntc_p1_active }
+        CAN_mg_contract_ntc_p1_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_ntc_p1_active
+        set_country_flag = CAN_mg_contract_ntc_p1_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dmw_p1_active }
+        CAN_mg_contract_dmw_p1_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dmw_p1_active
+        set_country_flag = CAN_mg_contract_dmw_p1_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_mtc_p1_active }
+        CAN_mg_contract_mtc_p1_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_mtc_p1_active
+        set_country_flag = CAN_mg_contract_mtc_p1_done
+    }}
+
+CAN_mg_expire_contracts_p2_effect = {
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_cpr_p2_active }
+        CAN_mg_contract_cpr_p2_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_cpr_p2_active
+        set_country_flag = CAN_mg_contract_cpr_p2_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dsc_p2_active }
+        CAN_mg_contract_dsc_p2_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dsc_p2_active
+        set_country_flag = CAN_mg_contract_dsc_p2_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_pgc_p2_active }
+        CAN_mg_contract_pgc_p2_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_pgc_p2_active
+        set_country_flag = CAN_mg_contract_pgc_p2_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_ntc_p2_active }
+        CAN_mg_contract_ntc_p2_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_ntc_p2_active
+        set_country_flag = CAN_mg_contract_ntc_p2_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dmw_p2_active }
+        CAN_mg_contract_dmw_p2_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dmw_p2_active
+        set_country_flag = CAN_mg_contract_dmw_p2_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_mtc_p2_active }
+        CAN_mg_contract_mtc_p2_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_mtc_p2_active
+        set_country_flag = CAN_mg_contract_mtc_p2_done
+    }}
+
+CAN_mg_expire_contracts_p3_effect = {
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_cpr_p3_active }
+        CAN_mg_contract_cpr_p3_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_cpr_p3_active
+        set_country_flag = CAN_mg_contract_cpr_p3_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dsc_p3_active }
+        CAN_mg_contract_dsc_p3_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dsc_p3_active
+        set_country_flag = CAN_mg_contract_dsc_p3_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_pgc_p3_active }
+        CAN_mg_contract_pgc_p3_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_pgc_p3_active
+        set_country_flag = CAN_mg_contract_pgc_p3_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_vickers_p3_active }
+        CAN_mg_contract_vickers_p3_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_vickers_p3_active
+        set_country_flag = CAN_mg_contract_vickers_p3_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dmw_p3_active }
+        CAN_mg_contract_dmw_p3_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dmw_p3_active
+        set_country_flag = CAN_mg_contract_dmw_p3_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_smallarms_p3_active }
+        CAN_mg_contract_smallarms_p3_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_smallarms_p3_active
+        set_country_flag = CAN_mg_contract_smallarms_p3_done
+    }}
+
+CAN_mg_expire_contracts_p4_effect = {
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_cpr_p4_active }
+        CAN_mg_contract_cpr_p4_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_cpr_p4_active
+        set_country_flag = CAN_mg_contract_cpr_p4_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dsc_p4_active }
+        CAN_mg_contract_dsc_p4_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dsc_p4_active
+        set_country_flag = CAN_mg_contract_dsc_p4_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_pgc_p4_active }
+        CAN_mg_contract_pgc_p4_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_pgc_p4_active
+        set_country_flag = CAN_mg_contract_pgc_p4_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_vickers_p4_active }
+        CAN_mg_contract_vickers_p4_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_vickers_p4_active
+        set_country_flag = CAN_mg_contract_vickers_p4_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_dmw_p4_active }
+        CAN_mg_contract_dmw_p4_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_dmw_p4_active
+        set_country_flag = CAN_mg_contract_dmw_p4_done
+    }
+    if = {
+        limit = { has_country_flag = CAN_mg_contract_smallarms_p4_active }
+        CAN_mg_contract_smallarms_p4_fail_effect = yes
+        clr_country_flag = CAN_mg_contract_smallarms_p4_active
+        set_country_flag = CAN_mg_contract_smallarms_p4_done
+    }
+}

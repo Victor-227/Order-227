@@ -843,6 +843,9 @@ characters={
 	CAN_r_b_bennett={
 		name=CAN_r_b_bennett
 		portraits={
+			civilian={
+				large=GFX_portrait_CAN_r_b_bennett
+			}
 			army={
 				small="GFX_idea_CAN_r_b_bennett" #small="GFX_idea_generic_political_advisor_europe_2"
 			}

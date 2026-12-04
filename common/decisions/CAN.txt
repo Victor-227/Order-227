@@ -1,269 +1,1894 @@
 CAN_young_economists = {
 CAN_eco1 = {
-    id = generic_industry 
-    available = {
-        has_stability < 1
-    }
-    visible = {
-        always = yes 
-    }
-    cost = 50 
-    fire_only_once = yes 
-    complete_effect = {
-        add_stability = 0.1
-    }
+    icon = generic_industry
+    available = { has_stability < 1 }
+    visible = { always = yes }
+    cost = 50
+    fire_only_once = yes
+    complete_effect = { add_stability = 0.1 }
 }
 CAN_house_of_commons_36 = {
-    available = { date > 1937.6.11}
-    activation = {has_completed_focus = CAN_rowell_sirois_commission}
-        days_mission_timeout = 365 
-        cancel_trigger = {
-            has_war = yes
+    icon = GFX_decision_mission_icon
+    activation = { always = no }
+    available = { has_completed_focus = CAN_rowell_sirois_commission }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    timeout_effect = {
+        if = {
+            limit = { check_variable = { var = unemployment value = 20 compare = less_than } }
+            add_ideas = CAN_House_sucess_36
         }
-        icon = GFX_decision_mission_icon
-            selectable_mission = no 
-            if = { var_unemployment < 20
-            timeout_effect = {
-                add_ideas = CAN_House_sucess_36 
-            }
-            }
-            if { var_unemployment > 20 
-            timeout_effect = {
-                remove_country_leader 
-            }
-            }
+        else = {
+            add_ideas = CAN_House_failure_36
+        }
+        set_country_flag = CAN_hoc_36_done
+        activate_mission = CAN_house_of_commons_37
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
 }
-
 CAN_house_of_commons_37 = {
-    available = { date > 1940.6.11}
-    activation = {date > 1937.1.1}
-        days_mission_timeout = 365 
-        cancel_trigger = {
-            has_war = yes
+    icon = GFX_decision_mission_icon
+    activation = { always = no }
+    available = { has_completed_focus = CAN_rowell_sirois_commission }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    timeout_effect = {
+        if = {
+            limit = { check_variable = { var = unemployment value = 20 compare = less_than } }
+            add_ideas = CAN_House_sucess_37
         }
-        icon = GFX_decision_mission_icon
-            selectable_mission = no 
-            if = { var_unemployment < 20
-            timeout_effect = {
-                add_ideas = CAN_House_sucess_37
-            }
-            }
-            if { var_unemployment > 20 
-            timeout_effect = {
-                remove_country_leader 
-            }
-            }
+        else = {
+            add_ideas = CAN_House_failure_37
+        }
+        set_country_flag = CAN_hoc_37_done
+        activate_mission = CAN_house_of_commons_38
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
 }
-
 CAN_house_of_commons_38 = {
-    available = { date > 1940.6.11}
-    activation = {date > 1938.1.1}
-        days_mission_timeout = 365 
-        cancel_trigger = {
-            has_war = yes
+    icon = GFX_decision_mission_icon
+    activation = { always = no }
+    available = { has_completed_focus = CAN_rowell_sirois_commission }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    timeout_effect = {
+        if = {
+            limit = { check_variable = { var = unemployment value = 20 compare = less_than } }
+            add_ideas = CAN_House_sucess_38
         }
-        icon = GFX_decision_mission_icon
-            selectable_mission = no 
-            if = { var_unemployment < 20
-            timeout_effect = {
-                add_ideas = CAN_House_sucess_38
-            }
-            }
-            if { var_unemployment > 20 
-            timeout_effect = {
-                remove_country_leader 
-            }
-            }
+        else = {
+            add_ideas = CAN_House_failure_38
+        }
+        set_country_flag = CAN_hoc_38_done
+        activate_mission = CAN_house_of_commons_39
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
 }
-
 CAN_house_of_commons_39 = {
-    available = { date > 1940.6.11}
-    activation = {date > 1939.1.1}
-        days_mission_timeout = 365 
-        cancel_trigger = {
-            has_war = yes
+    icon = GFX_decision_mission_icon
+    activation = { always = no }
+    available = { has_completed_focus = CAN_rowell_sirois_commission }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    timeout_effect = {
+        if = {
+            limit = { check_variable = { var = unemployment value = 20 compare = less_than } }
+            add_ideas = CAN_House_sucess_39
         }
-        icon = GFX_decision_mission_icon
-            selectable_mission = no 
-            if = { var_unemployment < 20
-            timeout_effect = {
-                add_ideas = CAN_House_sucess_39
-            }
-            }
-            if { var_unemployment > 20 
-            timeout_effect = {
-                remove_country_leader 
-            }
-            }
+        else = {
+            add_ideas = CAN_House_failure_39
+        }
+        set_country_flag = CAN_hoc_39_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
 }
 CAN_empleado = {
-    id = generic_industry 
+    icon = generic_industry
+    available = { }
+    visible = { always = yes }
+    cost = 1
+    fire_only_once = yes
+    complete_effect = { add_to_variable = { unemployment = 10 } }
+}
+
+CAN_convert_stability_to_war_support = {
+    icon = generic_industry
     available = {
-        
+        has_completed_focus = CAN_secure_the_banks
+        has_stability > 0.05
+        has_war_support < 1
+    }
+    visible = { has_completed_focus = CAN_secure_the_banks }
+    days_re_enable = 180
+    cost = 0
+    complete_effect = {
+        add_stability = -0.05
+        add_war_support = 0.05
+    }
+}
+
+# ---------------- Company relief decisions ----------------
+CAN_mg_cpr_contract = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = less_than }
+        }
+        check_variable = { var = CAN_cpr_score value = 90 compare = less_than }
     }
     visible = {
-        always = yes 
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
     }
-    cost = 1
-    fire_only_once = yes 
+    cost = 25
+    days_re_enable = 365
     complete_effect = {
-    add_to_variable = { unemployment = 10 }
+        add_to_variable = { CAN_cpr_score = 12 }
+        add_stability = 0.01
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
     }
 }
 
-
+CAN_mg_dsc_contract = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = less_than }
+        }
+        check_variable = { var = CAN_dsc_score value = 90 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+    }
+    cost = 25
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_dsc_score = 12 }
+        add_war_support = 0.01
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
 }
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-CAN.var_unemployment = {
+CAN_mg_pgc_relief = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = less_than }
+        }
+        check_variable = { var = CAN_pgc_score value = 90 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+    }
+    cost = 25
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_pgc_score = 12 }
+        add_stability = 0.02
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
 }
 
+CAN_mg_ntc_subsidy = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = less_than }
+        }
+        check_variable = { var = CAN_ntc_score value = 90 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        NOT = { has_country_flag = CAN_mg_vickers_active }
+        check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+    }
+    cost = 25
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_ntc_score = 12 }
+        add_stability = 0.01
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_dmw_contract = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = less_than }
+        }
+        check_variable = { var = CAN_dmw_score value = 90 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+    }
+    cost = 25
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_dmw_score = 12 }
+        add_war_support = 0.02
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mtc_relief = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = less_than }
+        }
+        check_variable = { var = CAN_mtc_score value = 90 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        NOT = { has_country_flag = CAN_mg_small_arms_active }
+        check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+    }
+    cost = 25
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_mtc_score = 12 }
+        add_stability = 0.02
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_cpr_modernize = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+        }
+        check_variable = { var = CAN_cpr_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_cpr_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_factory_lease days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_dsc_modernize = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+        }
+        check_variable = { var = CAN_dsc_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_dsc_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_factory_lease days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_pgc_subsidize = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+        }
+        check_variable = { var = CAN_pgc_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_pgc_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_consumer_drag days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_ntc_subsidize = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+        }
+        check_variable = { var = CAN_ntc_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        NOT = { has_country_flag = CAN_mg_vickers_active }
+        check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_ntc_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_consumer_drag days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_dmw_modernize = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+        }
+        check_variable = { var = CAN_dmw_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_dmw_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_factory_lease days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mtc_relief_programme = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+        }
+        check_variable = { var = CAN_mtc_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        NOT = { has_country_flag = CAN_mg_small_arms_active }
+        check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_mtc_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_consumer_drag days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_vickers_contract = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = greater_than_or_equals }
+        }
+        check_variable = { var = CAN_ntc_score value = 90 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_vickers_active
+        check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+    }
+    cost = 25
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_ntc_score = 12 }
+        add_war_support = 0.02
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_vickers_modernize = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = greater_than_or_equals }
+        }
+        check_variable = { var = CAN_ntc_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_vickers_active
+        check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_ntc_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_factory_lease days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_small_arms_contract = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = greater_than_or_equals }
+        }
+        check_variable = { var = CAN_mtc_score value = 90 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_small_arms_active
+        check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+    }
+    cost = 25
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_mtc_score = 12 }
+        add_war_support = 0.02
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_small_arms_modernize = {
+    icon = generic_industry
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 3 compare = greater_than_or_equals }
+        }
+        check_variable = { var = CAN_mtc_score value = 80 compare = less_than }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_small_arms_active
+        check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+    }
+    cost = 50
+    days_re_enable = 365
+    complete_effect = {
+        add_to_variable = { CAN_mtc_score = 25 }
+        add_timed_idea = { idea = CAN_recovery_factory_lease days = 365 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_cpr_p1 - phase 1 selectable contract
+CAN_mg_contract_cpr_p1 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 1 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p1_done }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p1_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_cpr_p1_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 1 compare = equals } }
+    }
+    cost = 20
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_cpr_p1_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_stability > 0.55 }
+            CAN_mg_contract_cpr_p1_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_cpr_p1_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_cpr_p1_active
+        set_country_flag = CAN_mg_contract_cpr_p1_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dsc_p1 - phase 1 selectable contract
+CAN_mg_contract_dsc_p1 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 1 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p1_done }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p1_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dsc_p1_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 1 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dsc_p1_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_civilian_factories > 25 }
+            CAN_mg_contract_dsc_p1_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dsc_p1_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dsc_p1_active
+        set_country_flag = CAN_mg_contract_dsc_p1_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_pgc_p1 - phase 1 selectable contract
+CAN_mg_contract_pgc_p1 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 1 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p1_done }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p1_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_pgc_p1_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 1 compare = equals } }
+    }
+    cost = 20
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_pgc_p1_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { check_variable = { var = unemployment value = 15 compare = less_than } }
+            CAN_mg_contract_pgc_p1_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_pgc_p1_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_pgc_p1_active
+        set_country_flag = CAN_mg_contract_pgc_p1_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_ntc_p1 - phase 1 selectable contract
+CAN_mg_contract_ntc_p1 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 1 compare = equals }
+        NOT = { has_country_flag = CAN_mg_vickers_active }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+            NOT = { has_country_flag = CAN_mg_vickers_active }
+            NOT = { has_country_flag = CAN_mg_contract_ntc_p1_done }
+            NOT = { has_country_flag = CAN_mg_contract_ntc_p1_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_ntc_p1_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 1 compare = equals } }
+    }
+    cost = 20
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_ntc_p1_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { AND = { has_stability > 0.45 has_war_support > 0.25 } }
+            CAN_mg_contract_ntc_p1_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_ntc_p1_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_ntc_p1_active
+        set_country_flag = CAN_mg_contract_ntc_p1_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dmw_p1 - phase 1 selectable contract
+CAN_mg_contract_dmw_p1 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 1 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p1_done }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p1_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dmw_p1_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 1 compare = equals } }
+    }
+    cost = 30
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dmw_p1_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_political_power > 100 }
+            CAN_mg_contract_dmw_p1_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dmw_p1_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dmw_p1_active
+        set_country_flag = CAN_mg_contract_dmw_p1_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_mtc_p1 - phase 1 selectable contract
+CAN_mg_contract_mtc_p1 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 1 compare = equals }
+        NOT = { has_country_flag = CAN_mg_small_arms_active }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+            NOT = { has_country_flag = CAN_mg_small_arms_active }
+            NOT = { has_country_flag = CAN_mg_contract_mtc_p1_done }
+            NOT = { has_country_flag = CAN_mg_contract_mtc_p1_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_mtc_p1_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 1 compare = equals } }
+    }
+    cost = 20
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_mtc_p1_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_factories > 35 }
+            CAN_mg_contract_mtc_p1_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_mtc_p1_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_mtc_p1_active
+        set_country_flag = CAN_mg_contract_mtc_p1_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_cpr_p2 - phase 2 selectable contract
+CAN_mg_contract_cpr_p2 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p2_done }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p2_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_cpr_p2_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 2 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_cpr_p2_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_civilian_factories > 35 }
+            CAN_mg_contract_cpr_p2_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_cpr_p2_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_cpr_p2_active
+        set_country_flag = CAN_mg_contract_cpr_p2_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dsc_p2 - phase 2 selectable contract
+CAN_mg_contract_dsc_p2 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p2_done }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p2_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dsc_p2_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 2 compare = equals } }
+    }
+    cost = 30
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dsc_p2_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_factories > 45 }
+            CAN_mg_contract_dsc_p2_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dsc_p2_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dsc_p2_active
+        set_country_flag = CAN_mg_contract_dsc_p2_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_pgc_p2 - phase 2 selectable contract
+CAN_mg_contract_pgc_p2 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p2_done }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p2_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_pgc_p2_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 2 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_pgc_p2_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_civilian_factories > 40 }
+            CAN_mg_contract_pgc_p2_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_pgc_p2_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_pgc_p2_active
+        set_country_flag = CAN_mg_contract_pgc_p2_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_ntc_p2 - phase 2 selectable contract
+CAN_mg_contract_ntc_p2 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+        NOT = { has_country_flag = CAN_mg_vickers_active }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+            NOT = { has_country_flag = CAN_mg_vickers_active }
+            NOT = { has_country_flag = CAN_mg_contract_ntc_p2_done }
+            NOT = { has_country_flag = CAN_mg_contract_ntc_p2_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_ntc_p2_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 2 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_ntc_p2_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_stability > 0.60 }
+            CAN_mg_contract_ntc_p2_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_ntc_p2_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_ntc_p2_active
+        set_country_flag = CAN_mg_contract_ntc_p2_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dmw_p2 - phase 2 selectable contract
+CAN_mg_contract_dmw_p2 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p2_done }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p2_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dmw_p2_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 2 compare = equals } }
+    }
+    cost = 35
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dmw_p2_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_political_power > 200 }
+            CAN_mg_contract_dmw_p2_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dmw_p2_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dmw_p2_active
+        set_country_flag = CAN_mg_contract_dmw_p2_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_mtc_p2 - phase 2 selectable contract
+CAN_mg_contract_mtc_p2 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+        NOT = { has_country_flag = CAN_mg_small_arms_active }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+            NOT = { has_country_flag = CAN_mg_small_arms_active }
+            NOT = { has_country_flag = CAN_mg_contract_mtc_p2_done }
+            NOT = { has_country_flag = CAN_mg_contract_mtc_p2_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_mtc_p2_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 2 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_mtc_p2_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_military_factories > 10 }
+            CAN_mg_contract_mtc_p2_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_mtc_p2_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_mtc_p2_active
+        set_country_flag = CAN_mg_contract_mtc_p2_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_cpr_p3 - phase 3 selectable contract
+CAN_mg_contract_cpr_p3 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p3_done }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p3_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_cpr_p3_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 3 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_cpr_p3_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_war_support > 0.40 }
+            CAN_mg_contract_cpr_p3_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_cpr_p3_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_cpr_p3_active
+        set_country_flag = CAN_mg_contract_cpr_p3_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dsc_p3 - phase 3 selectable contract
+CAN_mg_contract_dsc_p3 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p3_done }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p3_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dsc_p3_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 3 compare = equals } }
+    }
+    cost = 30
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dsc_p3_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_equipment = { light_tank_chassis > 50 } }
+            CAN_mg_contract_dsc_p3_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dsc_p3_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dsc_p3_active
+        set_country_flag = CAN_mg_contract_dsc_p3_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_pgc_p3 - phase 3 selectable contract
+CAN_mg_contract_pgc_p3 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p3_done }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p3_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_pgc_p3_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 3 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_pgc_p3_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_stability > 0.55 }
+            CAN_mg_contract_pgc_p3_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_pgc_p3_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_pgc_p3_active
+        set_country_flag = CAN_mg_contract_pgc_p3_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_vickers_p3 - phase 3 selectable contract
+CAN_mg_contract_vickers_p3 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+        has_country_flag = CAN_mg_vickers_active
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+            has_country_flag = CAN_mg_vickers_active
+            NOT = { has_country_flag = CAN_mg_contract_vickers_p3_done }
+            NOT = { has_country_flag = CAN_mg_contract_vickers_p3_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_vickers_p3_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 3 compare = equals } }
+    }
+    cost = 35
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_vickers_p3_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_military_factories > 15 }
+            CAN_mg_contract_vickers_p3_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_vickers_p3_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_vickers_p3_active
+        set_country_flag = CAN_mg_contract_vickers_p3_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dmw_p3 - phase 3 selectable contract
+CAN_mg_contract_dmw_p3 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p3_done }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p3_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dmw_p3_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 3 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dmw_p3_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_equipment = { light_tank_chassis > 40 } }
+            CAN_mg_contract_dmw_p3_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dmw_p3_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dmw_p3_active
+        set_country_flag = CAN_mg_contract_dmw_p3_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_smallarms_p3 - phase 3 selectable contract
+CAN_mg_contract_smallarms_p3 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+        has_country_flag = CAN_mg_small_arms_active
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+            has_country_flag = CAN_mg_small_arms_active
+            NOT = { has_country_flag = CAN_mg_contract_smallarms_p3_done }
+            NOT = { has_country_flag = CAN_mg_contract_smallarms_p3_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_smallarms_p3_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 3 compare = equals } }
+    }
+    cost = 30
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_smallarms_p3_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_equipment = { infantry_equipment > 500 } }
+            CAN_mg_contract_smallarms_p3_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_smallarms_p3_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_smallarms_p3_active
+        set_country_flag = CAN_mg_contract_smallarms_p3_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_cpr_p4 - phase 4 selectable contract
+CAN_mg_contract_cpr_p4 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 1 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p4_done }
+            NOT = { has_country_flag = CAN_mg_contract_cpr_p4_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_cpr_p4_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 4 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_cpr_p4_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_military_factories > 20 }
+            CAN_mg_contract_cpr_p4_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_cpr_p4_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_cpr_p4_active
+        set_country_flag = CAN_mg_contract_cpr_p4_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dsc_p4 - phase 4 selectable contract
+CAN_mg_contract_dsc_p4 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 2 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p4_done }
+            NOT = { has_country_flag = CAN_mg_contract_dsc_p4_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dsc_p4_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 4 compare = equals } }
+    }
+    cost = 35
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dsc_p4_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_equipment = { light_tank_chassis > 150 } }
+            CAN_mg_contract_dsc_p4_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dsc_p4_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dsc_p4_active
+        set_country_flag = CAN_mg_contract_dsc_p4_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_pgc_p4 - phase 4 selectable contract
+CAN_mg_contract_pgc_p4 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 3 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p4_done }
+            NOT = { has_country_flag = CAN_mg_contract_pgc_p4_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_pgc_p4_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 4 compare = equals } }
+    }
+    cost = 25
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_pgc_p4_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_stability > 0.60 }
+            CAN_mg_contract_pgc_p4_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_pgc_p4_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_pgc_p4_active
+        set_country_flag = CAN_mg_contract_pgc_p4_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_vickers_p4 - phase 4 selectable contract
+CAN_mg_contract_vickers_p4 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+        has_country_flag = CAN_mg_vickers_active
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 4 compare = equals }
+            has_country_flag = CAN_mg_vickers_active
+            NOT = { has_country_flag = CAN_mg_contract_vickers_p4_done }
+            NOT = { has_country_flag = CAN_mg_contract_vickers_p4_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_vickers_p4_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 4 compare = equals } }
+    }
+    cost = 40
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_vickers_p4_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_equipment = { light_tank_chassis > 200 } }
+            CAN_mg_contract_vickers_p4_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_vickers_p4_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_vickers_p4_active
+        set_country_flag = CAN_mg_contract_vickers_p4_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_dmw_p4 - phase 4 selectable contract
+CAN_mg_contract_dmw_p4 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 5 compare = equals }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p4_done }
+            NOT = { has_country_flag = CAN_mg_contract_dmw_p4_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_dmw_p4_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 4 compare = equals } }
+    }
+    cost = 30
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_dmw_p4_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_military_factories > 25 }
+            CAN_mg_contract_dmw_p4_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_dmw_p4_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_dmw_p4_active
+        set_country_flag = CAN_mg_contract_dmw_p4_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# CAN_mg_contract_smallarms_p4 - phase 4 selectable contract
+CAN_mg_contract_smallarms_p4 = {
+    icon = GFX_decision_mission_icon
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+        has_country_flag = CAN_mg_small_arms_active
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_mg_selected_company value = 6 compare = equals }
+            has_country_flag = CAN_mg_small_arms_active
+            NOT = { has_country_flag = CAN_mg_contract_smallarms_p4_done }
+            NOT = { has_country_flag = CAN_mg_contract_smallarms_p4_active }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_contract_smallarms_p4_goal_tt }
+    }
+    cancel_trigger = {
+        NOT = { check_variable = { var = CAN_minigame_phase value = 4 compare = equals } }
+    }
+    cost = 40
+    days_mission_timeout = 365
+    selectable_mission = yes
+    is_good = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_contract_smallarms_p4_active
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { AND = { has_equipment = { infantry_equipment > 1000 } has_equipment = { artillery_equipment > 200 } } }
+            CAN_mg_contract_smallarms_p4_success_effect = yes
+        }
+        else = {
+            CAN_mg_contract_smallarms_p4_fail_effect = yes
+        }
+        clr_country_flag = CAN_mg_contract_smallarms_p4_active
+        set_country_flag = CAN_mg_contract_smallarms_p4_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+# ---------------- Broad phase objectives ----------------
+CAN_mg_mission_confidence = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+            NOT = { has_country_flag = CAN_mg_mission_confidence_active }
+            NOT = { has_country_flag = CAN_mg_mission_confidence_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_confidence_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_confidence_active
+        add_stability = 0.02
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_stability > 0.55 }
+            add_stability = 0.05
+            add_ideas = CAN_mg_confidence_bonus
+            add_to_variable = { CAN_cpr_score = 10 }
+            add_to_variable = { CAN_dsc_score = 10 }
+            add_to_variable = { CAN_pgc_score = 10 }
+            add_to_variable = { CAN_ntc_score = 10 }
+            add_to_variable = { CAN_dmw_score = 10 }
+            add_to_variable = { CAN_mtc_score = 10 }
+        }
+        else = {
+            add_to_variable = { CAN_cpr_score = -5 }
+            add_to_variable = { CAN_dsc_score = -5 }
+            add_to_variable = { CAN_pgc_score = -5 }
+            add_to_variable = { CAN_ntc_score = -5 }
+            add_to_variable = { CAN_dmw_score = -5 }
+            add_to_variable = { CAN_mtc_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_confidence_active
+        set_country_flag = CAN_mg_mission_confidence_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mission_solvency_drive = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+            NOT = { has_country_flag = CAN_mg_mission_solvency_drive_active }
+            NOT = { has_country_flag = CAN_mg_mission_solvency_drive_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_solvency_drive_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = less_than }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_solvency_drive_active
+        add_to_variable = { CAN_pgc_score = 5 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = {
+                AND = {
+                    check_variable = { var = CAN_cpr_score value = 45 compare = greater_than_or_equals }
+                    check_variable = { var = CAN_dsc_score value = 45 compare = greater_than_or_equals }
+                    check_variable = { var = CAN_pgc_score value = 45 compare = greater_than_or_equals }
+                    check_variable = { var = CAN_ntc_score value = 45 compare = greater_than_or_equals }
+                    check_variable = { var = CAN_dmw_score value = 45 compare = greater_than_or_equals }
+                    check_variable = { var = CAN_mtc_score value = 45 compare = greater_than_or_equals }
+                }
+            }
+            add_stability = 0.03
+            add_to_variable = { CAN_cpr_score = 8 }
+            add_to_variable = { CAN_dsc_score = 8 }
+            add_to_variable = { CAN_pgc_score = 8 }
+            add_to_variable = { CAN_ntc_score = 8 }
+            add_to_variable = { CAN_dmw_score = 8 }
+            add_to_variable = { CAN_mtc_score = 8 }
+        }
+        else = {
+            add_to_variable = { CAN_cpr_score = -5 }
+            add_to_variable = { CAN_dsc_score = -5 }
+            add_to_variable = { CAN_pgc_score = -5 }
+            add_to_variable = { CAN_ntc_score = -5 }
+            add_to_variable = { CAN_dmw_score = -5 }
+            add_to_variable = { CAN_mtc_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_solvency_drive_active
+        set_country_flag = CAN_mg_mission_solvency_drive_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mission_dam_project = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+            NOT = { has_country_flag = CAN_mg_mission_dam_project_active }
+            NOT = { has_country_flag = CAN_mg_mission_dam_project_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_dam_project_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_dam_project_active
+        add_to_variable = { CAN_cpr_score = 5 }
+        add_to_variable = { CAN_pgc_score = 5 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_civilian_factories > 35 }
+            random_owned_controlled_state = {
+                limit = { free_building_slots = { building = infrastructure size > 0 } }
+                add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+            }
+            add_ideas = CAN_mg_power_project
+            add_to_variable = { CAN_cpr_score = 10 }
+            add_to_variable = { CAN_dsc_score = 10 }
+            add_to_variable = { CAN_pgc_score = 10 }
+            add_to_variable = { CAN_ntc_score = 10 }
+            add_to_variable = { CAN_dmw_score = 10 }
+            add_to_variable = { CAN_mtc_score = 10 }
+        }
+        else = {
+            add_to_variable = { CAN_cpr_score = -5 }
+            add_to_variable = { CAN_dsc_score = -5 }
+            add_to_variable = { CAN_pgc_score = -5 }
+            add_to_variable = { CAN_ntc_score = -5 }
+            add_to_variable = { CAN_dmw_score = -5 }
+            add_to_variable = { CAN_mtc_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_dam_project_active
+        set_country_flag = CAN_mg_mission_dam_project_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mission_industrial_rebuild = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+            NOT = { has_country_flag = CAN_mg_mission_industrial_rebuild_active }
+            NOT = { has_country_flag = CAN_mg_mission_industrial_rebuild_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_industrial_rebuild_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 2 compare = equals }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_industrial_rebuild_active
+        add_to_variable = { CAN_dsc_score = 5 }
+        add_to_variable = { CAN_dmw_score = 5 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { num_of_factories > 45 }
+            random_owned_controlled_state = {
+                limit = { free_building_slots = { building = industrial_complex size > 0 } }
+                add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+            }
+            add_ideas = CAN_mg_industrial_reset
+            add_to_variable = { CAN_cpr_score = 10 }
+            add_to_variable = { CAN_dsc_score = 10 }
+            add_to_variable = { CAN_pgc_score = 10 }
+            add_to_variable = { CAN_ntc_score = 10 }
+            add_to_variable = { CAN_dmw_score = 10 }
+            add_to_variable = { CAN_mtc_score = 10 }
+        }
+        else = {
+            add_to_variable = { CAN_cpr_score = -5 }
+            add_to_variable = { CAN_dsc_score = -5 }
+            add_to_variable = { CAN_pgc_score = -5 }
+            add_to_variable = { CAN_ntc_score = -5 }
+            add_to_variable = { CAN_dmw_score = -5 }
+            add_to_variable = { CAN_mtc_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_industrial_rebuild_active
+        set_country_flag = CAN_mg_mission_industrial_rebuild_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mission_vickers_rearm = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_vickers_active
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            has_country_flag = CAN_mg_vickers_active
+            check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+            NOT = { has_country_flag = CAN_mg_mission_vickers_rearm_active }
+            NOT = { has_country_flag = CAN_mg_mission_vickers_rearm_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_vickers_rearm_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_vickers_active
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_vickers_rearm_active
+        add_to_variable = { CAN_ntc_score = 5 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_equipment = { light_tank_chassis > 49 } }
+            add_to_variable = { CAN_ntc_score = 15 }
+            add_war_support = 0.03
+            add_ideas = CAN_mg_vickers_bonus
+        }
+        else = {
+            add_to_variable = { CAN_ntc_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_vickers_rearm_active
+        set_country_flag = CAN_mg_mission_vickers_rearm_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mission_small_arms_rearm = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_small_arms_active
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            has_country_flag = CAN_mg_small_arms_active
+            check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+            NOT = { has_country_flag = CAN_mg_mission_small_arms_rearm_active }
+            NOT = { has_country_flag = CAN_mg_mission_small_arms_rearm_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_small_arms_rearm_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        has_country_flag = CAN_mg_small_arms_active
+        check_variable = { var = CAN_minigame_phase value = 3 compare = equals }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_small_arms_rearm_active
+        add_to_variable = { CAN_mtc_score = 5 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = {
+                AND = {
+                    has_equipment = { infantry_equipment > 499 }
+                    has_equipment = { artillery_equipment > 99 }
+                }
+            }
+            add_to_variable = { CAN_mtc_score = 15 }
+            add_war_support = 0.03
+            add_ideas = CAN_mg_small_arms_bonus
+        }
+        else = {
+            add_to_variable = { CAN_mtc_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_small_arms_rearm_active
+        set_country_flag = CAN_mg_mission_small_arms_rearm_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mission_armour_stockpile = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+            NOT = { has_country_flag = CAN_mg_mission_armour_stockpile_active }
+            NOT = { has_country_flag = CAN_mg_mission_armour_stockpile_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_armour_stockpile_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_armour_stockpile_active
+        add_to_variable = { CAN_dsc_score = 5 }
+        add_to_variable = { CAN_dmw_score = 5 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = { has_equipment = { light_tank_chassis > 149 } }
+            add_to_variable = { CAN_dsc_score = 15 }
+            add_to_variable = { CAN_dmw_score = 15 }
+            add_to_variable = { CAN_ntc_score = 10 }
+            add_war_support = 0.04
+            add_ideas = CAN_mg_armoured_output
+        }
+        else = {
+            add_to_variable = { CAN_dsc_score = -5 }
+            add_to_variable = { CAN_dmw_score = -5 }
+            add_to_variable = { CAN_ntc_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_armour_stockpile_active
+        set_country_flag = CAN_mg_mission_armour_stockpile_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+CAN_mg_mission_infantry_stockpile = {
+    icon = generic_industry
+    activation = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    available = {
+        hidden_trigger = {
+            has_completed_focus = CAN_rowell_sirois_commission
+            check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+            NOT = { has_country_flag = CAN_mg_mission_infantry_stockpile_active }
+            NOT = { has_country_flag = CAN_mg_mission_infantry_stockpile_done }
+        }
+        custom_trigger_tooltip = { tooltip = CAN_mg_mission_infantry_stockpile_goal_tt }
+    }
+    visible = {
+        has_completed_focus = CAN_rowell_sirois_commission
+        check_variable = { var = CAN_minigame_phase value = 4 compare = equals }
+    }
+    days_mission_timeout = 365
+    selectable_mission = no
+    fire_only_once = yes
+    complete_effect = {
+        set_country_flag = CAN_mg_mission_infantry_stockpile_active
+        add_to_variable = { CAN_cpr_score = 5 }
+        add_to_variable = { CAN_pgc_score = 5 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+    timeout_effect = {
+        if = {
+            limit = {
+                AND = {
+                    has_equipment = { infantry_equipment > 999 }
+                    has_equipment = { artillery_equipment > 199 }
+                }
+            }
+            add_to_variable = { CAN_mtc_score = 15 }
+            add_to_variable = { CAN_pgc_score = 10 }
+            add_to_variable = { CAN_cpr_score = 10 }
+            add_war_support = 0.04
+            add_ideas = CAN_mg_infantry_output
+        }
+        else = {
+            add_to_variable = { CAN_mtc_score = -5 }
+            add_to_variable = { CAN_pgc_score = -5 }
+            add_to_variable = { CAN_cpr_score = -5 }
+        }
+        clr_country_flag = CAN_mg_mission_infantry_stockpile_active
+        set_country_flag = CAN_mg_mission_infantry_stockpile_done
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
+
+# ---------------- Debug ----------------
+CAN_mg_debug_anschluss = {
+    icon = generic_industry
+    visible = { tag = CAN }
+    available = { NOT = { has_country_flag = CAN_mg_rearm_choice_made } }
+    cost = 1
+    fire_only_once = yes
+    complete_effect = {
+        CAN_mg_expire_contracts_p1_effect = yes
+        CAN_mg_expire_contracts_p2_effect = yes
+        CAN_mg_expire_contracts_p3_effect = yes
+        set_country_flag = CAN_mg_rearm_event_fired
+        set_variable = { CAN_minigame_phase = 3 }
+        country_event = { id = CAN_minigame.10 days = 1 }
+        add_to_variable = { CAN_recovery_ui_tick = 1 }
+    }
+}
 }
