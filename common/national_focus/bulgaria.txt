@@ -138,6 +138,11 @@ focus_tree = {
 	focus = {
 		id = BUL_approach_italy
 		icon = GFX_focus_befriend_italy
+		available = {
+			ITA = {
+				has_completed_focus = ITA_balkan_ambition
+			}
+		}
 		relative_position_id = BUL_negotiate_bulgarian_rearmament
 		x = 2
 		y = 1
@@ -187,6 +192,11 @@ focus_tree = {
 				var = BUL_politics_stability
 				value = 0.1
 				tooltip = BUL_stab_gain_tt
+			}
+			add_to_variable = {
+				var = BUL_politics_war_support
+				value = 0.1
+				tooltip = BUL_war_support_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_war_support = 0.05
@@ -282,6 +292,8 @@ focus_tree = {
 			custom_effect_tooltip = BUL_support_imro_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_stability = -0.1
+			add_war_support = 0.15
+			add_political_power = 100
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = BUL_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -331,7 +343,6 @@ focus_tree = {
 					}			
 				}
 			}
-			add_political_power = 100
 		}
 	}
 
@@ -361,6 +372,10 @@ focus_tree = {
 				var = BUL_politics_pp_gain
 				value = 0.1
 				tooltip = BUL_pp_gain_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			BUL = {
+				retire_character = BUL_damian_velchev
 			}
 		}
 	}
@@ -596,7 +611,7 @@ focus_tree = {
 			custom_effect_tooltip = BUL_politics_and_economy_modifier_tt
 			add_to_variable = {
 				var = BUL_politics_stability_weekly
-				value = -0.0025
+				value = -0.002
 				tooltip = BUL_weekly_stab_gain_tt
 			}
 			add_to_variable = {
@@ -612,7 +627,6 @@ focus_tree = {
 						ideology = despotism
 
 						traits = {
-							hardened_officer
 							old_coup_maker
 						}
 					}
@@ -735,16 +749,20 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_stability = 0.2
 			add_political_power = 300
-			every_unit_leader = {
-				limit = {
-					has_trait = trait_BUL_tsar_loyalist
-					OR = {
-						is_field_marshal = yes
-						is_army_leader = yes
+			BUL = {
+				every_character = {
+					limit = {
+						has_trait = trait_BUL_tsar_loyalist
+						OR = {
+							is_field_marshal = yes
+							is_army_leader = yes
+						}
+					}
+					BUL = {
+						retire_character = PREV
 					}
 				}
-				retire_character = THIS
-			}			
+			}		
 		}
 	}
 
@@ -857,6 +875,9 @@ focus_tree = {
 	focus = {
 		id = BUL_white_emigre_legions
 		icon = GFX_focus_SOV_patriarch_of_all_russia
+		available = {
+			date > 1941.1.1
+		}
 		relative_position_id = BUL_military_dictatorship
 		x = 0
 		y = 1
@@ -1121,7 +1142,7 @@ focus_tree = {
 		cost = 7
 		completion_reward = {
 			every_owned_state = {
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 			}
 			if = {
 				limit = {
@@ -2272,6 +2293,7 @@ focus_tree = {
 			}
 			add_manpower = -3000
 			add_ideas = BUL_volunteers_in_spain_nationalist
+			custom_effect_tooltip = BUL_support_the_spanish_coup_tt
 			set_rule = { can_send_volunteers = yes }
 		}
 	}
@@ -2286,7 +2308,7 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_acquire_modern_tools
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = BUL_armed_forces_modifier_tt
 			add_to_variable = {
@@ -2318,7 +2340,7 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_national_military_academy
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = BUL_armed_forces_modifier_tt
 			add_to_variable = {
@@ -2338,7 +2360,7 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_acquire_modern_tools
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			mio:BUL_fabrika_hercules = {
 				add_mio_size = 2
@@ -2370,7 +2392,7 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_reorganize_the_military_industry
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = available_mio_tt
 			show_mio_tooltip = GER_opel_organization
@@ -2401,7 +2423,7 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_war_logistics
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			set_technology = {     
 				tech_recon = 1                 

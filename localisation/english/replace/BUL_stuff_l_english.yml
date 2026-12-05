@@ -1,6 +1,4 @@
 ﻿l_english:
-  BUL_fabrika_hercules:0 "Fabrika \"Hercules\""
-  BUL_third_bulgarian_empire_state_modifier:0 "Third Bulgarian Empire"
   BUL_neutrality:0 "Tsardom of Bulgaria"
   BUL_neutrality_DEF:0 "The Tsardom of Bulgaria"
   BUL_zveno_neutrality:0 "Bulgarian Directory"
@@ -11,6 +9,8 @@
   BUL_democratic_DEF:0 "The Republic of Bulgaria"
   BUL_communism:0 "People's Republic of Bulgaria"
   BUL_communism_DEF:0 "The People's Republic of Bulgaria"
+  BUL_fabrika_hercules:0 "Fabrika \"Hercules\""
+  BUL_third_bulgarian_empire_state_modifier:0 "Third Bulgarian Empire"
   BUL_legacy_of_1934:0 "Legacy of 1934"
   BUL_return_of_zveno:0 "Return of Zveno"
   BUL_purge_tsar_loyalists:0 "Purge Tsar Loyalists"
@@ -48,7 +48,7 @@
   BUL_russophilia_2:0 "Russophilia"
   BUL_russophilia_2_desc:0 "The memory of Russia's role in the liberation of Bulgaria still lives on in the collective psyche of the Bulgarian people."
   BUL_russophilia_3:0 "Returning the Favour"
-  BUL_russophilia_3_desc:0 "As Russia paved the way for our eventual liberation from Ottoman tyranny, we too must liberate Russia from the plague of Bolshevism!"
+  BUL_russophilia_3_desc:0 "As Russia paved the way for our eventual liberation from Ottoman oppression, we too must liberate Russia from the plague of Bolshevism."
   BUL_politics_and_economy:0 "Bulgarian Politics and Economy"
   BUL_armed_forces:0 "Bulgarian Armed Forces"
   BUL_armed_forces_modifier_tt:0 "Modify §YBulgarian Armed Forces§! by:\n"
@@ -152,8 +152,6 @@
   new_BUL.1.d:0 "TSAR BORIS III MET ADOLF HITLER AND IS NOW DEAD. STRANGE STUFF INDEED. LET's PICK A SUCCESSOR."
   new_BUL.1.a:0 "Bring Ferdinand back from exile"
   new_BUL.1.b:0 "Form a Regency Council for the young Simeon"
-  new_BUL.1.c:0 "Let's just die"
-  BUL_adolf_heinz_beckerle:0 "Adolf-Heinz Beckerle"
 
 
 

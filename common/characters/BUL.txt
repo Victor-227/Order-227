@@ -3,14 +3,6 @@ characters = {
 	#######################
 	### COUNTRY LEADERS ###
 	#######################
-	BUL_adolf_heinz_beckerle = { #GERMAN TAKEOVER PATH.
-		name = BUL_adolf_heinz_beckerle
-		portraits = {
-			civilian = {
-				large = GFX_portrait_GER_adolf_hitler
-			}
-		}
-	}
 
 	BUL_boris_iii = {
 		instance = {
@@ -616,14 +608,6 @@ characters = {
 					has_dlc = "Battle for the Bosporus"
 					original_tag = BUL
 				}
-				available = {
-					NOT = {
-						has_completed_focus = BUL_join_the_tripartite_pact
-					}
-					NOT = {
-						has_government = fascism
-					}
-				}
 				traits = {
 					army_chief_drill_2
 				}
@@ -1007,20 +991,10 @@ characters = {
 				has_dlc = "Battle for the Bosporus"
 				original_tag = BUL
 			}
-			available = {
-				has_country_flag = BUL_zveno_bolstered_flag
-			}
 			traits = {
 				air_chief_safety_2
 			}
 			cost = 100
-			ai_will_do = {
-				factor = 1.000
-				modifier = {
-					factor = 0.100
-					BUL_save_money_for_decisions = yes
-				}
-			}
 		}
 		name = BUL_gancho_manchev
 		portraits = {
@@ -1030,37 +1004,6 @@ characters = {
 		}
 	}
 
-	BUL_zachari_zachariev = {
-		advisor = {
-			slot = air_chief
-			idea_token = BUL_zachari_zachariev
-			allowed = {
-				has_dlc = "Battle for the Bosporus"
-				original_tag = BUL
-			}
-			available = {
-				has_government = communism
-				has_country_flag = BUL_back_from_the_scw_flag
-			}
-			traits = {
-				air_chief_ground_support_3
-			}
-			cost = 200
-			ai_will_do = {
-				factor = 1.000
-				modifier = {
-					factor = 0.100
-					BUL_save_money_for_decisions = yes
-				}
-			}
-		}
-		name = BUL_zachari_zachariev
-		portraits = {
-			army = {
-				small = "GFX_idea_bul_zachari_zachariev"
-			}
-		}
-	}
 
 #############################
 ### MILITARY HIGH COMMAND ###
@@ -1344,9 +1287,18 @@ characters = {
 			cost = 100
 		}
 		name = BUL_stoyan_trendafilov
+		corps_commander = {
+			traits = { panzer_leader trait_reckless harsh_leader trait_BUL_zveno_member }
+			skill = 3
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 2
+			logistics_skill = 2
+		}
 		portraits = {
 			army = {
 				small = "GFX_idea_bul_stoyan_trendafilov"
+				large = "GFX_portrait_GER_walter_model" #temporary
 			}
 		}
 	}
@@ -1383,6 +1335,59 @@ characters = {
 ##         #######  ######## ####    ##    ####  ######  ##     ## ########    ##     ## ########     ###    ####  ######   #######  ##     ##  ######  
 
 
+	BUL_generic_silent_workhorse = { #give xhem a name later
+		name = "Pavel Gruev"
+		advisor = {
+			slot = political_advisor
+			traits = { silent_workhorse }
+		}
+		portraits = {
+			army = {
+				small = GFX_portrait_NOR_johan_nygaardsvold_small
+			}
+		}		
+	}
+
+	BUL_generic_prince_of_terror = {
+		name = "Petar Gabrovski"
+		advisor = {
+			slot = political_advisor
+			traits = { prince_of_terror }
+		}
+		portraits = {
+			army = {
+				small = GFX_portrait_GER_heinrich_himmler_small
+			}
+		}
+	}
+
+	BUL_generic_compassionate_gentleman = {
+		name = "Stefan I"
+		advisor = {
+			slot = political_advisor
+			traits = { compassionate_gentleman }
+		}
+		portraits = {
+			army = {
+				small = GFX_idea_SOV_patriarch_sergy
+			}
+		}
+	}
+
+	BUL_elin_pelin = {
+		name = "Elin Pelin"
+		advisor = {
+			slot = political_advisor
+			traits = { popular_figurehead }
+		}
+
+		portraits = {
+			army = {
+				small = GFX_portrait_GER_joseph_goebbels_small
+			}
+		}
+	}
+	
 	BUL_georgi_ivanov_kyoseivanov = {
 		instance = {
 			allowed = {
@@ -1588,28 +1593,8 @@ characters = {
 				has_dlc = "Battle for the Bosporus"
 				original_tag = BUL
 			}
-			available = {
-				NOT = {
-					has_completed_focus = BUL_oppose_the_royal_dictatorship 
-				}
-			}
 			traits = {
 				fascist_demagogue 
-			}
-			ai_will_do = {
-				base = 1.000
-				modifier = {
-					factor = 3.000
-					BUL_is_fascist_axis_ai = yes 
-				}
-				modifier = {
-					factor = 0
-					OR = {
-						BUL_is_monarchist_ferdinand_ai = yes
-						BUL_is_historical_ai = yes
-					}
-					NOT = { has_completed_focus = BUL_illusions_of_a_non_partisan_system }
-				}
 			}
 		}
 		name = BUL_ivan_dochev
@@ -1629,24 +1614,10 @@ characters = {
 				original_tag = BUL
 			}
 			available = {
-				has_country_flag = BUL_appointed_nsm_members_flag 
-				NOT = {
-					has_government = communism 
-				}
+				has_completed_focus = BUL_crush_the_communists
 			}
 			traits = {
 				statism_adept 
-			}
-			ai_will_do = {
-				base = 3.000
-				modifier = {
-					factor = 0
-					OR = {
-						BUL_is_monarchist_ferdinand_ai = yes
-						BUL_is_historical_ai = yes
-					}
-					NOT = { has_completed_focus = BUL_illusions_of_a_non_partisan_system }
-				}
 			}
 		}
 		name = BUL_aleksandar_tsankov
@@ -1669,23 +1640,10 @@ characters = {
 				original_tag = BUL
 			}
 			available = {
-				has_completed_focus = BUL_appoint_right_wing_ministers 
-				NOT = {
-					has_government = democratic 
-				}
-				NOT = {
-					has_government = communism 
-				}
+				has_completed_focus = BUL_return_of_zveno
 			}
 			traits = {
 				nazi_sympathizer 
-			}
-			ai_will_do = {
-				base = 1.000
-				modifier = {
-					factor = 2.000
-					BUL_is_fascist_axis_ai = yes 
-				}
 			}
 		}
 		name = BUL_nikola_zhekov

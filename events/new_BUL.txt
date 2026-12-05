@@ -49,29 +49,4 @@ country_event = {
 			name = "Tsar Simeon Loyalists"
 		}
 	}
-
-	option = {
-		name = new_BUL.1.c
-		set_party_name = {
-			ideology = fascism
-			long_name = "Oberkommando der Wehrmacht"
-			name = "OKW"
-		}	
-		set_politics = {
-			ruling_party = fascism
-			elections_allowed = no
-		}
-		BUL_adolf_heinz_beckerle = {
-			add_country_leader_role = {
-				country_leader = {
-					expire = 1965.1.1
-					ideology = nazism
-					traits = {
-						GER_reichskommissar_trait
-					}
-				}
-				promote_leader = yes
-			}
-		}
-	}
 }

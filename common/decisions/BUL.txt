@@ -91,6 +91,8 @@ BUL_rearmament_cat = {
 				value = 0.05
 				tooltip = BUL_output_gain_tt
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_manpower = 40000
 			add_to_variable = {
 				BUL_fast_rearmament_2 = 1
 			}
@@ -275,7 +277,13 @@ BUL_rearmament_cat = {
 				tooltip = BUL_output_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
-			add_ideas = volunteer_only
+			add_manpower = 40000
+			IF = {
+				limit = {
+					has_idea = disarmed_nation
+				}
+				add_ideas = volunteer_only
+			}
 		}
 	}
 
@@ -330,6 +338,7 @@ BUL_rearmament_cat = {
 				tooltip = BUL_weekly_stab_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
+			add_war_support = 0.1
 			add_political_power = 300
 		}
 
@@ -438,27 +447,27 @@ BUL_foreign_industry = {
 			custom_effect_tooltip = BUL_foreign_industry_modifier_tt
 			add_to_variable = {
 				var = BUL_foreign_industry_output
-				value = 0.015
+				value = 0.01
 				tooltip = BUL_foreign_industry_output_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_base_eff
-				value = 0.01
+				value = 0.008
 				tooltip = BUL_foreign_industry_base_eff_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_pp
-				value = -0.05
+				value = -0.03
 				tooltip = BUL_foreign_industry_pp_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_construction
-				value = -0.01
+				value = -0.0075
 				tooltip = BUL_foreign_industry_construction_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_cgs
-				value = 0.01
+				value = 0.009
 				tooltip = BUL_foreign_industry_cgs_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt

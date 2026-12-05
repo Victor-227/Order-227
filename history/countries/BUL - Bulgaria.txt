@@ -1,7 +1,8 @@
 ﻿capital = 48
 
 oob = "BUL_1936"
-
+set_stability = 0.5
+set_war_support = 0.2
 # Starting tech
 set_technology = { #VANILLA & DLC
 	infantry_weapons = 1
@@ -156,7 +157,7 @@ set_variable = {
 	var = BUL_foreign_industry_base_eff value = -0.02
 }
 add_ideas = BUL_russophilia_1
-
+add_ideas = disarmed_nation
 BUL = {
 	add_dynamic_modifier = {
 		modifier = BUL_politics_and_economy
@@ -188,7 +189,6 @@ recruit_character = BUL_trifon_trifonov
 recruit_character = BUL_sava_ivanov
 recruit_character = BUL_vladimir_stoychev
 recruit_character = BUL_stoyan_stoyanov
-recruit_character = BUL_zachari_zachariev
 recruit_character = BUL_stefan_tsanev
 recruit_character = BUL_kiril_dimitrov_yanchulev
 recruit_character = BUL_georgi_petsov
@@ -214,5 +214,9 @@ recruit_character = BUL_ferdinand_i #Starts as empty, can become country leader 
 recruit_character = BUL_regency_council #Starts as empty, can become country leader later (tons of versions! :D)
 recruit_character = BUL_nikola_nakov #Starts as empty, can become unit leader later
 recruit_character = BUL_adolf_heinz_beckerle #appeasement from hoi4 
+recruit_character = BUL_generic_silent_workhorse
+recruit_character = BUL_generic_prince_of_terror
+recruit_character = BUL_generic_compassionate_gentleman
+recruit_character = BUL_elin_pelin
 
 activate_advisor = BUL_georgi_ivanov_kyoseivanov
