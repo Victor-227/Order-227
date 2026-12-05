@@ -25,21 +25,25 @@
  ENG_parliament_economy_modifier_desc:0 "Reflects Special Areas relief spending, pre-war Treasury austerity keeping defense firms under-funded, and cumulative economic legislation passed through the House of Commons."
  ENG_labour_concessions_idea:0 "Concessions to the Labour Benches"
  ENG_labour_concessions_idea_desc:0 "Temporary welfare and wage concessions granted to win Labour votes in the House of Commons."
+ ENG_arms_for_spain_modifier:0 "Arms for Spain"
+ ENG_arms_for_spain_modifier_desc:0 "Parliament has lifted the arms embargo on Spain. British arms, and British volunteers, flow to the Republic until the war in Spain is decided."
 
  ### ACTIVE INCIDENT BANNER ###
  ENG_ACTIVE_INCIDENT_TITLE:0 "[ENG_GetActiveIncidentTitle]"
  ENG_INCIDENT_TITLE_RHINELAND:0 "§YPARLIAMENTARY INCIDENT:§! The Rhineland Crisis (1936)"
+ ENG_INCIDENT_TITLE_ABDICATION:0 "§YPARLIAMENTARY INCIDENT:§! The Abdication Crisis (1936)"
+ ENG_INCIDENT_TITLE_SCW:0 "§YPARLIAMENTARY INCIDENT:§! The Spanish Civil War"
  ENG_INCIDENT_TITLE_NONE:0 "§7PARLIAMENTARY INCIDENT: None Active§!"
 
  ENG_ACTIVE_INCIDENT_DAYS:0 "[ENG_GetActiveIncidentDays]"
- ENG_INCIDENT_DAYS_RHINELAND:0 "Days remaining: §Y[?days_mission_timeout@ENG_rhineland_mission]§!"
+ ENG_INCIDENT_DAYS_ACTIVE:0 "Days remaining: §Y[?days_mission_timeout@ENG_incident_mission]§!"
  ENG_INCIDENT_DAYS_NONE:0 "§7In Recess§!"
 
  ### PARLIAMENT MISSIONS ###
  ENG_parliament_decisions_cat:0 "House of Commons"
  ENG_parliament_decisions_cat_desc:0 "Active parliamentary divisions and incident countdowns."
- ENG_rhineland_mission:0 "Division: The Rhineland Crisis"
- ENG_rhineland_mission_desc:0 "The House of Commons is debating Britain's response to the remilitarisation of the Rhineland. Open the Parliament menu from the Political tab to choose a stance and sway MPs before the division closes."
+ ENG_incident_mission:0 "Division in the House of Commons"
+ ENG_incident_mission_desc:0 "The House of Commons is debating a parliamentary incident. Open the Parliament menu from the Political tab to choose a stance and sway MPs before the division closes."
 
  ENG_FINALIZE_VOTE_BTN:0 "Pass Motion"
  ENG_FINALIZE_VOTE_TT:0 "§YCall the Division Early§!\n\nRequires at least §Y250§! Aye votes and §Y30 days§! of debate (<= 60 days remaining).\n- §G308+ Ayes:§! Passes cleanly.\n- §Y250-307 Ayes:§! Minority pass (§R-5 Confidence§!).\n- §RBelow 250 Ayes:§! Motion fails if unresolved at timeout (§R-5 Confidence§!, no reward)."
@@ -72,6 +76,8 @@
  ### BOTTOM MIDDLE: ACTIVE INCIDENT STANCE OPTIONS ###
  ENG_ACTIVE_INCIDENT_QUESTION:0 "[ENG_GetActiveIncidentQuestion]"
  ENG_INCIDENT_Q_RHINELAND:0 "German troops have entered the Rhineland. Choose your stance (swapping later: 20 PP, -2 Conf., 30d lock):"
+ ENG_INCIDENT_Q_ABDICATION:0 "The King intends to marry Mrs Simpson. Choose your stance (swapping later: 20 PP, -2 Conf., 30d lock):"
+ ENG_INCIDENT_Q_SCW:0 "Spain has descended into civil war. Choose your stance (swapping later: 20 PP, -2 Conf., 30d lock):"
  ENG_INCIDENT_Q_NONE:0 "Complete an Incident focus in the National Focus tree to trigger a debate in the House."
 
  ENG_INCIDENT_OPT_1_TEXT:0 "[ENG_GetStance1Text]"
@@ -93,6 +99,21 @@
  ENG_RHINELAND_STANCE_3_TEXT:0 "§YStance III: League Sanctions & Staff Talks§!\n§G+7% WS, +1 Mil, +15 Army XP, +4% Mil Speed§!, §R-5% Stab§!"
  ENG_RHINELAND_STANCE_3_TT:0 "§YLeague Sanctions & Anglo-French Staff Talks§!\nPush for economic sanctions and open joint staff planning with Paris.\n\n§GOn Resolution:§! +7% War Support, +1 Military Factory, +15 Army XP, +4% Mil Factory Construction Speed, §R-5% Stability§!\n§7Support: Hawks 80%, Libs 35%, Tory Est. 20%, Labour 20%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
 
+ ENG_ABDICATION_STANCE_1_TEXT:0 "§YStance I: The Instrument of Abdication§!\n§G+5% Stab, +50 PP, +20 Naval XP§!"
+ ENG_ABDICATION_STANCE_1_TT:0 "§YThe Instrument of Abdication§!\nThe King must choose between the Crown and Mrs Simpson. Should he choose her, he abdicates and the Duke of York succeeds to the throne as George VI, to be crowned with a grand Coronation Fleet Review at Spithead.\n\n§GOn Resolution:§! +5% Stability, +50 PP, +20 Naval XP\n§7Support: Tory Est. 90%, Libs 85%, Labour 80%, Hawks 50%, Others 30%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_ABDICATION_STANCE_2_TEXT:0 "§YStance II: A Morganatic Marriage§!\n§G+1 Civ (South Wales), +3% Civ Speed§!"
+ ENG_ABDICATION_STANCE_2_TT:0 "§YA Morganatic Marriage§!\nEdward VIII keeps the throne and marries Mrs Simpson, who becomes his wife but not Queen. The King holds the Government to his promise to the unemployed of the South Wales valleys: \"Something must be done.\"\n\n§GOn Resolution:§! +1 Civilian Factory in Wales, +3% Civ Factory Construction Speed\n§7Support: Hawks 75%, Others 50%, Libs 40%, Tory Est. 25%, Labour 20%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_SCW_STANCE_1_TEXT:0 "§YStance I: Non-Intervention§!\n§G+3% Stab, +30 PP, -1% Consumer Goods§!"
+ ENG_SCW_STANCE_1_TT:0 "§YNon-Intervention§!\nUphold the Non-Intervention Agreement and chair its Committee in London. An arms embargo on both sides keeps Britain out of the war, while British firms keep trading with whichever side holds the mines and ports.\n\n§GOn Resolution:§! +3% Stability, +30 PP, -1% Consumer Goods\n§7Support: Tory Est. 90%, Hawks 55%, Labour 40%, Libs 30%, Others 10%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_SCW_STANCE_2_TEXT:0 "§YStance II: The Nyon Patrols§!\n§G+2% WS, +25 Naval XP, +4% Dockyard Speed§!"
+ ENG_SCW_STANCE_2_TT:0 "§YThe Nyon Patrols§!\nKeep the embargo, but send the Royal Navy to hunt down the 'pirate' submarines sinking merchant ships in the Mediterranean.\n\n§GOn Resolution:§! +2% War Support, +25 Naval XP, +4% Dockyard Construction Speed\n§7Support: Hawks 85%, Libs 65%, Tory Est. 50%, Labour 50%, Others 40%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
+ ENG_SCW_STANCE_3_TEXT:0 "§YStance III: Arms for Spain§!\n§G+1 Volunteer Div., +35 Army XP, +3% WS, +5% MIO Funds§!, §R-3% Stab§!"
+ ENG_SCW_STANCE_3_TT:0 "§YArms for Spain§!\nLift the embargo and let British arms firms sell to the Spanish Republic, its lawful government, as Labour and the Liberals demand.\n\n§GOn Resolution:§! +1 Max Volunteer Division (until the Spanish Civil War ends), +35 Army XP, +3% War Support, +5% MIO Funds Gain, §R-3% Stability§!\n§7Support: Labour 85%, Others 80%, Libs 75%, Hawks 30%, Tory Est. 5%§!\n§7(Swapping stance later costs 20 PP, -2 Confidence, 30d cooldown)§!"
+
  ### BOTTOM RIGHT: INCIDENT ARCHIVE (DISPLAY ONLY) ###
  ENG_INCIDENT_ARCHIVE_HEADER:0 "Incident Archive"
  ENG_ARCHIVE_ENTRY_1:0 "[ENG_GetArchive1Text]"
@@ -100,10 +121,17 @@
  ENG_ARCHIVE_ENTRY_3:0 "[ENG_GetArchive3Text]"
 
  ENG_ARCHIVE_EMPTY:0 "§7No recorded division yet.§!"
- ENG_ARCH_RHINELAND_1:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[ACQUIESCENCE]§!"
- ENG_ARCH_RHINELAND_2:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[LEAGUE PROTEST]§!"
- ENG_ARCH_RHINELAND_3:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §G[SANCTIONS & TALKS]§!"
- ENG_ARCH_RHINELAND_FAIL:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §R[DEFEATED]§!"
+ ENG_ARCH_RHINELAND_1:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §GACQUIESCENCE§!"
+ ENG_ARCH_RHINELAND_2:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §GLEAGUE PROTEST§!"
+ ENG_ARCH_RHINELAND_3:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §GSANCTIONS & TALKS§!"
+ ENG_ARCH_RHINELAND_FAIL:0 "§Y1936: Rhineland Crisis§!\n§7Action:§! §RDEFEATED§!"
+ ENG_ARCH_ABDICATION_1:0 "§Y1936: Abdication Crisis§!\n§7Action:§! §GABDICATION§!"
+ ENG_ARCH_ABDICATION_2:0 "§Y1936: Abdication Crisis§!\n§7Action:§! §GMORGANATIC MARRIAGE§!"
+ ENG_ARCH_ABDICATION_FAIL:0 "§Y1936: Abdication Crisis§!\n§7Action:§! §RDEFEATED§!"
+ ENG_ARCH_SCW_1:0 "§Y1937: Spanish Civil War§!\n§7Action:§! §GNON-INTERVENTION§!"
+ ENG_ARCH_SCW_2:0 "§Y1937: Spanish Civil War§!\n§7Action:§! §GNYON PATROLS§!"
+ ENG_ARCH_SCW_3:0 "§Y1937: Spanish Civil War§!\n§7Action:§! §GARMS FOR SPAIN§!"
+ ENG_ARCH_SCW_FAIL:0 "§Y1937: Spanish Civil War§!\n§7Action:§! §RDEFEATED§!"
 
 
  ### ROOT FOCUS ###
@@ -135,12 +163,14 @@
 
  ENG_incident_abdication:0 "The Abdication Crisis"
  ENG_incident_abdication_desc:0 "King Edward VIII's intention to marry Wallis Simpson has sparked a constitutional crisis. Parliament, the Dominions, and the Cabinet must resolve the succession without fracturing national unity."
+ ENG_START_ABDICATION_INCIDENT_TT:0 "Triggers the §YAbdication§! incident in the §YHouse of Commons§! (lasts §Y90 days§!)."
 
  ENG_econ_trunk_roads_act:0 "The Trunk Roads Act"
  ENG_econ_trunk_roads_act_desc:0 "Placing Britain's major arterial highways under central Ministry of Transport control accelerates national road modernization and military logistics across the Home Islands."
 
  ENG_incident_spanish_civil_war:0 "The Spanish Civil War Crisis"
  ENG_incident_spanish_civil_war_desc:0 "As civil war engulfs Spain, Labour MPs demand aid for the Republic while Conservatives fear broader ideological entanglement. Parliament must set Britain's policy on non-intervention."
+ ENG_START_SCW_INCIDENT_TT:0 "Triggers the §YSpanish Civil War§! incident in the §YHouse of Commons§! (lasts §Y90 days§!)."
 
  ENG_econ_special_areas_act:0 "Special Areas Reconstruction Act"
  ENG_econ_special_areas_act_desc:0 "Targeted Treasury loans and tax incentives revive depressed industrial regions in Wales, Scotland, and Northern England - boosting civilian output while winning grateful MPs in the Commons."

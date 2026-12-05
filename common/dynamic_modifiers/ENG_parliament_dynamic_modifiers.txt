@@ -19,3 +19,12 @@ ENG_parliament_economy_modifier = {
 	consumer_goods_expected_value = ENG_econ_consumer_goods
 	military_industrial_organization_funds_gain = ENG_econ_mio_funds_gain
 }
+
+# Spanish Civil War incident - Arms for Spain: +1 volunteer division until the war in Spain ends
+ENG_arms_for_spain_modifier = {
+	enable = { always = yes }
+	remove_trigger = { has_global_flag = scw_over }
+	icon = GFX_idea_generic_volunteer_expedition_bonus
+
+	send_volunteer_size = 1
+}

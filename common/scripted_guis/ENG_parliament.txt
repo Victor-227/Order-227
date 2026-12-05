@@ -151,7 +151,29 @@ scripted_gui = {
 
 			finalize_vote_btn_click_enabled = {
 				check_variable = { ENG_total_aye > 249 }
-				check_variable = { days_mission_timeout@ENG_rhineland_mission < 61 }
+				check_variable = { days_mission_timeout@ENG_incident_mission < 61 }
+			}
+
+			# Glowing border on the currently selected stance
+			incident_option_1_glow_visible = {
+				has_country_flag = ENG_incident_active
+				check_variable = { ENG_selected_stance = 1 }
+			}
+			incident_option_2_glow_visible = {
+				has_country_flag = ENG_incident_active
+				check_variable = { ENG_selected_stance = 2 }
+			}
+			incident_option_3_glow_visible = {
+				has_country_flag = ENG_incident_active
+				check_variable = { ENG_selected_stance = 3 }
+			}
+
+			# Abdication Crisis (incident 2) only has two stances
+			incident_option_3_btn_visible = {
+				NOT = { check_variable = { ENG_active_incident_id = 2 } }
+			}
+			incident_option_3_text_visible = {
+				NOT = { check_variable = { ENG_active_incident_id = 2 } }
 			}
 
 			incident_option_1_btn_click_enabled = {
@@ -180,6 +202,7 @@ scripted_gui = {
 
 			incident_option_3_btn_click_enabled = {
 				has_country_flag = ENG_incident_active
+				NOT = { check_variable = { ENG_active_incident_id = 2 } }
 				NOT = { check_variable = { ENG_selected_stance = 3 } }
 				OR = {
 					NOT = { has_country_flag = ENG_stance_chosen }

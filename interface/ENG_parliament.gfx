@@ -37,6 +37,16 @@ spriteTypes = {
 		noOfFrames = 2
 	}
 
+	# Pulsing gold border shown on the currently selected stance (8 frames of 360x62)
+	spriteType = {
+		name = "GFX_parliament_stance_glow"
+		texturefile = "gfx/interface/parliament/parliament_stance_glow.dds"
+		noOfFrames = 8
+		animation_rate_fps = 6
+		looping = yes
+		alwaystransparent = yes
+	}
+
 	spriteType = {
 		name = "GFX_parliament_archive_entry_bg"
 		texturefile = "gfx/interface/parliament/parliament_archive_entry_bg.dds"

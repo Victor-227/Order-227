@@ -3156,17 +3156,18 @@ focus_tree = {
 		prerequisite = { focus = ROM_rile_up_the_farmers }
 
 		allow_branch = {
-			if = {
-				limit = {
-					has_game_rule = {
-						rule = obsolete_focus_branches_visibility
-						option = HIDE
-					}
-				}
-				NOT = {
-					has_completed_focus = ROM_the_general_election
-				}
-			}
+			#if = {
+			#	limit = {
+			#		has_game_rule = {
+			#			rule = obsolete_focus_branches_visibility
+			#			option = HIDE
+			#		}
+			#	}
+			#	NOT = {
+			#		has_completed_focus = ROM_the_general_election
+			#	}
+			#}
+			always = no
 		}
 
 		completion_reward = {
@@ -6095,7 +6096,7 @@ focus = {
 	icon = GFX_focus_ROM_finalize_tax_reforms
 
 	relative_position_id = ROM_the_new_kingdom
-	x = 23
+	x = 14  ### old value was 23, swap it back to 23 when fascist tree is added
 	y = 0
 
 	cost = 5

@@ -27,7 +27,7 @@ ENG_update_confidence_modifier = {
 	set_variable = { ENG_conf_mod_advisor_cost = conf_scale }
 	multiply_variable = { ENG_conf_mod_advisor_cost = -0.20 }
 
-	force_update_dynamic_modifier = { modifier = ENG_parliament_confidence_modifier }
+	force_update_dynamic_modifier = yes
 }
 
 # Ensures the UK economic dynamic modifier is attached and refreshed
@@ -38,7 +38,7 @@ ENG_ensure_economy_modifier = {
 		}
 		add_dynamic_modifier = { modifier = ENG_parliament_economy_modifier }
 	}
-	force_update_dynamic_modifier = { modifier = ENG_parliament_economy_modifier }
+	force_update_dynamic_modifier = yes
 }
 
 # Maps party seats onto the 300-left (Government) + 300-right (Opposition) visual chamber grids
@@ -324,9 +324,11 @@ ENG_reroll_liberal_other_nays = {
 }
 
 # ==================================================
-# INCIDENT #1: THE RHINELAND CRISIS
+# GENERIC INCIDENT START
+# Usage: set_temp_variable = { ENG_incident_to_start = <id> } ENG_start_incident = yes
+# Incident IDs: 1 = Rhineland Crisis, 2 = Abdication Crisis
 # ==================================================
-ENG_start_rhineland_incident = {
+ENG_start_incident = {
 	set_country_flag = ENG_incident_active
 	clr_country_flag = ENG_stance_chosen
 	clr_country_flag = ENG_stance_change_cd
@@ -334,9 +336,9 @@ ENG_start_rhineland_incident = {
 	clr_country_flag = ENG_sway_labour_used
 	clr_country_flag = ENG_sway_liberals_used
 
-	set_variable = { ENG_active_incident_id = 1 }
+	set_variable = { ENG_active_incident_id = ENG_incident_to_start }
 	set_variable = { ENG_selected_stance = 0 }
-	activate_mission = ENG_rhineland_mission
+	activate_mission = ENG_incident_mission
 
 	# Reset vote tallies
 	set_variable = { ENG_tory_est_aye = 0 }
@@ -366,6 +368,24 @@ ENG_select_stance_1 = {
 		set_variable = { ENG_liberal_aye_weight = 35 }
 		set_variable = { ENG_other_aye_weight = 30 }
 	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 2 } }
+		# Abdication Stance 1: Abdication - The Duke of York succeeds as George VI
+		set_variable = { ENG_tory_est_aye_weight = 90 }
+		set_variable = { ENG_tory_hawks_aye_weight = 50 }
+		set_variable = { ENG_labour_aye_weight = 80 }
+		set_variable = { ENG_liberal_aye_weight = 85 }
+		set_variable = { ENG_other_aye_weight = 30 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 3 } }
+		# Spanish Civil War Stance 1: Non-Intervention
+		set_variable = { ENG_tory_est_aye_weight = 90 }
+		set_variable = { ENG_tory_hawks_aye_weight = 55 }
+		set_variable = { ENG_labour_aye_weight = 40 }
+		set_variable = { ENG_liberal_aye_weight = 30 }
+		set_variable = { ENG_other_aye_weight = 10 }
+	}
 
 	ENG_roll_all_parties_votes = yes
 }
@@ -381,6 +401,24 @@ ENG_select_stance_2 = {
 		set_variable = { ENG_tory_hawks_aye_weight = 55 }
 		set_variable = { ENG_labour_aye_weight = 45 }
 		set_variable = { ENG_liberal_aye_weight = 60 }
+		set_variable = { ENG_other_aye_weight = 40 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 2 } }
+		# Abdication Stance 2: Morganatic Marriage - Edward VIII remains King
+		set_variable = { ENG_tory_est_aye_weight = 25 }
+		set_variable = { ENG_tory_hawks_aye_weight = 75 }
+		set_variable = { ENG_labour_aye_weight = 20 }
+		set_variable = { ENG_liberal_aye_weight = 40 }
+		set_variable = { ENG_other_aye_weight = 50 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 3 } }
+		# Spanish Civil War Stance 2: The Nyon Patrols
+		set_variable = { ENG_tory_est_aye_weight = 50 }
+		set_variable = { ENG_tory_hawks_aye_weight = 85 }
+		set_variable = { ENG_labour_aye_weight = 50 }
+		set_variable = { ENG_liberal_aye_weight = 65 }
 		set_variable = { ENG_other_aye_weight = 40 }
 	}
 
@@ -400,11 +438,21 @@ ENG_select_stance_3 = {
 		set_variable = { ENG_liberal_aye_weight = 35 }
 		set_variable = { ENG_other_aye_weight = 20 }
 	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 3 } }
+		# Spanish Civil War Stance 3: Arms for Spain
+		set_variable = { ENG_tory_est_aye_weight = 5 }
+		set_variable = { ENG_tory_hawks_aye_weight = 30 }
+		set_variable = { ENG_labour_aye_weight = 85 }
+		set_variable = { ENG_liberal_aye_weight = 75 }
+		set_variable = { ENG_other_aye_weight = 80 }
+	}
 
 	ENG_roll_all_parties_votes = yes
 }
 
 # Resolves active incident after 90 days (or early finalization after 30+ days if >= 250 Ayes)
+# Note: the -5 Confidence on minority passes / failures below is generic and applies to every incident
 ENG_resolve_active_incident = {
 	if = {
 		limit = { has_country_flag = ENG_incident_active }
@@ -487,6 +535,91 @@ ENG_resolve_active_incident = {
 					ENG_ensure_economy_modifier = yes
 				}
 			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 2 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# Abdication: George VI takes the throne
+					set_country_flag = ENG_edward_viii_abdicated
+					add_stability = 0.05
+					add_political_power = 50
+					# Coronation Fleet Review at Spithead (May 1937)
+					navy_experience = 20
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# Morganatic Marriage: Edward VIII remains King - "Something must be done" for South Wales
+					set_country_flag = ENG_edward_viii_morganatic_marriage
+					# Public works for the depressed areas
+					add_to_variable = { ENG_econ_civ_speed = 0.03 }
+					ENG_ensure_economy_modifier = yes
+					if = {
+						limit = {
+							122 = {
+								is_owned_and_controlled_by = ENG
+								free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+							}
+						}
+						122 = {
+							add_extra_state_shared_building_slots = 1
+							add_building_construction = {
+								type = industrial_complex
+								level = 1
+								instant_build = yes
+							}
+						}
+					}
+					else = {
+						random_owned_controlled_state = {
+							limit = {
+								is_core_of = ENG
+								free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+							}
+							add_extra_state_shared_building_slots = 1
+							add_building_construction = {
+								type = industrial_complex
+								level = 1
+								instant_build = yes
+							}
+						}
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 3 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# Non-Intervention: stay out, trade continues with both sides
+					set_country_flag = ENG_scw_non_intervention
+					add_stability = 0.03
+					add_political_power = 30
+					add_to_variable = { ENG_econ_consumer_goods = -0.01 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# The Nyon Patrols: Royal Navy hunts the "pirate" submarines in the Mediterranean
+					set_country_flag = ENG_scw_nyon_patrols
+					add_war_support = 0.02
+					navy_experience = 25
+					add_to_variable = { ENG_econ_dockyard_speed = 0.04 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 3 } }
+					# Arms for Spain: lift the embargo and sell arms to the Republic
+					set_country_flag = ENG_scw_arms_for_spain
+					add_war_support = 0.03
+					add_stability = -0.03
+					army_experience = 35
+					add_to_variable = { ENG_econ_mio_funds_gain = 0.05 }
+					ENG_ensure_economy_modifier = yes
+					if = {
+						limit = { NOT = { has_global_flag = scw_over } }
+						add_dynamic_modifier = { modifier = ENG_arms_for_spain_modifier }
+					}
+				}
+			}
 
 			# Passing with 250-307 (below 308 majority) costs -5 Government Confidence
 			if = {
@@ -510,8 +643,8 @@ ENG_resolve_active_incident = {
 		clr_country_flag = ENG_sway_labour_used
 		clr_country_flag = ENG_sway_liberals_used
 		if = {
-			limit = { has_active_mission = ENG_rhineland_mission }
-			remove_mission = ENG_rhineland_mission
+			limit = { has_active_mission = ENG_incident_mission }
+			remove_mission = ENG_incident_mission
 		}
 		set_variable = { ENG_active_incident_id = 0 }
 		set_variable = { ENG_selected_stance = 0 }

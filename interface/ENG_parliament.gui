@@ -447,6 +447,12 @@ guiTypes = {
 				format = left
 				alwaystransparent = yes
 			}
+			iconType = {
+				name = "incident_option_1_glow"
+				spriteType = "GFX_parliament_stance_glow"
+				position = { x = 10 y = 44 }
+				alwaystransparent = yes
+			}
 
 			# Action Button 2
 			buttonType = {
@@ -466,6 +472,12 @@ guiTypes = {
 				format = left
 				alwaystransparent = yes
 			}
+			iconType = {
+				name = "incident_option_2_glow"
+				spriteType = "GFX_parliament_stance_glow"
+				position = { x = 10 y = 114 }
+				alwaystransparent = yes
+			}
 
 			# Action Button 3
 			buttonType = {
@@ -483,6 +495,12 @@ guiTypes = {
 				maxWidth = 336
 				maxHeight = 50
 				format = left
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "incident_option_3_glow"
+				spriteType = "GFX_parliament_stance_glow"
+				position = { x = 10 y = 184 }
 				alwaystransparent = yes
 			}
 		}

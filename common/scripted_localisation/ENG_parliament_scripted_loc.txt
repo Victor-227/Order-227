@@ -1,6 +1,7 @@
 ###########################################
 ### UK PARLIAMENT - SCRIPTED LOCALISATION #
 ###########################################
+# Incident IDs: 1 = Rhineland Crisis, 2 = Abdication Crisis, 3 = Spanish Civil War
 
 defined_text = {
 	name = ENG_GetActiveIncidentTitle
@@ -12,17 +13,32 @@ defined_text = {
 		localization_key = ENG_INCIDENT_TITLE_RHINELAND
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 2 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_ABDICATION
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_SCW
+	}
+	text = {
 		localization_key = ENG_INCIDENT_TITLE_NONE
 	}
 }
 
+# Generic: every incident runs on ENG_incident_mission
 defined_text = {
 	name = ENG_GetActiveIncidentDays
 	text = {
 		trigger = {
-			has_active_mission = ENG_rhineland_mission
+			has_active_mission = ENG_incident_mission
 		}
-		localization_key = ENG_INCIDENT_DAYS_RHINELAND
+		localization_key = ENG_INCIDENT_DAYS_ACTIVE
 	}
 	text = {
 		localization_key = ENG_INCIDENT_DAYS_NONE
@@ -39,6 +55,20 @@ defined_text = {
 		localization_key = ENG_INCIDENT_Q_RHINELAND
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 2 }
+		}
+		localization_key = ENG_INCIDENT_Q_ABDICATION
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_INCIDENT_Q_SCW
+	}
+	text = {
 		localization_key = ENG_INCIDENT_Q_NONE
 	}
 }
@@ -51,6 +81,20 @@ defined_text = {
 			check_variable = { ENG_active_incident_id = 1 }
 		}
 		localization_key = ENG_RHINELAND_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 2 }
+		}
+		localization_key = ENG_ABDICATION_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_SCW_STANCE_1_TEXT
 	}
 	text = {
 		localization_key = ENG_STANCE_NONE_TEXT
@@ -67,10 +111,25 @@ defined_text = {
 		localization_key = ENG_RHINELAND_STANCE_2_TEXT
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 2 }
+		}
+		localization_key = ENG_ABDICATION_STANCE_2_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_SCW_STANCE_2_TEXT
+	}
+	text = {
 		localization_key = ENG_STANCE_NONE_TEXT
 	}
 }
 
+# Incident 2 (Abdication) has no third stance - button and text are hidden in the scripted GUI
 defined_text = {
 	name = ENG_GetStance3Text
 	text = {
@@ -79,6 +138,13 @@ defined_text = {
 			check_variable = { ENG_active_incident_id = 1 }
 		}
 		localization_key = ENG_RHINELAND_STANCE_3_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_SCW_STANCE_3_TEXT
 	}
 	text = {
 		localization_key = ENG_STANCE_NONE_TEXT
@@ -95,6 +161,20 @@ defined_text = {
 		localization_key = ENG_RHINELAND_STANCE_1_TT
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 2 }
+		}
+		localization_key = ENG_ABDICATION_STANCE_1_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_SCW_STANCE_1_TT
+	}
+	text = {
 		localization_key = ENG_STANCE_NONE_TT
 	}
 }
@@ -109,6 +189,20 @@ defined_text = {
 		localization_key = ENG_RHINELAND_STANCE_2_TT
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 2 }
+		}
+		localization_key = ENG_ABDICATION_STANCE_2_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_SCW_STANCE_2_TT
+	}
+	text = {
 		localization_key = ENG_STANCE_NONE_TT
 	}
 }
@@ -121,6 +215,13 @@ defined_text = {
 			check_variable = { ENG_active_incident_id = 1 }
 		}
 		localization_key = ENG_RHINELAND_STANCE_3_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 3 }
+		}
+		localization_key = ENG_SCW_STANCE_3_TT
 	}
 	text = {
 		localization_key = ENG_STANCE_NONE_TT
@@ -180,6 +281,34 @@ defined_text = {
 		localization_key = ENG_ARCH_RHINELAND_FAIL
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 2 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_ABDICATION_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 2 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_ABDICATION_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 2 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_ABDICATION_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 3 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_SCW_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 3 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_SCW_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 3 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_SCW_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 3 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_SCW_FAIL
+	}
+	text = {
 		localization_key = ENG_ARCHIVE_EMPTY
 	}
 }
@@ -203,6 +332,34 @@ defined_text = {
 		localization_key = ENG_ARCH_RHINELAND_FAIL
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 2 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_ABDICATION_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 2 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_ABDICATION_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 2 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_ABDICATION_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 3 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_SCW_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 3 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_SCW_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 3 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_SCW_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 3 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_SCW_FAIL
+	}
+	text = {
 		localization_key = ENG_ARCHIVE_EMPTY
 	}
 }
@@ -224,6 +381,34 @@ defined_text = {
 	text = {
 		trigger = { check_variable = { ENG_archive_3_id = 1 } check_variable = { ENG_archive_3_result = 99 } }
 		localization_key = ENG_ARCH_RHINELAND_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 2 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_ABDICATION_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 2 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_ABDICATION_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 2 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_ABDICATION_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 3 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_SCW_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 3 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_SCW_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 3 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_SCW_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 3 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_SCW_FAIL
 	}
 	text = {
 		localization_key = ENG_ARCHIVE_EMPTY

@@ -1105,7 +1105,7 @@ technologies = {
 			factor = 1
 
 			modifier = {
-				factor = 2
+				factor = 8
 				OR = {
 					tag = ENG
 					tag = JAP
@@ -1296,7 +1296,7 @@ technologies = {
 
 		folder = {
 			name = mtgnavalfolder
-			position = {  x = 0 y = 8 }
+			position = {  x = 0 y = 5 }
 		}
 
 		ai_will_do = {
@@ -1344,19 +1344,19 @@ technologies = {
 
 		folder = {
 			name = mtgnavalfolder
-			position = {  x = 0 y = 14 }
+			position = {  x = 0 y = 8 }
 		}
 
 		ai_will_do = {
 			factor = 1
-
+			
 			modifier = {
 				factor = 0
-				date < 1938.1.1
+				date < 1939.1.1
 			}
 
 			modifier = {
-				factor = 4
+				factor = 3
 				OR = {
 					tag = ENG
 					tag = USA
@@ -2147,7 +2147,7 @@ early_ship_hull_carrier = {
 
 	sp_naval_proximity_fuze_tech = {
 		#HIDDEN EFFECT FOR THE PROXIMITY FUZE 
-		navy_anti_air_attack_factor = 0.25
+		navy_anti_air_attack_factor = 0.2
 		research_cost = 1
 		start_year = 1940
 		

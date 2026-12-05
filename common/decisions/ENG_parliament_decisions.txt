@@ -1,6 +1,7 @@
 ENG_parliament_decisions_cat = {
 
-	ENG_rhineland_mission = {
+	# Generic countdown for every parliamentary incident (started by ENG_start_incident, resolved by ENG_resolve_active_incident)
+	ENG_incident_mission = {
 		icon = generic_political_actions
 
 		allowed = {
@@ -26,7 +27,6 @@ ENG_parliament_decisions_cat = {
 		selectable_mission = no
 		days_mission_timeout = 90
 		is_good = no
-		fire_only_once = yes
 
 		timeout_effect = {
 			ENG_resolve_active_incident = yes
