@@ -20,10 +20,6 @@ ENG_vickers_armstrong_eng_organization = {
 				has_dlc = "Battle for the Bosporus"
 			}
 			AND = {
-				tag = BUL
-				has_dlc = "Battle for the Bosporus"
-			}
-			AND = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
 			}
@@ -49,7 +45,6 @@ ENG_vickers_armstrong_eng_organization = {
 		IF = {
 			limit = { 
 				OR = { 
-					FROM = { original_tag = BUL }
 					FROM = { original_tag = ETH }
 				}  
 			}
@@ -58,17 +53,6 @@ ENG_vickers_armstrong_eng_organization = {
 				FROM = {
 					has_country_flag = has_invited_vickers_mio_flag 
 				}
-			}
-		}
-		IF = {
-			limit = { FROM = { original_tag = BUL } } 
-			FROM = {
-				OR = {
-					is_subject = no
-					is_subject_of = ENG
-				}
-				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
 			}
 		}
 	}
@@ -137,10 +121,6 @@ ENG_vauxhall_organization = {
 				}
 			}
 			AND = {
-				tag = BUL
-				has_dlc = "Battle for the Bosporus"
-			}
-			AND = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
 			}
@@ -183,7 +163,6 @@ ENG_vauxhall_organization = {
 		IF = {
 			limit = { 
 				OR = { 
-					FROM = { original_tag = BUL }
 					FROM = { original_tag = ETH }
 				}  
 			}
@@ -192,17 +171,6 @@ ENG_vauxhall_organization = {
 				FROM = {
 					has_country_flag = has_invited_vauxhall_mio_flag 
 				}
-			}
-		}
-		IF = {
-			limit = { FROM = { original_tag = BUL } } 
-			FROM = {
-				OR = {
-					is_subject = no
-					is_subject_of = ENG
-				}
-				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
 			}
 		}
 		IF = {
@@ -380,10 +348,6 @@ ENG_yarrow_shipbuilders_organization = {
 	allowed = {	
 		OR = {
 			tag = ENG 
-			AND = {
-				tag = BUL
-				has_dlc = "Battle for the Bosporus"
-			}
 		}
 	}
 	
@@ -395,24 +359,6 @@ ENG_yarrow_shipbuilders_organization = {
 			}
 			FROM = { NOT = { has_war_with = ENG } }
 		}
-
-		IF = {
-			limit = { FROM = { original_tag = BUL } }
-			custom_trigger_tooltip = {
-				tooltip = has_invited_mio_tt
-				FROM = {
-					has_country_flag = has_invited_yarrow_mio_flag 
-				}
-			}
-			FROM = {
-				OR = {
-					is_subject = no
-					is_subject_of = ENG
-				}
-				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
-			}
-		}
 	}
 }
 
@@ -423,11 +369,6 @@ ENG_john_brown_organization = {
 	allowed = {	
 		OR = {
 			tag = ENG
-			AND = {
-				tag = BUL #This one is an additional option for Bulgaria with AAT 
-				has_dlc = "Battle for the Bosporus"
-			}
-
 			AND = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
@@ -621,10 +562,6 @@ ENG_fairey_aviation_organization = {
 		OR = {
 			tag = ENG 
 			AND = {
-				tag = BUL
-				has_dlc = "Battle for the Bosporus"
-			}
-			AND = {
 				tag = ETH
 				has_dlc = "By Blood Alone"
 			}
@@ -645,35 +582,6 @@ ENG_fairey_aviation_organization = {
 				FROM = { NOT = { original_tag = ENG } }
 			}
 			FROM = { NOT = { has_war_with = ENG } }
-		}
-
-		IF = {
-			limit = { FROM = { original_tag = BUL } }
-			custom_trigger_tooltip = {
-				tooltip = has_invited_mio_tt
-				FROM = {
-					has_country_flag = has_invited_fairey_aviation_mio_flag 
-				}
-			}
-			FROM = {
-				OR = {
-					is_subject = no
-					is_subject_of = ENG
-				}
-				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
-			}
-		}
-		ELSE_IF = {
-			limit = {
-				FROM = { original_tag = ETH }
-			}
-			custom_trigger_tooltip = {
-				tooltip = has_invited_mio_tt
-				FROM = {
-					has_country_flag = has_invited_fairey_aviation_mio_flag
-				}
-			}
 		}
 	}
 }
@@ -814,10 +722,6 @@ ENG_vauxhall_automotive_organization = {
 				has_dlc = "Death or Dishonor"
 			}
 			AND = {
-				tag = BUL
-				has_dlc = "Battle for the Bosporus"
-			}
-			AND = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
 			}
@@ -851,7 +755,6 @@ ENG_vauxhall_automotive_organization = {
 		IF = {
 			limit = {
 				OR = { 
-					FROM = { original_tag = BUL }
 					FROM = { original_tag = ETH }
 				}  
 			}
@@ -860,17 +763,6 @@ ENG_vauxhall_automotive_organization = {
 				FROM = {
 					has_country_flag = has_invited_vauxhall_mio_flag 
 				}
-			}
-		}
-		IF = {
-			limit = { FROM = { original_tag = BUL } }
-			FROM = {
-				OR = {
-					is_subject = no
-					is_subject_of = ENG
-				}
-				#is_in_faction_with = ENG
-				NOT = { has_completed_focus = BUL_nationalization }
 			}
 		}
 		IF = {

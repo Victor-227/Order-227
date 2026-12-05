@@ -1,0 +1,77 @@
+add_namespace = new_BUL
+
+country_event = {
+	id = new_BUL.1
+	title = new_BUL.1.t
+	desc = new_BUL.1.d
+	picture = GFX_report_event_bul_boris_with_hitler
+
+	is_triggered_only = yes
+
+	option = {
+		name = new_BUL.1.a
+		BUL_ferdinand_i = {
+			add_country_leader_role = {
+				country_leader = {
+					expire = 1965.1.1
+					ideology = despotism
+					traits = {
+						dreams_of_a_new_byzantium
+					}					
+				 }
+				 promote_leader = yes
+			}
+		}
+		set_party_name = {
+			ideology = neutrality
+			long_name = "Tsar Ferdinand Loyalists"
+			name = "Tsar Ferdinand Loyalists"
+		}
+	}
+
+	option = {
+		name = new_BUL.1.b
+		BUL_regency_council = {
+			add_country_leader_role = {
+				country_leader = {
+					expire = 1965.1.1
+					ideology = despotism
+					traits = {
+						elected_regency_council_pro_axis
+					}
+				}
+				promote_leader = yes
+			}
+		}
+		set_party_name = {
+			ideology = neutrality
+			long_name = "Tsar Simeon Loyalists"
+			name = "Tsar Simeon Loyalists"
+		}
+	}
+
+	option = {
+		name = new_BUL.1.c
+		set_party_name = {
+			ideology = fascism
+			long_name = "Oberkommando der Wehrmacht"
+			name = "OKW"
+		}	
+		set_politics = {
+			ruling_party = fascism
+			elections_allowed = no
+		}
+		BUL_adolf_heinz_beckerle = {
+			add_country_leader_role = {
+				country_leader = {
+					expire = 1965.1.1
+					ideology = nazism
+					traits = {
+						GER_reichskommissar_trait
+					}
+				}
+				promote_leader = yes
+			}
+		}
+	}
+}

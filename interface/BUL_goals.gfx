@@ -1,0 +1,6 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_idea_BUL_fabrika_hercules
+		texturefile = "gfx/interface/ideas/BUL/idea_fabrika_hercules.dds"
+	}
+}

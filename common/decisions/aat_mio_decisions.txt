@@ -1,0 +1,5 @@
+foreign_mio_decisions_category = {
+	#to stop this CATEGORY FROM SHOWING UP WHEN BULGARIA DOES CONTRACT FOREIGN INDUSTRIES
+	#THANK YOU.
+}
+

@@ -30,6 +30,9 @@ GER_porsche_organization = {
 				original_tag = IRQ 
 				has_dlc = "Graveyard of Empires"
 			}
+			AND = {
+				original_tag = BUL
+			}
 			NOR_AAT = yes
 		}
 	}
@@ -48,6 +51,12 @@ GER_porsche_organization = {
 				FROM = { original_tag = MEX }
 			}
 			FROM = { is_in_faction_with = GER }
+		}
+		IF = {
+			limit = {
+				FROM = {original_tag = BUL}
+			}
+			FROM = {has_completed_focus = BUL_contract_foreign_companies}
 		}
 		IF = {
 			limit = {
@@ -276,6 +285,9 @@ GER_henschel_organization = {
 				has_dlc = "Graveyard of Empires"
 				has_dlc = "Arms Against Tyranny"
 			}
+			AND = {
+				original_tag = BUL
+			}
 		}
 	}
 	
@@ -302,7 +314,6 @@ GER_henschel_organization = {
 		IF = {
 			limit = { 
 				OR = { 
-					FROM = { original_tag = BUL }
 					FROM = { original_tag = ETH } 
 				} 
 			}
@@ -315,19 +326,14 @@ GER_henschel_organization = {
 			
 		}
 		IF = {
-			limit = { FROM = { original_tag = BUL } } 
-			FROM = { 
-				OR = {
-					is_subject = no
-					is_subject_of = GER
-				}
-				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
-			}
-		}
-		IF = {
 			limit = { FROM = { original_tag = PER } }
 			FROM = { has_completed_focus = PER_german_tanks }
+		}
+		IF = {
+			limit = {
+				FROM = {original_tag = BUL}
+			}
+			FROM = { has_completed_focus = BUL_contract_foreign_companies }
 		}
 	}
 
@@ -515,6 +521,9 @@ GER_man_organization = {
 				original_tag = GRE
 				has_dlc = "Battle for the Bosporus"
 			}
+			AND = {
+				original_tag = BUL
+			}
 		}
 	}
 	
@@ -525,6 +534,12 @@ GER_man_organization = {
 				FROM = { NOT = { original_tag = GER } }
 			}
 			FROM = { NOT = { has_war_with = GER } }
+		}
+		IF = {
+			limit = {
+				FROM = {original_tag = BUL}
+			}
+			FROM = { has_completed_focus = BUL_contract_foreign_companies}
 		}
 	}
 
@@ -666,7 +681,8 @@ GER_alkett_organization = {
 	icon = GFX_idea_GER_alkett
 	
 	allowed = {	
-		original_tag = GER 
+		original_tag = GER
+		original_tag = BUL
 	}
 
 	tree_header_text = {
@@ -841,6 +857,9 @@ GER_daimler_benz_organization = {
 				original_tag = BEL
 				has_dlc = "Gotterdammerung"
 			}
+			AND = {
+				original_tag = BUL
+			}
 		}
 	}
 
@@ -871,6 +890,13 @@ GER_daimler_benz_organization = {
 			FROM = {
 				has_completed_focus = BEL_invite_german_tank_organization
 			}
+		}
+
+		IF = {
+			limit = {
+				FROM = { original_tag = BUL }
+			}
+			FROM = { has_completed_focus = BUL_contract_foreign_companies }
 		}
 	}
 
@@ -2363,32 +2389,6 @@ GER_heinkel_organization = {
 			}
 			FROM = { NOT = { has_war_with = GER } }
 		}
-
-		IF = {
-			limit = {
-				FROM = { original_tag = BUL }
-			}
-			custom_trigger_tooltip = {
-				tooltip = has_invited_mio_tt
-				FROM = {
-					has_country_flag = has_invited_heinkel_mio_flag
-				}
-			}
-			FROM = { 
-				OR = {
-					is_subject = no
-					is_subject_of = GER
-				}
-				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
-			}
-		}
-		ELSE_IF = {
-			limit = {
-				FROM = { original_tag = NOR }
-			}
-			FROM = { has_completed_focus = NOR_invite_german_engineers }
-		}
 	}
 
 	tree_header_text = {
@@ -3310,28 +3310,16 @@ GER_opel_organization = {
 			}
 			FROM = { NOT = { has_war_with = GER } }
 		}
-
-		IF = {
-			limit = { FROM = { original_tag = BUL } }
-			custom_trigger_tooltip = {
-				tooltip = has_invited_mio_tt
-				FROM = {
-					has_country_flag = has_invited_opel_mio_flag
-				}
-			}
-			FROM = { 
-				OR = {
-					is_subject = no
-					is_subject_of = GER
-				}
-				#is_in_faction_with = GER
-				NOT = { has_completed_focus = BUL_nationalization }
-			}
-		}
 		IF = {
 			limit = { FROM = { original_tag = ROM } }
 			FROM = { has_country_flag = GER_mot_chosen }
-		}	
+		}
+		IF = {
+			limit = {
+				FROM = { original_tag = BUL}
+			}
+			FROM = { has_completed_focus = BUL_contract_foreign_companies}
+		}
 	}
 
 	add_trait = {

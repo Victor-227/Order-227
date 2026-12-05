@@ -1,0 +1,498 @@
+ideas = {
+	country = {
+
+		BUL_army_restrictions_aat = {
+			#vanilla idea that causes 67 errors/tick because it's referenced in the equipment files
+			#remove references to this idea when other /units/equipment files are imported
+		}
+
+		BUL_buhovo_uranium_mines = {
+			picture = ast_all_in
+
+			allowed = {
+				original_tag = BUL
+				original_tag = GER
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+
+			modifier = {
+				production_speed_nuclear_reactor_factor = 0.1
+				nuclear_production_factor = 0.1
+				production_speed_nuclear_facility_factor = 0.05
+			}
+			research_bonus = {
+				nuclear = 0.05
+			}
+		}
+
+		BUL_variant_tactics = {
+			picture = man_five_year_plan_tank
+
+			allowed = {
+				original_tag = BUL
+			}
+			removal_cost = -1
+			
+			equipment_bonus = {
+				light_sp_artillery_brigade = {
+					soft_attack = 0.04
+					hard_attack = 0.04
+					breakthrough = -0.15
+				}
+			}
+			equipment_bonus = {
+				light_tank_destroyer_brigade = {
+					soft_attack = 0.04
+					hard_attack = 0.04
+					breakthrough = -0.15
+				}
+			}
+		}
+
+		BUL_retooled_industry = {
+			picture = man_five_year_plan_tank
+
+			allowed = {
+				original_tag = BUL
+			}
+
+			removal_cost = -1
+
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = 0.15
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = 0.15
+					instant = yes
+				}
+				support_equipment = {
+					build_cost_ic = 0.15
+					instant = yes
+				}
+			}
+		}
+
+		BUL_dvf_sopot_idea = {
+			picture = generic_artillery_regiments
+
+			allowed = {
+				original_tag = BUL
+			}
+
+			removal_cost = -1
+
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.1
+				}
+			}
+		}
+
+		BUL_dvf_sopot_idea_2 = {
+			picture = generic_artillery_regiments
+
+			allowed = {
+				original_tag = BUL
+			}
+
+			removal_cost = -1
+
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.1
+					instant = yes
+				}
+				anti_tank_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+				anti_air_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+
+		BUL_mechanised_effort = {
+			picture = FRA_motorized_focus
+
+			allowed = {
+				original_tag = BUL
+			}
+			removal_cost = -1
+
+			equipment_bonus = {
+				mechanized_equipment = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
+
+
+		BUL_volunteers_in_spain_nationalist = {
+			picture = FRA_scw_intervention_nationalists_focus
+
+			allowed = {
+				original_tag = BUL
+			}
+		
+			allowed_civil_war = {
+				tag = BUL
+			}
+			removal_cost = -1
+			
+			modifier = {
+				send_volunteer_divisions_required = -0.75
+				send_volunteer_size = 3
+				send_volunteers_tension = -1
+			} 
+		}		
+
+		BUL_russophilia_1 = {
+			allowed = {
+				original_tag = BUL
+			}
+			removal_cost = -1
+			picture = SOV_crowning_jewel_of_russia
+
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = -0.2
+			}
+
+			modifier = {
+				communism_drift = 0.04
+			}
+		}
+
+		BUL_russophilia_2 = {
+			allowed = {
+				original_tag = BUL
+			}
+			removal_cost = -1
+			picture = anti_soviet_pact
+
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = -0.05
+			}
+		}
+
+		BUL_russophilia_3 = {
+			allowed = {
+				original_tag = BUL
+			}
+			removal_cost = -1
+			picture = SOV_crowning_jewel_of_russia
+
+			targeted_modifier = {
+				tag = SOV
+				attack_bonus_against = 0.1
+			}
+
+			modifier = {
+				weekly_manpower = 100
+			}
+		}
+
+		BUL_aircraft_repair_facilities = {
+			picture = generic_bomber_production_diverted
+
+			allowed = {
+				original_tag = BUL
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}
+			
+			modifier = {
+				air_accidents_factor = -0.25
+				air_range_factor = 0.1
+			}
+		}
+
+		BUL_international_pilot_training_program = {
+			picture = generic_air_bonus
+
+			allowed = {
+				original_tag = BUL
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+
+			modifier = {
+				experience_gain_air = 0.05
+				experience_gain_air_factor = 0.5
+				air_training_xp_gain_factor = 0.1
+			}
+		}
+	}
+	
+	industrial_research = {
+
+		BUL_petrol_ad_ = {
+			name = BUL_petrol_ad
+
+			picture = bul_petrol_ad
+		
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}	
+			
+			research_bonus = {
+				synth_resources = 0.15
+				industry = 0.05
+			}
+			
+			traits = { refinery_concern }
+			
+			modifier = {
+				fuel_gain_factor_from_states = 0.1
+				production_oil_factor = 0.05
+			}
+		}
+
+
+		BUL_ira = {
+			name = BUL_ira
+
+			picture = bul_ira
+		
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+			
+			research_bonus = {
+				electronics = 0.15
+			}
+			
+			traits = { electronics_developer }
+
+			modifier = {
+				production_speed_radar_station_factor = 0.25
+			}
+		}
+
+		BUL_pirin = {
+			name = BUL_pirin
+
+			picture = bul_pirin
+		
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+			
+			research_bonus = {
+				industry = 0.15
+			}
+			
+			traits = { construction_company }
+		}
+	}
+
+	industrial_output = {
+		BUL_vulkan_cement = {
+			name = BUL_vulkan_cement
+			
+			picture = generic_industrial_concern_3
+		
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+			
+			traits = { generic_industrial_conglomerate }
+		}
+	}
+
+	materiel_research = {
+		
+		designer = yes
+		
+		BUL_dvf = { #DLC
+
+			picture = bul_darzhavna_voenna_fabrika
+			
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+			
+			research_bonus = {
+				infantry_weapons = 0.1
+			}
+			
+			traits = { infantry_equipment_manufacturer }
+			
+		}
+
+		BUL_dvf_sopot = { #DLC
+
+			picture = generic_artillery_manufacturer_1
+			
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+			
+			research_bonus = {
+				artillery = 0.1
+			}
+			
+			traits = { artillery_manufacturer }
+		}
+
+		BUL_german_materiel_designer = { #DLC
+			name = opel
+
+			picture = opel
+
+			cost = 75
+			
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+			
+			research_bonus = {
+				motorized_equipment = 0.15
+			}
+			
+			traits = { motorized_equipment_manufacturer }
+		}
+	}
+
+	tank_research = { 
+		
+		designer = yes
+		
+		BUL_german_tank_designer = { 
+			name = henschel
+
+			picture = henschel
+
+			cost = 100
+
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { fast_tank_manufacturer }
+		}
+	}
+	
+	industrial_theorist = {
+		BUL_dobri_bozhilov = {
+			name = BUL_dobri_bozhilov
+			picture = GFX_idea_bul_dobri_bozhilov
+			allowed = {
+				tag = BUL
+			}
+
+			traits = {
+				captain_of_industry
+			}
+		}
+
+		BUL_minister_of_war = {
+			name = BUL_hristo_lukov
+			allowed = {
+				tag = BUL
+			}
+
+			traits = {
+				war_industrialist
+			}
+		}
+
+	}
+
+	aircraft_research = {
+		
+		designer = yes
+
+		BUL_dar = { #DLC			
+			picture = bul_dar
+			
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+						
+			research_bonus = {
+				air_equipment = 0.1
+			}
+			
+			traits = { light_aircraft_manufacturer }
+		}
+
+		BUL_kaproni_bulgarski = { #DLC
+			
+			picture = bul_kaproni_bulgarski
+
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+						
+			research_bonus = {
+				air_equipment = 0.1
+			}
+			
+			traits = { CAS_manufacturer }
+
+			modifier = {
+				custom_modifier_tooltip = BUL_national_military_designer_upgrade_tt
+			}
+		}
+
+		BUL_german_aircraft_designer = { #DLC
+			name = heinkel
+
+			picture = heinkel
+
+			cost = 75
+
+			allowed = {
+				original_tag = BUL
+				has_dlc = "Battle for the Bosporus"
+			}
+						
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { heavy_aircraft_manufacturer }
+			
+		}
+	}
+}

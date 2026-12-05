@@ -1,0 +1,70 @@
+BUL_politics_and_economy = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_bul_second_national_catastrophe
+	stability_factor = BUL_politics_stability
+	stability_weekly = BUL_politics_stability_weekly
+	war_support_factor = BUL_politics_war_support
+	political_power_gain = BUL_politics_pp_gain
+	consumer_goods_expected_value = BUL_politics_cgs
+	production_speed_buildings_factor = BUL_politics_construction_speed
+	production_speed_industrial_complex_factor = BUL_politics_civ_construction_speed
+	production_speed_arms_factory_factor = BUL_politics_mil_construction_speed
+	fascism_drift = BUL_politics_fascism_drift
+	industrial_capacity_factory = BUL_politics_factory_output
+	research_speed_factor = BUL_politics_research_speed
+	production_factory_max_efficiency_factor = BUL_politics_efficiency_cap
+	production_factory_efficiency_gain_factor = BUL_politics_efficiency_growth
+	production_factory_start_efficiency_factor = BUL_politics_efficiency_base
+	local_resources_factor = BUL_politics_resource_gain_efficiency
+	local_building_slots_factor = BUL_politics_max_factories_in_state
+}
+
+BUL_armed_forces = {
+	enable = {
+		always = yes
+	}
+	icon = GFX_idea_bul_bulgarian_irredentism
+	weekly_manpower = BUL_army_weekly_manpower
+	minimum_training_level = BUL_army_minimum_training
+	land_reinforce_rate = BUL_army_reinforce_rate
+	conscription_factor = BUL_army_conscription
+	army_speed_factor = BUL_army_speed 
+	army_morale_factor = BUL_army_recovery_rate
+	army_org_factor = BUL_army_org
+	max_planning = BUL_army_max_planning
+	army_infantry_attack_factor = BUL_army_inf_attack
+	army_artillery_attack_factor = BUL_army_arty_attack
+	army_armor_attack_factor = BUL_army_armor_attack
+	army_fuel_consumption_factor = BUL_army_fuel_consumption
+	experience_gain_army_factor = BUL_army_army_xp
+	experience_gain_factor = BUL_army_experience_gain
+	experience_loss_factor = BUL_army_experience_loss
+	special_forces_min = BUL_army_sf_cap
+	supply_consumption_factor = BUL_army_supply
+
+}
+
+BUL_foreign_industry = {
+	enable = {
+		always = yes 
+	}
+	icon = GFX_idea_man_five_year_plan_industry
+	industrial_capacity_factory = BUL_foreign_industry_output
+	consumer_goods_expected_value = BUL_foreign_industry_cgs 
+	political_power_gain = BUL_foreign_industry_pp
+	production_speed_buildings_factor = BUL_foreign_industry_construction
+	production_factory_start_efficiency_factor = BUL_foreign_industry_base_eff
+}
+
+BUL_third_bulgarian_empire_state_modifier = {
+	icon = GFX_idea_bul_prussia_of_the_balkans
+
+	enable = {
+		always = yes
+	}
+
+	local_factories = 0.10
+	local_resources_factor = 0.10
+}
