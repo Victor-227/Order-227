@@ -1359,6 +1359,7 @@ characters = {
 	BUL_generic_silent_workhorse = { #give xhem a name later
 		name = "Pavel Gruev"
 		advisor = {
+			idea_token = BUL_generic_silent_workhorse
 			slot = political_advisor
 			traits = { silent_workhorse }
 		}
@@ -1372,6 +1373,7 @@ characters = {
 	BUL_generic_prince_of_terror = {
 		name = "Petar Gabrovski"
 		advisor = {
+			idea_token = BUL_generic_prince_of_terror
 			slot = political_advisor
 			traits = { prince_of_terror }
 		}
@@ -1385,6 +1387,7 @@ characters = {
 	BUL_generic_compassionate_gentleman = {
 		name = "Stefan I"
 		advisor = {
+			idea_token = BUL_generic_compassionate_gentleman
 			slot = political_advisor
 			traits = { compassionate_gentleman }
 		}
@@ -1398,6 +1401,7 @@ characters = {
 	BUL_elin_pelin = {
 		name = "Elin Pelin"
 		advisor = {
+			idea_token = BUL_elin_pelin
 			slot = political_advisor
 			traits = { popular_figurehead }
 		}
