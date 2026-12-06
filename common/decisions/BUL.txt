@@ -818,7 +818,9 @@ prospect_for_resources = {
 
 		allowed = {
 			has_dlc = "Battle for the Bosporus"
+			tag = BUL
 		}
+		
 
 		highlight_states = {
 			highlight_state_targets = {

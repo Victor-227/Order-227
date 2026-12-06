@@ -1303,6 +1303,27 @@ characters = {
 		}
 	}
 
+	BUL_ivan_mihailov = {
+		advisor = {
+			slot = high_command
+			idea_token = BUL_ivan_mihailov
+			available = {
+				has_completed_focus = BUL_support_macedonian_organizations
+			}
+			ledger = army
+			traits = {
+				army_commando_2
+			}
+			cost = 100
+		}
+		name = "Ivan Mihailov"
+		portraits = {
+			army = {
+				small = "GFX_idea_ENG_david_stirling" #TEMPORARY
+			}
+		}
+	}
+
 	BUL_vladimir_stoychev = {
 		advisor = {
 			slot = high_command
