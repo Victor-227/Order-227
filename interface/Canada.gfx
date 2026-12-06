@@ -6,6 +6,11 @@ SpriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_idea_CAN_c_d_howe_industrial_theorist"
+		texturefile = "gfx/interface/ideas/CAN/idea_CAN_c_d_howe_industrial_theorist.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_can_map"
 		texturefile = "gfx/interface/decisions/CAN/yngmap.dds"
 	}

@@ -52,3 +52,28 @@
  #SPA_soviet_aircraft: "Soviet Aircraft"
  #SPA_soviet_aircraft_dsec: "WIP"
  
+
+########################################
+## SPANISH CIVIL WAR FOCUS BRANCH (SPR)
+########################################
+
+SPA_cw1:0 "The Nation in Arms"
+SPA_cw1_desc:0 "The Civil War has turned Spain into a nation in arms. Every factory, workshop and foundry must be harnessed to the war effort, and a new arsenal will ensure our armies are never short of weapons."
+
+SPA_cw2:0 "The Royal Guard"
+SPA_cw2_desc:0 "The old guard units of the capital are re-formed into a full division. Carefully screened for loyalty, the Royal Guards will provide a reliable core around which new formations can be built."
+
+SPA_cw3:0 "The Mountain Brigades"
+SPA_cw3_desc:0 "Spain's mountains have always bred hardy soldiers. Recruiting from the highlands, we will form mountain brigades capable of fighting across the rough terrain that dominates so much of the country."
+
+SPA_cw4:0 "The Northern Campaign"
+SPA_cw4_desc:0 "The war in the north demands a concerted offensive. Our divisions are massed and supplied for a hard push, aiming to break the enemy line and secure the industrial north."
+
+SPA_cw5:0 "The Home Front"
+SPA_cw5_desc:0 "No army can fight without a united people behind it. Propaganda, rationing and firm administration will sustain morale, silence defeatism and keep the war effort alive in every town and village."
+
+SPA_cw6:0 "The War Economy"
+SPA_cw6_desc:0 "The conflict has become a war of production. Factories are placed under central direction, raw materials are allocated by priority, and the whole economy is bent toward finishing the war."
+
+SPA_cw7:0 "Requisition the Stockpiles"
+SPA_cw7_desc:0 "Arms, fuel and raw materials lie scattered in depots, warehouses and private hands. A systematic requisition will bring these stocks under state control and return them to the war effort."

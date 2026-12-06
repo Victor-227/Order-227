@@ -35,7 +35,7 @@
 		x = 10
 		y = 0
 
-		cost = 5
+		cost = 1000
 
 		ai_will_do = {
 			factor = 24
@@ -598,8 +598,8 @@
 		id = CAN_defence_of_canada_regulations
 		icon = GFX_goal_generic_construct_military
 		prerequisite = {focus = CAN_rowell_sirois_commission focus = CAN_stay_the_course}
-		x = 18
-		y = 4
+		x = 38
+		y = 8
 
 		cost = 5
 
@@ -607,7 +607,9 @@
 			factor = 30
 		}
 
-		
+		available = {
+			threat > 0.20
+		}
 		bypass = {
 
 		}
@@ -647,7 +649,7 @@
 		}
 
 	    available = {
-			threat > 0.2
+			threat > 0.25
 		}
 		
 		bypass = {
@@ -1576,7 +1578,7 @@
 	focus = {
 		id = CAN_army_modernization
 		icon = GFX_focus_generic_military_academy
-		x = 100
+		x = 80
 		y = 4
 
 		cost = 5
@@ -1621,7 +1623,6 @@
 		id = CAN_canadian_infantry_corps
 		icon = GFX_focus_generic_commonwealth_build_infantry
 		prerequisite = { focus = CAN_army_modernization }
-		mutually_exclusive = {focus = CAN_cmp_truck}
 		x = -6
 		y = 1
 		relative_position_id = CAN_army_modernization
@@ -1686,7 +1687,11 @@
 
 		completion_reward = {
 			add_ideas = { CAN_cheap_trucks }
-
+			hidden_effect = {
+				add_to_variable = { CAN_armed_forces_army_strength_factor = 0.05 }
+			}
+			force_update_dynamic_modifier = yes
+			custom_effect_tooltip = CAN_tt_army_strength_5
 		}
 	}
 
@@ -1825,7 +1830,14 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-          swap_ideas = { add_idea = CAN_cheap_trucks2 remove_idea = CAN_cheap_trucks}
+          
+			hidden_effect = {
+				add_to_variable = { CAN_armed_forces_initiative_factor = 0.05 }
+				add_to_variable = { CAN_armed_forces_supply_consumption_factor = -0.1 }
+			}
+			force_update_dynamic_modifier = yes
+			custom_effect_tooltip = CAN_tt_initiative_5
+			custom_effect_tooltip = CAN_tt_supply_consumption_m10
 		}
 	}
 
@@ -1876,8 +1888,6 @@
 		relative_position_id = CAN_army_modernization
 
 		cost = 5
-
-		mutually_exclusive = {focus =  CAN_canadian_infantry_corps}
 
 		ai_will_do = {
 			factor = 25
@@ -2108,7 +2118,7 @@
 		completion_reward = {
 			add_doctrine_cost_reduction = {
 	cost_reduction = 0.5
-	uses = 4
+	uses = 1
 	category = special_forces_doctrine
 }
         
@@ -2190,6 +2200,11 @@
 
 		completion_reward = {
         add_ideas = CAN_ANTITANK
+			hidden_effect = {
+				add_to_variable = { CAN_armed_forces_initiative_factor = 0.075 }
+			}
+			force_update_dynamic_modifier = yes
+			custom_effect_tooltip = CAN_tt_initiative_75
 		}
 	}
 
@@ -2224,6 +2239,11 @@
 
 		completion_reward = {
           add_ideas = CAN_fortbusters
+			hidden_effect = {
+				add_to_variable = { CAN_armed_forces_army_strength_factor = -0.05 }
+			}
+			force_update_dynamic_modifier = yes
+			custom_effect_tooltip = CAN_tt_army_strength_m5
 		}
 	}
 
@@ -2257,7 +2277,15 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-			add_ideas = CAN_africakorp
+			hidden_effect = {
+				add_to_variable = { CAN_armed_forces_heat_attrition_factor = -0.2 }
+				add_to_variable = { CAN_armed_forces_no_supply_grace = 48 }
+				add_to_variable = { CAN_armed_forces_offence = 0.05 }
+			}
+			force_update_dynamic_modifier = yes
+			custom_effect_tooltip = CAN_tt_heat_attrition_m20
+			custom_effect_tooltip = CAN_tt_no_supply_grace_48
+			custom_effect_tooltip = CAN_tt_offence_5
 		}
 	}
 
@@ -2294,16 +2322,9 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-			add_breakthrough_progress = {
-				specialization = specialization_land
-				value = 0.25
-			}
-			add_tech_bonus = {
-				name = CAN_royal_regiment_of_canadian_artillery
-				bonus = 0.75
-				uses = 2
-				category = artillery
-			}
+           add_to_variable = {
+           CAN_armed_forces_army_artillery_attack_factor = 0.08
+		   }
 		}
 	}
 
@@ -3893,7 +3914,7 @@ focus = {
 	focus = {
 		id = CAN_halifax_shipyards
 		icon = GFX_goal_generic_construct_naval_dockyard
-		x = 100
+		x = 70
 		y = 0
 		cost = 5
 
@@ -4484,8 +4505,8 @@ focus = {
 		available_if_capitulated = yes
 
 		completion_reward = {
-		custom_effect_tooltip = available_industrial_theorist
-			show_ideas_tooltip = CAN_Robert_bryce
+			custom_effect_tooltip = CAN_new_deal_1_tt
+			show_ideas_tooltip = CAN_c_d_howe_industrial_theorist
 		}
 	}
 			focus = {

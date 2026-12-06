@@ -250,7 +250,7 @@ focus_tree = {
 			has_global_flag = spanish_civil_war
 		}
 		icon = GFX_focus_PHI_reconciliation_with_spain
-		x = 40
+		x = 20
 		y = 0
 
 		cost = 5
@@ -258,6 +258,14 @@ focus_tree = {
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+						171 = {
+				add_extra_state_shared_building_slots = 5
+				add_building_construction = {
+				type = arms_factory
+				level = 5
+				instant_build = yes
+				}
+				}
 			add_political_power = 150
 		}
 	}
@@ -277,7 +285,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = SPA_cw1
 
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
@@ -341,7 +349,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_cw1
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
@@ -409,12 +417,12 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SPA_cw1
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
-			add_timed_idea = { idea = SPA_offensive1 days = 50 }
+			add_timed_idea = { idea = SPA_offensive1 days = 90 }
 		}
 	}
 
@@ -422,7 +430,7 @@ focus_tree = {
 		id = SPA_cw5
 		prerequisite = { focus = SPA_cw4}
 		available = {
-
+         NOT = { has_idea = SPA_I_LIKE_TOWATCH }
 		}			
 				bypass = {
 		has_global_flag = scw_over
@@ -431,14 +439,15 @@ focus_tree = {
 		x = 1
 		y = 3
 		relative_position_id = SPA_cw1
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
-        add_stability = 0.1
+        add_stability = 0.15
 		add_war_support = 0.15
 		add_political_power = 100
+		add_timed_idea = { idea = SPA_I_LIKE_TOWATCH days = 90 }
 		}
 	}
 
@@ -447,7 +456,7 @@ focus_tree = {
 		prerequisite = { focus = SPA_cw5}
 
 		available = {
-
+        NOT = { has_idea = SPA_I_LIKE_TOWATCH }
 		}	
 				bypass = {
 		has_global_flag = scw_over
@@ -456,13 +465,22 @@ focus_tree = {
 		x = 1
 		y = 4
 		relative_position_id = SPA_cw1
-		cost = 1
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
 		completion_reward = {
+									171 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+				type = industrial_complex
+				level = 2
+				instant_build = yes
+				}
+				}
 	    add_political_power = 50
 		add_ideas = {  SPA_acabar_la_guerra }
+		add_timed_idea = { idea = SPA_I_LIKE_TOWATCH days = 90 }
 		}
 	}
 
@@ -470,7 +488,7 @@ focus_tree = {
 		id = SPA_cw7
  		prerequisite = { focus = SPA_cw4}
 		available = {
-
+        NOT = { has_idea = SPA_I_LIKE_TOWATCH }
 		}
 		bypass = {
 		has_global_flag = scw_over
@@ -479,7 +497,7 @@ focus_tree = {
 		x = -1
 		y = 4
 		relative_position_id = SPA_cw1
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
@@ -487,7 +505,8 @@ focus_tree = {
 
 
 			add_political_power = 50
-		add_timed_idea = { idea = SPA_recoverstockpiles days = 90 }
+		add_timed_idea = { idea = SPA_recoverstockpiles days = 180 }
+		add_timed_idea = { idea = SPA_I_LIKE_TOWATCH days = 90 }
 		}
 	}
 
@@ -542,7 +561,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = SPA_national_recovery
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -590,7 +609,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_national_recovery
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -750,7 +769,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = SPA_the_phalanx_ascendant
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -770,7 +789,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_primo_de_rivera_prisoner_exchange
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
@@ -944,7 +963,7 @@ focus_tree = {
 		x = 0
 		y = 4
 		relative_position_id = SPA_unite_iberia
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
@@ -965,7 +984,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_secure_the_national_defense_council
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_MANPOWER}
@@ -986,7 +1005,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_eliminate_the_carlists
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL}
@@ -1014,7 +1033,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_unite_iberia
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -1036,7 +1055,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_unite_iberia
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
@@ -1059,7 +1078,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_develop_all_talent
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1099,7 +1118,7 @@ focus_tree = {
 		x = 0
 		y = 5
 		relative_position_id = SPA_unite_iberia
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -1131,7 +1150,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SPA_develop_all_talent
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY FOCUS_FILTER_WAR_SUPPORT}
@@ -1156,7 +1175,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SPA_totaler_krieg
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1199,7 +1218,7 @@ focus_tree = {
 		x = 0
 		y = 3
 		relative_position_id = SPA_primo_de_rivera_prisoner_exchange
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1229,7 +1248,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = SPA_the_phalanx_ascendant
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		complete_tooltip = {
@@ -1272,7 +1291,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_the_national_syndicalist_state
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1293,7 +1312,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_mandatory_pre_military_training
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER}
@@ -1318,7 +1337,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_the_national_and_popular_army_of_spain
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -1350,7 +1369,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_expand_conscription
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -1380,7 +1399,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_the_army_of_africa_model
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -1439,7 +1458,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_fascist_economic_aid
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_INDUSTRY}
@@ -1491,7 +1510,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = SPA_fascist_economic_aid
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1587,7 +1606,7 @@ focus_tree = {
 		x = 2
 		y = 0
 		relative_position_id = SPA_support_the_war_industry
-		cost = 10
+		cost = 5
 
 
 		completion_reward = {
@@ -1643,7 +1662,7 @@ focus_tree = {
 		x = 6
 		y = 4
 		relative_position_id = SPA_the_phalanx_ascendant
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_INDUSTRY}
@@ -1681,7 +1700,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_national_recovery
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -1710,7 +1729,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_autarky
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_INDUSTRY}
@@ -1731,7 +1750,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_spanish_austerity
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -1760,7 +1779,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_save_the_alcazar
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1781,7 +1800,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = SPA_expand_the_axis_gold_trade
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1886,7 +1905,7 @@ focus_tree = {
 		x = -5
 		y = 1
 		relative_position_id = SPA_unify_the_nationalist_front
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -1907,7 +1926,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = SPA_save_the_alcazar
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_POLITICAL}
@@ -1959,7 +1978,7 @@ focus_tree = {
 		x = 2
 		y = 0
 		relative_position_id = SPA_martyrdom_for_primo_de_rivera
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_SPA_CARLIST_UPRISING}
@@ -1978,7 +1997,7 @@ focus_tree = {
 		x = 13
 		y = 2
 		relative_position_id = SPA_supremacy_of_the_communion
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_INDUSTRY}
@@ -2053,7 +2072,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_save_the_alcazar
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -2123,7 +2142,7 @@ focus_tree = {
 		x = 6
 		y = 1
 		relative_position_id = SPA_supremacy_of_the_communion
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_INDUSTRY}
@@ -2147,7 +2166,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = SPA_the_stabilization_plan
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY }
@@ -2164,7 +2183,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = SPA_the_stabilization_plan
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_INDUSTRY}
@@ -2258,7 +2277,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_adopt_the_26_points
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -2287,7 +2306,7 @@ focus_tree = {
 		x = 1
 		y = 5
 		relative_position_id = SPA_adopt_the_26_points
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -2340,7 +2359,7 @@ focus_tree = {
 		x = 30
 		y = 0
 		relative_position_id = SPA_a_great_spain
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2390,7 +2409,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_invest_in_naval_infrastructure
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2450,7 +2469,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_fuse_the_parties
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2480,7 +2499,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SPA_adopt_the_26_points
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2526,7 +2545,7 @@ focus_tree = {
 		x = 3
 		y = -3
 		relative_position_id = SPA_caudillo_of_spain
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2556,7 +2575,7 @@ focus_tree = {
 		x = 2
 		y = -2
 		relative_position_id = SPA_caudillo_of_spain
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2590,7 +2609,7 @@ focus_tree = {
 		x = 4
 		y = -2
 		relative_position_id = SPA_caudillo_of_spain
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2627,7 +2646,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = SPA_caudillo_of_spain
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2656,7 +2675,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2709,7 +2728,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2736,7 +2755,7 @@ focus_tree = {
 		x = 2
 		y = 3
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2770,7 +2789,7 @@ focus_tree = {
 		x = 1
 		y = 4
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2800,7 +2819,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2832,7 +2851,7 @@ focus_tree = {
 		x = -2
 		y = 2
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		completion_reward = {
@@ -2865,7 +2884,7 @@ focus_tree = {
 		x = -2
 		y = 3
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -2905,7 +2924,7 @@ focus_tree = {
 		x = -1
 		y = 4
 		relative_position_id = SPA_Crusade_into
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3079,7 +3098,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = SPA_supremacy_of_the_communion
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT}
@@ -3100,7 +3119,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_head_the_junta_nacional
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3123,7 +3142,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = SPA_supremacy_of_the_communion
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -3143,7 +3162,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_the_war_in_the_north
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_WAR_SUPPORT}
@@ -3164,7 +3183,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_revive_the_spirit_of_the_carlist_wars
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_WAR_SUPPORT}
@@ -3218,7 +3237,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = SPA_the_third_dimension_of_warfare
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_MANPOWER}
@@ -3249,7 +3268,7 @@ focus_tree = {
 		x = 0
 		y = 4
 		relative_position_id = SPA_supremacy_of_the_communion
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_POLITICAL}
@@ -3313,7 +3332,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SPA_supremacy_of_the_communion
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -3339,7 +3358,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_no_compromise_on_carlist_ideals
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -3376,7 +3395,7 @@ focus_tree = {
 		x = -2
 		y = 2
 		relative_position_id = SPA_the_stabilization_plan
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3412,7 +3431,7 @@ focus_tree = {
 		x = 4
 		y = 0
 		relative_position_id = SPA_encourage_local_industrialization
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {}
@@ -3450,7 +3469,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_restore_the_monarchy
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3473,7 +3492,7 @@ focus_tree = {
 		x = 0
 		y = 5
 		relative_position_id = SPA_supremacy_of_the_communion
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_INDUSTRY}
@@ -3502,7 +3521,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_dios_patria_rey
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3527,7 +3546,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_restore_the_empire
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3559,7 +3578,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_strengthen_the_empire
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3586,7 +3605,7 @@ focus_tree = {
 		x = -1
 		y = 3
 		relative_position_id = SPA_restore_the_empire
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3607,7 +3626,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = SPA_dios_patria_rey
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_RESEARCH}
@@ -3632,7 +3651,7 @@ focus_tree = {
 		x = 0
 		y = 4
 		relative_position_id = SPA_restore_the_empire
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3653,7 +3672,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = SPA_restore_the_empire
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3678,7 +3697,7 @@ focus_tree = {
 		x = 1
 		y = 3
 		relative_position_id = SPA_restore_the_empire
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 
@@ -3695,7 +3714,7 @@ focus_tree = {
 		prerequisite = { focus = SPA_unify_the_nationalist_front }
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 		relative_position_id = SPA_unify_the_nationalist_front
 
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY FOCUS_FILTER_POLITICAL_CHARACTER }
@@ -3719,7 +3738,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_slow_economic_recovery
-		cost = 10
+		cost = 5
 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
@@ -3744,7 +3763,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_currency_reforms
-		cost = 10
+		cost = 5
 
 
 		search_filters = { FOCUS_FILTER_POLITICAL FOCUS_FILTER_INDUSTRY FOCUS_FILTER_STABILITY }
@@ -3769,7 +3788,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_lower_taxes
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -3794,7 +3813,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_currency_reforms
-		cost = 10
+		cost = 5
 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
@@ -3814,7 +3833,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_housing_developments
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -3835,7 +3854,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_lower_taxes
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -3872,7 +3891,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_industrial_expansion
-		cost = 10
+		cost = 5
 		available = {
 			41 = {
 				is_fully_controlled_by = ROOT
@@ -3934,7 +3953,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = SPA_industrial_expansion
-		cost = 10
+		cost = 5
 
 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
@@ -3954,7 +3973,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_agricultural_reforms
-		cost = 10
+		cost = 5
 
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
@@ -3977,7 +3996,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = SPA_the_phalanx_ascendant
-		cost = 10
+		cost = 5
        		prerequisite = { focus = SPA_the_phalanx_ascendant }
 		
 		
@@ -4195,7 +4214,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = SPA_zentrale_planung
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -4232,7 +4251,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = SPA_zentrale_planung
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -4295,7 +4314,7 @@ focus_tree = {
 		x = -5
 		y = 1
 		relative_position_id = SPA_unite_iberia
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4318,7 +4337,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_War_of_the_west
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4349,7 +4368,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = SPA_War_of_the_west
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4408,7 +4427,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = SPA_War_of_the_west
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4455,7 +4474,7 @@ focus_tree = {
 		x = 0
 		y = 3
 		relative_position_id = SPA_War_of_the_west
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4475,7 +4494,7 @@ focus_tree = {
 		x = 5
 		y = 1
 		relative_position_id = SPA_unite_iberia
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4498,7 +4517,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = SPA_War_of_the_east
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4529,7 +4548,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = SPA_War_of_the_east
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4585,7 +4604,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = SPA_War_of_the_east
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}
@@ -4632,7 +4651,7 @@ focus_tree = {
 		x = 0
 		y = 3
 		relative_position_id = SPA_War_of_the_east
-		cost = 10
+		cost = 5
 
 		available_if_capitulated = yes
 		search_filters = {FOCUS_FILTER_STABILITY}

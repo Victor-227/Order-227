@@ -103,10 +103,6 @@ ideas = {
 
 			picture = great_depression
 
-			modifier = {
-			
-			}
-
 			equipment_bonus = {
                 armor = {
 				build_cost_ic = -0.10
@@ -132,13 +128,6 @@ ideas = {
 
 			picture = great_depression
 
-			modifier = {
-			heat_attrition_factor = -0.20
-			no_supply_grace = 48
-			offence = 0.05
-
-			}
-
 			equipment_bonus = {
 
 			}
@@ -160,10 +149,6 @@ ideas = {
 			removal_cost = -1
 
 			picture = great_depression
-
-			modifier = {
-			
-			}
 
 			equipment_bonus = {
                 armor = {
@@ -192,10 +177,6 @@ ideas = {
 
 			picture = great_depression
 
-			modifier = {
-			
-			}
-
 			equipment_bonus = {
                 armor = {
 				build_cost_ic = -0.025
@@ -222,42 +203,12 @@ ideas = {
 
 			picture = great_depression
 
-			modifier = {
-			
-			}
-
 			equipment_bonus = {
                 armor = {
 				build_cost_ic = -0.075
 				breakthrough = 0.05
 		        reliability = 0.05
 				}
-			}
-		}
-
-				CAN_africakorp = {
-
-			allowed = {
-				always = no
-			}
-
-			allowed_civil_war = {
-				always = yes
-			}
-
-			removal_cost = -1
-
-			picture = great_depression
-
-			modifier = {
-			heat_attrition_factor = -0.20
-			no_supply_grace = 48
-			offence = 0.05
-
-			}
-
-			equipment_bonus = {
-
 			}
 		}
 
@@ -274,11 +225,6 @@ ideas = {
 			removal_cost = -1
 
 			picture = great_depression
-
-			modifier = {
-			army_strength_factor = -0.05
-
-			}
 
 			equipment_bonus = {
 					lc_super_heavy_howitzer = {
@@ -303,10 +249,6 @@ ideas = {
 
 			picture = great_depression
 
-			modifier = {
-                initiative_factor = 0.075
-			}
-
 			equipment_bonus = {
 				anti_tank_equipment = {
 					build_cost_ic = -0.05
@@ -329,12 +271,6 @@ ideas = {
 
 			picture = great_depression
 
-			modifier = {
-                initiative_factor = 0.05
-				supply_consumption_factor = -0.1
-				army_strength_factor = 0.05
-			}
-
 			equipment_bonus = {
 				motorized_equipment = {
 					build_cost_ic = -0.15 
@@ -356,10 +292,6 @@ ideas = {
 			removal_cost = -1
 
 			picture = great_depression
-
-			modifier = {
-				army_strength_factor = 0.05
-			}
 
 			equipment_bonus = {
 				motorized_equipment = {
@@ -1663,174 +1595,37 @@ ideas = {
 
 	industrial_theorist = {
 
-
-		CAN_jose_antonio_giron = {
-			name = SPR_antonio_giron
-
-			allowed = {
-				original_tag = CAN
-			}
-
-			ai_will_do = {
-				factor = 100
-			}
-
-			visible = {
-			}			
-
-			available = {
-			}
-
-			research_bonus = {
-			}
-
-			traits = { captain_of_industry  }
-
-			
-			removal_cost = -1		
-		}
-			CAN_Diego_Hidalgo = {
-			name = CAN_Diego_Hidalgo
+		CAN_c_d_howe_industrial_theorist = {
+			name = CAN_c_d_howe
+			picture = GFX_idea_CAN_c_d_howe_industrial_theorist
 
 			allowed = {
 				original_tag = CAN
 			}
 
-			ai_will_do = {
-				factor = 100
-			}
-
 			visible = {
-			}			
-
-			available = {
+				has_completed_focus = CAN_new_deal_1
 			}
-
-			research_bonus = {
-			}
-
-			traits = { war_industrialist  }
-
-			
-			removal_cost = -1		
-		}
-		
-		CAN_Robert_bryce = {
-			name = CAN_Robert_bryce
-
-			allowed = {
-				original_tag = CAN
-			}
-
-			ai_will_do = {
-				factor = 100
-			}
-
-			visible = {
-				NOT = {
-					has_completed_focus = GER_42_crisis
-				}
-			}			
 
 			available = {
 				has_completed_focus = CAN_new_deal_1
 			}
 
-			research_bonus = {
-				cat_production = 0.06
-		    }
-
-			traits = { GER_wirtschaftsminister_speer }
-
-			
-			removal_cost = -1		
-		}
-
-				CAN_Robert_bryce = {
-			name = CAN_Robert_bryce
-
-			allowed = {
-				original_tag = CAN
-			}
-
 			ai_will_do = {
 				factor = 100
 			}
 
-			visible = {
-	
-			}			
-
-			available = {
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-
 			research_bonus = {
-				cat_production = 0.06
-		    }
-
-			traits = { GER_wirtschaftsminister_speer }
-
-			
-			removal_cost = -1		
-		}
-
-						CAN_Robert_bryce_win = {
-			name = CAN_Robert_bryce
-
-			allowed = {
-				original_tag = CAN
+				industry = 0.05
 			}
 
-			ai_will_do = {
-				factor = 100
+			modifier = {
+				production_factory_max_efficiency_factor = 0.05
+				production_factory_efficiency_gain_factor = 0.08
+				production_factory_start_efficiency_factor = 0.05
 			}
 
-			visible = {
-	
-			}			
-
-			available = {
-				has_idea = { CAN_house_of_commons_38 }
-			}
-
-			research_bonus = {
-				cat_production = 0.06
-		    }
-
-			traits = { GER_wirtschaftsminister_speer }
-
-			
-			removal_cost = -1		
-		}
-
-								CAN_Robert_bryce_minister_Of_everything = {
-			name = CAN_Robert_bryce
-
-			allowed = {
-				original_tag = CAN
-			}
-
-			ai_will_do = {
-				factor = 100
-			}
-
-			visible = {
-	
-			}			
-
-			available = {
-				has_idea = { CAN_house_of_commons_war}
-			}
-
-			research_bonus = {
-				cat_production = 0.06
-		    }
-
-			traits = { GER_wirtschaftsminister_speer }
-
-			
-			removal_cost = -1		
+			removal_cost = -1
 		}
 	}
 }

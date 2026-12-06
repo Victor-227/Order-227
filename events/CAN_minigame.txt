@@ -5,8 +5,11 @@ country_event = {
 	title = CAN_mg_rearm_event_title
 	desc = CAN_mg_rearm_event_desc
 	picture = GFX_news_event_generic_parliament
-	major = yes
 	is_triggered_only = yes
+
+	trigger = {
+		tag = CAN
+	}
 
 	option = {
 		name = CAN_mg_rearm_event_timber

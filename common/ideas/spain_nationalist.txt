@@ -20,7 +20,30 @@ ideas = {
 		}
 	}
 
+	
+
 	country = {
+
+					SPA_I_LIKE_TOWATCH = {
+
+		name = SPA_la_silla_cuck
+
+			picture = FRA_matignon_agreements
+
+			allowed = {
+				original_tag = SPR
+				OR = {
+					has_government = fascism
+					has_government = neutrality
+				}
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+             modifier = {
+			 }
+			}
 
 			SPA_recoverstockpiles = {
 
@@ -90,7 +113,7 @@ ideas = {
 			}
 
 			    targeted_modifier = {
-			tag = SPA 
+			tag = D01
               attack_bonus_against = 0.10 
 			  defense_bonus_against = -0.05 
              }
