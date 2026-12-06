@@ -1,0 +1,25 @@
+leader_traits = {
+
+	#brazil 
+	vfb_trait_jk = {
+		random = no
+
+		production_speed_buildings_factor = 0.05
+		production_speed_infrastructure_factor = 0.15
+		production_speed_rail_way_factor = 0.10
+		sprite = 10
+	}
+
+    state_owned_steelworks_trait = {
+        random = no
+
+		country_resource_steel = 20 
+        industrial_capacity_factory = 0.05
+        local_resources_factor = 0.1
+        production_lack_of_resource_penalty_factor = -0.1
+
+		ai_will_do = {
+			factor = 1
+		}
+	}
+}

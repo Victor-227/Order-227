@@ -1,21 +1,45 @@
-foreign_advisors_category = {
 
-		icon = GFX_decision_category_ger_military_buildup
 
-		picture = GFX_decision_cat_picture_ITA_reggianes_exports
-		
-		allowed = {
-			
+cangaco_category = {
+	icon = GFX_decision_category_spr_political_assassination
+
+	picture = GFX_decision_cat_picture_BRA_cangaco
+
+	allowed = { original_tag = BRA }
+
+		visible = {
+			always = yes
 		}
-	}
 
-modernization_category = {
+}
 
-		icon = GFX_decision_category_ger_military_buildup
 
-		picture = GFX_decision_cat_picture_ITA_reggianes_exports
-		
+BRA_purchase_stuff= {
+	picture = GFX_decision_cat_picture_NOR_fascist_war
+	icon = generic_political_actions
+	allowed = {
+			tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+	priority = 96
+}
+
+modernization_cat = {
+
+		icon = GFX_decision_category_generic_industry
+
+		picture = GFX_decision_cat_picture_generic_shipbuilding
+		priority = {
+        base = 100
+        
+    }
+		visible_when_empty = yes
 		allowed = {
-			
+			tag = BRA
+		}
+		visible = {
+			always = yes
 		}
 	}

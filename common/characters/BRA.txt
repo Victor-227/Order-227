@@ -1,4 +1,32 @@
+### Industrial theorist 
+
+		
+
 characters={
+
+	BRA_salvador_cesar_obino={
+		name=BRA_salvador_cesar_obino
+		portraits={
+			army={
+				small=GFX_portrait_BRA_jose_de_albuquerque_small
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = BRA_salvador_cesar_obino
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				army_chief_offensive_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
 	BRA_getulio_vargas={
 		name=BRA_getulio_vargas
 		portraits={
@@ -18,6 +46,50 @@ characters={
 			id=-1
 			traits = {
 				BRA_authoritarian_populist
+			}
+		}
+	}
+
+	BRA_juscelino_kubitschek = {
+		name = BRA_juscelino_kubitschek
+		portraits = {
+			civilian = {
+				small = GFX_idea_BRA_juscelino_kubitschek
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BRA_juscelino_kubitschek
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				vfb_trait_jk
+			}
+			ai_will_do = {
+				factor = 1
+			}
+		}
+	}
+
+	BRA_eugenio_gudin = {
+		name = BRA_eugenio_gudin
+		portraits = {
+			civilian = {
+				small = GFX_idea_BRA_juscelino_kubitschek
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = BRA_eugenio_gudin
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				economist
+			}
+			ai_will_do = {
+				factor = 1
 			}
 		}
 	}
@@ -313,7 +385,7 @@ characters={
 				original_tag = BRA
 			}
 			traits = {
-				army_chief_offensive_2
+				army_chief_organizational_2
 			}
 			cost = 100
 			ai_will_do = {
@@ -496,6 +568,68 @@ characters={
 
 
 	### MILITARY HIGH COMMAND ###
+	BRA_delmiro_pereira
+	name=BRA_delmiro_pereira
+		portraits={
+			army={
+				small=GFX_portrait_BRA_jose_de_albuquerque_small
+			}
+		}
+		advisor={	
+			slot = high_command
+			idea_token = BRA_delmiro_pereira
+			ledger = army
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				army_commando_2
+			}
+			cost = 100
+		}		
+	}
+
+	BRA_cordeiro_de_farias = {
+		name=BRA_cordeiro_de_farias
+		portraits={
+			army={
+				small=GFX_portrait_BRA_jose_de_albuquerque_small
+			}
+		}
+		advisor={	
+			slot = high_command
+			idea_token = BRA_cordeiro_de_farias
+			ledger = army
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				army_artillery_2
+			}
+			cost = 100
+		}		
+	}
+
+	BRA_plinio_pitaluga = {
+		name=BRA_plinio_pitaluga
+		portraits={
+			army={
+				small=GFX_portrait_BRA_jose_de_albuquerque_small
+			}
+		}
+		advisor={	
+			slot = high_command
+			idea_token = BRA_plinio_pitaluga
+			ledger = army
+			allowed = {
+				original_tag = BRA
+			}
+			traits = {
+				army_CombinedArms_2
+			}
+			cost = 100
+		}		
+	}
 
 		BRA_jose_pessoa_cavalcanti_de_albuquerque = {
 		name=BRA_jose_pessoa_cavalcanti_de_albuquerque

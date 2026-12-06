@@ -2,7 +2,7 @@ capital = 500
 
 set_research_slots = 3
 set_stability = 0.4
-set_war_support = 0.4
+set_war_support = 0.1
 oob = "BRA_1936"
 every_core_state = {
 	ROOT = {
@@ -20,13 +20,20 @@ IF = {
 		}
 	}
 }
+
+recruit_character = BRA_salvador_cesar_obino
+recruit_character = BRA_delmiro_pereira
+recruit_character = BRA_cordeiro_de_farias
+recruit_character = BRA_plinio_pitaluga
 recruit_character = BRA_getulio_vargas
+recruit_character = BRA_eugenio_gudin
+recruit_character = BRA_juscelino_kubitschek
 
 add_ideas = { BRA_cangaco_idea }
-add_ideas = { BRA_separatists_idea }
+add_ideas = { BRA_constitution_1934 }
 
 
-add_ideas = { BRA_state_of_emergency_idea } 
+
 ###############################################################################
 # ToA
 ###############################################################################
@@ -36,95 +43,87 @@ IF = {
 	}
 	set_country_flag = BRA_toa_DLC
 
-	set_variable = { BRA_economy2_research_speed_factor = 0 }
-	set_variable = { BRA_economy2_consumer_goods_expected_value = -0.025 }
-	set_variable = { BRA_economy2_monthly_population_factor = 0 }
-	set_variable = { BRA_economy2_production_speed_industrial_complex_factor = 0 }
-	set_variable = { BRA_economy2_production_speed_arms_factory_factor = 0 }
+	set_variable = { BRA_westward_civ_speed = 0.2 }
+	set_variable = { BRA_westward_inf_speed = 0.2 }
+
+	set_variable = { BRA_estado_resources = 0 } 
+	set_variable = { BRA_estado_production_efficiency_base = 0 }
+	set_variable = { BRA_estado_civ_speed = 0.05 } 
+	set_variable = { BRA_estado_inf_speed = 0 }
+	set_variable = { BRA_estado_factory_output = 0 }
+	set_variable = { BRA_estado_efficiency_cap = 0 }
+	set_variable = { BRA_estado_consumer_goods = 0 }
+	set_variable = { BRA_estado_efficiency_growth = 0 }
+	set_variable = { BRA_estado_construction_speed = 0 }
+
+	
+
+	
+
+	set_variable = { BRA_patria_mil_speed = 0.05 }
+	set_variable = { BRA_patria_factory_output = 0 }
+	set_variable = { BRA_patria_consumer_goods = 0 }
+	set_variable = { BRA_patria_war_support = 0 }
+	set_variable = { BRA_patria_political_power_gain = 0 }
+	set_variable = { BRA_patria_mio_funds_gain = 0 }
+	set_variable = { BRA_patria_mio_research = 0 }
+	set_variable = { BRA_patria_efficiency_growth = 0 }
+	set_variable = { BRA_patria_construction_speed = 0 }
+
+	
+
+	set_variable = { BRA_department_stability = 0.05 }
+	set_variable = { BRA_department_pp = 0 }
+
+	
+
+	set_variable = { BRA_coffee_monthly_pop = 0.3 }
+	set_variable = { BRA_coffee_production_growth = -0.2 }
+	set_variable = { BRA_coffee_production_cap = -0.2 }
+	set_variable = { BRA_coffee_factory_output = -0.2 }
+	set_variable = { BRA_coffee_construction_speed = -0.15 }
+	set_variable = { BRA_coffee_research_speed_factor = -0.15 }
+	set_variable = { BRA_coffee_consumer_goods = 0.15 }
+
+	add_dynamic_modifier = { modifier = BRA_coffee_eco  }
+
+	set_variable = { cobra_max_dig_in = 1.5}
+	set_variable = { cobra_army_defence_factor = 0}
+	set_variable = { cobra_attrition = 0 }
+	set_variable = { cobra_army_org_factor = 0 }
+	set_variable = { cobra_sp_attack = 0 }
+	set_variable = { cobra_sp_defense = 0 }
+	set_variable = { cobra_arty_attack = 0 }
+	set_variable = { cobra_mastery = 0 }
+
+
+	set_variable = { paulista_armor_attack = 0 }
+	set_variable = { paulista_armor_speed = 0 }
+	set_variable = { paulista_armor_defence = 0 }
+	set_variable = { paulista_mastery = 0 }
+	set_variable = { paulista_speed = 0.05 }
+	set_variable = { paulista_defence_factor = 0 }
+	set_variable = { paulista_breakthrough = 0 }
+	set_variable = { paulista_mech_attack = 0 } 
+	set_variable = { paulista_mech_defence = 0 } 
+	set_variable = { paulista_light_attack = 0 }
+	set_variable = { paulista_light_defence = 0 }
+	set_variable = { paulista_light_speed = 0 }
+	set_variable = { paulista_medium_attack = 0 }
+	set_variable = { paulista_medium_defence = 0 }
+	set_variable = { paulista_medium_speed = 0 }
+	set_variable = { paulista_armored_car_speed = 0 }
+	set_variable = { paulista_armored_car_attack = 0 }
+	set_variable = { paulista_armored_car_defense = 0 }
+
+
 
 	set_variable = { BRA_police_pp_factor = 0 }
 	set_variable = { BRA_police_stability_factor = 0 } 
 	set_variable = { BRA_police_political_power_gain = 0.1 }
 	
-	set_variable = { JUNO_military_modifier_army_special_forces_attack_factor = 0 }
-	set_variable = { JUNO_military_modifier_army_special_forces_defence_factor = 0 }
-	set_variable = { JUNO_military_land_mastery_gain_factor = 0 } 
-	set_variable = { JUNO_military_armor_speed_factor = 0 }
-	set_variable = { JUNO_military_modifier_army_infantry_defence_factor = 0 }
-	set_variable = { JUNO_military_modifier_army_infantry_attack_factor = 0 }
-	set_variable = { JUNO_military_modifier_army_artillery_attack_factor = 0 }
-	set_variable = { JUNO_military_modifier_army_artillery_defence_factor = 0 }
-	set_variable = { JUNO_military_modifier_army_armor_defence_factor = 0} 
-	set_variable = { JUNO_military_modifier_army_armor_attack_factor = 0 } 
-	set_variable = { JUNO_military_modifier_army_attack_speed_factor = 0 } 
-	set_variable = { JUNO_military_modifier_army_org_factor = 0 }
-	set_variable = { JUNO_military_modifier_max_planning_factor = 0 }
-	set_variable = { JUNO_military_modifier_planning_speed_factor = 0 }
-	set_variable = { JUNO_military_modifier_mechanized_defence_factor = 0 }
-	set_variable = { JUNO_military_modifier_mechanized_attack_factor = 0 }
-	set_variable = { JUNO_out_of_supply_factor = 0 }
-	set_variable = { JUNO_winter_attrition_factor = 0 }
-	set_variable = { JUNO_army_speed_factor = 0 }
 	
-	set_variable = { BRA_one_nation_stability_factor = 0 }
-	set_variable = { BRA_monthly_population_factor = 0 }
-	set_variable = { BRA_one_nation_production_efficiency_gain_factor = 0 }
-	set_variable = { BRA_one_nation_production_speed_buildings_factor = 0 }
-	set_variable = { BRA_one_nation_industrial_capacity_factory = 0 }
-	set_variable = { BRA_one_nation_production_factory_max_efficiency_factor = 0 }
-
-	JUNO_set_shared_military_branch_defaults = yes
 	
-	 add_dynamic_modifier = { modifier = BRA_weak_government_2 }
-	set_variable = { BRA_weak_government_stability_factor = -0.2 }
-    set_variable = { BRA_weak_government_pp_factor = -0.3 }
-	
-	# Undiversified Economy Modifier
-	set_variable = { BRA_economy_recruitable_pop = -0.5 }
-	set_variable = { BRA_economy_industrial_capacity_factor = -0.2 } 
-	set_variable = { BRA_research_speed_factor = -0.25 }
-	set_variable = { BRA_production_speed_buildings_factor = -0.3 } #construction speed
-	set_variable = { BRA_economy_consumer_goods_factor = 0.3 }
-
-	add_dynamic_modifier = { modifier = BRA_rural_society }
-	
-	# Estado Novo Modifier
-	set_variable = { BRA_estado_novo_stability_factor = 0.1 }
-	set_variable = { BRA_estado_novo_fascism_factor = 0 }
-	set_variable = { BRA_estado_novo_communism_factor = 0 }
-	set_variable = { BRA_estado_novo_democratic_factor = 0 }
-	set_variable = { BRA_estado_novo_fascism_factor = 0 }
-	set_variable = { BRA_estado_novo_neutrality_factor = 0.2 }
-	set_variable = { BRA_estado_novo_production_speed_buildings_factor = 0 }
-	set_variable = { BRA_estado_novo_war_support_factor = 0 }
-	set_variable = { BRA_estado_novo_recruitable_population_factor = 0 }
-	set_variable = { BRA_estado_novo_consumer_goods_expected_value = 0 }
-	set_variable = { BRA_estado_novo_political_power_factor = 0 }
-	set_variable = { BRA_estado_novo_production_factory_max_efficiency_factor = 0 }
-	set_variable = { BRA_estado_novo_industrial_capacity_factory = 0 }
-	set_variable = { BRA_estado_novo_industrial_capacity_dockyard = 0 }
-	set_variable = { BRA_estado_novo_production_speed_arms_factory_factor = 0 }
-	set_variable = { BRA_estado_novo_production_speed_dockyard_factor = 0 }
-	set_variable = { BRA_estado_novo_production_speed_industrial_complex_factor = 0 }
-	set_variable = { BRA_economy_production_efficiency_gain_factor = 0 }
-
-	# Estado Moderno Modifier
-	set_variable = { BRA_estado_moderno_stability_factor = 0 }
-	set_variable = { BRA_estado_moderno_neutrality_factor = 0 }
-	set_variable = { BRA_estado_moderno_communism_factor = 0 }
-	set_variable = { BRA_estado_moderno_democratic_factor = 0 }
-	set_variable = { BRA_estado_moderno_fascism_factor = 0.2 }
-	set_variable = { BRA_estado_moderno_production_speed_buildings_factor = 0 }
-	set_variable = { BRA_estado_moderno_war_support_factor = 0 }
-	set_variable = { BRA_estado_moderno_recruitable_population_factor = 0 }
-	set_variable = { BRA_estado_moderno_consumer_goods_expected_value = 0 }
-	set_variable = { BRA_estado_moderno_political_power_factor = 0 }
-	set_variable = { BRA_estado_moderno_production_factory_max_efficiency_factor = 0 }
-	set_variable = { BRA_estado_moderno_industrial_capacity_factory = 0 }
-	set_variable = { BRA_estado_moderno_industrial_capacity_dockyard = 0 }
-	set_variable = { BRA_estado_moderno_production_speed_arms_factory_factor = 0 }
-	set_variable = { BRA_estado_moderno_production_speed_dockyard_factor = 0 }
-	set_variable = { BRA_estado_moderno_production_speed_industrial_complex_factor = 0 }
 
 
 
@@ -136,8 +135,8 @@ IF = {
 	}
 
 	set_popularities = {
-		democratic = 40
-		neutrality = 25
+		democratic = 50
+		neutrality = 15
 		fascism = 10
 		communism = 25
 	}
@@ -226,7 +225,7 @@ IF = {
 	}
 	set_popularities = {
 		democratic = 50
-		neutrality = 25
+		neutrality = 15
 		fascism = 15
 		communism = 10
 	}
@@ -290,6 +289,8 @@ IF = {
 	}
 	set_naval_oob = "BRA_1936_naval"	
 }
+
+
 
 recruit_character = BRA_plinio_salgado
 recruit_character = BRA_luis_carlos_prestes

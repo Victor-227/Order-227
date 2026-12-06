@@ -19,10 +19,6 @@ FRA_renault_organization = {
 				tag = ETH 
 				has_dlc = "By Blood Alone"
 			}
-			AND = {
-				tag = BRA
-				has_dlc = "Trial of Allegiance"
-			}
 		}
 	}
 

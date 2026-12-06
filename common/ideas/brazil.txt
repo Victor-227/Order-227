@@ -1,8 +1,49 @@
 ideas = {
 	country = {
 
-		bra_cobras_fumantes_idea = {
+
+		BRA_vocational_training = {
+			on_add = { log = "[GetLogRoot]: add idea BRA_vocational_training" }
+			picture = AUS_women_in_academia
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = 0.02
+				line_change_production_efficiency_factor = 0.05
+			}
+		}
+		BRA_academic_training = {
+			on_add = { log = "[GetLogRoot]: add idea BRA_academic_training" }
+			picture = AUS_women_in_academia
+			allowed = { always = no }
+			modifier = {
+				research_speed_factor = 0.08
+			}
+		}
+		
+		BRA_lusitania_brothers = {
 			allowed = {
+				always = yes
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+			removal_cost = -1
+			
+			picture = SPA_eliminate_the_carlists
+			
+			
+
+				targeted_modifier = {
+				tag = SPA
+        		attack_bonus_against = 0.1
+				
+			}
+			
+		
+		}
+
+		BRA_constitution_1934 = {
+				allowed = {
 				always = yes
 			}
 
@@ -12,41 +53,17 @@ ideas = {
 
 			removal_cost = -1
 			
-			picture = BRA_feb
+			picture = generic_constitutional_guarantees
 			
-			
-				targeted_modifier = {
-				tag = GER
-        		attack_bonus_against = 0.1
+			modifier = {
+
+				stability_factor = -0.1
 				
-			}
-				targeted_modifier = {
-				tag = ITA 
-        		attack_bonus_against = 0.1
-				
-			}
-				targeted_modifier = {
-				tag = HUN
-        		attack_bonus_against = 0.1
-				
-			}
-				targeted_modifier = {
-				tag = ROM 
-        		attack_bonus_against = 0.1
-				
-			}
-				targeted_modifier = {
-				tag = SPR 
-        		attack_bonus_against = 0.1
-				
-			}
-				targeted_modifier = {
-				tag = BUL
-        		attack_bonus_against = 0.1
-				
+				political_power_factor = -0.1
+				command_power_gain_mult = -0.2
+				neutrality_drift = 0.05
 			}
 		}
-	
 
 		BRA_cangaco_idea = {
 				allowed = {
@@ -63,12 +80,53 @@ ideas = {
 			
 			modifier = {
 
-				stability_factor = -0.15
+				stability_factor = -0.2
 				war_support_factor = -0.15
 				local_manpower = -0.10
+				political_power_factor = -0.2
+				production_speed_buildings_factor = -0.1
 				
 			}
 		}
+
+
+		bra_cobras_fumantes_idea = {
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = BRA_feb
+			
+			targeted_modifier = {
+				tag = ITA 
+        		attack_bonus_against = 0.1
+			}
+			
+				targeted_modifier = {
+				tag = GER
+        		attack_bonus_against = 0.05
+				
+			}
+				
+			
+				targeted_modifier = {
+				tag = HUN
+        		attack_bonus_against = 0.05
+				
+			}
+				
+				
+		}
+	
+	
+
+		
 		
 		BRA_brazilians_in_the_east_idea = {
 		allowed = {
@@ -1177,8 +1235,8 @@ ideas = {
 				custom_modifier_tooltip = BRA_brown_water_navy_idea_bonus_tt
 			}
 		}
-
 	}
+	
 
 
 
@@ -1187,52 +1245,22 @@ ideas = {
 
 	tank_research = { 
 
-		BRA_fiat_manufacturer = {
+		BRA_polytechnics = {
 
-			picture = fiat
+			picture = BRA_politechnico
+			name = "Escola Politécnica da Universidade de São Paulo"
 			
-			available  = {
-				IF = {
-					limit = {
-						original_tag = BRA
-					}
-					has_completed_focus = BRA_italian_car_industry
+			allowed  = {
+					original_tag = BRA
+
 				}
-			}
-			
 			research_bonus = {
 				armor = 0.1
 			}
-			
-			traits = { infantry_tank_manufacturer }
 
-			ai_will_do = {
-				factor = 1
-			}
+
 		}
 
-		BRA_chrysler_manufacturer = {
-			picture = chrysler
-			
-			available  = {
-				IF = {
-					limit = {
-						original_tag = BRA
-					}
-					has_completed_focus = BRA_american_corporations
-				}
-			}
-			
-			research_bonus = {
-				armor = 0.1
-			}
-			
-			traits = { medium_tank_manufacturer }
-
-			ai_will_do = {
-				factor = 1
-			}
-		}
 		}
 
 materiel_research = {
@@ -1269,6 +1297,7 @@ materiel_research = {
 	}
 	BRA_politechnico_manufacturer = {
 			picture = BRA_politechnico
+			name="Escola Técnica do Exército"
 			allowed = { 
 				tag = BRA
 			}
@@ -1291,6 +1320,29 @@ industrial_research = {
 				original_tag = BRA
 			}
 			available = {
+				has_completed_focus = BRA_curtail_coffee_baron_influence	
+			}
+			visible = {
+				
+			}
+			cost = 75
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.1
+			}
+			modifier = {
+				production_speed_buildings_factor = 0.05
+			}
+			traits = { food_distributor }
+		}
+
+		BRA_cni_idea = { 
+			name = "Confederação Nacional da Indústrial"
+			picture = BRA_departamento_nacional_do_cafe
+			allowed = {
+				original_tag = BRA
+			}
+			available = {
 				has_completed_focus = BRA_aftermath_of_the_coffee_crisis
 			}
 			visible = {
@@ -1305,7 +1357,7 @@ industrial_research = {
 		}
 
 		BRA_cprm_idea = { 
-			name = BRA_cprm_idea
+			name = "Light S.A"
 			picture = generic_radio_concern
 			allowed = {
 				has_dlc = "Trial of Allegiance"
@@ -1346,315 +1398,29 @@ industrial_research = {
 			}
 			traits = { refining_concern } 
 		}
+
+		BRA_banco_do_brasil_idea = { 
+			name = "Banco do Brasil"
+			picture = BRA_banco_do_brasil
+			allowed = {
+				has_dlc = "Trial of Allegiance"
+				original_tag = BRA
+			}
+			available = {
+				has_completed_focus = BRA_banco_do_brasil
+			}
+			
+			cost = 100
+			traits = { central_bank } 
+			modifier = {
+				consumer_goods_factor = -0.15
+			}
+		}
 	
 }
 	
 
-	tank_manufacturer = {
-		designer = yes
-
-
-		BRA_fiat_company = {
-			picture = fiat
-			
-			allowed = {
-				has_dlc = "Trial of Allegiance"
-				original_tag = BRA
-			}
-
-			available = {
-				has_completed_focus = BRA_italian_trucks
-			}
-			research_bonus = {
-				motorized_equipment = 0.15
-				armor = 0.15
-			}
-			
-			traits = { fast_tank_manufacturer }
-			
-			modifier = {
-			}
-		}
-
-	 	BRA_bernadini_manufacturer = {
-		 	picture =  BRA_bernardini
-		 	allowed = {	
-		 		has_dlc = "Trial of Allegiance"
-		 		tag = BRA 
-		 	}
-
-		 	available = {
-		 		IF = {
-		 			limit = {
-		 				FROM = { NOT = { original_tag = BRA } }
-		 			}
-		 			FROM = { NOT = { has_war_with = BRA } }
-		 		}
-		 		ELSE = { #original_tag = BRA
-		 			FROM = {
-		 				OR = {
-		 					has_completed_focus = SMB_domestic_production
-		 					has_completed_focus = SMB_foreign_designs
-		 				}
-		 			}
-		 		} 
-		 	}
-
-			research_bonus = {
-				armor = 0.15
-			}
-			
-			traits = { medium_tank_manufacturer }
-		 }
-	}
-	aircraft_manufacturer = {
-		designer = yes
-		BRA_embraer_manufacturer = {
-
-			picture = BRA_embraer
-			allowed = {	
-				# TODO_JUNO: Add correct DLC check!
-				tag = BRA 
-				has_dlc = "Trial of Allegiance"
-			}
-
-			available = {
-				IF = {
-					limit = {
-						FROM = { NOT = { original_tag = BRA } }
-					}
-					FROM = { NOT = { has_war_with = BRA } }
-				}
-				ELSE = {
-					FROM = {
-						OR = {
-							has_completed_focus = SMB_establish_aircraft_industry
-						}
-					}
-				}
-			}
-
-			research_bonus = {
-				air_equipment = 0.15
-			}
-			
-			traits = { light_aircraft_manufacturer }
-		}
-
-		ARG_BRA_mig = {
-
-			name = mig_design_bureau
-
-			picture = mig_design_bureau
-
-			allowed = {
-				OR = {
-					original_tag = BRA
-					original_tag = ARG
-				}
-				has_dlc = "Trial of Allegiance"
-			}
-
-
-			available = {
-				OR = {
-					AND = {
-						FROM = { original_tag = ARG }
-						FROM = { has_completed_focus = ARG_russian_manufacturers }
-					}
-
-					AND = {
-
-						FROM = { original_tag = BRA }
-						FROM = { has_completed_focus = BRA_soviet_arms_industry }
-					}
-				}
-
-			}
-
-			research_bonus = {
-				air_equipment = 0.15
-			}
-
-			traits = { light_aircraft_manufacturer }
-
-			modifier = {
-			}
-		}
-	}
-	naval_manufacturer = {
-		designer = yes
-
-		BRA_amrj_manufacturer = {
-
-			picture = BRA_arsenal_de_marinha
-			allowed = {	
-				has_dlc = "Trial of Allegiance"
-				tag = BRA 
-			}
-
-			available = {
-				IF = {
-					limit = {
-						FROM = { NOT = { original_tag = BRA } }
-					}
-					FROM = { NOT = { has_war_with = BRA } }
-				}
-				ELSE = { #original_tag = BRA
-					FROM = {
-						controls_state = 500 #Rio de Janeiro
-					}
-				} 
-			}
-
-			research_bonus = {
-				naval_equipment = 0.15
-			}
-
-			traits = { convoy_escort_naval_manufacturer }
-		}
-
-		SOV_ARG_BRA_rubin_design_bureau_manufacturer = {
-
-			picture = SOV_rubin_design_bureau
-
-			allowed = {
-				OR = {
-					original_tag = ARG
-					original_tag = BRA
-				}
-				has_dlc = "Trial of Allegiance"
-			}
-
-			visible = {
-				OR = {
-					original_tag = ARG
-					original_tag = BRA
-				}
-			}
-
-			available = {
-				OR = {
-					AND = {
-						original_tag = ARG
-						has_completed_focus = ARG_russian_manufacturers
-					}
-					AND = {
-						original_tag = BRA 
-						has_completed_focus = BRA_soviet_arms_industry
-					}
-				}
-			}
-
-			research_bonus = {
-				naval_equipment = 0.15
-			}
-
-			traits = { raiding_fleet_naval_manufacturer }
-
-			modifier = {
-			}
-		}
-
-
-	}
-
-	materiel_manufacturer = {
-
-		designer = yes
-
-		SOV_BRA_ARG_gaz = {
-			name = gaz
-
-			picture = gaz
-
-			 allowed = {
-				OR = {
-					original_tag = ARG
-					original_tag = BRA
-				}
-				has_dlc = "Trial of Allegiance"
-			}
-			available = {
-				OR = {
-					AND = {
-						original_tag = ARG
-						has_completed_focus = ARG_russian_manufacturers
-					}
-
-					AND = {
-						original_tag = BRA
-						has_completed_focus = BRA_soviet_arms_industry
-					}
-				}
-			}
-
-			research_bonus = {
-				motorized_equipment = 0.15
-				mot_rockets = 0.50
-			}
-
-			traits = { motorized_equipment_manufacturer }
-
-			modifier = {
-			}
-		}
-
-		BRA_ford_motor_company = {
-			
-			picture = ford_motor_company
-			allowed = {
-				original_tag = BRA
-				has_dlc = "Trial of Allegiance"
-			}
-			
-
-			available = {
-				has_completed_focus = BRA_expand_fordlandia
-			}
-			research_bonus = {
-				motorized_equipment = 0.2
-			}
-			
-			traits = { motorized_equipment_manufacturer }
-			
-			modifier = {
-			}
-		}
-
-
-		
-
-		BRA_rossi_manufacturer = {
-			picture = BRA_rossi
-			allowed = { 
-
-				has_dlc = "Trial of Allegiance"
-				tag = BRA
-			}
-
-			research_bonus = {
-				infantry_weapons = 0.15
-			}
-			
-			traits = { infantry_equipment_manufacturer }
-		}			
-
-		BRA_ddam_manufacturer = {
-			picture = generic_artillery_manufacturer_1
-			allowed = { 
-				has_dlc = "Trial of Allegiance"
-				tag = BRA
-			}
-
-			research_bonus = {
-				artillery = 0.15
-			}
-			
-			traits = { artillery_manufacturer }
-		}
-	}
-
+	
 	
 
 		
@@ -1674,53 +1440,62 @@ industrial_research = {
 				has_completed_focus = BRA_steel
 			}
 
+            traits = { state_owned_steelworks_trait }
+        }
+
+		BRA_irfm = {
+            name = "Indústrias Reunidas Fábricas Matarazzo"
+            picture = BRA_companhia_siderurgica_nacional
+
+            allowed = {
+                original_tag = BRA
+            }
+			available = {
+				has_completed_focus = BRA_steel
+			}
+
             traits = { generic_industrial_conglomerate }
         }
 
 	
-	BRA_banco_do_brasil_idea = { 
-			name = "Banco do Brasil"
-			picture = BRA_banco_do_brasil
-			allowed = {
-				has_dlc = "Trial of Allegiance"
-				original_tag = BRA
-			}
-			available = {
-				has_completed_focus = BRA_banco_do_brasil
-			}
-			
-			cost = 100
-			traits = { central_bank } 
-			modifier = {
-				consumer_goods_factor = -0.15
-			}
-		}
 	}
 
 
 	industrial_theorist = { 
-		BRA_henry_ford = {
-		name=BRA_henry_ford
-			
-		
+
+		BRA_euvaldo_lodi = {
+		name=BRA_euvaldo_lodi
 			allowed = {
 				original_tag = BRA
 			}
-			available  = {
-				IF = {
-					limit = {
-						original_tag = BRA
-					}
-					has_completed_focus = BRA_expand_fordlandia
-				}
-				NOT = {
-					has_government = communism
-				}
+			
+			traits = {
+				captain_of_industry 
 			}
-			traits  = {
-				BRA_vengeful_industrialist
+		}
+
+		BRA_count_matarozzo = {
+		name=BRA_count_matarozzo
+			allowed = {
+				original_tag = BRA
 			}
-		}		
+			
+			traits = {
+				industry_magnate 
+			}
+		}
+
+		BRA_roberto_simonsen = {
+		name=BRA_roberto_simonsen
+			allowed = {
+				original_tag = BRA
+			}
+			
+			traits = {
+				war_industrialist
+			}
+		}
+		
 	}
 
 

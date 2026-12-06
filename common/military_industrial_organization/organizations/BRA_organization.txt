@@ -9,7 +9,7 @@
  #################### 
 
  BRA_bernadini_organization = {
- 	include = generic_medium_tank_organization
+ 	include = generic_infantry_tank_organization
  	icon = GFX_idea_BRA_bernardini
  	allowed = {	
  		has_dlc = "Trial of Allegiance"
@@ -26,8 +26,7 @@
  		ELSE = { #original_tag = BRA
  			FROM = {
  				OR = {
- 					has_completed_focus = SMB_domestic_production
- 					has_completed_focus = SMB_foreign_designs
+ 					has_completed_focus = BRA_armor_officers
  				}
  			}
  		} 
@@ -177,4 +176,20 @@ BRA_fnm_organization = {
 		}
 	}
 }
+}
 
+
+BRA_engesa = {
+
+	include = generic_armored_car_organization
+	icon = GFX_idea_engesa
+	name = BRA_engesa
+	allowed = {	
+		tag = BRA 
+	}			
+	available = {
+		FROM = {
+			has_completed_focus = SMB_mechanized_troops
+		}
+	}
+}

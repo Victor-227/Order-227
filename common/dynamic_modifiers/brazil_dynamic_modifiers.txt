@@ -1,3 +1,67 @@
+
+
+BRA_westward = {
+	enable = { always = yes }
+	icon = GFX_idea_ETH_coffee_exports
+	state_production_speed_industrial_complex_factor = BRA_westward_civ_speed
+	state_production_speed_infrastructure_factor = BRA_westward_inf_speed
+}
+
+
+
+BRA_coffee_eco = {
+	enable = { always = yes }
+	icon = GFX_idea_ETH_coffee_exports
+	monthly_population = BRA_coffee_monthly_pop
+	production_factory_efficiency_gain_factor = BRA_coffee_production_growth
+	production_factory_max_efficiency_factor = BRA_coffee_production_cap
+	industrial_capacity_factory = BRA_coffee_factory_output
+	production_speed_buildings_factor = BRA_coffee_construction_speed
+	research_speed_factor = BRA_coffee_research_speed_factor
+	consumer_goods_expected_value = BRA_coffee_consumer_goods
+}
+
+BRA_estado = {
+	enable = { always = yes } 
+	icon = GFX_idea_BRA_estado_novo
+	local_resources_factor = BRA_estado_resources
+	production_factory_start_efficiency_factor = BRA_estado_production_efficiency_base
+	production_speed_industrial_complex_factor = BRA_estado_civ_speed
+	production_speed_infrastructure_factor = BRA_estado_inf_speed
+	industrial_capacity_factory = BRA_estado_factory_output
+	production_factory_max_efficiency_factor = BRA_estado_efficiency_cap
+	consumer_goods_factor = BRA_estado_consumer_goods
+	production_factory_efficiency_gain_factor = BRA_estado_efficiency_growth
+	production_speed_buildings_factor = BRA_estado_construction_speed
+}
+
+BRA_patria = {
+	enable = { always = yes } 
+	icon = GFX_idea_bra_monarchist_uprising
+	production_speed_arms_factory_factor = BRA_patria_mil_speed
+	industrial_capacity_factory  = BRA_patria_factory_output
+	consumer_goods_factor = BRA_patria_consumer_goods
+	war_support_factor = BRA_patria_war_support
+	political_power_gain = BRA_patria_political_power_gain
+	military_industrial_organization_funds_gain = BRA_patria_mio_funds_gain
+	military_industrial_organization_research_bonus = BRA_patria_mio_research
+	production_factory_efficiency_gain_factor = BRA_patria_efficiency_growth
+	production_speed_buildings_factor = BRA_patria_construction_speed
+}
+
+BRA_department_order = {
+	enable = { always = yes } 
+	icon = GFX_idea_generic_secret_police
+	political_power_gain = BRA_department_pp
+	political_power_factor = BRA_department_pp2
+	stability_factor = BRA_department_stability
+	encryption_factor = BRA_department_encryption
+	decryption_factor = BRA_department_decryption
+	
+	
+}
+
+
 BRA_rural_society = { #NATIONAL SPIRIT
 	enable = { always = yes }
 	icon = GFX_idea_ETH_coffee_exports
@@ -52,7 +116,45 @@ BRA_police_state_modifier = { #NATIONAL SPIRIT
 	political_power_gain = BRA_police_political_power_gain
 }
 
+BRA_cobra_modifier = {
+	enable = { always = yes }
 
+	icon = GFX_idea_BRA_feb
+
+	land_mastery_gain_factor = cobra_mastery
+	max_dig_in = cobra_max_dig_in	
+	army_defence_factor = cobra_army_defence_factor 
+	attrition = cobra_attrition
+	army_org_factor = cobra_army_org_factor
+	special_forces_attack_factor = cobra_sp_attack
+	special_forces_defence_factor = cobra_sp_defense
+	army_artillery_attack_factor = cobra_arty_attack
+}
+
+BRA_new_paulista_tanks = {
+	enable = { always = yes }
+
+	icon = GFX_idea_raj_heavy_vehicles_factory_avadi
+
+	land_mastery_gain_factor = paulista_mastery
+	army_speed_factor = paulista_speed
+	army_defence_factor = cobra_army_defence_factor 
+	breakthrough_factor = paulista_breakthrough
+	mechanized_defence_factor = paulista_mech_attack
+	mechanized_attack_factor = paulista_mech_defence
+	army_armor_defence_factor = paulista_armor_defence
+	army_armor_attack_factor = paulista_armor_attack
+	army_armor_speed_factor = paulista_armor_speed
+	modifier_army_sub_unit_light_armor_attack_factor = paulista_light_attack
+	modifier_army_sub_unit_light_armor_defence_factor = paulista_light_defence
+	modifier_army_sub_unit_light_armor_speed_factor = paulista_light_speed
+	modifier_army_sub_unit_medium_armor_attack_factor = paulista_medium_attack
+	modifier_army_sub_unit_medium_armor_defence_factor = paulista_medium_defence
+	modifier_army_sub_unit_medium_armor_speed_factor = paulista_medium_speed
+	modifier_army_sub_unit_armored_car_attack_factor = paulista_armored_car_attack
+	modifier_army_sub_unit_armored_car_defence_factor = paulista_armored_car_defense
+	modifier_army_sub_unit_armored_car_speed_factor = paulista_armored_car_speed
+}
 
 BRA_military_modifier = { #NATIONAL SPIRIT
 	enable = { always = yes }

@@ -125,10 +125,6 @@ ENG_vauxhall_organization = {
 				has_dlc = "By Blood Alone"
 			}
 			AND = {
-				tag = BRA 
-				has_dlc = "Trial of Allegiance"
-			}
-			AND = {
 				tag = IRQ 
 				has_dlc = "Graveyard of Empires"
 			}

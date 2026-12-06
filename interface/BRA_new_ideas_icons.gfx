@@ -7,6 +7,10 @@ spriteTypes = {
         name = GFX_Portrait_tertuliano_de_albuquerque_small
         texturefile = "gfx/leaders/BRA/BRA_tertuliano_de_albuquerque_potiguara_small_baby.dds"
     }
+    spriteType = {
+		name = GFX_idea_engesa
+		texturefile = "gfx/interface/ideas/BRA/engesa.dds"
+	}
 
     spriteType = {
         name = GFX_idea_BRA_feb

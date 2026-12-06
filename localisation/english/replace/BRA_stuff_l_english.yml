@@ -1,356 +1,659 @@
 ﻿l_english:
 
-BRA_tribunal_nacional: "Tribunal de Segurança Nacional"
-BRA_tribunal_nacional_desc: "Tribunal de Segurança Nacional"
+ BRA_expand_the_cdn:0 "Expand the CDN"
+ BRA_expand_the_cdn_desc:0 ""
 
-BRA_cohenplan: "The Cohen Plan"
-BRA_cohenplan_desc: "With elections on the horizon and our support among the electorate waning, we need to ensure the continuation of our regime by other means. By forging plans for another communist coup, we can reinvigorate support for ourselves whilst suspending the elections for the sake of national security."
+ BRA_blood_baptism:0 "The Blood Baptism"
+ BRA_blood_baptism_desc:0 ""
 
-BRA_polaca: "The Polaca"
-BRA_polaca_desc: "While there are few left who have the capacity to mount a serious threat to our regime, it would increase our legitimacy if we drafted a new constitution which outlines the powers of the president. Perhaps we can look to the recently enacted 1935 Polish constitution for inspiration."
+ BRA_hijack_the_AIB:0 "Militarize the Whiteshirts"
+ BRA_hijack_the_AIB_desc:0 ""
 
-BRA_tenentism_legacy: "Legacy of Tenentism"
-BRA_cohenplan_desc: "If we are to modernize the Brazilian nation, it will be beneficial for us to work with and use the legacy of the remaining tenentists to achieve social reforms."
 
-BRA_towards_autarky: "Towards Autarky"
-BRA_towards_autarky_desc: "Economic turmoil following the Wall Street Crash rippled across the globe and destroyed our economy. From the consumption of coffee to the production of steel, we must become self-sufficient in all things and insulate ourselves from any future foreign crisis."
 
-BRA_DASP: "Establish DASP"
-BRA_DASP_desc: "The machinery of state that allows our government's policies to be implemented has become antiquated and stale. We shall establish the Departamento Administrativo do Serviço Público (DASP) to help us more effectively govern the nation and maintain economic efficiency."
+ BRA_whiteshirt_rallies:0 "Militarize the Whiteshirts "
+ BRA_whiteshirt_rallies_desc:0 ""
 
-BRA_decree_37: "Decree No. 37"
-BRA_decree_37_desc: "The previous regime was riddled with corruption and domestic squabbles due to some states having an out of proportion influence over national politics. We should therefore crack down on any expressions of regionalism and concentrate power in the national government."
+ BRA_restoration:0 "The Empire of Brazil"
+ BRA_restoration_desc:0 ""
 
-BRA_queremos_vargas: "Queremos Getúlio!"
-BRA_decree_37_desc: "Queremos Getúlio, Queremos Vargas, the people chant  , not only is the power of our regime within brazil solidified but the brazilian people have come to embrace it with popular popularity as well!"
+ BRA_isp_focus:0 "Import Substitution Policy"
+ BRA_isp_focus_desc:0 ""
 
-BRA_consolidation_labor: "Consolidation of Labor Laws"
-BRA_consolidation_labor_desc: "Our labor laws offer little protection for workers, which inevitably leads to disagreements with business owners and ultimately strikes. At such a perilous time, we can not afford such strikes or the risk of Bolshevik infiltration. We will therefore consolidate our laws and find a balance between the workers and the capitalists."
+ BRA_organic_monarchy:0 "The Organic Empire"
+ BRA_organic_monarchy_desc:0 ""
 
-BRA_duce: "The Heavy Hand of Our Duce"
-BRA_duce_desc: "Heavy is the hand that wears the crown, and heavy is the hand that leads the nation into a new state, in the hands of Vargas is now full dictatorial power comparable to the one of right-wing european dictators."
+ BRA_march_westward:0 "The March to the West"
+ BRA_march_westward_desc:0 ""
 
-BRA_departmento_de_propaganda: "Departamento de Propaganda"
-BRA_departmento_de_propaganda_desc: "The recent decade of political turmoil shows all too well what can happen when the government and the people are not aligned in their views. To prevent any further turmoil, we shall establish a department of propaganda to nudge the people into alignment with our policies."
+ BRA_personality_cult:0 "He Who Saves His Nation"
+ BRA_personality_cult_desc:0 ""
 
-BRA_crush_communists: "Crush Communism"
-RA_crush_communists_desc: "In fallout of the 1935 revolution, many urban workers are still loyal to the cause of socialism, this conflicts with our current plans of a new state modeled after nationalist europan dictatorships."
+ BRA_brazilian_commandos:0 "A Morte como Companheira"
+ BRA_brazilian_commandos_desc:0 ""
 
-BRA_ban_parties: "Ban Political Parties"
-BRA_ban_parties_desc: "Political parties have proven to be nothing more than tools for division and disruption. By banning and eliminating them, we can curtail the ability of radicals to organize against us."
+ BRA_tribunal_nacional:0 "Tribunal de Segurança Nacional"
+ BRA_tribunal_nacional_desc:0 ""
 
-BRA_a_nation_to_the_immigrant: "A Nation To The Immigrant"
-BRA_ban_parties_desc: "Brazil is a diverse nation with people whose ancestry stretches across the globe. With our economy growing once more and an abundance of resources waiting to be tapped, it’s time we encourage more people to move here and call themselves Brazilian too."
+ BRA_cohenplan:0 "The Cohen Plan"
+ BRA_cohenplan_desc:0 ""
 
-BRA_rural_literacy: "Rural Literacy Programmes"
-BRA_rural_literacy_desc: "How can we administer propaganda to the people if they cannot read? The oligarchic first republic allowed people who followed a large set of requirements to vote, with one of those requirements being literacy, however the literacy of our nation is horrendous for a 20th century country especially within rural Brazil, we need government programs to increase the literacy of the rural nrazilians"
+ BRA_polaca:0 "The Polaca"
+ BRA_polaca_desc:0 ""
 
-BRA_university_sao_paulo: "University of Sao Paulo"
-BRA_university_sao_paulo_desc: "The University of São Paulo was only recently established, yet the benefits of it are already being felt throughout the Brazilian economy. We should capitalize on this by investing more into this burgeoning institution."
+ BRA_tenentism_legacy:0 "Legacy of Tenentism"
+ BRA_tenentism_legacy_desc:0 ""
 
-BRA_the_centralization_of_power: "The Centralization of Power"
-BRA_the_centralization_of_power_desc: "Brazil is a nation of many cultures spread across a vast territory. If we don’t do more to unite the diverse states of the nation, we run the risk of fragmentation or even military incursions from our neighbors. Only through a strong central government can we hope to protect our nation."
+ BRA_towards_autarky:0 "Towards Autarky"
+ BRA_towards_autarky_desc:0 ""
 
-BRA_true_education: "True Education"
-BRA_true_education_desc: "placeholder"
+ BRA_DASP:0 "Establish DASP"
+ BRA_DASP_desc:0 ""
 
-BRA_youth_league: "Brazilian Youth League"
-BRA_youth_league_desc: "placeholder"
+ BRA_decree_37:0 "Nationalization Campaign"
+ BRA_decree_37_desc:0 ""
 
-BRA_expand_the_national_security_council: "Expand the National Security Council"
-BRA_expand_the_national_security_council_desc: "placeholder"
+ BRA_queremos_vargas:0 "The Labor Court"
+ BRA_queremos_vargas_desc:0 ""
 
-BRA_limit_dangerous_activities: "Limit Dangerous Activities"
-BRA_limit_dangerous_activities_desc: "placeholder"
+ BRA_consolidation_labor:0 "Consolidation of Labor Laws"
+ BRA_consolidation_labor_desc:0 ""
 
-BRA_federal_police_inspectorate: "Federal Police Inspectorate"
-BRA_federal_police_inspectorate_desc: "placeholder"
+ BRA_duce:0 "The Heavy Hand of Our Duce"
+ BRA_duce_desc:0 ""
 
-BRA_new_police_regulations: "New Police Regulations"
-BRA_new_police_regulations_desc: "placeholder"
+ BRA_departmento_de_propaganda:0 "Departamento de Propaganda"
+ BRA_departmento_de_propaganda_desc:0 ""
 
-BRA_church_support: "Ensure Church Support"
-BRA_church_support_desc: "placeholder"
+ BRA_crush_communists:0 "Crush Communism"
+ RA_crush_communists_desc:0 ""
 
-BRA_Ensure_Military_Support: "Work With the Military"
-BRA_Ensure_Military_Support_desc: "placeholder"
+ BRA_ban_parties:0 "Ban Political Parties"
+ BRA_ban_parties_desc:0 ""
 
-BRA_convervative_party: "PSD"
-BRA_democratic_party_long: "Partido Social Democrático"
+ BRA_a_nation_to_the_immigrant:0 "A Nation To The Immigrant"
+ BRA_a_nation_to_the_immigrant_desc:0 ""
 
-BRA_vargas_regime: "Vargas Regime"
-BRA_vargas_regime_long: "Vargas Regime"
+ BRA_rural_literacy:0 "National Education Crusade"
+ BRA_rural_literacy_desc:0 ""
 
-BRA_economy_shortcut: "Economy"
+ BRA_university_sao_paulo:0 "University of Sao Paulo"
+ BRA_university_sao_paulo_desc:0 ""
 
-BRA_military_shortcut: "Military"
+ BRA_the_centralization_of_power:0 "The Centralization of Power"
+ BRA_the_centralization_of_power_desc:0 ""
 
-BRA_end_the_state_of_emergency_shortcut: "Politics: Patrianovismo"
+ BRA_true_education:0 "Increase Primary Education Access   "
+ BRA_true_education_desc:0 ""
 
-BRA_tribunal_nacional_shortcut: "Politics: Getulism"
+ BRA_youth_league:0 "Promote Vocational Studies"
+ BRA_youth_league_desc:0 ""
 
-BRA_restore_democracy: "Military Coup D'état"
-BRA_restore_democracy_desc: "   "
+ BRA_expand_the_national_security_council:0 "Department of Political and Social Order"
+ BRA_expand_the_national_security_council_desc:0 ""
 
-BRA_war_in_europe: "Brazil and the War in Europe"
-BRA_war_in_europe_desc: "   " 
+ BRA_limit_dangerous_activities:0 "Limit Dangerous Activities"
+ BRA_limit_dangerous_activities_desc:0 ""
 
-BRA_first_brazilians: "Protect the First Brazilians"
-BRA_first_brazilians_desc: "   " 
+ BRA_federal_police_inspectorate:0 "Federal Police Inspectorate"
+ BRA_federal_police_inspectorate_desc:0 ""
 
-BRA_corporate_power: "Corporate Power"
-BRA_corporate_power_desc: "   " 
+ BRA_new_police_regulations:0 "Departamento de Propaganda"
+ BRA_new_police_regulations_desc:0 ""
 
-BRA_municipalism_2: "True Municipalism"
-BRA_municipalism_2_desc: "   " 
+ BRA_church_support:0 "Ensure Church Support"
+ BRA_church_support_desc:0 ""
 
-BRA_one_nation: "One Nation"
-BRA_one_nation_desc: "   " 
+ BRA_Ensure_Military_Support:0 "Work With the Military"
+ BRA_Ensure_Military_Support_desc:0 ""
 
-BRA_christian_trade_unions: "Christian Trade Unions"
-BRA_christian_trade_unions_desc: "   " 
+ BRA_convervative_party:0 "PSD"
+ BRA_democratic_party_long:0 "Partido Social Democrático"
 
-BRA_organic_empire: "An Organic Empire"
-BRA_organic_empire_desc: "   " 
+ BRA_vargas_regime:0 "Vargas Regime"
+ BRA_vargas_regime_long:0 "Vargas Regime"
 
-BRA_honor: "Restore Brazilian Honor"
-BRA_honor_desc: "   " 
+ BRA_economy_shortcut:0 "Economy"
 
-BRA_seize_portuguese_colonies: "Seize Portuguese Colonies"
-BRA_seize_portuguese_colonies_desc: "   " 
+ BRA_military_shortcut:0 "Military"
 
-BRA_angola_e_nossa: "Angola e Nossa"
-BRA_angola_e_nossa_desc: "   " 
+ BRA_end_the_state_of_emergency_shortcut:0 "Politics: Patrianovismo"
 
-BRA_develop_mozambique: "Develop Mozambique"
-BRA_develop_mozambique_desc: "   "  
+ BRA_tribunal_nacional_shortcut:0 "Politics: Getulism"
 
-BRA_holy_struggle: "Holy BRA_holy_struggle"
-BRA_holy_struggle_desc: "   "  
+ BRA_restore_democracy:0 "Military Coup D'état"
+ BRA_restore_democracy_desc:0 ""
 
-BRA_potenji_river_conferance: "Potenji River Conference"
-BRA_potenji_river_conferance_desc: "   "
+ BRA_war_in_europe:0 "Potenji River Conference "
+ BRA_war_in_europe_desc:0 ""
 
-BRA_mobilization: "100,000 Strong"
-BRA_mobilization_desc: "   "
+ BRA_first_brazilians:0 "Protect the First Brazilians"
+ BRA_first_brazilians_desc:0 ""
 
-BRA_defence_budget_increase: "Increase Defense Budget"
-BRA_defence_budget_increase_desc: "   "
+ BRA_corporate_power:0 "Corporate Power"
+ BRA_corporate_power_desc:0 ""
 
-BRA_joint_american_exercises: "Joint American-Brazilian Exercises"
-BRA_joint_american_exercises_desc: "   "
+ BRA_municipalism_2:0 "True Municipalism"
+ BRA_municipalism_2_desc:0 ""
 
-BRA_brazilians_in_the_east: "Brazilians in the East"
-BRA_brazilians_in_the_east_desc: "   "
+ BRA_one_nation:0 "One Nation"
+ BRA_one_nation_desc:0 ""
 
-BRA_american_equipment_in_brazilian_hands: "American Equipment in Brazilian Hands"
-BRA_american_equipment_in_brazilian_hands_desc: "   "
+ BRA_christian_trade_unions:0 "Christian Trade Unions"
+ BRA_christian_trade_unions_desc:0 ""
 
-BRA_american_CSN_fund: "American CSN Funding"
-BRA_brazilians_in_the_east_desc: "   "
+ BRA_organic_empire:0 "Catholicism in Every Institution"
+ BRA_organic_empire_desc:0 ""
 
-BRA_tech_exchange: "Brazilian-American Tech Exchange"
-BRA_tech_exchange_desc: "   "
+ BRA_honor:0 "Restore Brazilian Honor"
+ BRA_honor_desc:0 ""
 
-BRA_military: "Reform the Exército Brasileiro"
-BRA_military_desc: "   "
+ BRA_seize_portuguese_colonies:0 "Seize Portuguese Colonies"
+ BRA_seize_portuguese_colonies_desc:0 ""
 
-BRA_common_soldier: "The Common Soldier"
-BRA_common_soldier_desc: "   "
+ BRA_angola_e_nossa:0 "Angola e Nossa"
+ BRA_angola_e_nossa_desc:0 ""
 
-BRA_state_arsenals: "Build State Arsenals"
-BRA_state_arsenals_desc: "   "
+ BRA_develop_mozambique:0 "Develop Mozambique"
+ BRA_develop_mozambique_desc:0 ""
 
-BRA_artillery_renewal: "Artillery Renewal"
-BRA_artillery_renewal_desc: "   "
+ BRA_holy_struggle:0 "Holy Struggle"
+ BRA_holy_struggle_desc:0 ""
 
-BRA_companhia_de_cartuchos_munitions2: "Companhia de Cartuchos Munitions"
-BRA_companhia_de_cartuchos_munitions2_desc: "   "
+ BRA_potenji_river_conferance:0 "Potenji River Conference"
+ BRA_potenji_river_conferance_desc:0 ""
 
-BRA_cult_of_the_iron_duke: "Cult of the Iron Duke"
-BRA_cult_of_the_iron_duke_desc: "   "
+ BRA_mobilization2:0 "100,000 Strong"
+ BRA_mobilization2_desc:0 ""
 
-BRA_modernize_the_fuzileiros_navais: "Modernize the Fuzileiros Navais"
-BRA_modernize_the_fuzileiros_navais_desc: "   "
+ BRA_defence_budget_increase:0 "Increase Defense Budget"
+ BRA_defence_budget_increase_desc:0 ""
 
-BRA_departmento_de_artilharia: "Departmento de Artilharia"
-BRA_departmento_de_artilharia_desc: "   "
+ BRA_joint_american_exercises:0 "Joint American-Brazilian Exercises"
+ BRA_joint_american_exercises_desc:0 ""
 
+ BRA_brazilians_in_the_east:0 "Brazilians in the East"
+ BRA_brazilians_in_the_east_desc:0 ""
 
-BRA_cada_brasileiro_tera_um_fuzil: "Cada Brasileiro Tera um Fuzil"
-BRA_cada_brasileiro_tera_um_fuzil_desc: "   "
+ BRA_american_equipment_in_brazilian_hands:0 "American Equipment in Brazilian Hands"
+ BRA_american_equipment_in_brazilian_hands_desc:0 ""
 
-BRA_Bethlehem_Steel_177mm: "Bethlehem Steel 177mm"
-BRA_Bethlehem_Steel_177mm_desc: "   "
+ BRA_american_CSN_fund:0 "American CSN Funding"
+ BRA_american_CSN_fund_desc:0 ""
 
-BRA_vitoria_vitoria: "Vitoria Vitoria! Queremos Cantar"
-BRA_vitoria_vitoria_desc: "   "
+ BRA_tech_exchange:0 "Brazilian-American Tech Exchange"
+ BRA_tech_exchange_desc:0 ""
 
-BRA_invite_foreign_advisors: "Invite Foreign Advisors"
-BRA_invite_foreign_advisors_desc: "   "
+ BRA_military:0 "Lessons of the Paulista War"
+ BRA_military_desc:0 ""
 
-BRA_mountain_exercises: "Mantiqueira Mountains Exercises"
-BRA_mountain_exercises_desc: "   "
+ BRA_common_soldier:0 "Reign in the Public Forces"
+ BRA_common_soldier_desc:0 ""
 
-BRA_combat_in_the_mountains: "Combat in the Hills"
-BRA_combat_in_the_mountains_desc: "   "
+ BRA_state_arsenals:0 "Minas Gerais War Doctrine"
+ BRA_state_arsenals_desc:0 ""
 
-BRA_mountain_artillery: "Mountain Artillery"
-BRA_mountain_artillery_desc: "   "
+ BRA_artillery_renewal:0 "US Coastal Artillery Mission"
+ BRA_artillery_renewal_desc:0 ""
 
-BRA_mountain_artillery: "Mountain Artillery"
-BRA_mountain_artillery_desc: "   "
+ BRA_companhia_de_cartuchos_munitions2:0 "Companhia de Cartuchos Munitions"
+ BRA_companhia_de_cartuchos_munitions2_desc:0 ""
 
-BRA_jungle_warfare_training: "Amazon Jungle Warfare Training"
-BRA_mountain_artillery_desc: "   "
+ BRA_cult_of_the_iron_duke:0 "Cult of the Iron Duke"
+ BRA_cult_of_the_iron_duke_desc:0 ""
 
-BRA_aftermath_of_the_coffee_crisis: "Aftermath of the Coffee Crisis"
-BRA_aftermath_of_the_coffee_crisis_desc: "     "
+ BRA_modernize_the_fuzileiros_navais:0 "Modernize the Fuzileiros Navais"
+ BRA_modernize_the_fuzileiros_navais_desc:0 ""
 
-BRA_Desenvolvimento: "Desenvolvimento"
-BRA_Desenvolvimento_desc: "     "
+ BRA_new_coastal_guns:0 "New Coastal Guns"
+ BRA_new_coastal_guns_desc:0 ""
 
-BRA_brazilian_industrialists: "Ally Brazilian Industrialists"
-BRA_brazilian_industrialists_desc: "     "
 
-BRA_rural_investments: "Rural Investments"
-BRA_rural_investments_desc: "     "
 
-BRA_international_loan: "International Loan"
-BRA_international_loan_desc: "     "
+ BRA_cada_brasileiro_tera_um_fuzil:0 "Cada Brasileiro Tera um Fuzil"
+ BRA_cada_brasileiro_tera_um_fuzil_desc:0 ""
 
-BRA_Conselho: "Conselho Técnico de Economia e Finanças"
-BRA_Conselho_desc: "     "
+ BRA_Bethlehem_Steel_177mm:0 "Bethlehem Steel 177mm"
+ BRA_Bethlehem_Steel_177mm_desc:0 ""
 
-BRA_curtail_coffee_baron_influence: "Curtail Coffee Baron Influence"
-BRA_curtail_coffee_baron_influence_desc: "     "
+ BRA_vitoria_vitoria:0 "Vitoria Vitoria! Queremos Cantar"
+ BRA_vitoria_vitoria_desc:0 ""
 
-BRA_heighten_the_poor: "Heighten the Poor"
-BRA_heighten_the_poor_desc: "     "
+ BRA_invite_foreign_advisors:0 "Invite Foreign Advisors"
+ BRA_invite_foreign_advisors_desc:0 ""
 
-BRA_to_modernize_the_nation: "To Modernize the Nation"
-BRA_to_modernize_the_nation_desc: "     "
+ BRA_mountain_exercises:0 "Mantiqueira Mountains Exercises"
+ BRA_mountain_exercises_desc:0 ""
 
-BRA_developmentalism: "Adopt Developmentalism"
-BRA_developmentalism_desc: "     "
+ BRA_combat_in_the_mountains:0 "Combat in the Hills"
+ BRA_combat_in_the_mountains_desc:0 ""
 
-BRA_american_corporations: "Work With American Businesses"
-BRA_american_corporation_desc: "     "
+ BRA_mountain_artillery:0 "Mountain Artillery"
+ BRA_mountain_artillery_desc:0 ""
 
-BRA_deal_with_cangaco: "Deal With the Cangaco"
-BRA_deal_with_cangaco_desc: "    
 
-BRA_adopt_the_cruzeiro: "Adopt the Cruzeiro"
-BRA_adopt_the_cruzeiro_desc: "     "
+ BRA_jungle_warfare_training:0 "Amazon Jungle Warfare Training"
+ BRA_jungle_warfare_training_desc:0 ""
 
-BRA_infrastructure_modernization: "Infrastructure Modernization"
-BRA_infrastructure_modernization_desc: "     "
+ BRA_aftermath_of_the_coffee_crisis:0 "Aftermath of the Coffee Crisis"
+ BRA_aftermath_of_the_coffee_crisis_desc:0 ""
 
+ BRA_Desenvolvimento:0 "Desenvolvimento"
+ BRA_Desenvolvimento_desc:0 ""
 
-BRA_companhia_Vale_do_Rio_Doce: "Companhia Vale do Rio Doce"
-BRA_companhia_Vale_do_Rio_Doce_desc: "     "
+ BRA_brazilian_industrialists:0 "Ally Brazilian Industrialists"
+ BRA_brazilian_industrialists_desc:0 ""
 
-BRA_steel: "Companhia Siderúrgica Nacional"
-BRA_steel_desc: "     "
+ BRA_rural_investments:0 "Rural Investments"
+ BRA_rural_investments_desc:0 ""
 
-BRA_rubber_army: "The Rubber Army"
-BRA_rubber_army_desc: " "
+ BRA_international_loan:0 "International Loan"
+ BRA_international_loan_desc:0 ""
 
+ BRA_Conselho:0 "Conselho Técnico de Economia e Finanças"
+ BRA_Conselho_desc:0 ""
 
-BRA_petroleum_council: "National Petroleum Council"
-BRA_petroleum_council_desc: " "
+ BRA_curtail_coffee_baron_influence:0 "Curtail Coffee Baron Influence"
+ BRA_curtail_coffee_baron_influence_desc:0 ""
 
-BRA_expand_rossi_arms: "Expand Rossi Arms"
-BRA_expand_rossi_arms_desc: " "
+ BRA_heighten_the_poor:0 "Heighten the Poor"
+ BRA_heighten_the_poor_desc:0 ""
 
+ BRA_to_modernize_the_nation:0 "To Modernize the Nation"
+ BRA_to_modernize_the_nation_desc:0 ""
 
-BRA_urbanize: "Rapid Urbanization"
-BRA_urbanize_desc: " "
+ BRA_developmentalism:0 "Adopt Developmentalism"
+ BRA_developmentalism_desc:0 ""
 
-BRA_light_manufacturing_expansion: "Light Manufacturing Expansion"
-BRA_light_manufacturing_expansion_desc: " "
+ BRA_american_corporations:0 "Work With American Businesses"
+ BRA_american_corporation_desc:0 ""
 
-BRA_transnordestina_highway: "Transnordestina Highway"
-BRA_transnordestina_highway_desc: " "
+ BRA_deal_with_cangaco:0 "Deal With the Cangaco"
+ BRA_deal_with_cangaco_desc:0 ""
 
+ BRA_adopt_the_cruzeiro:0 "Adopt the Cruzeiro"
+ BRA_adopt_the_cruzeiro_desc:0 ""
 
-BRA_a_radio_in_every_home: "A Radio in Every Home"
-BRA_a_radio_in_every_home_desc: " "
+ BRA_infrastructure_modernization:0 "Infrastructure Modernization"
+ BRA_infrastructure_modernization_desc:0 ""
 
-BRA_klabin_paper_mills: "Klabin Paper Mills"
-BRA_klabin_paper_mills_desc: " "
 
-BRA_expand_textile_industry: "Expand Textile Industry"
-BRA_expand_textile_industry_desc: " "
+ BRA_companhia_Vale_do_Rio_Doce:0 "Companhia Vale do Rio Doce"
+ BRA_companhia_Vale_do_Rio_Doce_desc:0 ""
 
-BRA_modern_life: "Modern Life"
-BRA_modern_life_desc: " "
+ BRA_steel:0 "Companhia Siderúrgica Nacional"
+ BRA_steel_desc:0 ""
 
-BRA_expand_cinedia_studio: "Expand Cinedia Studio"
-BRA_expand_cinedia_studio_desc: " "
+ BRA_rubber_army:0 "The Rubber Army"
+ BRA_rubber_army_desc:0 ""
 
-BRA_increase_education_and_public_health_funding: "Increase Education and Public Health Funding"
-BRA_increase_education_and_public_health_fundingo_desc: " "
 
-BRA_caloi_factory: "Caloi Factory"
-BRA_caloi_factory_desc: " "
+ BRA_petroleum_council:0 "National Petroleum Council"
+ BRA_petroleum_council_desc:0 ""
 
-BRA_from_plantations_to_factories: "From Plantations to Factories"
-BRA_from_plantations_to_factories_desc: " "
+ BRA_expand_rossi_arms:0 "Expand Rossi Arms"
+ BRA_expand_rossi_arms_desc:0 ""
 
 
-BRA_from_villages_to_cities: "From Villages to Cities"
-BRA_from_villages_to_cities_desc: " "
+ BRA_urbanize:0 "Rapid Urbanization"
+ BRA_urbanize_desc:0 ""
 
-BRA_march_to_the_west: "The March to the West"
-BRA_march_to_the_west_desc: " "
+ BRA_light_manufacturing_expansion:0 "Light Manufacturing Expansion"
+ BRA_light_manufacturing_expansion_desc:0 ""
 
-BRA_tank_assembly: "Construct Tank Assemblies"
-BRA_tank_assembly_desc: " "
+ BRA_transnordestina_highway:0 "Transnordestina Highway"
+ BRA_transnordestina_highway_desc:0 ""
 
-BRA_study_american_designs: "Study American Tanks"
-BRA_study_american_designs_desc: " "
 
-BRA_a_mechanized_army: "A Mechanized Army"
-BRA_a_mechanized_army_desc: " "
+ BRA_a_radio_in_every_home:0 "A Radio in Every Home"
+ BRA_a_radio_in_every_home_desc:0 ""
 
-BRA_Modern_maneuver_warfare: "Modern Maneuver Warfare"
-BRA_Modern_maneuver_warfare_desc: " "
+ BRA_klabin_paper_mills:0 "Klabin Paper Mills"
+ BRA_klabin_paper_mills_desc:0 ""
 
-BRA_agulhas_negras_military_academy: "Agulhas Negras Military Academy"
-BRA_agulhas_negras_military_academy_desc: " "
+ BRA_expand_textile_industry:0 "Expand Textile Industry"
+ BRA_expand_textile_industry_desc:0 ""
 
-BRA_Brazilian_Designs: "Brazilian Designs"
-BRA_Brazilian_Designs_desc: " "
+ BRA_modern_life:0 "Modern Life"
+ BRA_modern_life_desc:0 ""
 
-BRA_armor_officers: "Armor Officers"
-BRA_armor_officers_desc: " " 
+ BRA_expand_cinedia_studio:0 "Expand Cinedia Studio"
+ BRA_expand_cinedia_studio_desc:0 ""
 
-BRA_motorize_the_army: "Motorize the Army"
-BRA_motorize_the_army_desc: " " 
+ BRA_increase_education_and_public_health_funding:0 "Increase Education and Public Health Funding"
+ BRA_increase_education_and_public_health_fundingo_desc:0 ""
 
-BRA_doctrinal_developments: "Doctrinal Developments"
-BRA_doctrinal_developments_desc: " " 
+ BRA_caloi_factory:0 "Caloi Factory"
+ BRA_caloi_factory_desc:0 ""
 
-BRA_jungle_tactics: "Jungle Tactics"
-BRA_jungle_tactics_desc: " " 
+ BRA_from_plantations_to_factories:0 "From Plantations to Factories"
+ BRA_from_plantations_to_factories_desc:0 ""
 
-BRA_rangers_of_the_amazonas: "Rangers of the Amazonas"
-BRA_rangers_of_the_amazonas_desc: " " 
 
-BRA_para_defender_o_nosso_brasil: "Para Defender o Nosso Brasil!"
+ BRA_from_villages_to_cities:0 "From Villages to Cities"
+ BRA_from_villages_to_cities_desc:0 ""
 
+ BRA_march_to_the_west:0 "The March to the West"
+ BRA_march_to_the_west_desc:0 ""
 
+ BRA_tank_assembly:0 "Assimilate the Paulista Doctrine"
+ BRA_tank_assembly_desc:0 ""
 
+ BRA_study_american_designs:0 "AMR Tankette"
+ BRA_study_american_designs_desc:0 ""
 
+ BRA_a_mechanized_army:0 "Study the Paullista Tanks"
+ BRA_a_mechanized_army_desc:0 ""
 
-BRA_pedro_henrique: "Pedro III"
+ BRA_Modern_maneuver_warfare:0 "Decisive Battle"
+ BRA_Modern_maneuver_warfare_desc:0 ""
 
-BRA_weak_government_2 : "Weak Government"
+ BRA_agulhas_negras_military_academy:0 "Agulhas Negras Military Academy Armor Course"
+ BRA_agulhas_negras_military_academy_desc:0 ""
 
-BRA_modify_weak_government_intro: "Modify $BRA_weak_government_2$ by:"
+ BRA_Brazilian_Designs:0 "Shock and Awe"
+ BRA_Brazilian_Designs_desc:0 ""
 
-BRA_modify_one_nation_intro: "Modify $BRA_one_nation_modifier$ by:"
+ BRA_armor_officers:0 "Indigenous Vehicle Production"
+ BRA_armor_officers_desc:0 ""
 
-BRA_modify__rural_society_intro : "Modify $BRA_rural_society$ by:"
+ BRA_motorize_the_army:0 "Motorize the Army"
+ BRA_motorize_the_army_desc:0 ""
 
+ BRA_doctrinal_developments:0 "Escola Técnica do Exército"
+ BRA_doctrinal_developments_desc:0 ""
+
+ BRA_jungle_tactics:0 "Best of the Best"
+ BRA_jungle_tactics_desc:0 ""
+
+ BRA_rangers_of_the_amazonas:0 "Jungle Pioneers"
+ BRA_rangers_of_the_amazonas_desc:0 ""
+
+ BRA_para_defender_o_nosso_brasil:0 "Para Defender o Nosso Brasil!"
+ BRA_para_defender_o_nosso_brasil_desc:0 ""
+
+
+
+
+
+
+
+ # Missing Focus Localisations
+ BRA_ensure_military_support2:0 "Ensure Military Support"
+ BRA_ensure_military_support2_desc:0 ""
+
+ BRA_Work_with_integralists:0 "Work With the Integralists"
+ BRA_Work_with_integralists_desc:0 ""
+
+ BRA_estado_novo:0 "Estado Novo"
+ BRA_estado_novo_desc:0 ""
+
+ BRA_father_of_the_poor:0 "Father of the Poor"
+ BRA_father_of_the_poor_desc:0 ""
+
+ BRA_washington_accords:0 "The Washington Accords"
+ BRA_washington_accords_desc:0 ""
+
+ BRA_advisory_parliament:0 "Advisory Parliament"
+ BRA_advisory_parliament_desc:0 ""
+
+ BRA_syndicalist_organization:0 "Syndicalist Organization"
+ BRA_syndicalist_organization_desc:0 ""
+
+ BRA_rubber_battle:0 "The Rubber Army"
+ BRA_rubber_battle_desc:0 ""
+
+ BRA_defense_of_nation:0 "Defense of the Nation"
+ BRA_defense_of_nation_desc:0 ""
+
+ BRA_breaking_gothic_line:0 "Breaking the Gothic Line"
+ BRA_breaking_gothic_line_desc:0 ""
+
+ BRA_for_lusitanian_brothers:0 "For Our Lusitanian Brothers"
+ BRA_for_lusitanian_brothers_desc:0 ""
+
+ BRA_purchase_stuff:0 "Purchase Allied Equipment"
+ BRA_purchase_stuff_desc:0 ""
+
+
+
+ BRA_wartime_production:0 "Wartime Production"
+ BRA_wartime_production_desc:0 ""
+
+ BRA_fabrica_nacional_de_motores:0 "Fábrica Nacional de Motores"
+ BRA_fabrica_nacional_de_motores_desc:0 ""
+
+ BRA_amr_tankette:0 "AMR Tankette"
+ BRA_amr_tankette_desc:0 ""
+
+ BRA_8fs:0 "8FS APC"
+ BRA_8fs_desc:0 ""
+
+ BRA_new_paulista_tanks:0 "New Paulista Tanks"
+ BRA_new_paulista_tanks_desc:0 ""
+
+ BRA_modern_cavalry:0 "Modern Cavalry"
+ BRA_modern_cavalry_desc:0 ""
+
+ BRA_fs_series:0 "FS Series"
+ BRA_fs_series_desc:0 ""
+
+ BRA_amtracs:0 "Amphibious Tractors"
+ BRA_amtracs_desc:0 ""
+
+ BRA_war_of_attrition:0 "War of Attrition"
+ BRA_war_of_attrition_desc:0 ""
+
+ BRA_coastal_arty_mission:0 "Coastal Artillery Mission"
+ BRA_coastal_arty_mission_desc:0 ""
+
+ BRA_Fearless:0 "Fearless Charge"
+ BRA_Fearless_desc:0 ""
+
+ BRA_invest_anti_air:0 "Invest in Anti-Air"
+ BRA_invest_anti_air_desc:0 ""
+
+ BRA_mountain_tanks:0 "Mountain Tanks"
+ BRA_mountain_tanks_desc:0 ""
+
+ BRA_jungle_tanks:0 "Jungle Tanks"
+ BRA_jungle_tanks_desc:0 ""
+
+ BRA_ally_brazilian_industrialists:0 "Ally Brazilian Industrialists"
+ BRA_ally_brazilian_industrialists_desc:0 ""
+
+ BRA_improve_the_countryside:0 "Improve the Countryside"
+ BRA_improve_the_countryside_desc:0 ""
+
+ BRA_conselho_tecnico_de_economia_e_financas:0 "Conselho Técnico de Economia e Finanças"
+ BRA_conselho_tecnico_de_economia_e_financas_desc:0 ""
+
+ BRA_towards_a_modern_nation:0 "Towards a Modern Nation"
+ BRA_towards_a_modern_nation_desc:0 ""
+
+ BRA_cruzeiro:0 "Adopt the Cruzeiro"
+ BRA_cruzeiro_desc:0 ""
+
+ BRA_adopt_developmentalism:0 "Adopt Developmentalism"
+ BRA_adopt_developmentalism_desc:0 ""
+
+ BRA_promote_resource_extraction:0 "Promote Resource Extraction"
+ BRA_promote_resource_extraction_desc:0 ""
+
+ BRA_vale_do_rio_doce:0 "Companhia Vale do Rio Doce"
+ BRA_vale_do_rio_doce_desc:0 ""
+
+ BRA_reinforce_rubber_plantations:0 "Reinforce Rubber Plantations"
+ BRA_reinforce_rubber_plantations_desc:0 ""
+
+ BRA_national_petroleum_council:0 "National Petroleum Council"
+ BRA_national_petroleum_council_desc:0 ""
+
+ BRA_indigenous_arms_industry:0 "Indigenous Arms Industry"
+ BRA_indigenous_arms_industry_desc:0 ""
+
+ BRA_expand_the_munitions_factories:0 "Expand the Munitions Factories"
+ BRA_expand_the_munitions_factories_desc:0 ""
+
+ BRA_private_arms_manufacturers:0 "Encourage Private Arms Manufacturers"
+ BRA_private_arms_manufacturers_desc:0 ""
+
+ BRA_domestic_aircraft_production:0 "Domestic Aircraft Production"
+ BRA_domestic_aircraft_production_desc:0 ""
+
+ BRA_rio_bahia_highway:0 "Rio-Bahia Highway"
+ BRA_rio_bahia_highway_desc:0 ""
+
+ BRA_metallurgy:0 "Encourage Metallurgical Industry "
+ BRA_metallurgy_desc:0 ""
+
+ BRA_stimulate_the_civilian_economy:0 "Stimulate the Civilian Economy"
+ BRA_stimulate_the_civilian_economy_desc:0 ""
+
+ BRA_march_into_the_center_west:0 "March into the Center-West"
+ BRA_march_into_the_center_west_desc:0 ""
+
+ BRA_expand_chemical_industry:0 "Expand the Chemical Industry"
+ BRA_expand_chemical_industry_desc:0 ""
+
+ BRA_domestic_vehicle_manufacturing:0 "Domestic Vehicle Manufacturing"
+ BRA_domestic_vehicle_manufacturing_desc:0 ""
+
+ BRA_pedro_henrique:0 "Pedro III"
+
+ BRA_weak_government_2:0 "Weak Government"
+
+ BRA_cangaco_idea:0 "The Cangaco"
+
+ BRA_constitution_1934:0 "The 1934 Constitution"
+
+ BRA_cobra_modifier:0 "A Cobra vai Fumar!"
+ BRA_army_intro_tt:0 "Modify $BRA_cobra_modifier$ by:"
+
+ BRA_paulista_intro_tt:0 "Modify $BRA_new_paulista_tanks$ by:"
+
+ BRA_patria_intro_tt:0 "Modify $BRA_patria$ by:"
+
+ BRA_modify_one_nation_intro:0 "Modify $BRA_one_nation_modifier$ by:"
+
+ BRA_coffee_eco:0 "The Coffee Economy"
+ BRA_rural_society_intro:0 "Modify $BRA_coffee_eco$ by:"
+
+ BRA_department_order:0 "Departamento de Ordem Política e Social"
+
+ BRA_police_state_intro_tt:0 "Modify $BRA_department_order$ by:"
+
+ # Decision Categories
+ cangaco_category:0 "The Cangaço"
+ cangaco_category_desc:0 ""
+
+ modernization_cat:0 "Industrial Modernization"
+ modernization_cat_desc:0 ""
+
+ # Industrial Modernization Decisions
+ BRA_Nordeste_Textile_Industry:0 "Nordeste Textile Industry"
+ BRA_Nordeste_Textile_Industry_desc:0 ""
+
+ BRA_industrias_klabin_decision:0 "Industrias Klabin do Parana de Celulose"
+ BRA_industrias_klabin_decision_desc:0 ""
+
+ BRA_food_processing_decision:0 "Expand Food Processing"
+ BRA_food_processing_decision_desc:0 ""
+
+ BRA_tool_and_die_decision:0 "Tool and Die Workshops"
+ BRA_tool_and_die_decision_desc:0 ""
+
+ BRA_irfm_decision:0 "Indústrias Reunidas Fábricas Matarazzo"
+ BRA_irfm_decision_desc:0 ""
+
+ BRA_Companhia_Metalurgica_Barbara:0 "Companhia Metalúrgica Bárbara"
+ BRA_Companhia_Metalurgica_Barbara_desc:0 ""
+
+ BRA_volta_redunda_decision:0 "Volta Redonda Steel Mill"
+ BRA_volta_redunda_decision_desc:0 ""
+
+ BRA_acesita_decision:0 "Acesita Steelworks"
+ BRA_acesita_decision_desc:0 ""
+
+ BRA_companhia_alcalis_decision:0 "Companhia Nacional de Álcalis"
+ BRA_companhia_alcalis_decision_desc:0 ""
+
+ BRA_caloi_decision:0 "Caloi Bicycle Factory"
+ BRA_caloi_decision_desc:0 ""
+
+ BRA_foreign_plants_decision:0 "Submit Foreign Plants to the Army"
+ BRA_foreign_plants_decision_desc:0 ""
+
+ BRA_goiania_decision:0 "Inaugaration of Goiânia"
+ BRA_goiania_decision_desc:0 ""
+
+ BRA_galeao_decision:0 "Fábrica do Galeão"
+ BRA_galeao_decision_desc:0 ""
+
+ BRA_lagoa_santa_decision:0 "Fábrica de Lagoa Santa"
+ BRA_lagoa_santa_decision_desc:0 ""
+
+ BRA_rossi_decision:0 "Amadeo Rossi Arms"
+ BRA_rossi_decision_desc:0 ""
+
+ BRA_taurus_revolvers_decision:0 "Forjas Taurus"
+ BRA_taurus_revolvers_decision_desc:0 ""
+
+ BRA_itajuba_decision:0 "Fábrica de Itajubá"
+ BRA_itajuba_decision_desc:0 ""
+
+ BRA_CBC_decision:0 "Companhia Brasileira de Cartuchos"
+ BRA_CBC_decision_desc:0 ""
+
+ BRA_estrela_decision:0 "Fábrica da Estrela"
+ BRA_estrela_decision_desc:0 ""
+
+ BRA_presidente_vargas_decision:0 "Fábrica Presidente Vargas"
+ BRA_presidente_vargas_decision_desc:0 ""
+
+ BRA_fabrica_do_realengo_decision:0 "Fábrica de Cartuchos do Realengo"
+ BRA_fabrica_do_realengo_decision_desc:0 ""
+
+ # Allied Equipment Purchase Decisions
+ BRA_purchase_weapons:0 "Purchase British Infantry Equipment"
+ BRA_purchase_weapons_desc:0 ""
+
+ BRA_purchase_arty:0 "Purchase British Artillery"
+ BRA_purchase_arty_desc:0 ""
+
+ BRA_purchase_vehicles:0 "Purchase British Trucks"
+ BRA_purchase_vehicles_desc:0 ""
+
+ BRA_purchase_support:0 "Purchase British Support Equipment"
+ BRA_purchase_support_desc:0 ""
+
+ BRA_purchase_mech:0 "Purchase British Mechanized Equipment"
+ BRA_purchase_mech_desc:0 ""
+
+ BRA_estado:0 "Estado Novo"
+ BRA_patria:0 "Pátria-Nova"
+ BRA_westward:0 "The March to the West"
+
+ BRA_cobras_fumantes_idea:0 "Breaking the Gothic Line"
+
+ # Focus Decision Unlock Tooltips
+ BRA_purchase_stuff_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_weapons$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_arty$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_vehicles$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_support$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_mech$§!"
+ BRA_indigenous_arms_industry_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_itajuba_decision$§!"
+ BRA_expand_the_munitions_factories_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_CBC_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_estrela_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_presidente_vargas_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_fabrica_do_realengo_decision$§!"
+ BRA_private_arms_manufacturers_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_rossi_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_taurus_revolvers_decision$§!"
+ BRA_domestic_aircraft_production_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_galeao_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_lagoa_santa_decision$§!"
+ BRA_metallurgy_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_Companhia_Metalurgica_Barbara$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_companhia_alcalis_decision$§!"
+ BRA_steel_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_volta_redunda_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_acesita_decision$§!"
+ BRA_stimulate_the_civilian_economy_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_tool_and_die_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_irfm_decision$§!"
+ BRA_light_manufacturing_expansion_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_Nordeste_Textile_Industry$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_industrias_klabin_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_food_processing_decision$§!"
+ BRA_march_into_the_center_west_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_goiania_decision$§!"
+ BRA_domestic_vehicle_manufacturing_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_caloi_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_foreign_plants_decision$§!"
+
+ BRA_modify_estado_novo_ns_intro:0 "Modify $BRA_estado$ by:"
+
+ BRA_para_defender_o_nosso_brasil_tt:0 "If §Y$BRA_state_arsenals$§! has been completed:\nModify §Y$BRA_cobra_modifier$§! by:\n   Land Doctrine Mastery Gain: §G+10.0%§!\n\nIf §Y$BRA_tank_assembly$§! has been completed:\nModify §Y$BRA_new_paulista_tanks$§! by:\n   Land Doctrine Mastery Gain: §G+10.0%§!"
+ BRA_vitoria_vitoria_tt:0 "If §Y$BRA_state_arsenals$§! has been completed:\nModify §Y$BRA_cobra_modifier$§! by:\n   Special Forces Attack: §G+10.0%§!\n   Special Forces Defense: §G+10.0%§!\n\nIf §Y$BRA_tank_assembly$§! has been completed:\nModify §Y$BRA_new_paulista_tanks$§! by:\n   Breakthrough: §G+5.0%§!"
+ BRA_from_plantations_to_factories_tt:0 "If §Y$BRA_organic_monarchy$§! has been completed:\nModify §Y$BRA_patria$§! by:\n   Factory Output: §G+5.0%§!\n   Construction Speed: §G+5.0%§!\n\nIf §Y$BRA_polaca$§! has been completed:\nModify §Y$BRA_estado$§! by:\n   Factory Output: §G+5.0%§!\n   Construction Speed: §G+5.0%§!"
+
+
+ BRA_cada_brasileiro_tera_um_fuzil:0 "Cada Brasileiro Tera um Fuzil"

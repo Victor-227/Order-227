@@ -1,404 +1,1019 @@
-foreign_advisors_category = {
-	
-    JUNO_invite_japanese_army_advisors  = {
+modernization_cat = {
 
-		priority = 20
-
-		icon = GFX_decision_generic_army_support
-
-		ai_will_do = {
-			base = 60
-		}
-	
+	BRA_Nordeste_Textile_Industry = {
+		icon = GFX_decision_generic_factory
 		allowed = {  
-			OR = {
-				original_tag = BRA
-			}
+			original_tag = BRA
 		}
-	
 		available = {
-			has_completed_focus = BRA_invite_foreign_advisors
-			any_country = {
-				original_tag = JAP
-				exists = yes
-				NOT = {
-					has_war_with = ROOT
-				}
-			}
-			NOT = {
-				OR = {
-					has_country_flag = JUNO_already_invited_japanese_advisors_completed
-					has_country_flag = JUNO_already_invited_american_advisors_completed
-					has_country_flag = JUNO_already_invited_soviet_advisors_completed
-				}
-			} 
+			always = yes
 		}
 
-		visible = { 
-			has_completed_focus = BRA_invite_foreign_advisors
+		cost = 50
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_light_manufacturing_expansion
+		}
+
+		modifier = {
+			civilian_factory_use = 3
+		}
+
+
+
+		remove_effect = {
+			936 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			
 			
 		}
+	}	
 
-		days_remove = 70
+	BRA_industrias_klabin_decision = {
+		icon = GFX_decision_generic_factory
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
 
-		cost = 150
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
 
-		complete_effect = { 
-			hidden_effect = {
-				set_country_flag = JUNO_already_invited_japanese_advisors_completed
+		available = {
+			has_completed_focus = BRA_light_manufacturing_expansion
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			944 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
 			}
+			
+		}
+	}
+
+	BRA_food_processing_decision = {
+		icon = GFX_decision_generic_consumer_goods
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_light_manufacturing_expansion
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			496 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+	
+
+	
+
+
+
+	
+
+
+	BRA_tool_and_die_decision = {
+		icon = GFX_decision_generic_merge_plant_materiel
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_stimulate_the_civilian_economy
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			502 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	BRA_irfm_decision = {
+		icon = GFX_decision_generic_factory
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_stimulate_the_civilian_economy
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			502 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	BRA_Companhia_Metalurgica_Barbara = {
+		icon = GFX_decision_steel
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+		available = {
+			has_completed_focus = BRA_metallurgy
 		}
 
 		remove_effect = {
+			500 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = steel
+					amount = 4
+				}
+			}
 			
-				custom_effect_tooltip = BRA_army_intro_tt	
-				add_to_variable = { JUNO_military_modifier_army_org_factor = 0.05 tooltip = army_org_factor_tt }
+		}
+	}
+
+	
+	BRA_companhia_alcalis_decision = {
+		icon = GFX_decision_aluminium
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+		available = {
+			has_completed_focus = BRA_metallurgy
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			500 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = aluminium
+					amount = 12
+				}
+			}
 			
+		}
+	}
+	
+	BRA_volta_redunda_decision = {
+		icon = GFX_decision_steel
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 60
+		days_remove = 100
+		fire_only_once = yes
+		available = {
+			has_completed_focus = BRA_steel
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			500 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				add_resource = {
+					type = steel
+					amount = 12
+				}
+			}
+			
+		}
+	}
+
+	BRA_acesita_decision = {
+		icon = GFX_decision_steel
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+		available = {
+			has_completed_focus = BRA_steel
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			496 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+				add_resource = {
+					type = steel
+					amount = 6
+				}
+			}
+			
+		}
+	}
+
+
+
+
+	BRA_caloi_decision = {
+		icon = GFX_decision_generic_factory
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_domestic_vehicle_manufacturing
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			set_technology = { bicycle_infantry = 1 popup = no }
+			501 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+}
+	BRA_foreign_plants_decision = {
+		icon = GFX_decision_generic_trucks
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 60
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_domestic_vehicle_manufacturing
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			501 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			501 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	
+	BRA_goiania_decision = {
+		icon = GFX_decision_generic_construction
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_march_into_the_center_west
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			505 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	BRA_galeao_decision = {
+		icon = GFX_decision_generic_merge_plant_aircraft
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_domestic_aircraft_production
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			500 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	BRA_lagoa_santa_decision = {
+		icon = GFX_decision_generic_merge_plant_aircraft
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_domestic_aircraft_production
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			496 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+
+	BRA_rossi_decision = {
+		icon = GFX_decision_generic_assassination
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_private_arms_manufacturers
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			502 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	BRA_taurus_revolvers_decision = {
+		icon = GFX_decision_generic_assassination
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_private_arms_manufacturers
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			496 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	BRA_itajuba_decision = {
+		icon = GFX_decision_generic_prepare_civil_war
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_indigenous_arms_industry
+		}
 		
-			    hidden_effect = {
-				set_country_flag = JUNO_already_invited_japanese_advisors_removed
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			496 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	BRA_CBC_decision = {
+		icon = GFX_decision_ger_military_buildup
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_expand_the_munitions_factories
+		}
+
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			496 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	BRA_estrela_decision = {
+		icon = GFX_decision_ger_military_buildup
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_expand_the_munitions_factories
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			500 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+	
+
+	
+
+	BRA_presidente_vargas_decision = {
+		icon = GFX_decision_ger_military_buildup
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_expand_the_munitions_factories
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			501 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
+
+	BRA_fabrica_do_realengo_decision = {
+		icon = GFX_decision_ger_military_buildup
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
+
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+		available = {
+			has_completed_focus = BRA_expand_the_munitions_factories
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			500 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+}
+
+
+
+BRA_purchase_stuff = {
+	BRA_purchase_weapons = {
+
+		icon = eng_trade_unions_support
+
+		available = {
+			has_completed_focus = BRA_purchase_stuff
+			
+		}
+
+		cost = 75
+
+		fire_only_once = no
+
+		visible = {
+			always = yes
+		}
+
+		remove_effect = {
+			add_equipment_to_stockpile = { type = infantry_equipment amount = 2200 producer = ENG }
+		}
+
+		days_remove = 30
+
+		days_re_enable = 100	
+
+		
+
+		ai_will_do = {
+			factor = 100
+		}
+	}
+
+
+	BRA_purchase_arty = {
+
+		icon = eng_trade_unions_support
+
+		available = {
+			has_completed_focus = BRA_purchase_stuff
+			
+		}
+
+		cost = 75
+
+		fire_only_once = no
+
+		visible = {
+			always = yes
+		}
+
+		remove_effect = {
+			add_equipment_to_stockpile = { 
+				type = artillery_equipment amount = 150 producer = ENG
+			}
+			add_equipment_to_stockpile = { 
+				type = anti_tank_equipment amount = 50 producer = ENG 
+			}
+			add_equipment_to_stockpile = { 
+				type = anti_air_equipment amount = 50 producer = ENG
 			}
 		}
+
+		days_remove = 30
+
+		days_re_enable = 150  
+	}
+	BRA_purchase_vehicles = {
+
+		icon = eng_trade_unions_support
+
+		available = {
+			has_completed_focus = BRA_purchase_stuff
+			
+		}
+
+		cost = 75
+
+		fire_only_once = no
+
+		visible = {
+			always = yes
+		}
+
+		remove_effect = {
+			add_equipment_to_stockpile = { 
+				type = motorized_equipment amount = 350 producer = ENG
+			}
+		}
+
+		days_remove = 30
+
+		days_re_enable = 100	
 
 	}
 
-	JUNO_invite_USA_army_advisors  = {
+	BRA_purchase_support = {
 
-		priority = 20
+		icon = eng_trade_unions_support
 
-		icon = GFX_decision_generic_army_support
-
-		ai_will_do = {
-			base = 60
-		}
-	
-		allowed = {  
-			OR = {
-				original_tag = BRA
-			}
-		}
-	
 		available = {
-			has_completed_focus = BRA_invite_foreign_advisors
-			any_country = {
-				original_tag = USA
-				exists = yes
-				NOT = {
-					has_war_with = ROOT
-				}
-			}
-		}
-
-		visible = { 
-			has_completed_focus = BRA_invite_foreign_advisors
+			has_completed_focus = BRA_purchase_stuff
 			
 		}
 
-		days_remove = 70
+		cost = 75
 
-		cost = 150
+		fire_only_once = no
 
-		complete_effect = { 
-			hidden_effect = {
-				set_country_flag = JUNO_already_invited_USA_advisors_completed
-			}
+		visible = {
+			always = yes
 		}
 
 		remove_effect = {
-			
-				custom_effect_tooltip = BRA_army_intro_tt	
-				add_to_variable = { JUNO_military_modifier_army_artillery_attack_factor = 0.05 tooltip = army_artillery_attack_factor_tt }
-				add_to_variable = { JUNO_military_modifier_army_artillery_defence_factor = 0.05 tooltip = army_artillery_defence_factor_tt }
-		
-			    hidden_effect = {
-				set_country_flag = JUNO_already_invited_USA_advisors_completed
+			add_equipment_to_stockpile = { 
+				type = support_equipment amount = 500 producer = ENG
 			}
 		}
 
+		days_remove = 30
+
+		days_re_enable = 100	
+
+		
 	}
+	BRA_purchase_mech = {
 
-	JUNO_invite_french_army_advisors  = {
+		icon = eng_trade_unions_support
 
-		priority = 20
-
-		icon = GFX_decision_generic_army_support
-
-		ai_will_do = {
-			base = 60
-		}
-	
-		allowed = {  
-			OR = {
-				original_tag = BRA
-			}
-		}
-	
 		available = {
-			has_completed_focus = BRA_invite_foreign_advisors
-			any_country = {
-				original_tag = FRA
-				exists = yes
-				NOT = {
-					has_war_with = ROOT
-				}
-			}
-		}
-
-		visible = { 
-			has_completed_focus = BRA_invite_foreign_advisors
+			has_completed_focus = BRA_purchase_stuff
 			
 		}
+		cost = 75
 
-		days_remove = 70
+		fire_only_once = no
 
-		cost = 150
-
-		complete_effect = { 
-			hidden_effect = {
-				set_country_flag = JUNO_already_invited_french_advisors_completed
-			}
+		visible = {
+			always = yes
 		}
 
 		remove_effect = {
-			
-				custom_effect_tooltip = BRA_army_intro_tt	
-				add_to_variable = { JUNO_military_modifier_army_infantry_attack_factor = 0.05 tooltip = army_infantry_attack_factor_tt }
-				add_to_variable = { JUNO_military_modifier_army_infantry_defence_factor = 0.05 tooltip = army_infantry_defence_factor_tt }
+			add_equipment_to_stockpile = { type = mechanized_equipment amount = 150 producer = ENG }
+		}
+
+		days_remove = 30
+
+		days_re_enable = 100	
+
 		
-			    hidden_effect = {
-				set_country_flag = JUNO_already_invited_french_advisors_completed
-			}
-		}
-
-	}
-
-	JUNO_invite_british_army_advisors  = {
-
-		priority = 20
-
-		icon = GFX_decision_generic_army_support
-
-		ai_will_do = {
-			base = 60
-		}
-	
-		allowed = {  
-			OR = {
-				original_tag = BRA
-			}
-		}
-	
-		available = {
-			has_completed_focus = BRA_invite_foreign_advisors
-			any_country = {
-				original_tag = ENG
-				exists = yes
-				NOT = {
-					has_war_with = ROOT
-				}
-			}
-		}
-
-		visible = { 
-			has_completed_focus = BRA_invite_foreign_advisors
-			
-		}
-
-		days_remove = 70
-
-		cost = 150
-
-		complete_effect = { 
-			hidden_effect = {
-				set_country_flag = JUNO_already_invited_british_advisors_completed
-			}
-		}
-
-		remove_effect = {
-			
-				custom_effect_tooltip = BRA_army_intro_tt	
-				add_to_variable = { JUNO_military_land_mastery_gain_factor = 0.1 tooltip = land_mastery_gain_factor_tt }
-		
-			    hidden_effect = {
-				set_country_flag = JUNO_already_invited_british_advisors_completed
-			}
-		}
-
-	}
-	JUNO_invite_german_army_advisors  = {
-
-		priority = 20
-
-		icon = GFX_decision_generic_army_support
-
-		ai_will_do = {
-			base = 60
-		}
-	
-		allowed = {  
-			OR = {
-				original_tag = BRA
-			}
-		}
-	
-		available = {
-			has_completed_focus = BRA_invite_foreign_advisors
-			any_country = {
-				original_tag = GER
-				exists = yes
-				NOT = {
-					has_war_with = ROOT
-				}
-			}
-		}
-
-		visible = { 
-			has_completed_focus = BRA_invite_foreign_advisors
-			
-		}
-
-		days_remove = 70
-
-		cost = 150
-
-		complete_effect = { 
-			hidden_effect = {
-				set_country_flag = JUNO_already_invited_german_advisors_completed
-			}
-		}
-
-		remove_effect = {
-			
-				custom_effect_tooltip = BRA_army_intro_tt	
-				add_to_variable = {
-			JUNO_military_land_mastery_gain_factor = 0.10
-			tooltip = land_mastery_gain_factor_tt
-			}
-		
-			    hidden_effect = {
-				set_country_flag = JUNO_already_invited_german_advisors_completed
-			}
-		}
-
-	}
-
-	JUNO_invite_soviet_army_advisors  = {
-
-		priority = 20
-
-		icon = GFX_decision_generic_army_support
-
-		ai_will_do = {
-			base = 60
-		}
-	
-		allowed = {  
-			OR = {
-				original_tag = BRA
-			}
-		}
-	
-		available = {
-			has_completed_focus = BRA_invite_foreign_advisors
-			any_country = {
-				original_tag = SOV
-				exists = yes
-				NOT = {
-					has_war_with = ROOT
-				}
-			}
-		}
-
-		visible = { 
-			has_completed_focus = BRA_invite_foreign_advisors
-			
-		}
-
-		days_remove = 70
-
-		cost = 150
-
-		complete_effect = { 
-			hidden_effect = {
-				set_country_flag = JUNO_already_invited_soviet_advisors_completed
-			}
-		}
-
-		remove_effect = {
-			
-				custom_effect_tooltip = BRA_army_intro_tt	
-				add_to_variable = {
-			JUNO_out_of_supply_factor = -0.10
-			tooltip = out_of_supply_factor_tt
-			}
-			add_to_variable = {
-			JUNO_winter_attrition_factor = -0.05
-			tooltip = winter_attrition_factor_tt
-			}
-			
-		
-			    hidden_effect = {
-				set_country_flag = JUNO_already_invited_soviet_advisors_completed
-			}
-		}
-
-	}
-
-	JUNO_invite_italian_army_advisors  = {
-
-		priority = 20
-
-		icon = GFX_decision_generic_army_support
-
-		ai_will_do = {
-			base = 60
-		}
-	
-		allowed = {  
-			OR = {
-				original_tag = BRA
-			}
-		}
-	
-		available = {
-			has_completed_focus = BRA_invite_foreign_advisors
-			any_country = {
-				original_tag = ITA
-				exists = yes
-				NOT = {
-					has_war_with = ROOT
-				}
-			}
-		}
-
-		visible = { 
-			has_completed_focus = BRA_invite_foreign_advisors
-			
-		}
-
-		days_remove = 70
-
-		cost = 150
-
-		complete_effect = { 
-			hidden_effect = {
-				set_country_flag = JUNO_already_invited_italian_advisors_completed
-			}
-		}
-
-		remove_effect = {
-			
-				custom_effect_tooltip = BRA_army_intro_tt	
-				add_to_variable = {
-			JUNO_army_speed_factor = 0.075
-			tooltip = army_speed_factor_tt
-			}
-			
-		
-			    hidden_effect = {
-				set_country_flag = JUNO_already_invited_italian_advisors_completed
-			}
-		}
-
 	}
 }
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -4,7 +4,24 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/BRA/BRA_officers.dds"
 	}
 
+	spriteType = {
+		name = GFX_focus_AUS_investigation
+		texturefile = "gfx/interface/goals/BRA/AUS_investigation.dds"
+	}
 
+	spriteType = {
+		name = GFX_focus_heroism
+		texturefile = "gfx/interface/goals/BRA/AUS_heroism.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_corporatism
+		texturefile = "gfx/interface/goals/BRA/AUS_generic_corporatism.dds"
+	}
+	spriteType = {
+		name = GFX_focus_integralism
+		texturefile = "gfx/interface/goals/BRA/AUS_integralism.dds"
+	}
 
 	spriteType = {
 		name = GFX_focus_DASP
@@ -81,7 +98,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = GFX_focus_holy_struggle
-		texturefile = "gfx/interface/goals/BRA/POL_Church_Militant.dds"
+		texturefile = "gfx/interface/goals/BRA/AUS_Sepulchre_Knights.dds"
 	}
 
 
@@ -243,7 +260,7 @@ spriteTypes = {
 
 	spriteType = {
 		name = GFX_BRA_municipalism
-		texturefile = "gfx/interface/goals/BRA/AUS_Farm_Factory_Fraternity.dds"
+		texturefile = "gfx/interface/goals/BRA/AUS_Municipal_Councils.dds"
 	}
 
 	spriteType = {
