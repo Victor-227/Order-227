@@ -298,7 +298,7 @@ focus_tree = {
 			custom_effect_tooltip = BUL_politics_and_economy_modifier_tt
 			add_to_variable = {
 				var = BUL_politics_pp_gain
-				value = 0.2
+				value = 0.15
 				tooltip = BUL_pp_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -924,7 +924,7 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_the_path_towards_a_greater_bulgaria
 		}
-		cost = 7
+		cost = 1
 		completion_reward = {
 			custom_effect_tooltip = BUL_join_the_tripartite_pact_new_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -1282,6 +1282,8 @@ focus_tree = {
 			add_ideas = {
 				free_trade
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_political_power = 150
 		}
 	}
 
@@ -2468,7 +2470,7 @@ focus_tree = {
 			}
 			add_to_variable = {
 				var = BUL_army_inf_attack
-				value = 0.075
+				value = 0.05
 				tooltip = BUL_inf_attack_tt
 			}
 		}
