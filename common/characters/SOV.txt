@@ -224,6 +224,25 @@ characters = {
 				base = 2
 			}
 		}
+
+		advisor = {
+			cost = 150
+			slot = high_command
+			idea_token = georgy_zhukov
+			ledger = army
+			allowed = {
+				original_tag = SOV
+			}
+			available = {
+
+			}
+			traits = {
+				army_armored_2
+			}
+			ai_will_do = {
+				base = 2
+			}
+		}
 	}
 
 	SOV_konstantin_rokossovsky = {

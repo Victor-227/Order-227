@@ -522,6 +522,12 @@ focus_tree = {
 		id = SPA_the_phalanx_ascendant
 		available = {
 			has_global_flag = scw_over
+			NOT = {
+				has_completed_focus = SPA_unify_the_nationalist_front
+			}
+			NOT = {
+				has_completed_focus = SPA_supremacy_of_the_communion
+			}
 		}
 		bypass = {
 		}
@@ -1845,6 +1851,12 @@ focus_tree = {
 		id = SPA_unify_the_nationalist_front
 		available = {
 			has_global_flag = scw_over
+			NOT = {
+				has_completed_focus = SPA_the_phalanx_ascendant
+			}
+			NOT = {
+				has_completed_focus = SPA_supremacy_of_the_communion
+			}
 		}
 		bypass = {
 		}
@@ -3019,6 +3031,12 @@ focus_tree = {
 		id = SPA_supremacy_of_the_communion
 		available = {
 			has_global_flag = scw_over
+			NOT = {
+				has_completed_focus = SPA_unify_the_nationalist_front
+			}
+			NOT = {
+				has_completed_focus = SPA_the_phalanx_ascendant
+			}
 		}
 		bypass = {
 		}

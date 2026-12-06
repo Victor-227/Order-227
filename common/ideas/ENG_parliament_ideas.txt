@@ -15,5 +15,247 @@ ideas = {
 				consumer_goods_expected_value = 0.03
 			}
 		}
+
+		# ---------- War section (timed spirits) ----------
+
+		# Their Finest Hour - 180 days
+		ENG_their_finest_hour_idea = {
+			picture = generic_air_bonus
+			removal_cost = -1
+
+			modifier = {
+				air_superiority_efficiency = 0.10
+				army_core_defence_factor = 0.10
+				production_speed_coastal_bunker_factor = 0.25
+			}
+
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.15
+					instant = yes
+				}
+				infantry_equipment = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				artillery_equipment = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+		}
+
+		# Victory at All Costs - 180 days
+		ENG_blood_toil_tears_and_sweat_idea = {
+			picture = generic_morale_bonus
+			removal_cost = -1
+
+			modifier = {
+				production_speed_arms_factory_factor = 0.10
+				conscription_factor = 0.05
+				command_power_gain_mult = 0.20
+			}
+		}
+
+		# The Arcadia Conference - 180 days
+		ENG_germany_first_idea = {
+			picture = generic_pp_unity_bonus
+			removal_cost = -1
+
+			targeted_modifier = {
+				tag = GER
+				attack_bonus_against = 0.05
+			}
+		}
+
+		# Operation Compass - every Allied nation, 90 days
+		ENG_compass_offensive_idea = {
+			picture = generic_army_war_college
+			removal_cost = -1
+
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.05
+			}
+		}
+
+		# Operation Compass - every Allied and Axis nation, until Germany goes to war with the Soviet Union
+		ENG_desert_war_idea = {
+			picture = generic_infantry_bonus
+			removal_cost = -1
+
+			cancel = {
+				OR = {
+					has_global_flag = barbarossa_counter
+					AND = {
+						country_exists = GER
+						GER = { has_war_with = SOV }
+					}
+				}
+			}
+
+			modifier = {
+				army_strength_factor = 0.35
+			}
+		}
+
+		# The Soft Underbelly - every Allied nation, 150 days
+		ENG_soft_underbelly_idea = {
+			picture = generic_army_war_college
+			removal_cost = -1
+
+			targeted_modifier = {
+				tag = ITA
+				attack_bonus_against = 0.10
+			}
+		}
+
+		# The Combined Bomber Offensive - 90 days
+		ENG_pointblank_idea = {
+			picture = generic_air_bonus
+			removal_cost = -1
+
+			modifier = {
+				air_strategic_bomber_bombing_factor = 0.25
+				air_superiority_efficiency = 0.05
+			}
+		}
+
+		# Operation Overlord - 180 days
+		ENG_overlord_idea = {
+			picture = generic_naval_invasion
+			removal_cost = -1
+
+			modifier = {
+				naval_invasion_penalty = -0.30
+				breakthrough_factor = 0.10
+				air_cas_efficiency = 0.10
+				army_fuel_consumption_factor = -0.10
+			}
+		}
+
+		# Victory in Europe - 365 days
+		ENG_victory_in_europe_idea = {
+			picture = generic_production_bonus
+			removal_cost = -1
+
+			modifier = {
+				industrial_capacity_factory = 0.10
+				research_speed_factor = 0.10
+				consumer_goods_expected_value = -0.05
+				political_power_factor = 0.15
+			}
+		}
+
+		# The Atlantic Charter - held by Canada: cheaper trade for Britain
+		ENG_atlantic_charter_can_idea = {
+			picture = generic_central_management
+			removal_cost = -1
+
+			targeted_modifier = {
+				tag = ENG
+				trade_cost_for_target_factor = -0.50
+			}
+		}
+	}
+
+	# Hidden national spirits that carry equipment cost bonuses.
+	# Dynamic modifiers cannot hold equipment_bonus blocks, so the bonuses live here and are
+	# shown to the player through custom_modifier_tooltip in ENG_raf_modifier.
+	hidden_ideas = {
+		# Inskip Report, stance 2: Fighters First
+		ENG_light_airframe_cost_idea = {
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+
+			equipment_bonus = {
+				small_plane_airframe = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+				cv_small_plane_airframe = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+		}
+
+		# The Shadow Factories Scheme focus
+		ENG_medium_airframe_cost_idea = {
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+
+			equipment_bonus = {
+				medium_plane_airframe = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+		}
+
+		# Heavy Bomber Specifications focus (shown in ENG_raf_modifier)
+		ENG_heavy_airframe_cost_idea = {
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+
+			equipment_bonus = {
+				large_plane_airframe = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+		}
+
+		# El Alamein focus (shown in ENG_armed_forces_modifier)
+		ENG_alamein_barrage_idea = {
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+
+			equipment_bonus = {
+				artillery_equipment = {
+					soft_attack = 0.05
+					instant = yes
+				}
+			}
+		}
+
+		# Adopt the Bren Gun focus (shown in ENG_armed_forces_modifier)
+		ENG_bren_gun_idea = {
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+
+			equipment_bonus = {
+				infantry_equipment = {
+					soft_attack = 0.05
+					instant = yes
+				}
+			}
+		}
+
+		# The 25-Pounder Field Gun focus
+		ENG_25_pounder_idea = {
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+
+			equipment_bonus = {
+				artillery_equipment = {
+					build_cost_ic = -0.10
+					instant = yes
+				}
+			}
+		}
+
+		# Cruiser and Infantry Tanks focus
+		ENG_medium_tank_chassis_cost_idea = {
+			allowed = { original_tag = ENG }
+			removal_cost = -1
+
+			equipment_bonus = {
+				medium_tank_chassis = {
+					build_cost_ic = -0.05
+					instant = yes
+				}
+			}
+		}
 	}
 }

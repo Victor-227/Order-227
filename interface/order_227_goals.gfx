@@ -18,6 +18,42 @@ SpriteTypes = {
 		texturefile = "gfx/interface/goals/ENG/focus_ENG_abdication_incident.dds"
 	}
 
+	SpriteType = {
+		name = "GFX_focus_ENG_incident_spanish_civil_war"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_incident_spanish_civil_war.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_incident_inskip_report"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_incident_inskip_report.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_econ_holidays_with_pay_act"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_econ_holidays_with_pay_act.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_econ_shadow_factories_bill"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_econ_shadow_factories_bill.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_econ_ministry_of_supply"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_econ_ministry_of_supply.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_incident_munich"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_incident_munich.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_incident_norway"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_incident_norway.dds"
+	}
+
+
 	###################
 	SpriteType = {
 		name = "GFX_focus_ENG_steady_as_she_goes"
@@ -576,4 +612,226 @@ SpriteTypes = {
 		name = "GFX_SOV_focus_on_factories_focus"
 		texturefile = "gfx/interface/goals/SOV/SOV_focus_on_factories_focus.dds"
 	}
+
+	# Order 227 ENG focus icons (from workshop mod 2566601386, used with permission)
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_senior_service"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_senior_service.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_1936_programme"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_1936_programme.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_trade_routes"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_trade_routes.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_king_george_v_class"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_king_george_v_class.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_armoured_flight_decks"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_armoured_flight_decks.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_fleet_air_arm"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_fleet_air_arm.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_singapore_strategy"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_singapore_strategy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_convoy_system"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_convoy_system.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_navy_rule_britannia"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_navy_rule_britannia.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_incident_danzig"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_incident_danzig.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_incident_defence_white_paper"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_incident_defence_white_paper.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_econ_defence_loans_act"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_econ_defence_loans_act.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_sway_trade_union_pact"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_sway_trade_union_pact.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_national_government_reformed"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_national_government_reformed.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_budget_and_rationing"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_budget_and_rationing.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_total_war_economy"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_total_war_economy.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_hore_belisha_reforms"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_hore_belisha_reforms.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_25_pounder"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_25_pounder.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_mechanise_cavalry"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_mechanise_cavalry.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_mobile_division"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_mobile_division.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_tank_brigades"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_tank_brigades.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_cruiser_and_infantry_tanks"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_cruiser_and_infantry_tanks.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_expeditionary_force"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_expeditionary_force.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_western_desert_force"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_western_desert_force.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_army_fit_for_battle"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_army_fit_for_battle.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_expansion_schemes"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_expansion_schemes.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_fighter_command"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_fighter_command.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_hurricanes_and_spitfires"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_hurricanes_and_spitfires.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_chain_home"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_chain_home.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_dowding_system"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_dowding_system.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_bomber_command"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_bomber_command.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_heavy_bomber_specifications"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_heavy_bomber_specifications.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_strategic_air_offensive"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_strategic_air_offensive.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_air_aircraft_production"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_air_aircraft_production.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_their_finest_hour"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_their_finest_hour.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_victory_at_all_costs"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_victory_at_all_costs.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_operation_compass"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_operation_compass.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_el_alamein"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_el_alamein.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_operation_torch"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_operation_torch.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_soft_underbelly"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_soft_underbelly.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_combined_bomber_offensive"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_combined_bomber_offensive.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_operation_overlord"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_operation_overlord.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_victory_in_europe"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_victory_in_europe.tga"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_ENG_war_forgotten_army"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_war_forgotten_army.dds"
+	}
+
 }

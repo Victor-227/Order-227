@@ -3,6 +3,10 @@ state={
 	id=453
 	name="STATE_453"
 
+	resources={
+		oil=35
+	}
+
 	history={
 		owner = ENG
 		buildings = {

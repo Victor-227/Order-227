@@ -40,10 +40,11 @@ characters={
 			}
 			allowed  = {
 				OR = {
-					AND = {
-						has_dlc = "Man the Guns"
-						original_tag = ENG
-					}
+					# Order 227: no Churchill political advisor for ENG, he arrives as Prime Minister (Fall of Norway)
+					#AND = {
+					#	has_dlc = "Man the Guns"
+					#	original_tag = ENG
+					#}
 					AND = {
 						has_dlc = "Graveyard of Empires"
 						original_tag = RAJ
@@ -1710,7 +1711,7 @@ characters={
 				original_tag  = ENG
 			}
 			traits  = {
-				democratic_reformer 
+				democratic_reformer_gov_confidence
 			}
 			do_effect  = {
 				NOT = {
@@ -1791,7 +1792,7 @@ characters={
 				original_tag  = ENG
 			}
 			traits  = {
-				silent_workhorse 
+				ENG_ambassador_to_washington
 			}
 			ai_will_do  = {
 				base = 2
@@ -1816,11 +1817,14 @@ characters={
 		advisor={
 			slot = political_advisor
 			idea_token = ENG_nevile_henderson
+			available = {
+				has_war = no
+			}
 			allowed  = {
 				original_tag  = ENG
 			}
 			traits  = {
-				backroom_backstabber 
+				ENG_ambassador_to_berlin
 			}
 			ai_will_do  = {
 				base = 0.5
@@ -1838,11 +1842,14 @@ characters={
 		advisor={
 			slot = political_advisor
 			idea_token = ENG_maxwell_aitken
+			available = {
+				has_completed_focus = ENG_air_aircraft_production
+			}
 			allowed  = {
 				original_tag  = ENG
 			}
 			traits  = {
-				war_industrialist 
+				ENG_minister_of_aircraft_production
 			}
 			ai_will_do  = {
 				base = 2
@@ -1882,11 +1889,14 @@ characters={
 		advisor={
 			slot = political_advisor
 			idea_token = ENG_ernest_bevin
+			available = {
+				has_completed_focus = ENG_sway_trade_union_pact
+			}
 			allowed  = {
 				original_tag  = ENG
 			}
 			traits  = {
-				quartermaster_general 
+				ENG_minister_of_labour
 			}
 			ai_will_do  = {
 				base = 1.000
@@ -2616,6 +2626,57 @@ characters={
 			traits = { scientist_trait_electronics_specialist }
 			skills = {
 				specialization_air = 2
+			}
+		}
+	}
+
+	# Order 227 additions (generic portraits for now)
+	ENG_kingsley_wood = {
+		name = ENG_kingsley_wood
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_kingsley_wood
+			allowed = {
+				original_tag = ENG
+			}
+			available = {
+				has_government = democratic
+			}
+			traits = {
+				ENG_wartime_chancellor
+			}
+			ai_will_do = {
+				base = 1
+			}
+		}
+	}
+
+	ENG_john_anderson = {
+		name = ENG_john_anderson
+		portraits = {
+			army = {
+				small = "GFX_idea_generic_political_advisor_europe_4"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = ENG_john_anderson
+			allowed = {
+				original_tag = ENG
+			}
+			available = {
+				has_government = democratic
+			}
+			traits = {
+				ENG_minister_of_home_security
+			}
+			ai_will_do = {
+				base = 1
 			}
 		}
 	}

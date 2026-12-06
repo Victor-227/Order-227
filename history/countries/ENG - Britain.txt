@@ -110,7 +110,91 @@ set_variable = { ENG_econ_mil_speed = -0.10 }
 set_variable = { ENG_econ_dockyard_speed = 0 }
 set_variable = { ENG_econ_consumer_goods = 0.04 }
 set_variable = { ENG_econ_mio_funds_gain = -0.10 }
+set_variable = { ENG_econ_efficiency_gain = 0 }
+set_variable = { ENG_econ_efficiency_cap = 0 }
+set_variable = { ENG_econ_factory_output = 0 }
+set_variable = { ENG_econ_dockyard_output = 0 }
+set_variable = { ENG_econ_resource_penalty = 0 }
+set_variable = { ENG_econ_research_speed = 0 }
+set_variable = { ENG_econ_infra_speed = 0 }
+set_variable = { ENG_econ_resource_gain = 0 }
+set_variable = { ENG_econ_line_change = 0 }
+
+# Blocks the vanilla abdication chain (mtg_britain.1). The Abdication Crisis is handled
+# by the parliament incident instead, see ENG_edward_viii_abdicates.
+set_country_flag = ENG_edward_abdicating
 add_dynamic_modifier = { modifier = ENG_parliament_economy_modifier }
+
+# Royal Air Force starting values (rapid expansion schemes, biplane fighters, no radar network yet)
+set_variable = { ENG_raf_accidents = 0.15 }
+set_variable = { ENG_raf_air_superiority = -0.05 }
+set_variable = { ENG_raf_home_defence = -0.05 }
+set_variable = { ENG_raf_detection = 0 }
+set_variable = { ENG_raf_doctrine_cost = 0 }
+set_variable = { ENG_raf_intercept = 0 }
+set_variable = { ENG_raf_fighter_mastery = 0 }
+set_variable = { ENG_raf_training_xp = 0 }
+set_variable = { ENG_raf_ace_chance = 0 }
+set_variable = { ENG_raf_xp_flat = 0 }
+set_variable = { ENG_raf_strategic_bombing = 0 }
+set_variable = { ENG_raf_night_penalty = 0 }
+set_variable = { ENG_raf_agility = 0 }
+set_variable = { ENG_raf_attack = 0 }
+set_variable = { ENG_raf_mission_efficiency = 0 }
+set_variable = { ENG_raf_mastery_gain = 0 }
+set_variable = { ENG_raf_xp_gain = 0 }
+add_dynamic_modifier = { modifier = ENG_raf_modifier }
+
+# British Armed Forces starting values (Cardwell system draining home battalions, "limited liability", recruiting shortfall)
+set_variable = { ENG_army_training_time = 0.10 }
+set_variable = { ENG_army_doctrine_cost = 0.10 }
+set_variable = { ENG_army_mastery_gain = -0.10 }
+set_variable = { ENG_army_conscription = -0.05 }
+set_variable = { ENG_army_conscription_flat = 0 }
+set_variable = { ENG_army_planning_speed = 0 }
+set_variable = { ENG_army_max_planning = 0 }
+set_variable = { ENG_army_org = 0 }
+set_variable = { ENG_army_morale = 0 }
+set_variable = { ENG_army_armor_attack = 0 }
+set_variable = { ENG_army_armor_defence = 0 }
+set_variable = { ENG_army_armor_speed = 0 }
+set_variable = { ENG_army_infantry_attack = 0 }
+set_variable = { ENG_army_infantry_defence = 0 }
+set_variable = { ENG_army_breakthrough = 0 }
+set_variable = { ENG_army_supply_consumption = 0 }
+set_variable = { ENG_army_reinforce_rate = 0 }
+set_variable = { ENG_army_leader_cost = 0 }
+set_variable = { ENG_army_equipment_conversion = 0 }
+set_variable = { ENG_army_experience_gain = 0 }
+set_variable = { ENG_army_amphibious = 0 }
+set_variable = { ENG_army_invasion_capacity = 0 }
+set_variable = { ENG_army_invasion_prep = 0 }
+set_variable = { ENG_army_attrition = 0 }
+set_variable = { ENG_army_fuel_consumption = 0 }
+set_variable = { ENG_army_core_defence = 0 }
+set_variable = { ENG_army_attack = 0 }
+
+# Royal Navy starting values (treaty-bound fleet, weak anti-aircraft fire, too much faith in ASDIC)
+set_variable = { ENG_rn_doctrine_cost = 0 }
+set_variable = { ENG_rn_capital_attack = 0 }
+set_variable = { ENG_rn_capital_defence = 0 }
+set_variable = { ENG_rn_screen_defence = 0 }
+set_variable = { ENG_rn_carrier_attack = 0 }
+set_variable = { ENG_rn_anti_air = -0.10 }
+set_variable = { ENG_rn_sub_detection = -0.10 }
+set_variable = { ENG_rn_convoy_escort = 0 }
+set_variable = { ENG_rn_detection = 0 }
+set_variable = { ENG_rn_hit_chance = 0 }
+set_variable = { ENG_rn_coordination = 0 }
+set_variable = { ENG_rn_positioning = 0 }
+set_variable = { ENG_rn_mastery_gain = 0 }
+set_variable = { ENG_rn_xp_gain = 0 }
+set_variable = { ENG_rn_org = 0 }
+set_variable = { ENG_rn_max_range = 0 }
+set_variable = { ENG_rn_repair = 0 }
+add_dynamic_modifier = { modifier = ENG_royal_navy_modifier }
+set_variable = { ENG_army_max_training = 0 }
+add_dynamic_modifier = { modifier = ENG_armed_forces_modifier }
 
 set_variable = { ENG_total_aye = 0 }
 set_variable = { ENG_total_nay = 0 }
@@ -178,10 +262,10 @@ add_to_faction = SAF
 add_to_faction = AST
 add_to_faction = RAJ
 
-recruit_character = ENG_oswald_mosley
+#recruit_character = ENG_oswald_mosley
 recruit_character = ENG_stanley_baldwin
 recruit_character = ENG_winston_churchill
-recruit_character = ENG_harry_pollitt
+#recruit_character = ENG_harry_pollitt
 recruit_character = ENG_alan_brooke
 recruit_character = ENG_bernard_montgomery
 recruit_character = ENG_claude_auchinleck
@@ -215,7 +299,7 @@ recruit_character = ENG_john_cunningham
 recruit_character = ENG_charles_forbes
 recruit_character = ENG_algernon_willis
 recruit_character = ENG_arthur_power
-recruit_character = ENG_horatio_dundas
+#recruit_character = ENG_horatio_dundas
 recruit_character = ENG_edmund_ironside
 recruit_character = ENG_david_stirling
 recruit_character = ENG_james_somerville
@@ -225,8 +309,8 @@ recruit_character = ENG_arthur_harris
 recruit_character = ENG_james_chadwick
 recruit_character = ENG_jfc_fuller
 recruit_character = ENG_frank_whittle
-recruit_character = ENG_random_communist_minister_15
-recruit_character = ENG_random_communist_minister_14
+#recruit_character = ENG_random_communist_minister_15
+#recruit_character = ENG_random_communist_minister_14
 recruit_character = ENG_ernle_chatfield
 recruit_character = ENG_trafford_leigh_mallory
 recruit_character = ENG_max_horton
@@ -234,47 +318,49 @@ recruit_character = ENG_tom_phillips
 recruit_character = ENG_hugh_dowding
 recruit_character = ENG_charles_portal
 recruit_character = ENG_dudley_pound
-recruit_character = ENG_raymond_briggs
+#recruit_character = ENG_raymond_briggs
 recruit_character = ENG_frederick_bowhill
 recruit_character = ENG_cyril_newall
 recruit_character = ENG_sholto_douglas
 recruit_character = ENG_edward_ellington
-recruit_character = ENG_john_beckett
-recruit_character = ENG_corgis_1
-recruit_character = ENG_corgis_2
-recruit_character = ENG_corgis_3
+#recruit_character = ENG_john_beckett
+#recruit_character = ENG_corgis_1
+#recruit_character = ENG_corgis_2
+#recruit_character = ENG_corgis_3
 recruit_character = ENG_alan_turing
 recruit_character = ENG_clement_attlee
 recruit_character = ENG_ernest_bevin
-recruit_character = ENG_leslie_hore_belisha
-recruit_character = ENG_george_orwell
+#recruit_character = ENG_leslie_hore_belisha
+#recruit_character = ENG_george_orwell
 recruit_character = ENG_nevile_henderson
-recruit_character = ENG_random_communist_minister_8
-recruit_character = ENG_random_communist_minister_9
-recruit_character = ENG_david_lloyd_george
-recruit_character = ENG_random_communist_minister_1
-recruit_character = ENG_random_communist_minister_2
-recruit_character = ENG_random_communist_minister_3
-recruit_character = ENG_random_communist_minister_4
-recruit_character = ENG_random_communist_minister_5
-recruit_character = ENG_random_communist_minister_6
-recruit_character = ENG_random_communist_minister_7
-recruit_character = ENG_random_communist_minister_13
-recruit_character = ENG_random_communist_minister_12
-recruit_character = ENG_random_communist_minister_11
-recruit_character = ENG_random_communist_minister_10
-recruit_character = ENG_mary_sophia_allen
+#recruit_character = ENG_random_communist_minister_8
+#recruit_character = ENG_random_communist_minister_9
+#recruit_character = ENG_david_lloyd_george
+#recruit_character = ENG_random_communist_minister_1
+#recruit_character = ENG_random_communist_minister_2
+#recruit_character = ENG_random_communist_minister_3
+#recruit_character = ENG_random_communist_minister_4
+#recruit_character = ENG_random_communist_minister_5
+#recruit_character = ENG_random_communist_minister_6
+#recruit_character = ENG_random_communist_minister_7
+#recruit_character = ENG_random_communist_minister_13
+#recruit_character = ENG_random_communist_minister_12
+#recruit_character = ENG_random_communist_minister_11
+#recruit_character = ENG_random_communist_minister_10
+#recruit_character = ENG_mary_sophia_allen
 recruit_character = ENG_philip_kerr
-recruit_character = ENG_sylvia_pankhurst
+#recruit_character = ENG_sylvia_pankhurst
 recruit_character = ENG_stewart_menzies
 recruit_character = ENG_maxwell_aitken
-recruit_character = ENG_thomas_moore
+#recruit_character = ENG_thomas_moore
 recruit_character = ENG_john_cockcroft
 recruit_character = ENG_charles_goodeve
 recruit_character = ENG_nevil_shute
 recruit_character = ENG_robert_watson_watt
 recruit_character = ENG_robert_menzies
 recruit_character = ENG_jack_churchill
+recruit_character = ENG_kingsley_wood
+recruit_character = ENG_john_anderson
 
 create_operative_leader = {
 	name = "Nancy Wake"

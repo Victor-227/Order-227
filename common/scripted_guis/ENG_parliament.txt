@@ -168,12 +168,16 @@ scripted_gui = {
 				check_variable = { ENG_selected_stance = 3 }
 			}
 
-			# Abdication Crisis (incident 2) only has two stances
+			# Abdication Crisis (2) and the Phoney War (8) and Norway (9) only have two stances
 			incident_option_3_btn_visible = {
 				NOT = { check_variable = { ENG_active_incident_id = 2 } }
+				NOT = { check_variable = { ENG_active_incident_id = 8 } }
+				NOT = { check_variable = { ENG_active_incident_id = 9 } }
 			}
 			incident_option_3_text_visible = {
 				NOT = { check_variable = { ENG_active_incident_id = 2 } }
+				NOT = { check_variable = { ENG_active_incident_id = 8 } }
+				NOT = { check_variable = { ENG_active_incident_id = 9 } }
 			}
 
 			incident_option_1_btn_click_enabled = {
@@ -203,6 +207,8 @@ scripted_gui = {
 			incident_option_3_btn_click_enabled = {
 				has_country_flag = ENG_incident_active
 				NOT = { check_variable = { ENG_active_incident_id = 2 } }
+				NOT = { check_variable = { ENG_active_incident_id = 8 } }
+				NOT = { check_variable = { ENG_active_incident_id = 9 } }
 				NOT = { check_variable = { ENG_selected_stance = 3 } }
 				OR = {
 					NOT = { has_country_flag = ENG_stance_chosen }

@@ -271,4 +271,68 @@ leader_traits = {
 	aircraft_designer = {
 		random = no
 	}
+
+	democratic_reformer_gov_confidence = {
+		random = no
+		# Boosts Democracy
+		sprite = 13
+		democratic_drift = 0.1
+		stability_factor = 0.05
+		stability_weekly = 0.001
+		custom_modifier_tooltip = ENG_ATTLEE_CONFIDENCE_TT # the tick itself is in ENG_parliament_on_actions.txt
+	}
+
+	# Philip Kerr, Lord Lothian - Ambassador to Washington 1939-40, proposer of the Tizard Mission
+	ENG_ambassador_to_washington = {
+		random = no
+		sprite = 10
+		political_power_factor = 0.05
+		production_lack_of_resource_penalty_factor = -0.10
+		research_speed_factor = 0.02
+	}
+
+	# Sir Nevile Henderson - Ambassador to Berlin 1937-39, champion of appeasement (only hireable at peace)
+	ENG_ambassador_to_berlin = {
+		random = no
+		sprite = 10
+		political_power_gain = 0.10
+		stability_factor = 0.05
+		war_support_factor = -0.05
+	}
+
+	# Ernest Bevin - Minister of Labour and National Service 1940-45
+	ENG_minister_of_labour = {
+		random = no
+		sprite = 13
+		conscription_factor = 0.05
+		production_factory_efficiency_gain_factor = 0.10
+		line_change_production_efficiency_factor = 0.10
+	}
+
+	# Sir Kingsley Wood - Chancellor of the Exchequer 1940-43, introduced Pay As You Earn
+	ENG_wartime_chancellor = {
+		random = no
+		sprite = 10
+		consumer_goods_expected_value = -0.02
+		military_industrial_organization_funds_gain = 0.03
+		stability_weekly = -0.0005
+	}
+
+	# Lord Beaverbrook (Maxwell Aitken) - Minister of Aircraft Production 1940-41, founder of the Civilian Repair Organisation
+	ENG_minister_of_aircraft_production = {
+		random = no
+		sprite = 10
+		production_factory_efficiency_gain_factor = 0.10
+		production_speed_air_base_factor = 0.25
+		air_accidents_factor = -0.10
+	}
+
+	# Sir John Anderson - Minister of Home Security 1939-40, the Anderson shelter and Air Raid Precautions
+	ENG_minister_of_home_security = {
+		random = no
+		sprite = 13
+		production_speed_anti_air_building_factor = 0.15
+		static_anti_air_damage_factor = 0.10
+		stability_factor = 0.03
+	}
 }

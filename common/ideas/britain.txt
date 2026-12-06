@@ -264,6 +264,28 @@ ideas = {
 
 		}
 
+		# Order 227: Edward VIII stays King after the House passes a Morganatic Marriage
+		ENG_king_edward_morganatic = {
+
+			allowed = {
+				original_tag = ENG
+			}
+
+			allowed_civil_war = {
+				NOT ={
+					has_government = communism
+				}
+			}
+
+			picture = king_edward
+
+			removal_cost = -1
+
+			modifier = {
+				stability_factor = -0.10
+			}
+		}
+
 		ENG_king_edward_fascism = {
 			
 			allowed = {

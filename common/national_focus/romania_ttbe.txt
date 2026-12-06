@@ -98,7 +98,7 @@ focus_tree = {
 			focus = ROM_kickstart_the_ten_year_modernization_plan
 		}
 
-		cost = 10
+		cost = 5
 
 		relative_position_id = ROM_kickstart_the_ten_year_modernization_plan
 		y = 1
@@ -4306,7 +4306,7 @@ focus_tree = {
 		relative_position_id = ROM_strengthen_german_relations
 		x = 3
 		y = 1
-		cost = 10
+		cost = 5
 
 		completion_reward = {	#BRANZA
 			if = {
@@ -4712,7 +4712,7 @@ focus_tree = {
 		relative_position_id = ROM_german_military_mission
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		available = {
 			is_ally_with = GER
@@ -4869,7 +4869,7 @@ focus_tree = {
 		relative_position_id = ROM_joint_axis_oil_exploitation
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		available = {
 			46 = {
@@ -5108,6 +5108,10 @@ focus_tree = {
 		x = 0
 		y = 1
 		cost = 10
+
+		allow_branch = {
+			always = no
+		}
 
 		available = {
 			has_war_with = SOV
@@ -5888,7 +5892,7 @@ focus_tree = {
 		id = ROM_to_the_bitter_end
 		icon = GFX_focus_ROM_to_the_bitter_end
 		mutually_exclusive = { focus = ROM_once_again_across_the_tisza }
-		prerequisite = { focus = ROM_the_turn_of_the_tide }
+		prerequisite = {focus = ROM_envelop_the_black_sea} #focus = ROM_the_turn_of_the_tide
 		relative_position_id = ROM_the_turn_of_the_tide
 		x = 1
 		y = 1

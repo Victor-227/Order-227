@@ -16,8 +16,108 @@ ENG_parliament_economy_modifier = {
 	production_speed_industrial_complex_factor = ENG_econ_civ_speed
 	production_speed_arms_factory_factor = ENG_econ_mil_speed
 	production_speed_dockyard_factor = ENG_econ_dockyard_speed
+	production_speed_infrastructure_factor = ENG_econ_infra_speed
+	local_resources_factor = ENG_econ_resource_gain
 	consumer_goods_expected_value = ENG_econ_consumer_goods
 	military_industrial_organization_funds_gain = ENG_econ_mio_funds_gain
+	production_factory_efficiency_gain_factor = ENG_econ_efficiency_gain
+	production_factory_max_efficiency_factor = ENG_econ_efficiency_cap
+	industrial_capacity_factory = ENG_econ_factory_output
+	industrial_capacity_dockyard = ENG_econ_dockyard_output
+	production_lack_of_resource_penalty_factor = ENG_econ_resource_penalty
+	research_speed_factor = ENG_econ_research_speed
+	line_change_production_efficiency_factor = ENG_econ_line_change
+}
+
+# The Royal Air Force - starts with expansion-era penalties, improved through Parliament / focuses
+ENG_raf_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_air_bonus
+
+	air_accidents_factor = ENG_raf_accidents
+	air_superiority_efficiency = ENG_raf_air_superiority
+	air_home_defence_factor = ENG_raf_home_defence
+	air_detection = ENG_raf_detection
+	air_doctrine_cost_factor = ENG_raf_doctrine_cost
+	air_intercept_efficiency = ENG_raf_intercept
+	fighter_aircraft_track_mastery_gain_factor = ENG_raf_fighter_mastery
+	air_training_xp_gain_factor = ENG_raf_training_xp
+	air_ace_generation_chance_factor = ENG_raf_ace_chance
+	experience_gain_air = ENG_raf_xp_flat
+	air_strategic_bomber_bombing_factor = ENG_raf_strategic_bombing
+	air_night_penalty = ENG_raf_night_penalty
+	air_agility_factor = ENG_raf_agility
+	air_attack_factor = ENG_raf_attack
+	air_mission_efficiency = ENG_raf_mission_efficiency
+	air_mastery_gain_factor = ENG_raf_mastery_gain
+	experience_gain_air_factor = ENG_raf_xp_gain
+	# Airframe cost bonuses live in hidden ideas (ENG_parliament_ideas.txt); shown here only when held
+	custom_modifier_tooltip = ENG_RAF_AIRFRAME_COST_TT
+	custom_modifier_tooltip = ENG_RAF_HEAVY_COST_TT
+}
+
+# The British Armed Forces (Army) - starts as an under-strength imperial policing force
+ENG_armed_forces_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_eng_service_overseas
+
+	training_time_army_factor = ENG_army_training_time
+	land_doctrine_cost_factor = ENG_army_doctrine_cost
+	land_mastery_gain_factor = ENG_army_mastery_gain
+	conscription_factor = ENG_army_conscription
+	conscription = ENG_army_conscription_flat
+	max_training = ENG_army_max_training
+	planning_speed = ENG_army_planning_speed
+	max_planning = ENG_army_max_planning
+	army_org_factor = ENG_army_org
+	army_morale_factor = ENG_army_morale
+	army_armor_attack_factor = ENG_army_armor_attack
+	army_armor_defence_factor = ENG_army_armor_defence
+	army_armor_speed_factor = ENG_army_armor_speed
+	army_infantry_attack_factor = ENG_army_infantry_attack
+	army_infantry_defence_factor = ENG_army_infantry_defence
+	breakthrough_factor = ENG_army_breakthrough
+	supply_consumption_factor = ENG_army_supply_consumption
+	land_reinforce_rate = ENG_army_reinforce_rate
+	army_leader_cost_factor = ENG_army_leader_cost
+	equipment_conversion_speed = ENG_army_equipment_conversion
+	experience_gain_army_factor = ENG_army_experience_gain
+	amphibious_invasion = ENG_army_amphibious
+	naval_invasion_capacity = ENG_army_invasion_capacity
+	naval_invasion_prep_speed = ENG_army_invasion_prep
+	attrition = ENG_army_attrition
+	army_fuel_consumption_factor = ENG_army_fuel_consumption
+	army_core_defence_factor = ENG_army_core_defence
+	army_attack_factor = ENG_army_attack
+	# Equipment bonuses live in hidden ideas (ENG_parliament_ideas.txt); shown here only when held
+	custom_modifier_tooltip = ENG_ARMY_BREN_COST_TT
+	custom_modifier_tooltip = ENG_ARMY_25_POUNDER_COST_TT
+	custom_modifier_tooltip = ENG_ARMY_TANK_CHASSIS_COST_TT
+	custom_modifier_tooltip = ENG_ARMY_ALAMEIN_TT
+}
+
+# The Royal Navy - a treaty-bound fleet with weak anti-aircraft fire and too much faith in ASDIC
+ENG_royal_navy_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_navy_bonus
+
+	naval_doctrine_cost_factor = ENG_rn_doctrine_cost
+	navy_capital_ship_attack_factor = ENG_rn_capital_attack
+	navy_capital_ship_defence_factor = ENG_rn_capital_defence
+	navy_screen_defence_factor = ENG_rn_screen_defence
+	navy_carrier_air_attack_factor = ENG_rn_carrier_attack
+	navy_anti_air_attack_factor = ENG_rn_anti_air
+	navy_submarine_detection_factor = ENG_rn_sub_detection
+	convoy_escort_efficiency = ENG_rn_convoy_escort
+	naval_detection = ENG_rn_detection
+	naval_hit_chance = ENG_rn_hit_chance
+	naval_coordination = ENG_rn_coordination
+	positioning = ENG_rn_positioning
+	naval_mastery_gain_factor = ENG_rn_mastery_gain
+	experience_gain_navy_factor = ENG_rn_xp_gain
+	navy_org_factor = ENG_rn_org
+	navy_max_range_factor = ENG_rn_max_range
+	repair_speed_factor = ENG_rn_repair
 }
 
 # Spanish Civil War incident - Arms for Spain: +1 volunteer division until the war in Spain ends

@@ -1,7 +1,7 @@
 ###########################################
 ### UK PARLIAMENT - SCRIPTED LOCALISATION #
 ###########################################
-# Incident IDs: 1 = Rhineland Crisis, 2 = Abdication Crisis, 3 = Spanish Civil War
+# Incident IDs: 1 = Rhineland Crisis, 2 = Abdication Crisis, 3 = Spanish Civil War, 4 = Inskip Report, 5 = Anschluss, 6 = Munich, 7 = Defence White Paper, 8 = Phoney War (Danzig), 9 = Norway
 
 defined_text = {
 	name = ENG_GetActiveIncidentTitle
@@ -25,6 +25,48 @@ defined_text = {
 			check_variable = { ENG_active_incident_id = 3 }
 		}
 		localization_key = ENG_INCIDENT_TITLE_SCW
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_INSKIP
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_ANSCHLUSS
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_MUNICH
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_WHITE_PAPER
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_DANZIG
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_INCIDENT_TITLE_NORWAY
 	}
 	text = {
 		localization_key = ENG_INCIDENT_TITLE_NONE
@@ -69,6 +111,48 @@ defined_text = {
 		localization_key = ENG_INCIDENT_Q_SCW
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INCIDENT_Q_INSKIP
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_INCIDENT_Q_ANSCHLUSS
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_INCIDENT_Q_MUNICH
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_INCIDENT_Q_WHITE_PAPER
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_INCIDENT_Q_DANZIG
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_INCIDENT_Q_NORWAY
+	}
+	text = {
 		localization_key = ENG_INCIDENT_Q_NONE
 	}
 }
@@ -95,6 +179,48 @@ defined_text = {
 			check_variable = { ENG_active_incident_id = 3 }
 		}
 		localization_key = ENG_SCW_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INSKIP_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_ANSCHLUSS_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_MUNICH_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_WHITE_PAPER_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_DANZIG_STANCE_1_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_NORWAY_STANCE_1_TEXT
 	}
 	text = {
 		localization_key = ENG_STANCE_NONE_TEXT
@@ -125,6 +251,48 @@ defined_text = {
 		localization_key = ENG_SCW_STANCE_2_TEXT
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INSKIP_STANCE_2_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_ANSCHLUSS_STANCE_2_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_MUNICH_STANCE_2_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_WHITE_PAPER_STANCE_2_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_DANZIG_STANCE_2_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_NORWAY_STANCE_2_TEXT
+	}
+	text = {
 		localization_key = ENG_STANCE_NONE_TEXT
 	}
 }
@@ -145,6 +313,48 @@ defined_text = {
 			check_variable = { ENG_active_incident_id = 3 }
 		}
 		localization_key = ENG_SCW_STANCE_3_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INSKIP_STANCE_3_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_ANSCHLUSS_STANCE_3_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_MUNICH_STANCE_3_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_WHITE_PAPER_STANCE_3_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_DANZIG_STANCE_3_TEXT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_NORWAY_STANCE_3_TEXT
 	}
 	text = {
 		localization_key = ENG_STANCE_NONE_TEXT
@@ -175,6 +385,48 @@ defined_text = {
 		localization_key = ENG_SCW_STANCE_1_TT
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INSKIP_STANCE_1_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_ANSCHLUSS_STANCE_1_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_MUNICH_STANCE_1_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_WHITE_PAPER_STANCE_1_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_DANZIG_STANCE_1_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_NORWAY_STANCE_1_TT
+	}
+	text = {
 		localization_key = ENG_STANCE_NONE_TT
 	}
 }
@@ -203,6 +455,48 @@ defined_text = {
 		localization_key = ENG_SCW_STANCE_2_TT
 	}
 	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INSKIP_STANCE_2_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_ANSCHLUSS_STANCE_2_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_MUNICH_STANCE_2_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_WHITE_PAPER_STANCE_2_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_DANZIG_STANCE_2_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_NORWAY_STANCE_2_TT
+	}
+	text = {
 		localization_key = ENG_STANCE_NONE_TT
 	}
 }
@@ -222,6 +516,48 @@ defined_text = {
 			check_variable = { ENG_active_incident_id = 3 }
 		}
 		localization_key = ENG_SCW_STANCE_3_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 4 }
+		}
+		localization_key = ENG_INSKIP_STANCE_3_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 5 }
+		}
+		localization_key = ENG_ANSCHLUSS_STANCE_3_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 6 }
+		}
+		localization_key = ENG_MUNICH_STANCE_3_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 7 }
+		}
+		localization_key = ENG_WHITE_PAPER_STANCE_3_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 8 }
+		}
+		localization_key = ENG_DANZIG_STANCE_3_TT
+	}
+	text = {
+		trigger = {
+			has_country_flag = ENG_incident_active
+			check_variable = { ENG_active_incident_id = 9 }
+		}
+		localization_key = ENG_NORWAY_STANCE_3_TT
 	}
 	text = {
 		localization_key = ENG_STANCE_NONE_TT
@@ -297,16 +633,112 @@ defined_text = {
 		localization_key = ENG_ARCH_SCW_1
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 4 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_INSKIP_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 5 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 6 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_MUNICH_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 7 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 8 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_DANZIG_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 9 } check_variable = { ENG_archive_1_result = 1 } }
+		localization_key = ENG_ARCH_NORWAY_1
+	}
+	text = {
 		trigger = { check_variable = { ENG_archive_1_id = 3 } check_variable = { ENG_archive_1_result = 2 } }
 		localization_key = ENG_ARCH_SCW_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 4 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_INSKIP_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 5 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 6 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_MUNICH_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 7 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 8 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_DANZIG_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 9 } check_variable = { ENG_archive_1_result = 2 } }
+		localization_key = ENG_ARCH_NORWAY_2
 	}
 	text = {
 		trigger = { check_variable = { ENG_archive_1_id = 3 } check_variable = { ENG_archive_1_result = 3 } }
 		localization_key = ENG_ARCH_SCW_3
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 4 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_INSKIP_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 5 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 6 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_MUNICH_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 7 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 8 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_DANZIG_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 9 } check_variable = { ENG_archive_1_result = 3 } }
+		localization_key = ENG_ARCH_NORWAY_3
+	}
+	text = {
 		trigger = { check_variable = { ENG_archive_1_id = 3 } check_variable = { ENG_archive_1_result = 99 } }
 		localization_key = ENG_ARCH_SCW_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 4 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_INSKIP_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 5 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 6 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_MUNICH_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 7 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 8 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_DANZIG_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_1_id = 9 } check_variable = { ENG_archive_1_result = 99 } }
+		localization_key = ENG_ARCH_NORWAY_FAIL
 	}
 	text = {
 		localization_key = ENG_ARCHIVE_EMPTY
@@ -348,16 +780,112 @@ defined_text = {
 		localization_key = ENG_ARCH_SCW_1
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 4 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_INSKIP_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 5 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 6 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_MUNICH_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 7 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 8 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_DANZIG_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 9 } check_variable = { ENG_archive_2_result = 1 } }
+		localization_key = ENG_ARCH_NORWAY_1
+	}
+	text = {
 		trigger = { check_variable = { ENG_archive_2_id = 3 } check_variable = { ENG_archive_2_result = 2 } }
 		localization_key = ENG_ARCH_SCW_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 4 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_INSKIP_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 5 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 6 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_MUNICH_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 7 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 8 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_DANZIG_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 9 } check_variable = { ENG_archive_2_result = 2 } }
+		localization_key = ENG_ARCH_NORWAY_2
 	}
 	text = {
 		trigger = { check_variable = { ENG_archive_2_id = 3 } check_variable = { ENG_archive_2_result = 3 } }
 		localization_key = ENG_ARCH_SCW_3
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 4 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_INSKIP_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 5 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 6 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_MUNICH_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 7 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 8 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_DANZIG_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 9 } check_variable = { ENG_archive_2_result = 3 } }
+		localization_key = ENG_ARCH_NORWAY_3
+	}
+	text = {
 		trigger = { check_variable = { ENG_archive_2_id = 3 } check_variable = { ENG_archive_2_result = 99 } }
 		localization_key = ENG_ARCH_SCW_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 4 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_INSKIP_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 5 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 6 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_MUNICH_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 7 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 8 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_DANZIG_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_2_id = 9 } check_variable = { ENG_archive_2_result = 99 } }
+		localization_key = ENG_ARCH_NORWAY_FAIL
 	}
 	text = {
 		localization_key = ENG_ARCHIVE_EMPTY
@@ -399,18 +927,189 @@ defined_text = {
 		localization_key = ENG_ARCH_SCW_1
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 4 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_INSKIP_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 5 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 6 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_MUNICH_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 7 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 8 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_DANZIG_1
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 9 } check_variable = { ENG_archive_3_result = 1 } }
+		localization_key = ENG_ARCH_NORWAY_1
+	}
+	text = {
 		trigger = { check_variable = { ENG_archive_3_id = 3 } check_variable = { ENG_archive_3_result = 2 } }
 		localization_key = ENG_ARCH_SCW_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 4 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_INSKIP_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 5 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 6 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_MUNICH_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 7 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 8 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_DANZIG_2
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 9 } check_variable = { ENG_archive_3_result = 2 } }
+		localization_key = ENG_ARCH_NORWAY_2
 	}
 	text = {
 		trigger = { check_variable = { ENG_archive_3_id = 3 } check_variable = { ENG_archive_3_result = 3 } }
 		localization_key = ENG_ARCH_SCW_3
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 4 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_INSKIP_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 5 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 6 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_MUNICH_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 7 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 8 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_DANZIG_3
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 9 } check_variable = { ENG_archive_3_result = 3 } }
+		localization_key = ENG_ARCH_NORWAY_3
+	}
+	text = {
 		trigger = { check_variable = { ENG_archive_3_id = 3 } check_variable = { ENG_archive_3_result = 99 } }
 		localization_key = ENG_ARCH_SCW_FAIL
 	}
 	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 4 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_INSKIP_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 5 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_ANSCHLUSS_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 6 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_MUNICH_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 7 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_WHITE_PAPER_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 8 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_DANZIG_FAIL
+	}
+	text = {
+		trigger = { check_variable = { ENG_archive_3_id = 9 } check_variable = { ENG_archive_3_result = 99 } }
+		localization_key = ENG_ARCH_NORWAY_FAIL
+	}
+	text = {
 		localization_key = ENG_ARCHIVE_EMPTY
+	}
+}
+
+# Airframe cost bonuses held in hidden ideas, shown in the RAF spirit tooltip
+defined_text = {
+	name = ENG_GetRafAirframeCostText
+	text = {
+		trigger = { has_idea = ENG_light_airframe_cost_idea has_idea = ENG_medium_airframe_cost_idea }
+		localization_key = ENG_RAF_COST_BOTH
+	}
+	text = {
+		trigger = { has_idea = ENG_light_airframe_cost_idea }
+		localization_key = ENG_RAF_COST_LIGHT
+	}
+	text = {
+		trigger = { has_idea = ENG_medium_airframe_cost_idea }
+		localization_key = ENG_RAF_COST_MEDIUM
+	}
+	text = {
+		localization_key = ENG_RAF_COST_NONE
+	}
+}
+
+# Armed Forces equipment bonuses (hidden ideas), shown in ENG_armed_forces_modifier
+defined_text = {
+	name = ENG_GetArmyBrenText
+	text = {
+		trigger = { has_idea = ENG_bren_gun_idea }
+		localization_key = ENG_ARMY_BREN_BONUS
+	}
+	text = {
+		localization_key = ENG_RAF_COST_NONE
+	}
+}
+
+defined_text = {
+	name = ENG_GetArmy25PounderText
+	text = {
+		trigger = { has_idea = ENG_25_pounder_idea }
+		localization_key = ENG_ARMY_25_POUNDER_BONUS
+	}
+	text = {
+		localization_key = ENG_RAF_COST_NONE
+	}
+}
+
+defined_text = {
+	name = ENG_GetArmyTankChassisText
+	text = {
+		trigger = { has_idea = ENG_medium_tank_chassis_cost_idea }
+		localization_key = ENG_ARMY_TANK_CHASSIS_BONUS
+	}
+	text = {
+		localization_key = ENG_RAF_COST_NONE
+	}
+}
+defined_text = {
+	name = ENG_GetRafHeavyCostText
+	text = {
+		trigger = { has_idea = ENG_heavy_airframe_cost_idea }
+		localization_key = ENG_RAF_HEAVY_BONUS
+	}
+	text = {
+		localization_key = ENG_RAF_COST_NONE
+	}
+}
+
+defined_text = {
+	name = ENG_GetArmyAlameinText
+	text = {
+		trigger = { has_idea = ENG_alamein_barrage_idea }
+		localization_key = ENG_ARMY_ALAMEIN_BONUS
+	}
+	text = {
+		localization_key = ENG_RAF_COST_NONE
 	}
 }

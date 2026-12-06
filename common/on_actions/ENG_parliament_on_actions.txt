@@ -1,0 +1,27 @@
+on_actions = {
+	# War weariness: once the wartime coalition is formed (All-Party Coalition Talks),
+	# Government Confidence falls by 1 every month while Britain is at war.
+	# Clement Attlee as political advisor adds 0.5 every month.
+	on_monthly_ENG = {
+		effect = {
+			if = {
+				limit = {
+					has_war = yes
+					has_completed_focus = ENG_wartime_coalition_talks
+					check_variable = { ENG_government_confidence > 0 }
+				}
+				subtract_from_variable = { ENG_government_confidence = 1 }
+				ENG_update_confidence_modifier = yes
+			}
+			# Clement Attlee (Democratic Reformer) as political advisor: +0.5 Government Confidence per month
+			if = {
+				limit = {
+					has_character = ENG_clement_attlee
+					ENG_clement_attlee = { is_hired_as_advisor = yes }
+				}
+				add_to_variable = { ENG_government_confidence = 0.5 }
+				ENG_update_confidence_modifier = yes
+			}
+		}
+	}
+}

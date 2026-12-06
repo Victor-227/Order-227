@@ -49,10 +49,10 @@ fire_concentration = {
 		standing_barrage = {
 		#2            
 			artillery_brigade = {
-				combat_width = -0.8
+				combat_width = -0.4
 			}
 			rocket_artillery_brigade = {
-				combat_width = -0.8
+				combat_width = -0.4
 			}
 		}
 		

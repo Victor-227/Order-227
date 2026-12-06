@@ -10941,6 +10941,11 @@ country_event = {
 					}
 				}
 				ENG = {
+					# Order 227: Mosley is no longer recruited at game start
+					if = {
+						limit = { NOT = { has_character = ENG_oswald_mosley } }
+						recruit_character = ENG_oswald_mosley
+					}
 					set_nationality = {
 					    target_country = RGB
 					    character = ENG_oswald_mosley

@@ -94,7 +94,7 @@ ideas = {
 			allowed = { always = no }
 			removal_cost = -1
 			modifier = {
-				consumer_goods_factor = 0.05
+				consumer_goods_expected_value = 0.025
 				industrial_capacity_factory = -0.10
 				political_power_gain = 0.25
 			}
@@ -257,7 +257,7 @@ ideas = {
 			}
 
 			modifier = {
-				consumer_goods_factor = 0.1
+				consumer_goods_expected_value = 0.05
 				fascism_drift = -0.05
 			}
 		}
@@ -1264,7 +1264,7 @@ ideas = {
 			}
 
 			modifier = {
-				consumer_goods_factor = 0.15
+				consumer_goods_expected_value = 0.075
 				stability_factor = -0.1
 				political_power_gain = -0.05
 			}
@@ -2698,9 +2698,7 @@ ideas = {
 		}		
 	}
 	
-	tank_manufacturer = { 
-		
-		designer = yes
+	tank_research = {
 		
 		pzinz_rom = {
 			
@@ -2827,7 +2825,7 @@ ideas = {
 		}
 	}
 
-	industrial_concern = {
+	industrial_research = {
 		
 		ROM_Malaxa_industrial = {
 		
@@ -2994,10 +2992,8 @@ ideas = {
 		# }
 	}
 
-	naval_manufacturer = { 			
-		
-		designer = yes
-		
+	naval_research = {
+
 		constanta_shipyard = {
 			
 			picture = ROM_constanta_shipyard
@@ -3114,11 +3110,8 @@ ideas = {
 		}
 	}
 
-	materiel_manufacturer = {
-		
-		designer = yes
-		
-		
+	materiel_research = {
+
 		ROM_vauxhall = {
 			
 			picture = vauxhall
@@ -3382,10 +3375,8 @@ ideas = {
 		}
 	}
 	
-	aircraft_manufacturer = { 		
-			
-		designer = yes
-		
+	aircraft_research = {
+
 		iar = {
 			
 			picture = generic_air_manufacturer_2
@@ -3633,6 +3624,50 @@ ideas = {
 			
 			ai_will_do = {
 				factor = 1
+			}
+		}
+	}
+
+	industrial_output = {
+
+		ROM_ROMLOC_1 = {
+
+			name = "ROMLOC"
+
+			picture = ROM_ROMLOC
+
+			allowed = {
+				original_tag = ROM
+			}
+
+			traits = { generic_industrial_conglomerate }
+		}
+	}
+
+	industrial_theorist = {
+
+		ROM_nicolae_malaxa = {
+			name = ROM_nicolae_malaxa
+
+			allowed = {
+				original_tag = ROM
+			}
+
+			traits = {
+				ROM_industrial_magnate 
+			}
+		}
+
+		ROM_max_auschnitt = {
+			name = ROM_max_auschnitt
+			picture = portrait_ROM_max_auschnitt_small
+
+			allowed = {
+				original_tag = ROM
+			}
+
+			traits = {
+				ROM_arms_industrialist
 			}
 		}
 	}

@@ -41,6 +41,29 @@ ENG_ensure_economy_modifier = {
 	force_update_dynamic_modifier = yes
 }
 
+# Ensures the RAF and British Armed Forces dynamic modifiers are attached and refreshed
+ENG_ensure_service_modifiers = {
+	if = {
+		limit = {
+			NOT = { has_dynamic_modifier = { modifier = ENG_raf_modifier } }
+		}
+		add_dynamic_modifier = { modifier = ENG_raf_modifier }
+	}
+	if = {
+		limit = {
+			NOT = { has_dynamic_modifier = { modifier = ENG_armed_forces_modifier } }
+		}
+		add_dynamic_modifier = { modifier = ENG_armed_forces_modifier }
+	}
+	if = {
+		limit = {
+			NOT = { has_dynamic_modifier = { modifier = ENG_royal_navy_modifier } }
+		}
+		add_dynamic_modifier = { modifier = ENG_royal_navy_modifier }
+	}
+	force_update_dynamic_modifier = yes
+}
+
 # Maps party seats onto the 300-left (Government) + 300-right (Opposition) visual chamber grids
 # Frame 1 = Other/Empty, Frame 2 = Tory Est., Frame 3 = Tory Hawks, Frame 4 = Labour, Frame 5 = Liberal
 ENG_sync_chamber_visuals = {
@@ -386,6 +409,60 @@ ENG_select_stance_1 = {
 		set_variable = { ENG_liberal_aye_weight = 30 }
 		set_variable = { ENG_other_aye_weight = 10 }
 	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 4 } }
+		# Inskip Report Stance 1: The Fourth Arm of Defence
+		set_variable = { ENG_tory_est_aye_weight = 85 }
+		set_variable = { ENG_tory_hawks_aye_weight = 15 }
+		set_variable = { ENG_labour_aye_weight = 45 }
+		set_variable = { ENG_liberal_aye_weight = 40 }
+		set_variable = { ENG_other_aye_weight = 30 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 5 } }
+		# Anschluss Stance 1: A Formal Protest
+		set_variable = { ENG_tory_est_aye_weight = 85 }
+		set_variable = { ENG_tory_hawks_aye_weight = 10 }
+		set_variable = { ENG_labour_aye_weight = 25 }
+		set_variable = { ENG_liberal_aye_weight = 25 }
+		set_variable = { ENG_other_aye_weight = 30 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 6 } }
+		# Munich Stance 1: Peace for Our Time
+		set_variable = { ENG_tory_est_aye_weight = 90 }
+		set_variable = { ENG_tory_hawks_aye_weight = 5 }
+		set_variable = { ENG_labour_aye_weight = 5 }
+		set_variable = { ENG_liberal_aye_weight = 10 }
+		set_variable = { ENG_other_aye_weight = 45 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 7 } }
+		# Defence White Paper Stance 1: Essential Commodities Reserve
+		set_variable = { ENG_tory_est_aye_weight = 85 }
+		set_variable = { ENG_tory_hawks_aye_weight = 40 }
+		set_variable = { ENG_labour_aye_weight = 60 }
+		set_variable = { ENG_liberal_aye_weight = 55 }
+		set_variable = { ENG_other_aye_weight = 40 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 8 } }
+		# Phoney War Stance 1: The Three-Year War
+		set_variable = { ENG_tory_est_aye_weight = 85 }
+		set_variable = { ENG_tory_hawks_aye_weight = 20 }
+		set_variable = { ENG_labour_aye_weight = 30 }
+		set_variable = { ENG_liberal_aye_weight = 40 }
+		set_variable = { ENG_other_aye_weight = 40 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 9 } }
+		# Norway Stance 1: A Government of All Parties
+		set_variable = { ENG_tory_est_aye_weight = 70 }
+		set_variable = { ENG_tory_hawks_aye_weight = 60 }
+		set_variable = { ENG_labour_aye_weight = 90 }
+		set_variable = { ENG_liberal_aye_weight = 90 }
+		set_variable = { ENG_other_aye_weight = 50 }
+	}
 
 	ENG_roll_all_parties_votes = yes
 }
@@ -421,6 +498,60 @@ ENG_select_stance_2 = {
 		set_variable = { ENG_liberal_aye_weight = 65 }
 		set_variable = { ENG_other_aye_weight = 40 }
 	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 4 } }
+		# Inskip Report Stance 2: Fighters First
+		set_variable = { ENG_tory_est_aye_weight = 50 }
+		set_variable = { ENG_tory_hawks_aye_weight = 60 }
+		set_variable = { ENG_labour_aye_weight = 50 }
+		set_variable = { ENG_liberal_aye_weight = 60 }
+		set_variable = { ENG_other_aye_weight = 35 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 5 } }
+		# Anschluss Stance 2: Rearm in Earnest
+		set_variable = { ENG_tory_est_aye_weight = 55 }
+		set_variable = { ENG_tory_hawks_aye_weight = 95 }
+		set_variable = { ENG_labour_aye_weight = 30 }
+		set_variable = { ENG_liberal_aye_weight = 60 }
+		set_variable = { ENG_other_aye_weight = 15 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 6 } }
+		# Munich Stance 2: Buying Time
+		set_variable = { ENG_tory_est_aye_weight = 60 }
+		set_variable = { ENG_tory_hawks_aye_weight = 60 }
+		set_variable = { ENG_labour_aye_weight = 25 }
+		set_variable = { ENG_liberal_aye_weight = 45 }
+		set_variable = { ENG_other_aye_weight = 20 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 7 } }
+		# Defence White Paper Stance 2: Rearmament on Credit
+		set_variable = { ENG_tory_est_aye_weight = 55 }
+		set_variable = { ENG_tory_hawks_aye_weight = 95 }
+		set_variable = { ENG_labour_aye_weight = 20 }
+		set_variable = { ENG_liberal_aye_weight = 55 }
+		set_variable = { ENG_other_aye_weight = 15 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 8 } }
+		# Phoney War Stance 2: National Service - Everyone to the Colours
+		set_variable = { ENG_tory_est_aye_weight = 40 }
+		set_variable = { ENG_tory_hawks_aye_weight = 95 }
+		set_variable = { ENG_labour_aye_weight = 20 }
+		set_variable = { ENG_liberal_aye_weight = 60 }
+		set_variable = { ENG_other_aye_weight = 30 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 9 } }
+		# Norway Stance 2: Action This Day
+		set_variable = { ENG_tory_est_aye_weight = 35 }
+		set_variable = { ENG_tory_hawks_aye_weight = 95 }
+		set_variable = { ENG_labour_aye_weight = 50 }
+		set_variable = { ENG_liberal_aye_weight = 60 }
+		set_variable = { ENG_other_aye_weight = 30 }
+	}
 
 	ENG_roll_all_parties_votes = yes
 }
@@ -447,8 +578,81 @@ ENG_select_stance_3 = {
 		set_variable = { ENG_liberal_aye_weight = 75 }
 		set_variable = { ENG_other_aye_weight = 80 }
 	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 4 } }
+		# Inskip Report Stance 3: A Continental Commitment
+		set_variable = { ENG_tory_est_aye_weight = 15 }
+		set_variable = { ENG_tory_hawks_aye_weight = 90 }
+		set_variable = { ENG_labour_aye_weight = 20 }
+		set_variable = { ENG_liberal_aye_weight = 50 }
+		set_variable = { ENG_other_aye_weight = 20 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 5 } }
+		# Anschluss Stance 3: A Refuge for Austria's Exiles
+		set_variable = { ENG_tory_est_aye_weight = 10 }
+		set_variable = { ENG_tory_hawks_aye_weight = 35 }
+		set_variable = { ENG_labour_aye_weight = 80 }
+		set_variable = { ENG_liberal_aye_weight = 85 }
+		set_variable = { ENG_other_aye_weight = 60 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 6 } }
+		# Munich Stance 3: A Total and Unmitigated Defeat
+		set_variable = { ENG_tory_est_aye_weight = 10 }
+		set_variable = { ENG_tory_hawks_aye_weight = 90 }
+		set_variable = { ENG_labour_aye_weight = 50 }
+		set_variable = { ENG_liberal_aye_weight = 75 }
+		set_variable = { ENG_other_aye_weight = 30 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 7 } }
+		# Defence White Paper Stance 3: Take the Profit out of War
+		set_variable = { ENG_tory_est_aye_weight = 10 }
+		set_variable = { ENG_tory_hawks_aye_weight = 30 }
+		set_variable = { ENG_labour_aye_weight = 90 }
+		set_variable = { ENG_liberal_aye_weight = 75 }
+		set_variable = { ENG_other_aye_weight = 70 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 8 } }
+		# Phoney War Stance 3: unused for now (the button is hidden), kept for a later third stance
+		set_variable = { ENG_tory_est_aye_weight = 10 }
+		set_variable = { ENG_tory_hawks_aye_weight = 95 }
+		set_variable = { ENG_labour_aye_weight = 85 }
+		set_variable = { ENG_liberal_aye_weight = 85 }
+		set_variable = { ENG_other_aye_weight = 50 }
+	}
+	else_if = {
+		limit = { check_variable = { ENG_active_incident_id = 9 } }
+		# Norway Stance 3: unused for now (the button is hidden)
+		set_variable = { ENG_tory_est_aye_weight = 0 }
+		set_variable = { ENG_tory_hawks_aye_weight = 0 }
+		set_variable = { ENG_labour_aye_weight = 0 }
+		set_variable = { ENG_liberal_aye_weight = 0 }
+		set_variable = { ENG_other_aye_weight = 0 }
+	}
 
 	ENG_roll_all_parties_votes = yes
+}
+
+# Edward VIII abdicates and George VI takes the throne.
+# Replaces vanilla events mtg_britain.1 -> mtg_britain.14, which are blocked by the
+# ENG_edward_abdicating flag set in the ENG history file.
+ENG_edward_viii_abdicates = {
+	set_country_flag = ENG_edward_viii_abdicated
+	if = {
+		limit = { has_idea = george_v }
+		remove_ideas = george_v
+	}
+	if = {
+		limit = { has_idea = ENG_king_edward }
+		remove_ideas = ENG_king_edward
+	}
+	if = {
+		limit = { NOT = { has_idea = ENG_george_vi } }
+		add_ideas = ENG_george_vi
+	}
 }
 
 # Resolves active incident after 90 days (or early finalization after 30+ days if >= 250 Ayes)
@@ -550,6 +754,12 @@ ENG_resolve_active_incident = {
 					limit = { check_variable = { ENG_selected_stance = 2 } }
 					# Morganatic Marriage: Edward VIII remains King - "Something must be done" for South Wales
 					set_country_flag = ENG_edward_viii_morganatic_marriage
+					# The weekly stability drain becomes a flat stability penalty
+					if = {
+						limit = { has_idea = ENG_king_edward }
+						remove_ideas = ENG_king_edward
+					}
+					add_ideas = ENG_king_edward_morganatic
 					# Public works for the depressed areas
 					add_to_variable = { ENG_econ_civ_speed = 0.03 }
 					ENG_ensure_economy_modifier = yes
@@ -620,6 +830,280 @@ ENG_resolve_active_incident = {
 					}
 				}
 			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 4 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# The Fourth Arm of Defence: rationed rearmament, economic stability first
+					set_country_flag = ENG_inskip_fourth_arm
+					add_stability = 0.02
+					add_political_power = 30
+					for_loop_effect = {
+						end = 2
+						random_owned_controlled_state = {
+							limit = {
+								is_core_of = ENG
+								free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+							}
+							add_extra_state_shared_building_slots = 1
+							add_building_construction = {
+								type = industrial_complex
+								level = 1
+								instant_build = yes
+							}
+						}
+					}
+					add_to_variable = { ENG_econ_civ_speed = 0.05 }
+					add_to_variable = { ENG_econ_consumer_goods = -0.02 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# Fighters First: air defence of Great Britain takes priority over the bomber force
+					set_country_flag = ENG_inskip_fighters_first
+					add_war_support = 0.02
+					air_experience = 30
+					add_tech_bonus = {
+						name = ENG_inskip_fighters_first
+						bonus = 1.0
+						uses = 1
+						category = light_fighter
+					}
+					# -10% light airframe cost, held in a hidden idea and shown in the RAF spirit
+					add_ideas = ENG_light_airframe_cost_idea
+					add_to_variable = { ENG_raf_home_defence = 0.15 }
+					add_to_variable = { ENG_raf_detection = 0.10 }
+					ENG_ensure_service_modifiers = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 3 } }
+					# A Continental Commitment: lift the Treasury ceiling and build a field force for France
+					set_country_flag = ENG_inskip_continental_commitment
+					add_war_support = 0.03
+					add_stability = -0.03
+					army_experience = 25
+					for_loop_effect = {
+						end = 3
+						random_owned_controlled_state = {
+							limit = {
+								is_core_of = ENG
+								free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+							}
+							add_extra_state_shared_building_slots = 1
+							add_building_construction = {
+								type = arms_factory
+								level = 1
+								instant_build = yes
+							}
+						}
+					}
+					add_to_variable = { ENG_econ_mil_speed = 0.04 }
+					ENG_ensure_economy_modifier = yes
+					add_doctrine_cost_reduction = {
+						name = ENG_inskip_continental_commitment
+						cost_reduction = 0.50
+						uses = 1
+						category = land_doctrine
+					}
+					add_mastery_bonus = {
+						bonus = 0.5
+						days = 365
+						name = ENG_inskip_continental_commitment
+						track = infantry
+					}
+					add_to_variable = { ENG_army_max_training = 0.10 }
+					ENG_ensure_service_modifiers = yes
+				}
+			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 5 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# A Formal Protest: protest in Berlin, conclude the Anglo-Italian Agreement, keep appeasing
+					set_country_flag = ENG_anschluss_formal_protest
+					add_stability = 0.05
+					add_political_power = 50
+					add_war_support = -0.03
+					add_to_variable = { ENG_econ_consumer_goods = -0.01 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# Rearm in Earnest: Scheme L, the Treasury limits on the RAF are lifted
+					set_country_flag = ENG_anschluss_rearm_in_earnest
+					add_war_support = 0.05
+					air_experience = 40
+					for_loop_effect = {
+						end = 2
+						random_owned_controlled_state = {
+							limit = {
+								is_core_of = ENG
+								free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+							}
+							add_extra_state_shared_building_slots = 1
+							add_building_construction = {
+								type = arms_factory
+								level = 1
+								instant_build = yes
+							}
+						}
+					}
+					add_to_variable = { ENG_raf_accidents = -0.10 }
+					add_to_variable = { ENG_raf_air_superiority = 0.05 }
+					ENG_ensure_service_modifiers = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 3 } }
+					# A Refuge for Austria's Exiles: open the doors to refugee scientists and engineers
+					set_country_flag = ENG_anschluss_refuge_for_exiles
+					add_stability = -0.02
+					add_to_variable = { ENG_econ_research_speed = 0.05 }
+					ENG_ensure_economy_modifier = yes
+					add_tech_bonus = {
+						name = ENG_anschluss_refuge_for_exiles
+						bonus = 1.0
+						uses = 2
+						category = electronics
+					}
+				}
+			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 6 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# Peace for Our Time: the House endorses the Munich Agreement and the Anglo-German Declaration
+					set_country_flag = ENG_munich_peace_for_our_time
+					add_stability = 0.05
+					add_political_power = 75
+					add_war_support = -0.05
+					add_to_variable = { ENG_econ_mil_speed = 0.02 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# Buying Time: accept Munich, and spend the year it buys on the factories and the fighters
+					set_country_flag = ENG_munich_buying_time
+					add_war_support = 0.03
+					add_to_variable = { ENG_econ_efficiency_gain = 0.10 }
+					add_to_variable = { ENG_econ_mil_speed = 0.05 }
+					ENG_ensure_economy_modifier = yes
+					add_to_variable = { ENG_raf_air_superiority = 0.05 }
+					ENG_ensure_service_modifiers = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 3 } }
+					# A Total and Unmitigated Defeat: condemn Munich and launch a National Service campaign
+					set_country_flag = ENG_munich_unmitigated_defeat
+					add_war_support = 0.05
+					add_stability = -0.05
+					army_experience = 25
+					add_to_variable = { ENG_army_conscription = 0.05 }
+					add_to_variable = { ENG_army_training_time = -0.05 }
+					ENG_ensure_service_modifiers = yes
+					add_to_variable = { ENG_econ_mil_speed = 0.03 }
+					ENG_ensure_economy_modifier = yes
+				}
+			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 7 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# Essential Commodities Reserve: stockpile food, oil and raw materials for a long war
+					set_country_flag = ENG_white_paper_commodities_reserve
+					add_stability = 0.03
+					add_political_power = 30
+					add_to_variable = { ENG_econ_resource_penalty = -0.20 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# Rearmament on Credit: borrow to pay for the arms programme instead of waiting on revenue
+					set_country_flag = ENG_white_paper_rearm_on_credit
+					add_stability = -0.02
+					add_to_variable = { ENG_econ_mil_speed = 0.05 }
+					add_to_variable = { ENG_econ_mio_funds_gain = 0.05 }
+					add_to_variable = { ENG_econ_efficiency_cap = 0.03 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 3 } }
+					# Take the Profit out of War: an Armaments Profits Duty wins the unions over to dilution -
+					# more output from the factories and yards Britain already has, rather than new ones
+					set_country_flag = ENG_white_paper_profits_duty
+					add_war_support = 0.03
+					add_stability = -0.02
+					add_to_variable = { ENG_econ_factory_output = 0.05 }
+					add_to_variable = { ENG_econ_dockyard_output = 0.05 }
+					add_to_variable = { ENG_econ_consumer_goods = -0.02 }
+					ENG_ensure_economy_modifier = yes
+				}
+			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 8 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# The Three-Year War: blockade Germany, build up the economy and let the Reich crack first
+					set_country_flag = ENG_phoney_war_three_year_war
+					add_stability = 0.03
+					add_political_power = 50
+					add_to_variable = { ENG_econ_mil_speed = 0.05 }
+					add_to_variable = { ENG_econ_efficiency_gain = 0.05 }
+					add_to_variable = { ENG_econ_resource_penalty = -0.10 }
+					ENG_ensure_economy_modifier = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# National Service: every man from 18 to 41 is called up, the Territorials are doubled
+					# and the RAF's flying schools are expanded to train the new intakes
+					set_country_flag = ENG_phoney_war_national_service
+					add_war_support = 0.05
+					add_stability = -0.03
+					add_manpower = 75000
+					army_experience = 30
+					air_experience = 30
+					add_to_variable = { ENG_army_conscription = 0.05 }
+					add_to_variable = { ENG_army_mastery_gain = 0.10 }
+					add_to_variable = { ENG_army_training_time = -0.05 }
+					add_to_variable = { ENG_raf_air_superiority = 0.05 }
+					add_to_variable = { ENG_raf_accidents = -0.10 }
+					ENG_ensure_service_modifiers = yes
+				}
+			}
+			else_if = {
+				limit = { check_variable = { ENG_active_incident_id = 9 } }
+				if = {
+					limit = { check_variable = { ENG_selected_stance = 1 } }
+					# A Government of All Parties: Labour joins, Attlee in the War Cabinet, Bevin at the Ministry of Labour
+					set_country_flag = ENG_norway_government_of_all_parties
+					add_stability = 0.05
+					add_political_power = 50
+					add_to_variable = { ENG_econ_factory_output = 0.05 }
+					add_to_variable = { ENG_econ_consumer_goods = -0.02 }
+					ENG_ensure_economy_modifier = yes
+					add_to_variable = { ENG_army_conscription = 0.03 }
+					ENG_ensure_service_modifiers = yes
+				}
+				else_if = {
+					limit = { check_variable = { ENG_selected_stance = 2 } }
+					# Action This Day: a small War Cabinet, Churchill as Minister of Defence, Beaverbrook let loose on aircraft
+					set_country_flag = ENG_norway_action_this_day
+					add_war_support = 0.05
+					add_stability = -0.03
+					air_experience = 50
+					army_experience = 25
+					add_tech_bonus = {
+						name = ENG_norway_action_this_day
+						bonus = 1.0
+						uses = 1
+						category = light_fighter
+					}
+					add_to_variable = { ENG_econ_mil_speed = 0.10 }
+					ENG_ensure_economy_modifier = yes
+					add_to_variable = { ENG_raf_air_superiority = 0.10 }
+					add_to_variable = { ENG_army_training_time = -0.05 }
+					ENG_ensure_service_modifiers = yes
+				}
+			}
 
 			# Passing with 250-307 (below 308 majority) costs -5 Government Confidence
 			if = {
@@ -633,6 +1117,16 @@ ENG_resolve_active_incident = {
 			set_variable = { ENG_archive_1_result = 99 }
 			subtract_from_variable = { ENG_government_confidence = 5 }
 			ENG_update_confidence_modifier = yes
+		}
+
+		# Abdication Crisis: unless the House passed the morganatic marriage, Edward VIII abdicates.
+		# This covers stance 1, a failed motion and no stance picked (the last two give no rewards).
+		if = {
+			limit = {
+				check_variable = { ENG_active_incident_id = 2 }
+				NOT = { has_country_flag = ENG_edward_viii_morganatic_marriage }
+			}
+			ENG_edward_viii_abdicates = yes
 		}
 
 		# Clear active incident and remove active mission if finalized early

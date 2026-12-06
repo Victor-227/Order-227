@@ -18979,6 +18979,7 @@ leader_traits = {
 		stability_factor = 0.15
 		compliance_gain = 0.02
 		political_power_factor = 0.05
+		stability_weekly = 0.001
 	}
 
 	ROM_aviation_technocrat = {
@@ -19051,7 +19052,7 @@ leader_traits = {
 	ROM_financial_wizard = {
 		random = no
 		sprite = 10
-		consumer_goods_factor = -0.10
+		consumer_goods_expected_value = -0.05
 		production_factory_max_efficiency_factor = 0.05
 		production_speed_industrial_complex_factor = 0.05
 	}
@@ -19059,7 +19060,7 @@ leader_traits = {
 	ROM_corporatist_economist = {
 		random = no
 		sprite = 13
-		consumer_goods_factor = -0.05
+		consumer_goods_expected_value = -0.025
 		global_building_slots_factor = 0.2
 		fascism_drift = 0.02
 	}
@@ -19241,7 +19242,7 @@ leader_traits = {
 		sprite = 10
 		random = no
 
-		consumer_goods_factor = -0.15
+		consumer_goods_expected_value = -0.075
 		monthly_population = 0.1
 	}
 
