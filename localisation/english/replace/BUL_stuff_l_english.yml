@@ -136,6 +136,9 @@
   BUL_develop_macedonia:0 "Develop Macedonia"
   BUL_develop_thrace:0 "Develop Thrace"
 
+  BUL_take_macedonia:0 "Seize Macedonia"
+  BUL_take_thrace:0 "Seize Thrace"
+
   BUL_german_arms_deal:0 "German Arms Deal"
   BUL_purchase_german_infantry_equipment:0 "Purchase German Infantry Equipment"
   BUL_purchase_german_support_equipment:0 "Purchase German Support Equipment"

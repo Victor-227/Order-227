@@ -343,6 +343,11 @@ SPC_poum = {
 	color_ui = rgb { 35 35 35 }
 }
 
+EFR = {
+	color = rgb { 126 76 120 }
+	color_ui = rgb {126 76 120 }
+}
+
 FRA_VICHY = {
 	color = rgb { 126 76 120 }
 	color_ui = rgb {126 76 120 }

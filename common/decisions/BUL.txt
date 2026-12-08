@@ -857,3 +857,108 @@ prospect_for_resources = {
 		}
 	}
 }
+
+political_actions = {
+	BUL_take_macedonia = {
+		priority = 100
+
+		icon = GFX_decision_hol_draw_up_staff_plans
+		allowed = {
+			tag = BUL
+		}
+		visible = {
+			date > 1939.9.1
+			106 = {
+				NOT = {
+					OR = {
+						is_owned_by = BUL
+						is_controlled_by = BUL
+					}
+				}
+			}
+			803 = {
+				NOT = {
+					OR = {
+						is_owned_by = BUL
+						is_controlled_by = BUL
+					}
+				}			
+			}
+		}
+
+        highlight_states = {
+            highlight_state_targets = {
+                state = 106
+				state = 803
+            }
+            highlight_color_before_active = 2
+            highlight_color_while_active = 3
+        }
+
+		available = {
+			has_war = yes
+			106 = {
+				controller = {
+					is_in_faction_with = BUL
+				}
+			}
+
+			803 = {
+				controller = {
+					is_in_faction_with = BUL
+				}
+			}
+		}
+		fire_only_once = yes
+		complete_effect = {
+			BUL = {
+				transfer_state = 106
+				transfer_state = 803
+			}
+		}
+	}
+
+	BUL_take_thrace = {
+		#thrace = 184
+		priority = 99
+		icon = GFX_decision_hol_draw_up_staff_plans
+		allowed = {
+			tag = BUL
+		}
+		visible = {
+			date > 1939.9.1
+			184 = {
+				NOT = {
+					OR = {
+						is_owned_by = BUL
+						is_controlled_by = BUL
+					}
+				}
+			}
+		}
+
+        highlight_states = {
+            highlight_state_targets = {
+                state = 184
+            }
+            highlight_color_before_active = 2
+            highlight_color_while_active = 3
+        }	
+
+		available = {
+			has_war = yes
+			184 = {
+				controller = {
+					is_in_faction_with = BUL
+				}
+			}
+		}
+		fire_only_once = yes
+		complete_effect = {
+			BUL = {
+				transfer_state = 184
+			}
+		}
+
+	}
+}

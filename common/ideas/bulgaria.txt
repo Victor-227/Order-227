@@ -6,6 +6,30 @@ ideas = {
 			#remove references to this idea when other /units/equipment files are imported
 		}
 
+		BUL_bulgarian_shipping_chamber = {
+			picture = bul_bulgarian_shipping_chamber
+
+			allowed = {
+				original_tag = BUL
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				repair_speed_factor = 0.2
+				refit_speed = 0.2
+			}
+			equipment_bonus = {
+				convoy = {
+					build_cost_ic = -0.1 instant = yes
+				}
+			}			
+		}
+
 		BUL_buhovo_uranium_mines = {
 			picture = ast_all_in
 

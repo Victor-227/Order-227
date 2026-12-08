@@ -123,10 +123,12 @@ characters={
 				large=GFX_portrait_FRA_philippe_petain
 			}
 		}
-		
-		
-		
-		
+		country_leader = {
+			ideology = fascism_ideology
+			traits = {}
+			expire = "1965.1.1.1"
+			id = -1
+		}	
 		
 	}
 

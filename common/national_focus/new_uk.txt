@@ -2419,7 +2419,7 @@ wrapped ENG_war_operation_torch focus_tree = {
 					limit = {
 						exists = yes
 						OR = {
-							tag = D04
+							tag = EFR
 							has_country_flag = vichy_france
 						}
 						NOT = { has_war_with = ROOT }

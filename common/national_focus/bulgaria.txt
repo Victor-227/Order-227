@@ -54,6 +54,9 @@ focus_tree = {
 				popularity = -0.15
 			}
 			add_political_power = 75
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = BUL_aleksandar_tsankov
 		}
 	}
 
@@ -82,6 +85,9 @@ focus_tree = {
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_political_power = 75
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = BUL_dimitrana_ivanova
 		}
 	}
 
@@ -122,8 +128,10 @@ focus_tree = {
 			country_event = {
 				id = bulgaria.1
 			}
-			custom_effect_tooltip = generic_skip_one_line_tt
 			hidden_effect = {
+				ROM = { #"Bulgaria had to pay 1 million lei as compensation for the investment provided to the region by Romania."
+					add_cic = 500
+				}
 				if = {
 					limit = {
 						has_idea = BUL_georgi_ivanov_kyoseivanov
@@ -300,6 +308,9 @@ focus_tree = {
 			add_ideas = {
 				low_economic_mobilisation
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_military_high_command
+			show_ideas_tooltip = BUL_ivan_mihailov
 			division_template = {
 					name = "IMRO Division"
 					regiments = {
@@ -637,6 +648,11 @@ focus_tree = {
 			}
 
 			army_experience = 50
+			custom_effect_tooltip = generic_skip_one_line_tt
+			BUL = {
+				retire_character = BUL_georgi_ivanov_kyoseivanov
+			}
+
 		}
 	}
 
@@ -949,13 +965,22 @@ focus_tree = {
 		icon = GFX_focus_BUL_restore_the_bulgarian_patriarchate
 		available = {
 			106 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
 			}
 			803 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL					
+				}
 			}
 			184 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
 			}
 		}
 		relative_position_id = BUL_join_the_tripartite_pact
@@ -980,13 +1005,22 @@ focus_tree = {
 		icon = GFX_focus_BUL_bulgarian_administration_of_the_balkans
 		available = {
 			106 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
 			}
 			803 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL					
+				}
 			}
 			184 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
 			}
 		}
 		relative_position_id = BUL_join_the_tripartite_pact
@@ -1015,13 +1049,22 @@ focus_tree = {
 		icon = GFX_focus_research2
 		available = {
 			106 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
 			}
 			803 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL					
+				}
 			}
 			184 = {
-				is_controlled_by = BUL
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
 			}
 		}
 		relative_position_id = BUL_join_the_tripartite_pact
@@ -1727,14 +1770,7 @@ focus_tree = {
 		}
 		cost = 5
 		completion_reward = {
-			48 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
+			air_experience = 100
 			add_tech_bonus = {
 				name = BUL_darzhavna_aeroplanna_rabotilnitsa
 			    bonus = 0.5
@@ -1747,9 +1783,6 @@ focus_tree = {
 	focus = {
 		id = BUL_foreign_aircraft_designers
 		icon = GFX_goal_generic_air_fighter2
-		available = {
-			always = no
-		}
 		relative_position_id = BUL_pilot_training_program
 		x = 2
 		y = 2
@@ -1759,9 +1792,16 @@ focus_tree = {
 		mutually_exclusive = {
 			focus = BUL_darzhavna_aeroplanna_rabotilnitsa
 		}
-		cost = 7
+		cost = 5
 		completion_reward = {
-			custom_effect_tooltip = BUL_navy_wip_tt
+			48 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -2142,9 +2182,6 @@ focus_tree = {
 	focus = {
 		id = BUL_supremacy_on_the_bosporus
 		icon = GFX_focus_BUL_supremacy_on_the_bosporus
-		available = {
-			always = false
-		}
 		relative_position_id = BUL_modern_tactics
 		x = -2
 		y = 0
@@ -2152,18 +2189,28 @@ focus_tree = {
 			focus = BUL_strike_from_the_seas
 			focus = BUL_a_powerful_bulgarian_navy
 		}
-		cost = 7
+		cost = 5
 		completion_reward = {
-			custom_effect_tooltip = BUL_navy_wip_tt
+			211 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 2
+					instant_build = yes
+					province = 9902
+				}
+			}
 		}
 	}
 
 	focus = {
 		id = BUL_dominance_in_the_black_sea
 		icon = GFX_focus_generic_black_sea_focus
-		available = {
-			always = false
-		}
 		relative_position_id = BUL_supremacy_on_the_bosporus
 		x = -4
 		y = 1
@@ -2173,9 +2220,16 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_supremacy_on_the_bosporus
 		}
-		cost = 7
+		cost = 5
 		completion_reward = {
-			custom_effect_tooltip = BUL_navy_wip_tt
+			211 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -2183,7 +2237,12 @@ focus_tree = {
 		id = BUL_dominance_in_the_aegean_sea
 		icon = GFX_focus_generic_aegean_sea_focus
 		available = {
-			always = false
+			184 = {
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
+			}
 		}
 		relative_position_id = BUL_dominance_in_the_black_sea
 		x = -1
@@ -2191,9 +2250,22 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_dominance_in_the_black_sea
 		}
-		cost = 7
+		cost = 5
 		completion_reward = {
-			custom_effect_tooltip = BUL_navy_wip_tt
+			184 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+				add_building_construction = {
+					type = naval_base
+					level = 4
+					instant_build = yes
+					province = 9930
+				}
+			}
 		}
 	}
 
@@ -2201,7 +2273,12 @@ focus_tree = {
 		id = BUL_dominance_in_the_adriatic_sea
 		icon = GFX_focus_generic_adriatic_sea_focus
 		available = {
-			always = false
+			184 = {
+				OR = {
+					is_controlled_by = BUL
+					is_owned_by = BUL
+				}
+			}
 		}
 		relative_position_id = BUL_dominance_in_the_black_sea
 		x = 1
@@ -2209,18 +2286,22 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_dominance_in_the_black_sea
 		}
-		cost = 7
+		cost = 5
 		completion_reward = {
-			custom_effect_tooltip = BUL_navy_wip_tt
+			184 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
 	focus = {
 		id = BUL_bulgaria_on_the_three_seas
 		icon = GFX_focus_BUL_bulgaria_on_the_three_seas
-		available = {
-			always = false
-		}
 		relative_position_id = BUL_dominance_in_the_black_sea
 		x = 0
 		y = 2
@@ -2230,9 +2311,11 @@ focus_tree = {
 		prerequisite = {
 			focus = BUL_dominance_in_the_adriatic_sea
 		}
-		cost = 7
+		cost = 5
 		completion_reward = {
-			custom_effect_tooltip = BUL_navy_wip_tt
+			add_stability = 0.1
+			add_war_support = 0.1
+			navy_experience = 250
 		}
 	}
 

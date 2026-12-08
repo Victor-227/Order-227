@@ -15,6 +15,8 @@
  cat_production_research:0 "£research_speed_texticon  Production Technology Research Speed"
  concentrated_industry_category_research:0 "£research_speed_texticon  Concentrated Technology Research Speed"
  BLT_neutrality:0 "Baltics"
+ EFR_fascism:0 "Vichy France"
+ EFR_fascism_DEF:0 "The French State"
  generic_industrial_conglomerate:0 "Industrial Conglomerate"
  tank_modules_research:0 "£research_speed_texticon Tank Module Research Speed"
  financial_specialist:0 "Financial Specialist"

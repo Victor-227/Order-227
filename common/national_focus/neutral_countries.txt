@@ -25,6 +25,7 @@ focus_tree = {
 				tag = TUR
 				tag = SWI
 				tag = D04
+				tag = EFR
             }
         }
 	}

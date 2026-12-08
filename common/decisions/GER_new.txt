@@ -260,10 +260,24 @@ GER_oberkommando_der_wehrmacht_dec_cat = {
 
 		available = {
 			OR = {
-				date > 1943.1.1
-				D04 = {
+				date > 1942.1.1
+				EFR = {
 					has_war = yes
 				}
+			}
+			custom_trigger_tooltip = {
+				tooltip = GER_unternehmen_anton_condition_tt
+				EFR = {
+					all_owned_state = {
+						OR = {
+							NOT = { is_on_continent = europe }
+							state = 1 #corsica
+							EFR = {
+								has_full_control_of_state = PREV
+							}
+						}
+					}
+				}					
 			}
 		}
 		fire_only_once = yes
@@ -273,16 +287,71 @@ GER_oberkommando_der_wehrmacht_dec_cat = {
 		}
 
 		complete_effect = {
-			annex_country = {
-				target = D04
-				transfer_troops = no
-			}
+			GER = {
+				every_state = {
+					limit = {
+						OR = {
+							state = 20
+							state = 26
+							state = 22
+							state = 31
+							state = 25
+							state = 33
+						}
+					}
+					transfer_state_to = PREV
+					add_compliance = 60
+				}
+				add_to_faction = EFR
+				every_enemy_country = {
+					limit = {
+						has_war_with = GER
+					}
+					EFR = {
+						add_to_war = {
+							targeted_alliance = GER
+							enemy = PREV
+							hostility_reason = asked_to_join
+						}
+					}
+				}
+			}			
 			ITA = {
-				set_state_controller = 1
-				set_state_controller = 735
-				set_state_controller = 851
-				set_state_controller = 32
-				set_state_controller = 21
+				every_state = {
+					limit = {
+						OR = {
+							state = 735
+							state = 851
+							state = 32
+							state = 21
+						}
+					}
+					transfer_state_to = PREV
+					add_compliance = 60
+				}
+			}
+			
+			1 = {
+				if = {
+					limit = {
+						is_owned_by = EFR 
+					}
+					if = {
+						limit = {
+							EFR = {
+								has_full_control_of_state = 1
+							}
+						}
+						ITA = {
+							transfer_state = 1
+						}
+					}
+					else = {
+						controller = {
+							transfer_state = 1
+						}
+					}
+				}
 			}
 		}
 	}
