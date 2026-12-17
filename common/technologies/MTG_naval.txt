@@ -189,7 +189,7 @@ technologies = {
 
 		research_cost = 2
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -471,7 +471,7 @@ technologies = {
 		xp_research_bonus = 1.50
 		research_cost = 1.5
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -651,7 +651,7 @@ technologies = {
 		}
 		research_cost = 1
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -867,7 +867,7 @@ technologies = {
 		}
 		research_cost = 1.5
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -1239,7 +1239,7 @@ technologies = {
 		}
 		research_cost = 1.5
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -1584,7 +1584,7 @@ early_ship_hull_carrier = {
 		}
 		research_cost = 1.5
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -1803,7 +1803,7 @@ early_ship_hull_carrier = {
 
 		research_cost = 2.0
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -1894,7 +1894,7 @@ early_ship_hull_carrier = {
 		xp_research_bonus = 1.50
 		research_cost = 2
 
-		start_year = 1943
+		start_year = 1942
 
 		folder = {
 			name = mtgnavalfolder
@@ -2063,7 +2063,7 @@ early_ship_hull_carrier = {
 		force_use_small_tech_layout = yes		
 		is_special_project_tech = yes
 		research_cost = 2
-		start_year = 1943
+		start_year = 1942
 		folder = {
 			name = mtgnavalfolder
 			position = {  x = 1 y = 19 }

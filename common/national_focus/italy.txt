@@ -3972,7 +3972,7 @@ focus_tree = {
 		x = 12
 		y = 0
 		relative_position_id = ITA_air_innovations_bba
-		cost = 2.9
+		cost = 3
 		available = {
 		}
 
@@ -3987,10 +3987,10 @@ focus_tree = {
 						state = 157
 					}
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = dockyard
-					level = 1
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -4012,7 +4012,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = ITA_naval_power_projection
-		cost = 2.9
+		cost = 3
 		available = {
 		}
 
@@ -4030,8 +4030,8 @@ focus_tree = {
 				}
 				add_tech_bonus = {
 					name = ITA_intensify_torpedo_manufacturing
-					bonus = 1.0
-					uses = 1
+					bonus = 1.25
+					uses = 2
 					category = cat_torpedoes
 				}
 			}
@@ -4051,6 +4051,19 @@ focus_tree = {
 					category = naval_doctrine
 				}
 			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 852
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = dockyard
+					level = 3
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -4062,7 +4075,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = ITA_naval_power_projection
-		cost = 5
+		cost = 3
 		available = {
 			
 		}
@@ -4077,10 +4090,10 @@ focus_tree = {
 						state = 736
 					}
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = dockyard
-					level = 1
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -4117,6 +4130,14 @@ focus_tree = {
 					province = 11837
 				}
 			}
+			849 = {
+				add_building_construction = {
+					type = naval_facility
+					level = 1
+					instant_build = yes
+					province = 11837 # taranto
+				}
+			}
 		}
 	}
 
@@ -4128,7 +4149,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = ITA_naval_power_projection
-		cost = 2.9
+		cost = 3
 		available = {
 
 		}
@@ -4145,10 +4166,10 @@ focus_tree = {
 						state = 162
 					}
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 12
 				add_building_construction = {
 					type = dockyard
-					level = 1
+					level = 2
 					instant_build = yes
 				}
 			}
@@ -4156,7 +4177,7 @@ focus_tree = {
 			add_tech_bonus = {
 				name = ITA_oto_naval_guns
 				bonus = 1.0
-				uses = 2
+				uses = 1
 				category = cat_ship_medium_battery
 				category = cat_ship_heavy_battery
 			}
@@ -4171,7 +4192,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = ITA_expand_naval_facilities
-		cost = 10
+		cost = 3
 		available = {
 		}
 
@@ -4201,6 +4222,7 @@ focus_tree = {
 					}
 				}
 			}
+	
 		}
 	}
 
@@ -4212,7 +4234,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = ITA_expand_naval_facilities
-		cost = 5
+		cost = 3
 		available = {
 
 		}
@@ -4225,7 +4247,7 @@ focus_tree = {
 			add_to_variable = { ITA_rm_strike_force_movement_org_loss = -0.05 }
 			custom_effect_tooltip = ITA_supermarina_rm_tt
 
-			navy_experience = 50
+			navy_experience = 150
 
 			#Update NS icon
 			ITA_improve_regia_marina_dm_effect = yes
@@ -4240,7 +4262,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = ITA_expand_naval_facilities
-		cost = 5
+		cost = 3
 		available = {
 			NOT = {
 				has_war_with = ENG
@@ -4259,10 +4281,10 @@ focus_tree = {
 						state = 115
 					}
 				}
-				add_extra_state_shared_building_slots = 1
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
 					type = fuel_silo
-					level = 1
+					level = 3
 					instant_build = yes
 				}
 			}
@@ -4277,7 +4299,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = ITA_expand_naval_facilities
-		cost = 10
+		cost = 3
 		available = {
 			has_tech = marines
 		}
@@ -4457,7 +4479,7 @@ focus_tree = {
 		x = -6
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -4502,7 +4524,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -4530,7 +4552,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -4582,7 +4604,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -4635,7 +4657,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -4658,7 +4680,7 @@ focus_tree = {
 		x = 6
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 10
+		cost = 3
 		available = {
 		}
 
@@ -4695,7 +4717,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = ITA_incrociatori_leggeri
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -4753,7 +4775,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = ITA_incrociatori_leggeri
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -4821,7 +4843,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = ITA_incrociatori_leggeri
-		cost = 5
+		cost = 3
 		available = {
 			if = {
 				limit = {
@@ -4980,7 +5002,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = ITA_incrociatori_leggeri
-		cost = 5
+		cost = 3
 		available = {
 			IF = {
 				limit = {
@@ -5142,7 +5164,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = ITA_incrociatori_pesanti
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -5244,6 +5266,13 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+			add_tech_bonus = {
+				name = ITA_oto_naval_gunsSSss
+				bonus = 1.5
+				uses = 1
+				category = cat_ship_medium_battery
+				category = cat_ship_heavy_battery
+			}
 		}
 	}
 
@@ -5255,7 +5284,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = ITA_incrociatori_pesanti
-		cost = 5
+		cost = 3
 		available = {
 			if = { # MTG tech
 				limit = {
@@ -5381,7 +5410,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = ITA_incrociatori_pesanti
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -6058,6 +6087,13 @@ focus_tree = {
 			}
 
 			custom_effect_tooltip = ITA_flotta_d_evasione_dockyards_tt
+			add_tech_bonus = {
+				name = ITA_oto_naval_gunsSSs
+				bonus = 1.5
+				uses = 1
+				category = cat_ship_medium_battery
+				category = cat_ship_heavy_battery
+			}
 		}
 	}
 
