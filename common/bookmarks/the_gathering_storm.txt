@@ -242,5 +242,19 @@ bookmarks = {
 				MAN_tsr_claim_the_mandate_of_heaven
 			}
 		}
+		BRA = {
+			minor = yes
+			history = BRA_GATHERING_STORM_DESC
+			ideology = neutrality
+			ideas = {
+				BRA_cangaco_idea
+				BRA_constitution_1934
+			}
+			focuses = {
+				BRA_estado_novo
+				BRA_aftermath_of_the_coffee_crisis
+				BRA_restoration
+			}
+		}
 	}		
 }

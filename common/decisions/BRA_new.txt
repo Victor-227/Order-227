@@ -185,6 +185,8 @@ modernization_cat = {
 		}
 	}
 
+	
+
 	BRA_Companhia_Metalurgica_Barbara = {
 		icon = GFX_decision_steel
 		allowed = {  
@@ -263,7 +265,7 @@ modernization_cat = {
 	}
 	
 	BRA_volta_redunda_decision = {
-		icon = GFX_decision_steel
+		icon = GFX_decision_generic_construction
 		allowed = {  
 			original_tag = BRA
 		}
@@ -301,7 +303,7 @@ modernization_cat = {
 	}
 
 	BRA_acesita_decision = {
-		icon = GFX_decision_steel
+		icon = GFX_decision_generic_construction
 		allowed = {  
 			original_tag = BRA
 		}
@@ -382,7 +384,9 @@ modernization_cat = {
 			original_tag = BRA
 		}
 		available = {
-			always = yes
+			GER = {
+		has_war = yes
+			}
 		}
 
 		cost = 60
@@ -420,40 +424,7 @@ modernization_cat = {
 	}
 
 	
-	BRA_goiania_decision = {
-		icon = GFX_decision_generic_construction
-		allowed = {  
-			original_tag = BRA
-		}
-		available = {
-			always = yes
-		}
-
-		cost = 30
-		days_remove = 100
-		fire_only_once = yes
-
-		available = {
-			has_completed_focus = BRA_march_into_the_center_west
-		}
-
-		modifier = {
-			civilian_factory_use = 2
-		}
-
-
-		remove_effect = {
-			505 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			
-		}
-	}
+	
 
 	
 
@@ -498,7 +469,40 @@ modernization_cat = {
 
 
 
+	BRA_itajuba_decision = {
+		icon = GFX_decision_generic_prepare_civil_war
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			always = yes
+		}
 
+		cost = 30
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_indigenous_arms_industry
+		}
+		
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			496 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = arms_factory
+					level = 1
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
 
 
 	BRA_galeao_decision = {
@@ -642,76 +646,9 @@ modernization_cat = {
 		}
 	}
 
-	BRA_itajuba_decision = {
-		icon = GFX_decision_generic_prepare_civil_war
-		allowed = {  
-			original_tag = BRA
-		}
-		available = {
-			always = yes
-		}
+	
 
-		cost = 30
-		days_remove = 100
-		fire_only_once = yes
-
-		available = {
-			has_completed_focus = BRA_indigenous_arms_industry
-		}
-		
-		modifier = {
-			civilian_factory_use = 2
-		}
-
-
-		remove_effect = {
-			496 = {
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = arms_factory
-					level = 2
-					instant_build = yes
-				}
-			}
-			
-		}
-	}
-
-	BRA_CBC_decision = {
-		icon = GFX_decision_ger_military_buildup
-		allowed = {  
-			original_tag = BRA
-		}
-		available = {
-			always = yes
-		}
-
-		cost = 30
-		days_remove = 100
-		fire_only_once = yes
-
-		available = {
-			has_completed_focus = BRA_expand_the_munitions_factories
-		}
-
-
-		modifier = {
-			civilian_factory_use = 2
-		}
-
-
-		remove_effect = {
-			496 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = arms_factory
-					level = 1
-					instant_build = yes
-				}
-			}
-			
-		}
-	}
+	
 
 	BRA_estrela_decision = {
 		icon = GFX_decision_ger_military_buildup

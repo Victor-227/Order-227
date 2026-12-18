@@ -95,6 +95,7 @@ IF = {
 	set_variable = { cobra_sp_defense = 0 }
 	set_variable = { cobra_arty_attack = 0 }
 	set_variable = { cobra_mastery = 0 }
+	set_variable = { cobra_special_forces_cap = 0 }
 
 
 	set_variable = { paulista_armor_attack = 0 }

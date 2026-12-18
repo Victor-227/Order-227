@@ -125,7 +125,8 @@ BRA_embraer_organization = {
 
 BRA_rossi_organization = {
 	include = generic_infantry_equipment_organization
-	icon = GFX_idea_BRA_rossi
+	icon = GFX_idea_BRA_itajuba
+	name="Fábrica de Itajubá"
 	allowed = { 
 
 		has_dlc = "Trial of Allegiance"
@@ -135,7 +136,7 @@ BRA_rossi_organization = {
 
 BRA_cbc_organization = {
 	include = generic_support_equipment_organization
-	#icon = GFX_idea_generic_infantry_equipment_manufacturer_1
+	icon = GFX_idea_BRA_cbc
 	allowed = { 
 
 		has_dlc = "Trial of Allegiance"
@@ -146,6 +147,7 @@ BRA_cbc_organization = {
 BRA_ddam_organization = {
 	include = generic_artillery_organization
 	#icon = GFX_idea_generic_infantry_equipment_manufacturer_1
+	name="Arsenal de Guerra do Rio"
 	allowed = { 
 		has_dlc = "Trial of Allegiance"
 		tag = BRA
@@ -160,22 +162,11 @@ BRA_fnm_organization = {
 		has_dlc = "Trial of Allegiance"
 		tag = BRA
 	}
-	available = { 
-		IF = {
-			limit = {
-				FROM = { NOT = { original_tag = BRA } }
-			}
-			FROM = { NOT = { has_war_with = BRA } }
-		}
-		ELSE = {
-			FROM = { 
-				OR = { 
-					has_completed_focus = SMB_motorized 
-					has_completed_focus = BRA_fabrica_nacional_de_motores
-				}
+	available = {
+		FROM = {
+			has_completed_focus = BRA_fabrica_nacional_de_motores
 		}
 	}
-}
 }
 
 
@@ -183,7 +174,7 @@ BRA_engesa = {
 
 	include = generic_armored_car_organization
 	icon = GFX_idea_engesa
-	name = BRA_engesa
+	name = "Engesa"
 	allowed = {	
 		tag = BRA 
 	}			

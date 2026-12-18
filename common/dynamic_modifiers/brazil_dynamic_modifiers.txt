@@ -129,6 +129,7 @@ BRA_cobra_modifier = {
 	special_forces_attack_factor = cobra_sp_attack
 	special_forces_defence_factor = cobra_sp_defense
 	army_artillery_attack_factor = cobra_arty_attack
+	special_forces_cap = cobra_special_forces_cap
 }
 
 BRA_new_paulista_tanks = {
