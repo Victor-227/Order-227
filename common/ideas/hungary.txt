@@ -724,6 +724,25 @@ ideas = {
 			}
 		}
 
+		HUN_agrarian_reform = {
+
+			picture = generic_agrarian_society
+
+			removal_cost = -1
+			
+			allowed = {
+				original_tag = HUN
+			}
+
+			allowed_civil_war = {
+				
+			}
+			
+			modifier = {
+				consumer_goods_expected_value = -0.05
+			}
+		}
+
 		HUN_the_cult_of_arpad_idea = {
 			allowed = {
 				original_tag = HUN
