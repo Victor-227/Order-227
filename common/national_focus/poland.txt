@@ -1,0 +1,1278 @@
+focus_tree = {
+	id = poland_tree
+	country = {
+		factor = 0
+		modifier = {
+			add = 10
+			tag = POL
+		}
+	}
+	default = no
+
+	continuous_focus_position = { x = 0 y = 2000 }
+
+	# ==========================================
+	# COLONELS BRANCH (LEFT SIDE)
+	# ==========================================
+	focus = {
+		id = POL_his_work_is_not_yet_finished
+		icon = GFX_goal_generic_political_pressure
+		x = 4
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_common_organization_of_society
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = POL_his_work_is_not_yet_finished }
+		relative_position_id = POL_his_work_is_not_yet_finished
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_reconciliation_with_sejmokrats
+		icon = GFX_goal_generic_improve_relations
+		prerequisite = { focus = POL_his_work_is_not_yet_finished }
+		relative_position_id = POL_his_work_is_not_yet_finished
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_the_legion_of_merit
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = POL_his_work_is_not_yet_finished }
+		relative_position_id = POL_his_work_is_not_yet_finished
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_amend_the_constitution
+		icon = GFX_goal_generic_forceful_treaty
+		prerequisite = {
+			focus = POL_common_organization_of_society
+			focus = POL_reconciliation_with_sejmokrats
+			focus = POL_the_legion_of_merit
+		}
+		relative_position_id = POL_reconciliation_with_sejmokrats
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_beat_whores_and_thieves
+		icon = GFX_goal_generic_demand_territory
+		prerequisite = {
+			focus = POL_common_organization_of_society
+			focus = POL_reconciliation_with_sejmokrats
+			focus = POL_the_legion_of_merit
+		}
+		relative_position_id = POL_reconciliation_with_sejmokrats
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_the_new_polish_president
+		icon = GFX_goal_support_democracy
+		prerequisite = { focus = POL_amend_the_constitution }
+		prerequisite = { focus = POL_beat_whores_and_thieves }
+		relative_position_id = POL_amend_the_constitution
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	# ==========================================
+	# SHARED BRANCH (CENTER)
+	# ==========================================
+	focus = {
+		id = POL_reconciliation_with_germany
+		icon = GFX_goal_generic_major_alliance
+		x = 11
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_policy_of_even_distances
+		icon = GFX_goal_generic_neutrality_focus
+		prerequisite = { focus = POL_reconciliation_with_germany }
+		relative_position_id = POL_reconciliation_with_germany
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_nie_bedzie_niemiec_plul_nam_w_twarz
+		icon = GFX_goal_generic_war_with_comintern
+		prerequisite = { focus = POL_policy_of_even_distances }
+		mutually_exclusive = { focus = POL_clamp_down_on_danzig }
+		relative_position_id = POL_policy_of_even_distances
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_clamp_down_on_danzig
+		icon = GFX_goal_generic_occupy_states_coastal
+		prerequisite = { focus = POL_policy_of_even_distances }
+		mutually_exclusive = { focus = POL_nie_bedzie_niemiec_plul_nam_w_twarz }
+		relative_position_id = POL_policy_of_even_distances
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_places_of_seclusion
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = {
+			focus = POL_nie_bedzie_niemiec_plul_nam_w_twarz
+			focus = POL_clamp_down_on_danzig
+		}
+		relative_position_id = POL_policy_of_even_distances
+		x = 0
+		y = 2
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	# ==========================================
+	# GISZ BRANCH (RIGHT SIDE)
+	# ==========================================
+	focus = {
+		id = POL_camp_of_national_unity
+		icon = GFX_goal_generic_national_unity
+		x = 18
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_zwiazek_polski_walczacej
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = { focus = POL_camp_of_national_unity }
+		relative_position_id = POL_camp_of_national_unity
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_second_man_of_the_state
+		icon = GFX_goal_generic_intelligence_exchange
+		prerequisite = { focus = POL_camp_of_national_unity }
+		relative_position_id = POL_camp_of_national_unity
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_polish_militarism
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = POL_camp_of_national_unity }
+		relative_position_id = POL_camp_of_national_unity
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_department_for_home_defence
+		icon = GFX_goal_generic_defence
+		prerequisite = {
+			focus = POL_zwiazek_polski_walczacej
+			focus = POL_second_man_of_the_state
+			focus = POL_polish_militarism
+		}
+		relative_position_id = POL_second_man_of_the_state
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_no_princips_but_augustus
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = { focus = POL_department_for_home_defence }
+		mutually_exclusive = { focus = POL_smigly_flees_or_dzielny_wodz }
+		relative_position_id = POL_department_for_home_defence
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_smigly_flees_or_dzielny_wodz
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = POL_department_for_home_defence }
+		mutually_exclusive = { focus = POL_no_princips_but_augustus }
+		relative_position_id = POL_department_for_home_defence
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    # ==========================================
+	# MILITARY: TANK PATH
+	# ==========================================
+	focus = {
+		id = POL_tank_path
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = POL_legions_legacy }
+		relative_position_id = POL_legions_legacy
+		x = 5
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_expand_pzinz
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = POL_tank_path }
+		relative_position_id = POL_tank_path
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Production speed / arms factories
+		}
+	}
+
+	focus = {
+		id = POL_modern_warfare_character_problems
+		icon = GFX_goal_generic_army_doctrines
+		prerequisite = { focus = POL_expand_pzinz }
+		relative_position_id = POL_expand_pzinz
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Tech / doctrine reduction
+		}
+	}
+
+	focus = {
+		id = POL_10tp_cruiser_tank
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = POL_expand_pzinz }
+		relative_position_id = POL_expand_pzinz
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Armor tech reduction
+		}
+	}
+
+	focus = {
+		id = POL_mechanisation_of_the_cavalry
+		icon = GFX_goal_generic_cavalry
+		prerequisite = { focus = POL_modern_warfare_character_problems }
+		relative_position_id = POL_modern_warfare_character_problems
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_the_gundlach_periscope
+		icon = GFX_goal_generic_radar
+		prerequisite = { focus = POL_10tp_cruiser_tank }
+		relative_position_id = POL_10tp_cruiser_tank
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_14tp_project
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = POL_mechanisation_of_the_cavalry }
+		prerequisite = { focus = POL_the_gundlach_periscope }
+		mutually_exclusive = { focus = POL_25tp_medium_tank }
+		relative_position_id = POL_mechanisation_of_the_cavalry
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Light tank buff
+		}
+	}
+
+	focus = {
+		id = POL_25tp_medium_tank
+		icon = GFX_goal_generic_army_tanks
+		prerequisite = { focus = POL_mechanisation_of_the_cavalry }
+		prerequisite = { focus = POL_the_gundlach_periscope }
+		mutually_exclusive = { focus = POL_14tp_project }
+		relative_position_id = POL_the_gundlach_periscope
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Medium tank buff
+		}
+	}
+
+	focus = {
+		id = POL_hussars_with_three_hundred_horsepower
+		icon = GFX_goal_generic_mobile_warfare
+		prerequisite = {
+			focus = POL_14tp_project
+			focus = POL_25tp_medium_tank
+		}
+		relative_position_id = POL_14tp_project
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Division / armor speed buff
+		}
+	}
+
+	# ==========================================
+	# MILITARY: SF PATH (SPECIAL FORCES)
+	# ==========================================
+	focus = {
+		id = POL_sf_path
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = POL_legions_legacy }
+		relative_position_id = POL_legions_legacy
+		x = -2
+		y = 2
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_breakthrough_infantry
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = POL_sf_path }
+		relative_position_id = POL_sf_path
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Doctrine reduction
+		}
+	}
+
+	focus = {
+		id = POL_mors_submachine_gun
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = POL_breakthrough_infantry }
+		relative_position_id = POL_breakthrough_infantry
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_equestrian_at_equipment
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = POL_breakthrough_infantry }
+		relative_position_id = POL_breakthrough_infantry
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_mine_detector_polish_mark_i
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = POL_breakthrough_infantry }
+		relative_position_id = POL_breakthrough_infantry
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_god_honor_fatherland
+		icon = GFX_goal_generic_national_unity
+		prerequisite = {
+			focus = POL_mors_submachine_gun
+			focus = POL_equestrian_at_equipment
+			focus = POL_mine_detector_polish_mark_i
+		}
+		relative_position_id = POL_mors_submachine_gun
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_podhale_riflemen
+		icon = GFX_goal_generic_military_sphere
+		prerequisite = {
+			focus = POL_mors_submachine_gun
+			focus = POL_equestrian_at_equipment
+			focus = POL_mine_detector_polish_mark_i
+		}
+		relative_position_id = POL_mine_detector_polish_mark_i
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Mountaineer buffs / cap / terrain bonus
+		}
+	}
+
+	focus = {
+		id = POL_strong_tough_and_ready
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = POL_god_honor_fatherland }
+		prerequisite = { focus = POL_podhale_riflemen }
+		relative_position_id = POL_god_honor_fatherland
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+			# Special forces buff
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    # ==========================================
+	# INDUSTRY TREE
+	# ==========================================
+	focus = {
+		id = POL_four_year_plan
+		icon = GFX_goal_generic_production2
+		x = 41
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_refurbish_old_polish_industrial_region
+		icon = GFX_goal_generic_construct_civ_factory
+		prerequisite = { focus = POL_four_year_plan }
+		relative_position_id = POL_four_year_plan
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_cop
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = POL_four_year_plan }
+		relative_position_id = POL_four_year_plan
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_expand_silesian_coal_mining
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = POL_refurbish_old_polish_industrial_region }
+		relative_position_id = POL_refurbish_old_polish_industrial_region
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_develop_gdynia_shipbuilding
+		icon = GFX_goal_generic_construct_naval_dockyard
+		prerequisite = { focus = POL_refurbish_old_polish_industrial_region }
+		relative_position_id = POL_refurbish_old_polish_industrial_region
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_support_the_chemical_industry
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = { focus = POL_cop }
+		relative_position_id = POL_cop
+		x = -2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_huta_stalowa_wola
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = POL_cop }
+		relative_position_id = POL_cop
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_the_15_year_plan
+		icon = GFX_goal_generic_production
+		prerequisite = { focus = POL_cop }
+		relative_position_id = POL_cop
+		x = 2
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_support_lodz_textile_industry
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = {
+			focus = POL_expand_silesian_coal_mining
+			focus = POL_develop_gdynia_shipbuilding
+		}
+		relative_position_id = POL_develop_gdynia_shipbuilding
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_renovate_warszawa_glowna_rail_hub
+		icon = GFX_goal_generic_construct_infrastructure
+		prerequisite = {
+			focus = POL_support_the_chemical_industry
+			focus = POL_huta_stalowa_wola
+			focus = POL_the_15_year_plan
+		}
+		relative_position_id = POL_support_the_chemical_industry
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_mielec_aircraft_factory
+		icon = GFX_goal_generic_air_fighter2
+		prerequisite = {
+			focus = POL_support_the_chemical_industry
+			focus = POL_huta_stalowa_wola
+			focus = POL_the_15_year_plan
+		}
+		relative_position_id = POL_huta_stalowa_wola
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_expand_the_ursus_auto_industry
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = {
+			focus = POL_support_the_chemical_industry
+			focus = POL_huta_stalowa_wola
+			focus = POL_the_15_year_plan
+		}
+		relative_position_id = POL_the_15_year_plan
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_expand_polmin
+		icon = GFX_goal_generic_oil_refinery
+		prerequisite = {
+			focus = POL_support_lodz_textile_industry
+			focus = POL_renovate_warszawa_glowna_rail_hub
+			focus = POL_mielec_aircraft_factory
+			focus = POL_expand_the_ursus_auto_industry
+		}
+		relative_position_id = POL_mielec_aircraft_factory
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    # ==========================================
+	# MILITARY / DEFENSE TREE (PLAN ZACHOD)
+	# ==========================================
+    focus = {
+        id = POL_six_year_plan
+        icon = GFX_SOV_military_engineering_university_ccp_2d_sov_compatibility
+		x = 70
+		y = 0
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+    }
+
+     focus = {
+        id = POL_legions_legacy
+        icon = GFX_SOV_military_engineering_university_ccp_2d_sov_compatibility
+        prerequisite = { focus = POL_six_year_plan }
+		relative_position_id = POL_six_year_plan
+		x = 5
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+    }
+
+
+    # ==========================================
+    #oak tree
+    # ==========================================
+
+
+
+    focus = {
+		id = POL_mobilization_plan_w
+		icon = GFX_pol_mobilizacja_good
+		prerequisite = { focus = POL_six_year_plan }
+		relative_position_id = POL_six_year_plan
+
+		x = 0
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = POL_modify_industry_spirit_tt
+			add_to_variable = {
+				POL_consumer_goods_factor_var = 0.025
+				tooltip = POL_consumer_goods_tt69
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = 300
+				producer = POL
+			}	
+			830 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				
+			}
+	
+		}
+	}
+
+	focus = {
+		id = POL_emergency_mobilization
+		icon = GFX_pol_mobilizacja_chuj
+		prerequisite = { focus = POL_mobilization_plan_w }
+		relative_position_id = POL_mobilization_plan_w
+		available = {
+			POL = {
+				has_war = yes
+			}
+		}
+        mutually_exclusive = {
+			focus = POL_preemptive_mobilization
+		}
+
+		x = 1
+		y = 1
+		cost = 0
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			if = {
+				limit = {
+					has_idea = limited_conscription
+				}
+				add_ideas = extensive_conscription
+			}
+			else_if = {
+				limit = {
+					has_idea = extensive_conscription
+				}
+				add_ideas = service_by_requirement
+			}
+	
+			complete_national_focus = POL_silni_zwarci_i_gotowi
+			
+		}
+	}
+
+	focus = {
+		id = POL_preemptive_mobilization
+		icon = GFX_deploy_reserve_division_big
+		prerequisite = { focus = POL_mobilization_plan_w }
+		relative_position_id = POL_mobilization_plan_w
+		mutually_exclusive = {
+			focus = POL_emergency_mobilization
+		}
+		available = {
+			#has_completed_focus = POL_cut_diplomatic_ties_with_germany
+		}
+
+		x = -1
+		y = 1
+		cost = 5
+
+		ai_will_do = {
+			factor = 10
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = POL_mobilizacja_tt
+			custom_effect_tooltip = POL_modify_army_spirit_tt
+			add_to_variable = {
+				POL_army_morale_factor_var = 0.05
+			}
+			custom_effect_tooltip = POL_army4_tt
+			add_political_power = -50
+			if = {
+				limit = {
+					has_idea = limited_conscription
+				}
+				add_ideas = extensive_conscription
+			}
+			else_if = {
+				limit = {
+					has_idea = extensive_conscription
+				}
+				add_ideas = service_by_requirement
+			}
+			if = {
+				limit = {
+					has_war_with = GER 
+				}
+				complete_national_focus = POL_silni_zwarci_i_gotowi
+			}
+			
+		}
+	}
+
+	focus = {
+		id = POL_silni_zwarci_i_gotowi
+		icon = GFX_pol_silnizwarcidwa
+		prerequisite = {
+			focus = POL_emergency_mobilization
+			focus = POL_preemptive_mobilization
+		}
+        relative_position_id =  POL_emergency_mobilization 
+		available = {
+			POL = {
+				has_war = yes
+			}
+		}
+
+		x = -1
+		y = 1
+		cost = 0
+
+		ai_will_do = {
+			factor = 100
+		}
+
+		available_if_capitulated = no
+
+		completion_reward = {
+			custom_effect_tooltip = POL_slini_zwarci_tt
+			add_to_variable = { var = POL_initial_war_euthasium_army_core_attack_factor_modifier value = 0.05 }
+			add_to_variable = { var = POL_initial_war_euthasium_army_core_defence_factor_modifier value = 0.05 }
+			add_to_variable = { var = POL_land_bunker_effectiveness_factor value = 0.05 }
+			add_political_power = -50
+			add_ideas = war_economy
+
+		}
+	}
+
+
+	focus = {
+		id = POL_plan_zachod
+		icon = GFX_goal_generic_defence
+        prerequisite = { focus = POL_six_year_plan }
+		relative_position_id = POL_six_year_plan
+		x = -8
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_hel_fortification_area
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = { focus = POL_plan_zachod }
+		relative_position_id = POL_plan_zachod
+		x = -5
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_silesia_fortification_area
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = POL_plan_zachod }
+		relative_position_id = POL_plan_zachod
+		x = -3
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_break_the_enigma
+		icon = GFX_goal_generic_radar
+		prerequisite = { focus = POL_plan_zachod }
+		relative_position_id = POL_plan_zachod
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_national_defence_fund
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = POL_plan_zachod }
+		relative_position_id = POL_plan_zachod
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_75mm_armata_wz36
+		icon = GFX_goal_generic_army_artillery2
+		prerequisite = { focus = POL_plan_zachod }
+		relative_position_id = POL_plan_zachod
+		x = 3
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_the_prussian_guard
+		icon = GFX_goal_generic_axis_build_infantry
+		prerequisite = { focus = POL_plan_zachod }
+		relative_position_id = POL_plan_zachod
+		x = 5
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_golancz_and_wizna_fortifications
+		icon = GFX_goal_generic_construct_military
+		prerequisite = {
+			focus = POL_hel_fortification_area
+			focus = POL_silesia_fortification_area
+		}
+		relative_position_id = POL_hel_fortification_area
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_the_prussian_line
+		icon = GFX_goal_generic_fortify_city
+		prerequisite = {
+			focus = POL_hel_fortification_area
+			focus = POL_silesia_fortification_area
+		}
+		relative_position_id = POL_silesia_fortification_area
+		x = 0
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_the_legion_of_czechs_and_slovaks
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = {
+			focus = POL_break_the_enigma
+			focus = POL_national_defence_fund
+			focus = POL_75mm_armata_wz36
+		}
+		relative_position_id = POL_national_defence_fund
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_sabotage_polish_industry
+		icon = GFX_goal_generic_secret_weapon
+		prerequisite = { focus = POL_the_prussian_guard }
+		relative_position_id = POL_the_prussian_guard
+		x = -1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+
+	focus = {
+		id = POL_romanian_bridgehead_strategy
+		icon = GFX_goal_generic_position_armies
+		prerequisite = { focus = POL_the_prussian_guard }
+		relative_position_id = POL_the_prussian_guard
+		x = 1
+		y = 1
+		cost = 10
+		ai_will_do = { factor = 10 }
+		completion_reward = {
+		}
+	}
+}

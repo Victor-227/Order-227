@@ -196,7 +196,7 @@
  BRA_artillery_renewal:0 "US Coastal Artillery Mission"
  BRA_artillery_renewal_desc:0 ""
 
- BRA_companhia_de_cartuchos_munitions2:0 "Companhia de Cartuchos Munitions"
+ BRA_companhia_de_cartuchos_munitions2:0 "Companhia de Cartuchos Munitions "
  BRA_companhia_de_cartuchos_munitions2_desc:0 ""
 
  BRA_cult_of_the_iron_duke:0 "Cult of the Iron Duke"
@@ -351,8 +351,8 @@
  BRA_agulhas_negras_military_academy:0 "Agulhas Negras Military Academy Armor Course"
  BRA_agulhas_negras_military_academy_desc:0 ""
 
- BRA_Brazilian_Designs:0 "Shock and Awe"
- BRA_Brazilian_Designs_desc:0 ""
+ BRA_shock:0 "Shock and Awe"
+ BRA_shock_desc:0 ""
 
  BRA_armor_officers:0 "Indigenous Vehicle Production"
  BRA_armor_officers_desc:0 ""
@@ -366,7 +366,7 @@
  BRA_jungle_tactics:0 "Best of the Best"
  BRA_jungle_tactics_desc:0 ""
 
- BRA_rangers_of_the_amazonas:0 "Jungle Pioneers"
+ BRA_rangers_of_the_amazonas:0 "Rangers of The Amazonas"
  BRA_rangers_of_the_amazonas_desc:0 ""
 
  BRA_para_defender_o_nosso_brasil:0 "Para Defender o Nosso Brasil!"
@@ -510,7 +510,7 @@
  BRA_stimulate_the_civilian_economy:0 "Stimulate the Civilian Economy"
  BRA_stimulate_the_civilian_economy_desc:0 ""
 
- BRA_march_into_the_center_west:0 "March into the Center-West"
+ BRA_march_into_the_center_west:0 "Consolidate AMRJ"
  BRA_march_into_the_center_west_desc:0 ""
 
  BRA_expand_chemical_industry:0 "Expand the Chemical Industry"
@@ -520,6 +520,8 @@
  BRA_domestic_vehicle_manufacturing_desc:0 ""
 
  BRA_pedro_henrique:0 "Pedro III"
+
+ BRA_delmiro_pereira_mountaineer:0 "Delmiro Pereira de Andrade"
 
  BRA_weak_government_2:0 "Weak Government"
 
@@ -551,7 +553,7 @@
  modernization_cat_desc:0 ""
 
  # Industrial Modernization Decisions
- BRA_Nordeste_Textile_Industry:0 "Nordeste Textile Industry"
+ BRA_Nordeste_Textile_Industry:0 "Support Nordeste Textile Industry"
  BRA_Nordeste_Textile_Industry_desc:0 ""
 
  BRA_industrias_klabin_decision:0 "Industrias Klabin do Parana de Celulose"
@@ -560,25 +562,25 @@
  BRA_food_processing_decision:0 "Expand Food Processing"
  BRA_food_processing_decision_desc:0 ""
 
- BRA_tool_and_die_decision:0 "Tool and Die Workshops"
+ BRA_tool_and_die_decision:0 "Build Tool and Die Workshops"
  BRA_tool_and_die_decision_desc:0 ""
 
- BRA_irfm_decision:0 "Indústrias Reunidas Fábricas Matarazzo"
+ BRA_irfm_decision:0 "Support Indústrias Reunidas Fábricas Matarazzo"
  BRA_irfm_decision_desc:0 ""
 
  BRA_Companhia_Metalurgica_Barbara:0 "Companhia Metalúrgica Bárbara"
  BRA_Companhia_Metalurgica_Barbara_desc:0 ""
 
- BRA_volta_redunda_decision:0 "Volta Redonda Steel Mill"
+ BRA_volta_redunda_decision:0 "Construct The Volta Redonda Steel Mill"
  BRA_volta_redunda_decision_desc:0 ""
 
- BRA_acesita_decision:0 "Acesita Steelworks"
+ BRA_acesita_decision:0 "Found Acesita Steelworks"
  BRA_acesita_decision_desc:0 ""
 
  BRA_companhia_alcalis_decision:0 "Companhia Nacional de Álcalis"
  BRA_companhia_alcalis_decision_desc:0 ""
 
- BRA_caloi_decision:0 "Caloi Bicycle Factory"
+ BRA_caloi_decision:0 "Construct Caloi Bicycle Factory"
  BRA_caloi_decision_desc:0 ""
 
  BRA_foreign_plants_decision:0 "Submit Foreign Plants to the Army"
@@ -587,31 +589,31 @@
  BRA_goiania_decision:0 "Inaugaration of Goiânia"
  BRA_goiania_decision_desc:0 ""
 
- BRA_galeao_decision:0 "Fábrica do Galeão"
+ BRA_galeao_decision:0 "Build Fábrica do Galeão"
  BRA_galeao_decision_desc:0 ""
 
- BRA_lagoa_santa_decision:0 "Fábrica de Lagoa Santa"
+ BRA_lagoa_santa_decision:0 "Build Fábrica de Lagoa Santa"
  BRA_lagoa_santa_decision_desc:0 ""
 
- BRA_rossi_decision:0 "Amadeo Rossi Arms"
+ BRA_rossi_decision:0 "Rossi Arms Army Production"
  BRA_rossi_decision_desc:0 ""
 
- BRA_taurus_revolvers_decision:0 "Forjas Taurus"
+ BRA_taurus_revolvers_decision:0 "Forjas Taurus Revolver Production"
  BRA_taurus_revolvers_decision_desc:0 ""
 
- BRA_itajuba_decision:0 "Fábrica de Itajubá"
+ BRA_itajuba_decision:0 "Expand Fábrica de Itajubá"
  BRA_itajuba_decision_desc:0 ""
 
- BRA_CBC_decision:0 "Companhia Brasileira de Cartuchos"
+ BRA_CBC_decision:0 "Companhia Brasileira de Cartuchos Army Production"
  BRA_CBC_decision_desc:0 ""
 
- BRA_estrela_decision:0 "Fábrica da Estrela"
+ BRA_estrela_decision:0 "Restructure Fábrica da Estrela"
  BRA_estrela_decision_desc:0 ""
 
- BRA_presidente_vargas_decision:0 "Fábrica Presidente Vargas"
+ BRA_presidente_vargas_decision:0 "Expand Fábrica Presidente Vargas"
  BRA_presidente_vargas_decision_desc:0 ""
 
- BRA_fabrica_do_realengo_decision:0 "Fábrica de Cartuchos do Realengo"
+ BRA_fabrica_do_realengo_decision:0 "Reorganize Fábrica de Cartuchos do Realengo"
  BRA_fabrica_do_realengo_decision_desc:0 ""
 
  # Allied Equipment Purchase Decisions
@@ -639,11 +641,12 @@
  # Focus Decision Unlock Tooltips
  BRA_purchase_stuff_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_weapons$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_arty$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_vehicles$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_support$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_mech$§!"
  BRA_indigenous_arms_industry_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_itajuba_decision$§!"
- BRA_expand_the_munitions_factories_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_CBC_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_estrela_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_presidente_vargas_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_fabrica_do_realengo_decision$§!"
+ BRA_expand_the_munitions_factories_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_estrela_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_presidente_vargas_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_fabrica_do_realengo_decision$§!"
  BRA_private_arms_manufacturers_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_rossi_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_taurus_revolvers_decision$§!"
  BRA_domestic_aircraft_production_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_galeao_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_lagoa_santa_decision$§!"
  BRA_metallurgy_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_Companhia_Metalurgica_Barbara$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_companhia_alcalis_decision$§!"
  BRA_steel_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_volta_redunda_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_acesita_decision$§!"
+ BRA_integralists_tt:0 "§CThe current supporters of Fascism will change their party support to the Non-Aligned §!"
  BRA_stimulate_the_civilian_economy_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_tool_and_die_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_irfm_decision$§!"
  BRA_light_manufacturing_expansion_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_Nordeste_Textile_Industry$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_industrias_klabin_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_food_processing_decision$§!"
  BRA_march_into_the_center_west_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_goiania_decision$§!"

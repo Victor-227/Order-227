@@ -21,11 +21,7 @@ focus_tree = {
 
 	continuous_focus_position = { x = 0 y = 2000 }
 
-shortcut = {
-	name = BRA_economy_shortcut
-	target = BRA_aftermath_of_the_coffee_crisis
-  scroll_wheel_factor = 0.68
-}
+
 
 shortcut = {
   name = BRA_military_shortcut
@@ -34,15 +30,21 @@ shortcut = {
 }
 
 shortcut = {
+	name = BRA_economy_shortcut
+	target = BRA_aftermath_of_the_coffee_crisis
+  scroll_wheel_factor = 0.70
+}
+
+shortcut = {
   name = BRA_end_the_state_of_emergency_shortcut
   target = BRA_organic_monarchy
-  scroll_wheel_factor = 0.70
+  scroll_wheel_factor = 0.85
 }
 
 shortcut = {
   name = BRA_tribunal_nacional_shortcut
   target = BRA_polaca
-  scroll_wheel_factor = 0.70
+  scroll_wheel_factor = 0.85
 }
 
 
@@ -90,7 +92,7 @@ shortcut = {
 		prerequisite = { focus = BRA_tribunal_nacional}
 		completion_reward = {
 			
-				custom_effect_tooltip = POL_Hijack_Endecja_tt1
+				custom_effect_tooltip = BRA_integralists_tt
 				hidden_effect = {
 					set_temp_variable = { POL_mon_var = party_popularity@fascism }
 					add_popularity = {
@@ -102,7 +104,9 @@ shortcut = {
 						popularity = -1	
 					}
 				}
+				
 			}
+			
 	
 		cost = 5
 		x = 3
@@ -144,7 +148,12 @@ shortcut = {
 				neutrality > 0.55
 			}
 		completion_reward = {
-			#drop_cosmetic_tag = yes
+			set_party_name = {
+				ideology = neutrality
+				name = BRA_monarchy_party_long
+				long_name = BRA_monarchy_party
+			}
+			
 			set_politics = {
 				ruling_party = neutrality
 				last_election = "1938.1.1"
@@ -162,11 +171,9 @@ shortcut = {
 						promote_leader = yes
 					} 
 				}
-			hidden_effect = {
-				drop_cosmetic_tag = yes
-			}
-			
+			drop_cosmetic_tag = yes
 			set_cosmetic_tag = EOB_empire_brazil_neutrality
+			
 			
 			add_country_leader_trait = BRA_politically_educated
 			add_country_leader_trait = BRA_emperor_trait
@@ -479,7 +486,7 @@ shortcut = {
 
 	focus = {
 		id = BRA_consolidation_labor
-		icon = GFX_focus_generic_worker_administration
+		icon = GFX_focus_BRA_syndicalist_workers
 		relative_position_id =  BRA_queremos_vargas
 		prerequisite = {focus =  BRA_queremos_vargas }
 		cost = 5
@@ -555,7 +562,7 @@ shortcut = {
 
 	focus = {
 		id = BRA_expand_the_cdn
-		icon = GFX_focus_BRA_expand_bolivar
+		icon = GFX_focus_BRA_secret_police
 		relative_position_id = BRA_ban_parties
 		prerequisite = { focus = BRA_ban_parties }	
 		x = -2
@@ -587,7 +594,7 @@ shortcut = {
 
 	focus = {
 		id = BRA_federal_police_inspectorate
-		icon =  GFX_focus_AUS_investigation
+		icon = GFX_focus_AUS_investigation
 		relative_position_id = BRA_expand_the_cdn
 		prerequisite = { focus = BRA_expand_the_cdn }	
 		x = 1
@@ -637,12 +644,12 @@ shortcut = {
 
 	focus = {
 		id = BRA_rural_literacy
-		icon = GFX_focus_generic_military_academy
+		icon = GFX_focus_literacy
 		relative_position_id = BRA_ban_parties
 		prerequisite = { focus = BRA_ban_parties }	
 		completion_reward = {
 			custom_effect_tooltip = BRA_rural_society_intro
-			add_to_variable  = { BRA_coffee_research_speed_factor = 0.1
+			add_to_variable  = { BRA_coffee_research_speed_factor = 0.15
 			tooltip = research_speed_factor_tt }
 
 		}
@@ -666,7 +673,7 @@ shortcut = {
 
 	focus = {
 		id = BRA_true_education
-		icon = GFX_focus_literacy
+		icon = GFX_focus_BRA_primary_education
 		relative_position_id = BRA_rural_literacy
 		prerequisite = { focus = BRA_rural_literacy }	
 		mutually_exclusive = { focus = BRA_youth_league}
@@ -688,7 +695,7 @@ shortcut = {
 
 	focus = {
 		id = BRA_youth_league
-		icon = GFX_focus_generic_industrial_experts
+		icon = GFX_focus_BRA_secondary_education
 		relative_position_id = BRA_rural_literacy
 		prerequisite = { focus = BRA_rural_literacy }	
 		mutually_exclusive = { focus = BRA_true_education}
@@ -1081,7 +1088,7 @@ shortcut = {
 	
 	focus = {
 		id = BRA_defence_budget_increase
-		icon = GFX_SOV_funds_for_the_cause_ccp_2d_sov_compatibility
+		icon = GFX_focus_RAJ_special_economic_zones
 		relative_position_id = BRA_war_in_europe
 		prerequisite = { focus = BRA_war_in_europe }
 		completion_reward = { 
@@ -1223,7 +1230,7 @@ cost = 5
 		relative_position_id = BRA_war_in_europe
 		prerequisite = { focus = BRA_war_in_europe }
 		completion_reward = {
-			army_experience = 100
+			army_experience = 50
 		}
 		cost = 3
 		x = -1
@@ -1236,7 +1243,7 @@ cost = 5
 		relative_position_id = BRA_war_in_europe
 		prerequisite = { focus = BRA_blood_baptism  focus = BRA_mobilization2 }
 		completion_reward = {
-			army_experience = 100
+			army_experience = 50
 		}
 		cost = 3
 		x = -1
@@ -1245,7 +1252,7 @@ cost = 5
 
 	focus = {
 		id = BRA_purchase_stuff
-		icon = GFX_focus_generic_purchase_mechanized_equipment
+		icon = GFX_focus_BRA_purchase_guns
 		relative_position_id = BRA_war_in_europe
 		prerequisite = { focus = BRA_war_in_europe}
 
@@ -1317,7 +1324,7 @@ cost = 5
 	#MILITARY TREE PATH BRANCH 
 	focus = {
 		id = BRA_military
-		icon = 	GFX_focus_BEL_legacy_of_the_great_war
+		icon = 	GFX_focus_BRA_lessons
 		relative_position_id =  BRA_tribunal_de_seguranca_nacional
 		cost = 5
 		x = 45
@@ -1374,7 +1381,7 @@ cost = 5
 
 	focus = {	
 		id = BRA_tank_assembly
-		icon = GFX_focus_generic_tank_assembly
+		icon = GFX_focus_BRA_tank_doctrine
 		relative_position_id = BRA_motorize_the_army
 		prerequisite = { focus = BRA_motorize_the_army }
 		mutually_exclusive = { focus = BRA_state_arsenals }
@@ -1396,7 +1403,7 @@ cost = 5
 	}
 	focus = {
 		id = BRA_amr_tankette
-		icon = GFX_focus_SIA_reverse_engineer_allied_tanks
+		icon = GFX_focus_generic_tankette
 		relative_position_id = BRA_tank_assembly
 		prerequisite = { focus = BRA_tank_assembly }
 		prerequisite = { focus = BRA_fabrica_nacional_de_motores }
@@ -1417,7 +1424,7 @@ cost = 5
 
     focus = {
 		id = BRA_8fs
-		icon = GFX_focus_generic_mechanized
+		icon = GFX_focus_BRA_mechanized_cavalry
 		relative_position_id = BRA_amr_tankette
 		prerequisite = { focus = BRA_amr_tankette }
 		completion_reward = {
@@ -1503,8 +1510,8 @@ cost = 5
 	}
 
 	focus = {
-		id = BRA_Brazilian_Designs
-		icon = GFX_BRA_Brazilian_Designs
+		id = BRA_shock
+		icon = GFX_focus_BRA_shock_and_awe
 		relative_position_id = BRA_a_mechanized_army
 		prerequisite = { focus = BRA_Modern_maneuver_warfare }
 		prerequisite = {focus = BRA_agulhas_negras_military_academy}
@@ -1555,9 +1562,9 @@ cost = 5
 
 	focus = {
 		id = BRA_new_paulista_tanks
-		icon = GFX_focus_generic_tank_assembly
-		relative_position_id = BRA_Brazilian_Designs
-		prerequisite = { focus = BRA_Brazilian_Designs  focus = BRA_armor_officers}
+		icon = GFX_focus_BRA_tank_and_infantry
+		relative_position_id = BRA_shock
+		prerequisite = { focus = BRA_shock  focus = BRA_armor_officers}
 		mutually_exclusive = { focus = BRA_modern_cavalry focus = BRA_fs_series }
 		cost = 5
 		#custom tooltip
@@ -1584,9 +1591,9 @@ cost = 5
 
 	focus = {
 		id = BRA_modern_cavalry
-		icon = GFX_goal_generic_cavalry
-		relative_position_id = BRA_Brazilian_Designs
-		prerequisite = { focus = BRA_Brazilian_Designs  focus = BRA_armor_officers}
+		icon = GFX_focus_HABSBURG_the_modern_hussar
+		relative_position_id = BRA_shock
+		prerequisite = { focus = BRA_shock  focus = BRA_armor_officers}
 		mutually_exclusive = { focus = BRA_new_paulista_tanks focus = BRA_fs_series }
 		cost = 5
 		#custom tooltip
@@ -1614,10 +1621,11 @@ cost = 5
 	focus = {
 		id = BRA_fs_series
 		icon = GFX_focus_SWE_lynx_armored_car
-		relative_position_id = BRA_Brazilian_Designs
-		prerequisite = { focus = BRA_Brazilian_Designs  focus = BRA_armor_officers}
+		relative_position_id = BRA_shock
+		prerequisite = { focus = BRA_shock  focus = BRA_armor_officers}
 		mutually_exclusive = { focus = BRA_new_paulista_tanks focus = BRA_modern_cavalry}
 		cost = 5
+		available = { always = no } 
 		completion_reward = {
 			custom_effect_tooltip = BRA_paulista_intro_tt
 
@@ -1659,8 +1667,8 @@ cost = 5
 	focus = {
 		id = BRA_amtracs
 		icon = GFX_focus_CHI_river_crossing_studies
-		relative_position_id = BRA_Brazilian_Designs
-		prerequisite = { focus = BRA_Brazilian_Designs  focus = BRA_armor_officers}
+		relative_position_id = BRA_shock
+		prerequisite = { focus = BRA_shock  focus = BRA_armor_officers}
 		mutually_exclusive = { focus = BRA_new_paulista_tanks focus = BRA_modern_cavalry}
 		cost = 5
 		completion_reward = {
@@ -1683,7 +1691,7 @@ cost = 5
 	
 	focus = {
 		id = BRA_state_arsenals
-		icon = GFX_BRA_companhia_de_cartuchos_munitions
+		icon = GFX_focus_BRA_jungle_war
 		relative_position_id = BRA_common_soldier
 		prerequisite = { focus = BRA_common_soldier }
 		mutually_exclusive = { focus = BRA_tank_assembly }
@@ -1699,7 +1707,7 @@ cost = 5
 
 	focus = {
 		id = BRA_war_of_attrition
-		icon = GFX_goal_generic_defence
+		icon = GFX_focus_SWE_varnplikt 
 		relative_position_id = BRA_state_arsenals
 		prerequisite = { focus = BRA_state_arsenals }
 		cost = 5
@@ -1743,7 +1751,7 @@ cost = 5
 
 	focus = {
 		id = BRA_new_coastal_guns
-		icon = GFX_BRA_departmento_de_artilharia
+		icon = GFX_SOV_soviet_artillery_ccp_2d_sov_compatibility
 		relative_position_id =  BRA_coastal_arty_mission
 		prerequisite = { focus = BRA_coastal_arty_mission }
 		cost = 5
@@ -1786,7 +1794,7 @@ cost = 5
 
 	focus = {
 		id = BRA_cult_of_the_iron_duke
-		icon = GFX_focus_BRA_empire_of_brazil
+		icon = GFX_focus_BRA_iron_duke_cult
 		relative_position_id = BRA_war_of_attrition
 		prerequisite = { focus = BRA_coastal_arty_mission focus = BRA_war_of_attrition}
 		cost = 5
@@ -1798,6 +1806,11 @@ cost = 5
 			cobra_army_org_factor = 0.05
 			tooltip = army_org_factor_tt
 		}	
+		add_to_variable = {
+			cobra_special_forces_cap = 0.2
+			tooltip = special_forces_cap_tt
+		}	
+		
 			
 	}
 	}
@@ -1900,7 +1913,7 @@ cost = 5
 		x = -2
 		y = 1
 		completion_reward = {
-			army_experience = 50
+			
 		
 		add_tech_bonus = {
 				name = SAF_improve_the_three_oh_three
@@ -1915,7 +1928,7 @@ cost = 5
 
 	focus = {
 		id = BRA_doctrinal_developments
-		icon = GFX_focus_chi_army_reform
+		icon = GFX_BRA_escola
 		relative_position_id = BRA_military
 		prerequisite = { focus = BRA_military }
 		cost = 5
@@ -1933,7 +1946,7 @@ cost = 5
 
 	focus = {
 		id = BRA_brazilian_commandos
-		icon = GFX_focus_chi_army_reform
+		icon = GFX_focus_SWE_neither_death_nor_dishonor
 		relative_position_id = BRA_doctrinal_developments
 		prerequisite = { focus = BRA_doctrinal_developments }
 		cost = 5
@@ -2006,7 +2019,7 @@ cost = 5
 
 	focus = {
 		id = BRA_jungle_tactics
-		icon = GFX_goal_generic_special_forces
+		icon = GFX_focus_BRA_best_of_the_best
 		relative_position_id = BRA_jungle_warfare_training
 		prerequisite = { focus = BRA_jungle_warfare_training focus = BRA_mountain_exercises}
 		cost = 5
@@ -2014,7 +2027,7 @@ cost = 5
 			add_doctrine_cost_reduction = {
 					name = wuw_HUN_invest_in_the_special_forces
 					cost_reduction = 0.5
-					uses = 3
+					uses = 2
 					category = special_forces_doctrine
 				}
 		}
@@ -2407,7 +2420,7 @@ cost = 5
 	}
 
 	focus = {
-		id = BRA_desenvolvimento
+		id = BRA_Desenvolvimento
 		icon = GFX_focus_generic_industrial_experts
 		relative_position_id = BRA_ally_brazilian_industrialists
 		prerequisite = { focus = BRA_ally_brazilian_industrialists }
@@ -2465,11 +2478,11 @@ cost = 5
 
 	focus = {
 		id = BRA_towards_a_modern_nation
-		icon = GFX_SOV_industrial_modernization_ccp_2d_sov_compatibility
+		icon = GFX_BRA_modernization
 		relative_position_id = BRA_improve_the_countryside
 		prerequisite = { focus = BRA_improve_the_countryside }
 		prerequisite = {
-			focus = BRA_desenvolvimento
+			focus = BRA_Desenvolvimento
 		}
 		prerequisite = {
 			focus = BRA_conselho_tecnico_de_economia_e_financas
@@ -2481,7 +2494,7 @@ cost = 5
 			add_tech_bonus = {
 				name = BRA_resource_extraction_bonus
 				bonus = 1
-				uses = 2
+				uses = 1
 				category = construction_tech
 			}
 			
@@ -2610,6 +2623,9 @@ cost = 5
 				uses = 1
 				category = synth_resources
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = available_industrial_concern
+			show_ideas_tooltip = BRA_ultra_idea
 		}
 	}
 
@@ -2617,7 +2633,7 @@ cost = 5
 
 	focus = {
 		id = BRA_indigenous_arms_industry
-		icon = GFX_goal_generic_construct_mil_factory
+		icon = GFX_BRA_factory
 		relative_position_id = BRA_adopt_developmentalism
 		prerequisite = {
 			focus = BRA_adopt_developmentalism
@@ -2653,7 +2669,7 @@ cost = 5
 
 	focus = {
 		id = BRA_private_arms_manufacturers
-		icon = GFX_goal_generic_small_arms
+		icon = GFX_BRA_infantry
 		relative_position_id = BRA_indigenous_arms_industry
 		prerequisite = { focus = BRA_indigenous_arms_industry }
 		x = 0
@@ -2682,7 +2698,7 @@ cost = 5
 
 	focus = {
 		id = BRA_rio_bahia_highway
-		icon = GFX_SOV_infrastructure_effort_nsb_ccp_2d_sov_compatibility
+		icon = GFX_BRA_rio_bahia
 		relative_position_id = BRA_adopt_developmentalism
 		prerequisite = { focus = BRA_adopt_developmentalism }
 		x = -1
@@ -2797,7 +2813,7 @@ cost = 5
 	}
 	focus = { 
 	id = BRA_stimulate_the_civilian_economy
-	icon = GFX_focus_RAJ_special_economic_zones
+	icon = GFX_BRA_civilian_industry
 	relative_position_id = BRA_adopt_developmentalism
 		prerequisite = { focus = BRA_adopt_developmentalism }	
 	cost = 5 		
@@ -2834,32 +2850,22 @@ focus = {
 
 focus = {
 		id = BRA_march_into_the_center_west
-		icon = GFX_focus_PRC_bolshevik_urbanization_completed
+		icon = GFX_focus_generic_refit_civilian_ships
 		relative_position_id = BRA_adopt_developmentalism
 		prerequisite = { focus = BRA_adopt_developmentalism }
 		x = 0
 		y = 2
-		cost = 5
+		cost = 7
 		completion_reward = {
 			
-			505 = {
-				add_extra_state_shared_building_slots = 1
+			500 = {
+				add_extra_state_shared_building_slots = 5
 				add_building_construction = {
-					type = industrial_complex
-					level = 1
+					type = dockyard
+					level = 5
 					instant_build = yes
 				}
 			}
-			505 = {
-				
-				add_building_construction = {
-					type = infrastructure
-					level = 1
-					instant_build = yes
-				}
-			}
-			custom_effect_tooltip = generic_skip_one_line_tt
-			custom_effect_tooltip = BRA_march_into_the_center_west_tt
 		}
 	}
 
@@ -2902,7 +2908,7 @@ focus = {
 
 focus = {
 		id = BRA_domestic_vehicle_manufacturing
-		icon = GFX_focus_GER_kdf_wagen
+		icon = GFX_focus_BRA_automobile_production
 		relative_position_id = BRA_light_manufacturing_expansion
 		prerequisite = { focus = BRA_light_manufacturing_expansion }
 		x = -1
@@ -2916,7 +2922,7 @@ focus = {
 
 focus = {
 		id = BRA_from_plantations_to_factories
-		icon = GFX_focus_AFG_a_modern_economy
+		icon = GFX_focus_BRA_great_industry
 		relative_position_id = BRA_domestic_vehicle_manufacturing
 		prerequisite = { focus = BRA_domestic_vehicle_manufacturing  }
 		prerequisite = { focus = BRA_expand_chemical_industry }

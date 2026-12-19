@@ -4,6 +4,66 @@ spriteTypes = {
         texturefile = "gfx/interface/ideas/BRA/Portrait_BRA_Newton_Cavalcanti_small.dds"
     }
     spriteType = {
+        name = GFX_Portrait_BRA_salvador_obino_small
+        texturefile = "gfx/interface/ideas/BRA/AUS_idea_army_salvador_obino.dds"
+    }
+
+    spriteType = {
+        name = GFX_Portrait_BRA_plinio_pitaluga_small
+        texturefile = "gfx/interface/ideas/BRA/AUS_idea_army_plinio_pitaluga.dds"
+    }
+
+    spriteType = {
+        name = GFX_Portrait_BRA_delmiro_andrade_small
+        texturefile = "gfx/interface/ideas/BRA/AUS_idea_army_delmiro_andrade.dds"
+    }
+
+    spriteType = {
+        name = GFX_Portrait_BRA_cordeiro_farias_small
+        texturefile = "gfx/interface/ideas/BRA/AUS_idea_army_cordeiro_farias.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_roberto_simonsen
+        texturefile = "gfx/interface/ideas/BRA/AUS_simonsen_advisor.dds"
+    }
+
+    spriteType = {
+        name = GFX_Portrait_BRA_juscelino_kubitschek_small
+        texturefile = "gfx/interface/ideas/BRA/AUS_idea_advisor_juscelino_kubitschek.dds"
+    }
+
+    spriteType = {
+        name = GFX_Portrait_BRA_eugenio_gudin_small
+        texturefile = "gfx/interface/ideas/BRA/AUS_eugenio_gudin_advisor.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_BRA_cni
+        texturefile = "gfx/interface/ideas/BRA/AUS_cni.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_BRA_light
+        texturefile = "gfx/interface/ideas/BRA/AUS_light.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_BRA_itajuba
+        texturefile = "gfx/interface/ideas/BRA/AUS_itajuba.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_BRA_cbc
+        texturefile = "gfx/interface/ideas/BRA/AUS_cbc.dds"
+    }
+
+    spriteType = {
+        name = GFX_idea_BRA_ime
+        texturefile = "gfx/interface/ideas/BRA/AUS_ime.dds"
+    }
+
+    spriteType = {
         name = GFX_Portrait_tertuliano_de_albuquerque_small
         texturefile = "gfx/leaders/BRA/BRA_tertuliano_de_albuquerque_potiguara_small_baby.dds"
     }

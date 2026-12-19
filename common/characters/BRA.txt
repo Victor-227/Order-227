@@ -8,7 +8,7 @@ characters={
 		name=BRA_salvador_cesar_obino
 		portraits={
 			army={
-				small=GFX_portrait_BRA_jose_de_albuquerque_small
+				small=GFX_Portrait_BRA_salvador_obino_small
 			}
 		}
 		advisor={
@@ -54,7 +54,7 @@ characters={
 		name = BRA_juscelino_kubitschek
 		portraits = {
 			civilian = {
-				small = GFX_idea_BRA_juscelino_kubitschek
+				small = GFX_Portrait_BRA_juscelino_kubitschek_small
 			}
 		}
 		advisor = {
@@ -76,7 +76,7 @@ characters={
 		name = BRA_eugenio_gudin
 		portraits = {
 			civilian = {
-				small = GFX_idea_BRA_juscelino_kubitschek
+				small = GFX_Portrait_BRA_eugenio_gudin_small
 			}
 		}
 		advisor = {
@@ -569,10 +569,10 @@ characters={
 
 	### MILITARY HIGH COMMAND ###
 	BRA_delmiro_pereira
-	name=BRA_delmiro_pereira
+	name="Delmiro Pereira de Andrade"
 		portraits={
 			army={
-				small=GFX_portrait_BRA_jose_de_albuquerque_small
+				small=GFX_Portrait_BRA_delmiro_andrade_small
 			}
 		}
 		advisor={	
@@ -593,7 +593,7 @@ characters={
 		name=BRA_cordeiro_de_farias
 		portraits={
 			army={
-				small=GFX_portrait_BRA_jose_de_albuquerque_small
+				small=GFX_Portrait_BRA_cordeiro_farias_small
 			}
 		}
 		advisor={	
@@ -614,7 +614,7 @@ characters={
 		name=BRA_plinio_pitaluga
 		portraits={
 			army={
-				small=GFX_portrait_BRA_jose_de_albuquerque_small
+				small=GFX_Portrait_BRA_plinio_pitaluga_small
 			}
 		}
 		advisor={	

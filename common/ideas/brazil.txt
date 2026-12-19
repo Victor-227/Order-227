@@ -1282,7 +1282,8 @@ materiel_research = {
 		}
 
 	BRA_rossi_manufacturer = {
-			picture = BRA_rossi
+			picture = BRA_itajuba
+			name="Fábrica de Itajubá"
 			allowed = { 
 
 				has_dlc = "Trial of Allegiance"
@@ -1296,7 +1297,7 @@ materiel_research = {
 			traits = { infantry_equipment_manufacturer }
 	}
 	BRA_politechnico_manufacturer = {
-			picture = BRA_politechnico
+			picture = BRA_ime
 			name="Escola Técnica do Exército"
 			allowed = { 
 				tag = BRA
@@ -1338,7 +1339,7 @@ industrial_research = {
 
 		BRA_cni_idea = { 
 			name = "Confederação Nacional da Indústrial"
-			picture = BRA_departamento_nacional_do_cafe
+			picture = BRA_cni
 			allowed = {
 				original_tag = BRA
 			}
@@ -1358,7 +1359,7 @@ industrial_research = {
 
 		BRA_cprm_idea = { 
 			name = "Light S.A"
-			picture = generic_radio_concern
+			picture = BRA_light
 			allowed = {
 				has_dlc = "Trial of Allegiance"
 				original_tag = BRA
@@ -1379,13 +1380,13 @@ industrial_research = {
 		}
 
 		BRA_ultra_idea = { 
-			name = BRA_ultra_idea
-			picture = BRA_ultra
+			name = "Conselho Nacional do Petróle"
+			picture = generic_refining_concern_1
 			allowed = {
 				original_tag = BRA
 			}
 			available = {
-				
+				has_completed_focus = BRA_national_petroleum_council
 			}
 			visible = {
 				
@@ -1487,6 +1488,7 @@ industrial_research = {
 
 		BRA_roberto_simonsen = {
 		name=BRA_roberto_simonsen
+		picture = roberto_simonsen
 			allowed = {
 				original_tag = BRA
 			}
