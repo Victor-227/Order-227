@@ -231,7 +231,7 @@ instant_effect = {
 			} 
 			name = "RN Conte di Cavour"
 			requested_factories = 2
-			progress = 0.70 
+			progress = 0.72 
 			amount = 1 
 			industrial_manufacturer = mio:ITA_crda_organization
 		} 
@@ -257,7 +257,7 @@ instant_effect = {
 				version_name = "Littorio Class" 
 			} 
 			requested_factories = 2
-			progress = 0.20 
+			progress = 0.35
 			amount = 1 
 			industrial_manufacturer = mio:ITA_crda_organization
 		} 
@@ -269,7 +269,7 @@ instant_effect = {
 				version_name = "Littorio Class" 
 			} 
 			requested_factories = 2
-			progress = 0.20 
+			progress = 0.28
 			amount = 1 
 			industrial_manufacturer = mio:ITA_crda_organization
 		} 
@@ -306,7 +306,7 @@ instant_effect = {
 				version_name = "Duca degli Abruzzi Class" 
 			} 
 			requested_factories = 1 
-			progress = 0.45 
+			progress = 0.7 
 			amount = 1 
 			industrial_manufacturer = mio:ITA_cantiere_oto_organization
 		} 
@@ -344,7 +344,7 @@ instant_effect = {
 			} 
 			name = "RSmg Enrico Tazzoli"
 			requested_factories = 1 
-			progress = 0.50 
+			progress = 0.6
 			amount = 1 
 			industrial_manufacturer = mio:ITA_cantieri_navali_tosi_organization
 		} 

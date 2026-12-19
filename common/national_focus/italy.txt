@@ -4590,6 +4590,12 @@ focus_tree = {
 				uses = 1
 				category = ca_tech
 			}
+						add_tech_bonus = {
+				name = ITA_incrociatori_leggeri
+				bonus = 1
+				uses = 1
+				category = dd_tech
+			}
 
 			#Update NS icon
 			ITA_improve_regia_marina_dm_effect = yes
@@ -4643,7 +4649,12 @@ focus_tree = {
 				uses = 1
 				category = ca_tech
 			}
-
+			add_tech_bonus = {
+				name = ITA_navi_da_battaglia
+				bonus = 2
+				uses = 1
+				category = bb_tech
+			}
 			#Update NS icon
 			ITA_improve_regia_marina_dm_effect = yes
 		}
@@ -4991,6 +5002,13 @@ focus_tree = {
 					instant_build = yes
 				}
 			}
+						add_tech_bonus = {
+				name = ITA_oto_naval_gunsSSs
+				bonus = 1.5
+				uses = 1
+				category = cat_ship_medium_battery
+				category = cat_ship_heavy_battery
+			}
 		}
 	}
 
@@ -5166,6 +5184,19 @@ focus_tree = {
 		relative_position_id = ITA_incrociatori_pesanti
 		cost = 3
 		available = {
+			if = {
+				limit = {
+					has_dlc = "Man the Guns"
+				}
+				has_tech = improved_ship_hull_heavy
+				has_tech = improved_heavy_battery
+				#has_tech = improved_ship_torpedo_launcher #Granting it anyways
+				#has_tech = improved_depth_charges #Granting it anyways
+			}
+			else = {
+				has_tech = improved_destroyer
+			}
+			has_tech = cavity_magnatron
 		}
 
 		search_filters = {FOCUS_FILTER_INDUSTRY FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH}
@@ -5196,6 +5227,29 @@ focus_tree = {
 			###########
 			### MTG ###
 			###########
+				create_equipment_variant = {
+					name = "Littorio refit Class"
+					type = ship_hull_heavy_3
+					name_group = ITA_BB_3
+					parent_version = 0
+					allow_without_tech = yes #Makes no difference since focus grants appropriate tech (above), but it improves tooltip
+					modules = {
+						fixed_ship_battery_slot = ship_heavy_battery_3
+						fixed_ship_anti_air_slot = ship_anti_air_3
+						fixed_ship_radar_slot = empty
+						fixed_ship_engine_slot = heavy_ship_engine_3
+						fixed_ship_secondaries_slot = ship_secondaries_3
+						front_1_custom_slotfront_1_custom_slot = ship_heavy_battery_3
+						mid_1_custom_slot = dp_light_battery_3
+						mid_2_custom_slot = dp_light_battery_3
+						mid_3_custom_slot = dp_light_battery_3
+						rear_1_custom_slot = ship_heavy_battery_3
+					}
+				}
+
+
+
+
 			if = { #MTG 
 				limit = {
 					has_dlc = "Man the Guns"
@@ -5203,9 +5257,9 @@ focus_tree = {
 				#Line Production
 				add_equipment_production = {
 					equipment = {
-						type = ship_hull_heavy_2
+						type = ship_hull_heavy_3
 						creator = "ITA"
-						version_name = "Littorio Class"
+						version_name = "Littorio refit Class"
 					}
 					name = "Roma"
 					requested_factories = 1
@@ -5216,9 +5270,9 @@ focus_tree = {
 				#Line Production
 				add_equipment_production = {
 					equipment = {
-						type = ship_hull_heavy_2
+						type = ship_hull_heavy_3
 						creator = "ITA"
-						version_name = "Littorio Class"
+						version_name = "Littorio refit Class"
 					}
 					name = "Impero"
 					requested_factories = 1
@@ -5300,11 +5354,11 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_INDUSTRY FOCUS_FILTER_NAVY_XP FOCUS_FILTER_RESEARCH}
 
 		completion_reward = {
-			navy_experience = 15
+			navy_experience = 25
 			add_tech_bonus = {
 				name = ITA_proper_carriers
 				bonus = 1.0
-				uses = 1
+				uses = 2
 				category = cv_tech
 			}
 
@@ -5392,10 +5446,10 @@ focus_tree = {
 					is_coastal = yes
 				}
 				prioritize = { 158 } #PIEDMONT (Genoa)
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = dockyard
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -5476,6 +5530,18 @@ focus_tree = {
 					name = "Rex"
 					requested_factories = 1
 					progress = 0.65
+					amount = 1
+				}
+								#Line Production
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_carrier_conversion_ca
+						creator = "ITA"
+						version_name = "Conte di Savoia Class - Converted Liner"
+					}
+					name = "Rex"
+					requested_factories = 1
+					progress = 0.45
 					amount = 1
 				}
 			}
@@ -6087,13 +6153,7 @@ focus_tree = {
 			}
 
 			custom_effect_tooltip = ITA_flotta_d_evasione_dockyards_tt
-			add_tech_bonus = {
-				name = ITA_oto_naval_gunsSSs
-				bonus = 1.5
-				uses = 1
-				category = cat_ship_medium_battery
-				category = cat_ship_heavy_battery
-			}
+
 		}
 	}
 
