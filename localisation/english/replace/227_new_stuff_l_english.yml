@@ -92,6 +92,7 @@
  tank_high_velocity_cannon_3_tech_desc:0 "Experimental hyper-velocity cannons utilizing sabot ammunition for unparalleled kinetic penetration."
  tank_medium_cannon_2_tech:0 "Medium Cannon II"
  tank_medium_cannon_2_tech_desc:0 "Highly reliable, general-purpose 76mm and 85mm guns optimized for mass production and ergonomic turret integration."
+ tank_medium_cannon_3_tech:0 "Medium Cannon III"
  tank_heavy_cannon_tech:0 "Heavy Cannon I"
  tank_heavy_cannon_tech_desc:0 "Adapting massive 88mm and 90mm anti-aircraft guns into armored vehicles for overwhelming kinetic damage."
  tank_heavy_cannon_2_tech:0 "Heavy Cannon II"

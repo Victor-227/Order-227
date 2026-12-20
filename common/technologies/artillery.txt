@@ -1114,7 +1114,7 @@ technologies = {
 		}
 
 		category_tank_destroyers = {
-			hard_attack = 0.05
+			hard_attack = 0.10
 			ap_attack = 0.05
 		}
 		category_tank_destroyer_regimental_support = {
@@ -1262,7 +1262,7 @@ technologies = {
 		}
 
 		category_tank_destroyers = {
-			hard_attack = 0.05
+			hard_attack = 0.10
 			ap_attack = 0.05
 		}
 		category_tank_destroyer_regimental_support = {
@@ -1350,7 +1350,7 @@ technologies = {
 		}
 
 		category_tank_destroyers = {
-			hard_attack = 0.05
+			hard_attack = 0.10
 			ap_attack = 0.05
 		}
 
