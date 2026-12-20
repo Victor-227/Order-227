@@ -9340,9 +9340,9 @@ country_event = {
 
 	trigger = {
 		tag = GER
-		NOT = {
-			has_completed_focus = GER_ascension_of_speer
-		}
+		#NOT = {
+		#	has_completed_focus = GER_ascension_of_speer
+		#}
 		date > 1942.02.08
 	}
 

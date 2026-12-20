@@ -25,6 +25,7 @@
  tank_modules_folder_desc:0 "Main guns, special modules, engines, armor & radios."
  modifier_production_cost_arms_factory_factor:0 "Military Factory Construction Cost"
  modifier_production_cost_industrial_complex_factor:0 "Civilian Factory Construction Cost"
+ modifier_production_cost_synthetic_refinery_factor:0 "Synthetic Refinery Construction Cost"
  tank_designer:0 "Tank Designer"
  tank_module_designer:0 "Tank Module Designer"
  ship_designer:0 "Ship Designer"
@@ -177,3 +178,5 @@
  
  advanced_smoke_launchers:0 "Advanced Smoke Launchers"
  advanced_smoke_launchers_desc:0 "An upgraded launcher system capable of deploying dense smoke screens or anti-personnel charges."
+ tank_modules:0 "Tank Modules"
+ GER_wirtschaftsminister_schacht_compromised:0 "Reichsbankpräsident"

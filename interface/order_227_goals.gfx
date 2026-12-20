@@ -4,6 +4,61 @@ SpriteTypes = {
 	### new new uk icons
 
 	SpriteType = {
+		name = "GFX_map1_greyed"
+		texturefile = "gfx/interface/goals/GER/map1_greyed.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_schachts_resignation"
+		texturefile = "gfx/interface/goals/GER/focus_GER_schachts_resignation.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_reichswerke"
+		texturefile = "gfx/interface/goals/GER/focus_GER_reichswerke.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_export_drive"
+		texturefile = "gfx/interface/goals/GER/focus_GER_export_drive.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_alpine_montan"
+		texturefile = "gfx/interface/goals/GER/focus_GER_alpine_montan.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_central_planning"
+		texturefile = "gfx/interface/goals/GER/focus_GER_central_planning.dds"
+	}
+	
+	SpriteType = {
+		name = "GFX_focus_GER_plunder_poland"
+		texturefile = "gfx/interface/goals/GER/focus_GER_plunder_poland.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_plunder_benelux"
+		texturefile = "gfx/interface/goals/GER/focus_GER_plunder_benelux.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_plunder_france"
+		texturefile = "gfx/interface/goals/GER/focus_GER_plunder_france.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_plunder_balkans"
+		texturefile = "gfx/interface/goals/GER/focus_GER_plunder_balkans.dds"
+	}
+
+	SpriteType = {
+		name = "GFX_focus_GER_czech_gold"
+		texturefile = "gfx/interface/goals/GER/focus_GER_czech_gold.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_focus_ENG_develop_canada"
 		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_canada.dds"
 	}

@@ -137,6 +137,11 @@ SpriteTypes = {
 	}
 
 	SpriteType = {
+		name = "GFX_tank_medium_cannon_3_tech_medium"
+		texturefile = "gfx/interface/technologies/tank_medium_cannon_3_tech.dds"
+	}
+
+	SpriteType = {
 		name = "GFX_tank_heavy_cannon_tech_medium"
 		texturefile = "gfx/interface/technologies/tank_heavy_cannon_tech.dds"
 	}

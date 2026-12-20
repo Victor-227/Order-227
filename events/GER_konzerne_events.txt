@@ -1,0 +1,567 @@
+add_namespace = GER_konzerne
+
+# Concession: pick the Konzern
+country_event = {
+	id = GER_konzerne.1
+	title = GER_konzerne.1.t
+	desc = GER_konzerne.1.desc
+	picture = GFX_report_event_generic_factory		# swap for any event picture you have
+	is_triggered_only = yes
+
+	option = {
+		name = GER_konzerne.1.a
+		trigger = { check_variable = { GER_share_krupp^GER_concession_region < 100 } }
+		set_temp_variable = { k = 1 }
+		GER_do_concession = yes
+	}
+	option = {
+		name = GER_konzerne.1.b
+		trigger = { check_variable = { GER_share_vs^GER_concession_region < 100 } }
+		set_temp_variable = { k = 2 }
+		GER_do_concession = yes
+	}
+	option = {
+		name = GER_konzerne.1.c
+		trigger = { check_variable = { GER_share_igf^GER_concession_region < 100 } }
+		set_temp_variable = { k = 3 }
+		GER_do_concession = yes
+	}
+	option = {
+		name = GER_konzerne.1.d
+		trigger = { check_variable = { GER_share_siemens^GER_concession_region < 100 } }
+		set_temp_variable = { k = 4 }
+		GER_do_concession = yes
+	}
+	option = {
+		name = GER_konzerne.1.e
+		trigger = {
+			has_country_flag = GER_reichswerke_unlocked
+			check_variable = { GER_share_rw^GER_concession_region < 100 }
+		}
+		set_temp_variable = { k = 5 }
+		GER_do_concession = yes
+	}
+	option = {
+		name = GER_konzerne.1.f
+		GER_cancel_concession = yes
+	}
+}
+
+country_event = {
+	id = GER_konzerne.11
+	title = GER_konzerne.11.t
+	desc = GER_konzerne.11.desc
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {
+		name = GER_crisis_opt_appease
+		trigger = { check_variable = { GER_treasury > 999 } }
+		custom_effect_tooltip = GER_crisis_appease_tt
+		hidden_effect = { set_temp_variable = { k = 1 } GER_crisis_appease = yes }
+	}
+	option = {
+		name = GER_crisis_opt_hold
+		custom_effect_tooltip = GER_crisis_hold_tt
+		hidden_effect = { set_temp_variable = { k = 1 } GER_crisis_hold = yes }
+	}
+	option = {
+		name = GER_crisis_opt_seize
+		trigger = { has_country_flag = GER_reichswerke_unlocked }
+		custom_effect_tooltip = GER_crisis_seize_tt
+		hidden_effect = { set_temp_variable = { k = 1 } GER_crisis_seize = yes }
+	}
+}
+
+country_event = {
+	id = GER_konzerne.12
+	title = GER_konzerne.12.t
+	desc = GER_konzerne.12.desc
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {
+		name = GER_crisis_opt_appease
+		trigger = { check_variable = { GER_treasury > 999 } }
+		custom_effect_tooltip = GER_crisis_appease_tt
+		hidden_effect = { set_temp_variable = { k = 2 } GER_crisis_appease = yes }
+	}
+	option = {
+		name = GER_crisis_opt_hold
+		custom_effect_tooltip = GER_crisis_hold_tt
+		hidden_effect = { set_temp_variable = { k = 2 } GER_crisis_hold = yes }
+	}
+	option = {
+		name = GER_crisis_opt_seize
+		trigger = { has_country_flag = GER_reichswerke_unlocked }
+		custom_effect_tooltip = GER_crisis_seize_tt
+		hidden_effect = { set_temp_variable = { k = 2 } GER_crisis_seize = yes }
+	}
+}
+
+country_event = {
+	id = GER_konzerne.13
+	title = GER_konzerne.13.t
+	desc = GER_konzerne.13.desc
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {
+		name = GER_crisis_opt_appease
+		trigger = { check_variable = { GER_treasury > 999 } }
+		custom_effect_tooltip = GER_crisis_appease_tt
+		hidden_effect = { set_temp_variable = { k = 3 } GER_crisis_appease = yes }
+	}
+	option = {
+		name = GER_crisis_opt_hold
+		custom_effect_tooltip = GER_crisis_hold_tt
+		hidden_effect = { set_temp_variable = { k = 3 } GER_crisis_hold = yes }
+	}
+	option = {
+		name = GER_crisis_opt_seize
+		trigger = { has_country_flag = GER_reichswerke_unlocked }
+		custom_effect_tooltip = GER_crisis_seize_tt
+		hidden_effect = { set_temp_variable = { k = 3 } GER_crisis_seize = yes }
+	}
+}
+
+country_event = {
+	id = GER_konzerne.14
+	title = GER_konzerne.14.t
+	desc = GER_konzerne.14.desc
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {
+		name = GER_crisis_opt_appease
+		trigger = { check_variable = { GER_treasury > 999 } }
+		custom_effect_tooltip = GER_crisis_appease_tt
+		hidden_effect = { set_temp_variable = { k = 4 } GER_crisis_appease = yes }
+	}
+	option = {
+		name = GER_crisis_opt_hold
+		custom_effect_tooltip = GER_crisis_hold_tt
+		hidden_effect = { set_temp_variable = { k = 4 } GER_crisis_hold = yes }
+	}
+	option = {
+		name = GER_crisis_opt_seize
+		trigger = { has_country_flag = GER_reichswerke_unlocked }
+		custom_effect_tooltip = GER_crisis_seize_tt
+		hidden_effect = { set_temp_variable = { k = 4 } GER_crisis_seize = yes }
+	}
+}
+
+country_event = {
+	id = GER_konzerne.110
+	title = GER_konzerne.110.t
+	desc = GER_konzerne.110.desc
+	picture = GFX_report_event_generic_factory
+	is_triggered_only = yes
+
+	option = {		# Krupp, natural
+		name = GER_konzerne.110.a
+		add_timed_idea = { idea = GER_acq_skoda_krupp days = 270 }
+		custom_effect_tooltip = GER_alloc_shares_tt
+		hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes }
+	}
+	option = {		# Reichswerke, natural
+		name = GER_konzerne.110.b
+		trigger = { has_country_flag = GER_reichswerke_unlocked }
+		add_timed_idea = { idea = GER_acq_skoda_rw days = 270 }
+		custom_effect_tooltip = GER_alloc_shares_tt
+		hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes }
+	}
+	option = {		# VS, workable
+		name = GER_konzerne.110.c
+		add_timed_idea = { idea = GER_acq_skoda_vs days = 180 }
+		custom_effect_tooltip = GER_alloc_shares_tt
+		hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes }
+	}
+	option = {		# Siemens, workable
+		name = GER_konzerne.110.d
+		add_timed_idea = { idea = GER_acq_skoda_siemens days = 180 }
+		custom_effect_tooltip = GER_alloc_shares_tt
+		hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes }
+	}
+	option = {		# IG Farben, poor
+		name = GER_konzerne.110.e
+		add_timed_idea = { idea = GER_acq_skoda_igf days = 90 }
+		custom_effect_tooltip = GER_alloc_shares_tt
+		hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes }
+	}
+}
+
+country_event = { id = GER_konzerne.108 title = GER_konzerne.108.t desc = GER_konzerne.108.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.108.a trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_steyr_rw days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.108.b add_timed_idea = { idea = GER_acq_steyr_krupp days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.108.c add_timed_idea = { idea = GER_acq_steyr_vs days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.108.d add_timed_idea = { idea = GER_acq_steyr_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.108.e add_timed_idea = { idea = GER_acq_steyr_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.109 title = GER_konzerne.109.t desc = GER_konzerne.109.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.109.a add_timed_idea = { idea = GER_acq_bohler_krupp days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.109.b add_timed_idea = { idea = GER_acq_bohler_vs days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.109.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_bohler_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.109.d add_timed_idea = { idea = GER_acq_bohler_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.109.e add_timed_idea = { idea = GER_acq_bohler_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.111 title = GER_konzerne.111.t desc = GER_konzerne.111.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.111.a add_timed_idea = { idea = GER_acq_vitkovice_vs days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.111.b trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_vitkovice_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.111.c add_timed_idea = { idea = GER_acq_vitkovice_krupp days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.111.d add_timed_idea = { idea = GER_acq_vitkovice_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.111.e add_timed_idea = { idea = GER_acq_vitkovice_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.112 title = GER_konzerne.112.t desc = GER_konzerne.112.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.112.a add_timed_idea = { idea = GER_acq_cegielski_vs days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.112.b add_timed_idea = { idea = GER_acq_cegielski_krupp days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.112.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_cegielski_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.112.d add_timed_idea = { idea = GER_acq_cegielski_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.112.e add_timed_idea = { idea = GER_acq_cegielski_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.113 title = GER_konzerne.113.t desc = GER_konzerne.113.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.113.a trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_cop_rw days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.113.b add_timed_idea = { idea = GER_acq_cop_igf days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.113.c add_timed_idea = { idea = GER_acq_cop_krupp days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.113.d add_timed_idea = { idea = GER_acq_cop_vs days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.113.e add_timed_idea = { idea = GER_acq_cop_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.114 title = GER_konzerne.114.t desc = GER_konzerne.114.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.114.a add_timed_idea = { idea = GER_acq_philips_siemens days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.114.b trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_philips_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.114.c add_timed_idea = { idea = GER_acq_philips_krupp days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.114.d add_timed_idea = { idea = GER_acq_philips_vs days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.114.e add_timed_idea = { idea = GER_acq_philips_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.115 title = GER_konzerne.115.t desc = GER_konzerne.115.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.115.a add_timed_idea = { idea = GER_acq_cockerill_vs days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.115.b add_timed_idea = { idea = GER_acq_cockerill_krupp days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.115.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_cockerill_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.115.d add_timed_idea = { idea = GER_acq_cockerill_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.115.e add_timed_idea = { idea = GER_acq_cockerill_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.116 title = GER_konzerne.116.t desc = GER_konzerne.116.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.116.a add_timed_idea = { idea = GER_acq_bw_krupp days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.116.b add_timed_idea = { idea = GER_acq_bw_vs days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.116.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_bw_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.116.d add_timed_idea = { idea = GER_acq_bw_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.116.e add_timed_idea = { idea = GER_acq_bw_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.117 title = GER_konzerne.117.t desc = GER_konzerne.117.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.117.a add_timed_idea = { idea = GER_acq_hydro_igf days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.117.b add_timed_idea = { idea = GER_acq_hydro_siemens days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.117.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_hydro_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.117.d add_timed_idea = { idea = GER_acq_hydro_krupp days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.117.e add_timed_idea = { idea = GER_acq_hydro_vs days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.118 title = GER_konzerne.118.t desc = GER_konzerne.118.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.118.a add_timed_idea = { idea = GER_acq_kuhlmann_igf days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.118.b add_timed_idea = { idea = GER_acq_kuhlmann_vs days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.118.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_kuhlmann_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.118.d add_timed_idea = { idea = GER_acq_kuhlmann_krupp days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.118.e add_timed_idea = { idea = GER_acq_kuhlmann_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.119 title = GER_konzerne.119.t desc = GER_konzerne.119.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.119.a add_timed_idea = { idea = GER_acq_wendel_vs days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.119.b add_timed_idea = { idea = GER_acq_wendel_krupp days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.119.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_wendel_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.119.d add_timed_idea = { idea = GER_acq_wendel_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.119.e add_timed_idea = { idea = GER_acq_wendel_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.120 title = GER_konzerne.120.t desc = GER_konzerne.120.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.120.a add_timed_idea = { idea = GER_acq_cge_siemens days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.120.b trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_cge_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.120.c add_timed_idea = { idea = GER_acq_cge_krupp days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.120.d add_timed_idea = { idea = GER_acq_cge_vs days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.120.e add_timed_idea = { idea = GER_acq_cge_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+country_event = { id = GER_konzerne.121 title = GER_konzerne.121.t desc = GER_konzerne.121.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_konzerne.121.a add_timed_idea = { idea = GER_acq_penhoet_krupp days = 270 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 1 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.121.b add_timed_idea = { idea = GER_acq_penhoet_vs days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 2 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.121.c trigger = { has_country_flag = GER_reichswerke_unlocked } add_timed_idea = { idea = GER_acq_penhoet_rw days = 180 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 5 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.121.d add_timed_idea = { idea = GER_acq_penhoet_siemens days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 4 } GER_allocate_to = yes } }
+	option = { name = GER_konzerne.121.e add_timed_idea = { idea = GER_acq_penhoet_igf days = 90 } custom_effect_tooltip = GER_alloc_shares_tt hidden_effect = { set_temp_variable = { ak = 3 } GER_allocate_to = yes } }
+}
+
+# --- 201: Krupp's 125th anniversary (20 Nov 1936) ---
+country_event = {
+	id = GER_konzerne.201
+	title = GER_konzerne.201.t
+	desc = GER_konzerne.201.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1936.11.19 }
+	mean_time_to_happen = { days = 3 }
+	option = { name = GER_konzerne.201.a add_timed_idea = { idea = GER_flav_krupp_jubilee days = 90 } }
+}
+
+# --- 202: Krauch joins the Four Year Plan (late 1936) ---
+country_event = {
+	id = GER_konzerne.202
+	title = GER_konzerne.202.t
+	desc = GER_konzerne.202.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1936.11.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = GER_konzerne.202.a
+		add_timed_idea = { idea = GER_flav_krauch days = 365 }
+		custom_effect_tooltip = GER_flav_igf_minus10_tt
+		hidden_effect = { set_temp_variable = { k = 3 } set_temp_variable = { amount = -10 } GER_add_grievance = yes }
+	}
+}
+
+# --- 203: Buna production starts at Schkopau (1937) ---
+country_event = {
+	id = GER_konzerne.203
+	title = GER_konzerne.203.t
+	desc = GER_konzerne.203.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1937.4.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = GER_konzerne.203.a
+		custom_effect_tooltip = GER_flav_buna_tt
+		hidden_effect = {
+			random_state = {
+				limit = { check_variable = { region_id = 4 } GER_state_counts = yes }
+				add_resource = { type = rubber amount = 2 }
+			}
+			set_temp_variable = { k = 3 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+		}
+	}
+}
+
+# --- 204: The Düsseldorf Meeting (after the Reichswerke focus) ---
+country_event = {
+	id = GER_konzerne.204
+	title = GER_konzerne.204.t
+	desc = GER_konzerne.204.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER has_country_flag = GER_reichswerke_unlocked }
+	mean_time_to_happen = { days = 10 }
+	option = {
+		name = GER_konzerne.204.a
+		custom_effect_tooltip = GER_flav_duesseldorf_tt
+		hidden_effect = { GER_flav_duesseldorf = yes }
+	}
+}
+
+# --- 205: The Westwall contracts (mid 1938) ---
+country_event = {
+	id = GER_konzerne.205
+	title = GER_konzerne.205.t
+	desc = GER_konzerne.205.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1938.6.1 }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = GER_konzerne.205.a
+		add_timed_idea = { idea = GER_flav_westwall days = 180 }
+		custom_effect_tooltip = GER_flav_vs_minus5_tt
+		hidden_effect = { set_temp_variable = { k = 2 } set_temp_variable = { amount = -5 } GER_add_grievance = yes }
+	}
+}
+
+# --- 206: Rheinmetall-Borsig passes to the Reichswerke (1938) ---
+country_event = {
+	id = GER_konzerne.206
+	title = GER_konzerne.206.t
+	desc = GER_konzerne.206.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1938.9.1 has_country_flag = GER_reichswerke_unlocked }
+	mean_time_to_happen = { days = 20 }
+	option = {
+		name = GER_konzerne.206.a
+		custom_effect_tooltip = GER_flav_rheinmetall_tt
+		hidden_effect = {
+			set_temp_variable = { cr = 4 } set_temp_variable = { pk = 5 } set_temp_variable = { need = 5 }
+			GER_give_share = yes
+			GER_recalc_all = yes
+		}
+	}
+}
+
+# --- 207: Thyssen flees (Dec 1939) ---
+country_event = {
+	id = GER_konzerne.207
+	title = GER_konzerne.207.t
+	desc = GER_konzerne.207.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1939.12.1 has_war = yes }
+	mean_time_to_happen = { days = 15 }
+	option = {
+		name = GER_konzerne.207.a
+		custom_effect_tooltip = GER_flav_thyssen_tt
+		hidden_effect = { GER_flav_thyssen = yes }
+	}
+}
+
+# --- 208: A new head at Siemens (July 1941) ---
+country_event = {
+	id = GER_konzerne.208
+	title = GER_konzerne.208.t
+	desc = GER_konzerne.208.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1941.7.16 }
+	mean_time_to_happen = { days = 5 }
+	option = {
+		name = GER_konzerne.208.a
+		custom_effect_tooltip = GER_flav_siemens_minus10_tt
+		hidden_effect = { set_temp_variable = { k = 4 } set_temp_variable = { amount = -10 } GER_add_grievance = yes }
+	}
+}
+
+# --- 209: Todt is dead (Feb 1942), only if the Armaments focus isn't done ---
+country_event = {
+	id = GER_konzerne.209
+	title = GER_konzerne.209.t
+	desc = GER_konzerne.209.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		date > 1942.2.7
+		NOT = { has_completed_focus = GER_armaments_ministry }
+	}
+	mean_time_to_happen = { days = 3 }
+	option = {
+		name = GER_konzerne.209.a
+		add_timed_idea = { idea = GER_flav_todt days = 90 }
+		custom_effect_tooltip = GER_flav_all_minus5_tt
+		hidden_effect = {
+			for_loop_effect = {
+				start = 1
+				end = 5
+				value = gk
+				set_temp_variable = { k = gk }
+				set_temp_variable = { amount = -5 }
+				GER_add_grievance = yes
+			}
+		}
+	}
+}
+
+# --- 300: Schacht resigns as Minister of Economics (Nov 1937) ---
+country_event = {
+	id = GER_konzerne.300
+	title = GER_konzerne.300.t
+	desc = GER_konzerne.300.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1937.11.25 }
+	mean_time_to_happen = { days = 1 }
+	option = {
+		name = GER_konzerne.300.a
+		retire_character = GER_hjalmar_schacht
+	}
+}
+
+# --- 301: April 1938, the end of MEFO issuance ---
+country_event = {
+	id = GER_konzerne.301
+	title = GER_konzerne.301.t
+	desc = GER_konzerne.301.desc
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = { tag = GER date > 1938.3.31 }
+	mean_time_to_happen = { days = 1 }
+
+	option = {		# historical
+		name = GER_konzerne.301.a
+		complete_national_focus = GER_schachts_resignation
+	}
+	option = {		# compromise
+		name = GER_konzerne.301.b
+		complete_national_focus = GER_reichsbank_compromise
+		if = {
+			limit = { has_idea = GER_hjalmar_schacht }
+			swap_ideas = { remove_idea = GER_hjalmar_schacht add_idea = GER_hjalmar_schacht_compromised }
+		}
+	}
+}
+
+# --- 302: Schacht leaves the Reichsbank (Jan 1939, or at war on the compromise path) ---
+country_event = {
+	id = GER_konzerne.302
+	title = GER_konzerne.302.t
+	desc = { text = GER_konzerne.302.desc_a trigger = { has_country_flag = GER_mefo_stopped } }
+	desc = { text = GER_konzerne.302.desc_b trigger = { has_country_flag = GER_schacht_compromise } }
+	picture = GFX_report_event_generic_factory
+	fire_only_once = yes
+	trigger = {
+		tag = GER
+		OR = {
+			AND = { has_country_flag = GER_mefo_stopped date > 1939.1.19 }
+			AND = { has_country_flag = GER_schacht_compromise has_country_flag = GER_reichsbank_phase }
+		}
+	}
+	mean_time_to_happen = { days = 1 }
+	option = {
+		if = {
+			limit = { has_country_flag = GER_schacht_conditions_active }
+			add_to_variable = { GER_inflation_decay = 0.03 }
+			clr_country_flag = GER_schacht_conditions_active
+		}
+		name = GER_konzerne.302.a
+		if = { limit = { has_idea = GER_hjalmar_schacht } remove_ideas = GER_hjalmar_schacht }
+		if = { limit = { has_idea = GER_hjalmar_schacht_compromised } remove_ideas = GER_hjalmar_schacht_compromised }
+		set_country_flag = GER_schacht_left
+	}
+}
+
+country_event = {
+	id = GER_konzerne.303
+	hidden = yes
+	is_triggered_only = yes
+	immediate = { add_to_variable = { GER_tax_per_civ = 8 } }
+}
+
+# --- 400-405: Konzerne tutorial ---
+country_event = { id = GER_konzerne.400 title = GER_konzerne.400.t desc = GER_konzerne.400.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_tut_next hidden_effect = { country_event = { id = GER_konzerne.401 } } }
+	option = { name = GER_tut_close }
+}
+country_event = { id = GER_konzerne.401 title = GER_konzerne.401.t desc = GER_konzerne.401.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_tut_next hidden_effect = { country_event = { id = GER_konzerne.402 } } }
+	option = { name = GER_tut_back hidden_effect = { country_event = { id = GER_konzerne.400 } } }
+	option = { name = GER_tut_close }
+}
+country_event = { id = GER_konzerne.402 title = GER_konzerne.402.t desc = GER_konzerne.402.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_tut_next hidden_effect = { country_event = { id = GER_konzerne.403 } } }
+	option = { name = GER_tut_back hidden_effect = { country_event = { id = GER_konzerne.401 } } }
+	option = { name = GER_tut_close }
+}
+country_event = { id = GER_konzerne.403 title = GER_konzerne.403.t desc = GER_konzerne.403.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_tut_next hidden_effect = { country_event = { id = GER_konzerne.404 } } }
+	option = { name = GER_tut_back hidden_effect = { country_event = { id = GER_konzerne.402 } } }
+	option = { name = GER_tut_close }
+}
+country_event = { id = GER_konzerne.404 title = GER_konzerne.404.t desc = GER_konzerne.404.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_tut_next hidden_effect = { country_event = { id = GER_konzerne.405 } } }
+	option = { name = GER_tut_back hidden_effect = { country_event = { id = GER_konzerne.403 } } }
+	option = { name = GER_tut_close }
+}
+country_event = { id = GER_konzerne.405 title = GER_konzerne.405.t desc = GER_konzerne.405.desc picture = GFX_report_event_generic_factory is_triggered_only = yes
+	option = { name = GER_tut_close }
+	option = { name = GER_tut_back hidden_effect = { country_event = { id = GER_konzerne.404 } } }
+}

@@ -1,0 +1,49 @@
+GER_debug_category = {
+
+	GER_debug_krupp_100 = {
+		visible = { check_variable = { GER_selected_region > 0 } }
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			set_temp_variable = { cr = GER_selected_region }
+			set_variable = { GER_share_krupp^cr = 100 }
+			set_variable = { GER_share_vs^cr = 0 }
+			set_variable = { GER_share_igf^cr = 0 }
+			set_variable = { GER_share_siemens^cr = 0 }
+			set_variable = { GER_share_rw^cr = 0 }
+			set_variable = { GER_share_indep^cr = 0 }
+			GER_recalc_all = yes
+		}
+	}
+
+	GER_debug_money = {
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			add_to_variable = { GER_treasury = 5000 }
+			GER_update_mefo_display = yes
+			GER_update_action_frames = yes
+		}
+	}
+
+	GER_debug_clear_cooldowns = {
+		cost = 0
+		fire_only_once = no
+		complete_effect = {
+			for_loop_effect = {
+				start = 1
+				end = 22
+				value = i
+				set_variable = { GER_region_cd^i = 0 }
+			}
+			for_loop_effect = {
+				start = 1
+				end = 6
+				value = i
+				set_variable = { GER_konzern_cd^i = 0 }
+			}
+			set_variable = { GER_grant_cd = 0 }
+			GER_update_action_frames = yes
+		}
+	}
+}

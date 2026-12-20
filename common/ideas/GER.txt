@@ -1,7 +1,170 @@
 ideas = {
+	country = {
+		HUN_cheap_trade = {
+			picture = GER_german_trade
+			targeted_modifier = {
+				tag = GER
+				trade_cost_for_target_factor = -0.2
+			}
+		}
+		ROM_cheap_trade = {
+			picture = GER_german_trade
+			targeted_modifier = {
+				tag = GER
+				trade_cost_for_target_factor = -0.2
+			}
+		}
+		BUL_cheap_trade = {
+			picture = GER_german_trade
+			targeted_modifier = {
+				tag = GER
+				trade_cost_for_target_factor = -0.2
+			}
+		}
+		GER_grant_output = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			modifier = { industrial_capacity_factory = 0.05 }
+		}
+		GER_grant_industry_research = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			research_bonus = { industry = 0.15 }
+		}
+		GER_crisis_krupp = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			modifier = { industrial_capacity_dockyard = -0.20 production_speed_arms_factory_factor = -0.15 }
+		}
+		GER_crisis_vs = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			modifier = { local_resources_factor = -0.10 }
+		}
+		GER_crisis_igf = {
+			picture = generic_production_bonus
+			allowed = { always = no }
+			modifier = { fuel_gain_factor = -0.25 }
+		}
+		GER_crisis_siemens = {
+			picture = generic_research_bonus
+			allowed = { always = no }
+			modifier = { research_speed_factor = -0.10 }
+		}
+		#GER_acq_skoda_krupp = {
+		#	picture = generic_production_bonus
+		#	equipment_bonus = {
+		#		artillery_equipment = { build_cost_ic = -0.10 instant = yes }
+		#		anti_tank_equipment = { build_cost_ic = -0.10 instant = yes }
+		#		anti_air_equipment = { build_cost_ic = -0.10 instant = yes }
+		#	}
+		#}
+		# ---------- 8: Steyr-Daimler-Puch ----------
+		GER_acq_steyr_rw = { picture = GER_reichswerke equipment_bonus = { motorized_equipment = { build_cost_ic = -0.10 instant = yes } mechanized_equipment = { build_cost_ic = -0.10 instant = yes } } }
+		GER_acq_steyr_krupp = { picture = krupp equipment_bonus = { infantry_equipment = { build_cost_ic = -0.10 instant = yes } } modifier = { production_speed_arms_factory_factor = 0.10 } }
+		GER_acq_steyr_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.10 industrial_capacity_factory = 0.02 } }
+		GER_acq_steyr_siemens = { picture = siemens modifier = { production_speed_air_base_factor = 0.15 research_speed_factor = 0.02 } }
+		GER_acq_steyr_igf = { picture = ig_faben modifier = { fuel_gain_factor = 0.05 army_fuel_consumption_factor = -0.05 } }
 
+		# ---------- 9: Böhler ----------
+		GER_acq_bohler_krupp = { picture = krupp equipment_bonus = { artillery_equipment = { build_cost_ic = -0.05 instant = yes } } modifier = { production_factory_max_efficiency_factor = 0.05 } }
+		GER_acq_bohler_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.15 } }
+		GER_acq_bohler_rw = { picture = GER_reichswerke equipment_bonus = { medium_tank_chassis = { build_cost_ic = -0.10 instant = yes } } }
+		GER_acq_bohler_siemens = { picture = siemens modifier = { production_factory_efficiency_gain_factor = 0.05 industry_repair_factor = 0.10 } }
+		GER_acq_bohler_igf = { picture = ig_faben modifier = { research_speed_factor = 0.02 production_speed_synthetic_refinery_factor = 0.10 } }
 
-	country = {	
+		# ---------- 10: Škoda ----------
+		GER_acq_skoda_krupp = { picture = krupp equipment_bonus = { artillery_equipment = { build_cost_ic = -0.10 instant = yes } anti_tank_equipment = { build_cost_ic = -0.10 instant = yes } anti_air_equipment = { build_cost_ic = -0.10 instant = yes } } }
+		GER_acq_skoda_rw = { picture = GER_reichswerke equipment_bonus = { light_tank_chassis = { build_cost_ic = -0.10 instant = yes } } modifier = { production_speed_arms_factory_factor = 0.10 } }
+		GER_acq_skoda_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_speed_rail_way_factor = 0.15 production_speed_supply_node_factor = 0.15 production_lack_of_resource_penalty_factor = -0.05 } }
+		GER_acq_skoda_siemens = { picture = siemens modifier = { production_speed_radar_station_factor = 0.20 production_speed_infrastructure_factor = 0.10 industry_repair_factor = 0.10 } }
+		GER_acq_skoda_igf = { picture = ig_faben modifier = { production_speed_synthetic_refinery_factor = 0.15 industrial_capacity_factory = 0.02 } }
+
+		# ---------- 11: Vítkovice ----------
+		GER_acq_vitkovice_vs = { picture = GER_vereinigte_stahlwerke modifier = { industrial_capacity_factory = 0.03 production_lack_of_resource_penalty_factor = -0.10 } }
+		GER_acq_vitkovice_rw = { picture = GER_reichswerke modifier = { production_speed_arms_factory_factor = 0.15 production_speed_industrial_complex_factor = 0.10 } }
+		GER_acq_vitkovice_krupp = { picture = krupp equipment_bonus = { ship_hull_heavy = { build_cost_ic = -0.05 instant = yes } } modifier = { industrial_capacity_dockyard = 0.05 production_speed_arms_factory_factor = 0.10 } }
+		GER_acq_vitkovice_siemens = { picture = siemens modifier = { production_speed_infrastructure_factor = 0.15 industry_repair_factor = 0.15 } }
+		GER_acq_vitkovice_igf = { picture = ig_faben modifier = { fuel_gain_factor = 0.08 } }
+
+		# ---------- 12: Cegielski ----------
+		GER_acq_cegielski_vs = { picture = GER_vereinigte_stahlwerke equipment_bonus = { train_equipment = { build_cost_ic = -0.15 instant = yes } } modifier = { production_speed_rail_way_factor = 0.10 } }
+		GER_acq_cegielski_krupp = { picture = krupp equipment_bonus = { anti_air_equipment = { build_cost_ic = -0.10 instant = yes } } }
+		GER_acq_cegielski_rw = { picture = GER_reichswerke modifier = { compliance_growth = 0.05 production_speed_arms_factory_factor = 0.10 } }
+		GER_acq_cegielski_siemens = { picture = siemens modifier = { decryption_factor = 0.05 production_speed_infrastructure_factor = 0.10 } }
+		GER_acq_cegielski_igf = { picture = ig_faben modifier = { fuel_gain_factor = 0.05 production_speed_synthetic_refinery_factor = 0.10 } }
+
+		# ---------- 13: Central Industrial Region ----------
+		GER_acq_cop_rw = { picture = GER_reichswerke equipment_bonus = { artillery_equipment = { build_cost_ic = -0.10 instant = yes } } modifier = { production_speed_arms_factory_factor = 0.10 } }
+		GER_acq_cop_igf = { picture = ig_faben modifier = { fuel_gain_factor = 0.10 production_speed_synthetic_refinery_factor = 0.15 } }
+		GER_acq_cop_krupp = { picture = krupp equipment_bonus = { rocket_artillery_equipment = { build_cost_ic = -0.10 instant = yes } artillery_equipment = { build_cost_ic = -0.05 instant = yes } } }
+		GER_acq_cop_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.10 } }
+		GER_acq_cop_siemens = { picture = siemens modifier = { industry_repair_factor = 0.10 production_speed_infrastructure_factor = 0.10 } }
+
+		# ---------- 14: Philips ----------
+		GER_acq_philips_siemens = { picture = siemens modifier = { research_speed_factor = 0.04 decryption_factor = 0.10 } }
+		GER_acq_philips_rw = { picture = GER_reichswerke equipment_bonus = { support_equipment = { build_cost_ic = -0.10 instant = yes } } modifier = { production_speed_radar_station_factor = 0.15 } }
+		GER_acq_philips_krupp = { picture = krupp equipment_bonus = { artillery_equipment = { build_cost_ic = -0.05 instant = yes } anti_air_equipment = { build_cost_ic = -0.05 instant = yes } } }
+		GER_acq_philips_vs = { picture = GER_vereinigte_stahlwerke modifier = { industrial_capacity_factory = 0.02 } }
+		GER_acq_philips_igf = { picture = ig_faben modifier = { research_speed_factor = 0.02 production_speed_synthetic_refinery_factor = 0.10 } }
+
+		# ---------- 15: Cockerill ----------
+		GER_acq_cockerill_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.15 industrial_capacity_factory = 0.02 } }
+		GER_acq_cockerill_krupp = { picture = krupp equipment_bonus = { convoy = { build_cost_ic = -0.10 instant = yes } } modifier = { industrial_capacity_dockyard = 0.05 production_speed_arms_factory_factor = 0.10 } }
+		GER_acq_cockerill_rw = { picture = GER_reichswerke modifier = { compliance_growth = 0.05 production_speed_industrial_complex_factor = 0.10 } }
+		GER_acq_cockerill_siemens = { picture = siemens modifier = { production_speed_infrastructure_factor = 0.10 industry_repair_factor = 0.10 } }
+		GER_acq_cockerill_igf = { picture = ig_faben modifier = { fuel_gain_factor = 0.05 } }
+
+		# ---------- 16: Burmeister & Wain ----------
+		GER_acq_bw_krupp = { picture = krupp modifier = { industrial_capacity_dockyard = 0.08 production_speed_dockyard_factor = 0.10 industrial_capacity_factory = 0.02 } }
+		GER_acq_bw_vs = { picture = GER_vereinigte_stahlwerke equipment_bonus = { convoy = { build_cost_ic = -0.10 instant = yes } } modifier = { production_lack_of_resource_penalty_factor = -0.05 } }
+		GER_acq_bw_rw = { picture = GER_reichswerke equipment_bonus = { ship_hull_submarine = { build_cost_ic = -0.10 instant = yes } motorized_equipment = { build_cost_ic = -0.05 instant = yes } } }
+		GER_acq_bw_siemens = { picture = siemens modifier = { production_speed_naval_base_factor = 0.15 production_speed_radar_station_factor = 0.10 research_speed_factor = 0.02 } }
+		GER_acq_bw_igf = { picture = ig_faben modifier = { navy_fuel_consumption_factor = -0.05 fuel_gain_factor = 0.03 } }
+
+		# ---------- 17: Norsk Hydro ----------
+		GER_acq_hydro_igf = { picture = ig_faben modifier = { fuel_gain_factor = 0.10 max_fuel_factor = 0.10 } }
+		GER_acq_hydro_siemens = { picture = siemens modifier = { special_project_speed_factor = 0.10 production_speed_nuclear_reactor_factor = 0.20 } }
+		GER_acq_hydro_rw = { picture = GER_reichswerke equipment_bonus = { small_plane_airframe = { build_cost_ic = -0.05 instant = yes } medium_plane_airframe = { build_cost_ic = -0.05 instant = yes } } }
+		GER_acq_hydro_krupp = { picture = krupp equipment_bonus = { artillery_equipment = { build_cost_ic = -0.05 instant = yes } } }
+		GER_acq_hydro_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.05 } }
+
+		# ---------- 18: Kuhlmann ----------
+		GER_acq_kuhlmann_igf = { picture = ig_faben modifier = { production_speed_synthetic_refinery_factor = 0.15 production_speed_fuel_silo_factor = 0.20 } }
+		GER_acq_kuhlmann_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.10 } }
+		GER_acq_kuhlmann_rw = { picture = GER_reichswerke modifier = { compliance_growth = 0.05 resistance_growth = -0.05 } }
+		GER_acq_kuhlmann_krupp = { picture = krupp equipment_bonus = { artillery_equipment = { build_cost_ic = -0.05 instant = yes } rocket_artillery_equipment = { build_cost_ic = -0.05 instant = yes } } }
+		GER_acq_kuhlmann_siemens = { picture = siemens modifier = { research_speed_factor = 0.02 } }
+
+		# ---------- 19: de Wendel ----------
+		GER_acq_wendel_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.20 } }
+		GER_acq_wendel_krupp = { picture = krupp equipment_bonus = { artillery_equipment = { build_cost_ic = -0.05 instant = yes } anti_tank_equipment = { build_cost_ic = -0.05 instant = yes } } modifier = { production_factory_start_efficiency_factor = 0.05 } }
+		GER_acq_wendel_rw = { picture = GER_reichswerke modifier = { production_lack_of_resource_penalty_factor = -0.10 compliance_growth = 0.03 } }
+		GER_acq_wendel_siemens = { picture = siemens modifier = { industry_repair_factor = 0.15 } }
+		GER_acq_wendel_igf = { picture = ig_faben modifier = { fuel_gain_factor = 0.05 } }
+
+		# ---------- 20: CGE ----------
+		GER_acq_cge_siemens = { picture = siemens modifier = { decryption_factor = 0.10 production_speed_radar_station_factor = 0.20 research_speed_factor = 0.02 } }
+		GER_acq_cge_rw = { picture = GER_reichswerke modifier = { industrial_capacity_factory = 0.03 } }
+		GER_acq_cge_krupp = { picture = krupp equipment_bonus = { anti_air_equipment = { build_cost_ic = -0.05 instant = yes } } }
+		GER_acq_cge_vs = { picture = GER_vereinigte_stahlwerke modifier = { production_lack_of_resource_penalty_factor = -0.05 production_speed_infrastructure_factor = 0.10 } }
+		GER_acq_cge_igf = { picture = ig_faben modifier = { production_speed_synthetic_refinery_factor = 0.10 } }
+
+		# ---------- 21: Penhoët ----------
+		GER_acq_penhoet_krupp = { picture = krupp equipment_bonus = { ship_hull_heavy = { build_cost_ic = -0.10 instant = yes } } modifier = { production_speed_dockyard_factor = 0.15 production_speed_arms_factory_factor = 0.10 } }
+		GER_acq_penhoet_vs = { picture = GER_vereinigte_stahlwerke equipment_bonus = { convoy = { build_cost_ic = -0.10 instant = yes } } modifier = { industrial_capacity_dockyard = 0.03 production_lack_of_resource_penalty_factor = -0.05 } }
+		GER_acq_penhoet_rw = { picture = GER_reichswerke equipment_bonus = { ship_hull_submarine = { build_cost_ic = -0.10 instant = yes } } modifier = { production_speed_naval_base_factor = 0.10 compliance_growth = 0.03 } }
+		GER_acq_penhoet_siemens = { picture = siemens modifier = { production_speed_radar_station_factor = 0.20 } }
+		GER_acq_penhoet_igf = { picture = ig_faben modifier = { max_fuel_factor = 0.10 } }
+
+		# ---------- flavour ----------
+		GER_flav_krupp_jubilee = { picture = krupp modifier = { production_factory_start_efficiency_factor = 0.05 } }
+		GER_flav_krauch = { picture = ig_faben modifier = { production_speed_synthetic_refinery_factor = 0.20 } }
+		GER_flav_westwall = { picture = GER_vereinigte_stahlwerke modifier = { production_speed_bunker_factor = 0.25 } }
+		GER_flav_todt = { picture = GER_reichswerke modifier = { industrial_capacity_factory = 0.03 } }
+
+		GER_austrian_gold_idea = { picture = generic_production_bonus modifier = { consumer_goods_expected_value = -0.03 } }
+		GER_czech_gold_idea = { picture = generic_production_bonus modifier = { consumer_goods_expected_value = -0.03 } }
 		sour_loser = {
 			
 			allowed = {
@@ -21,7 +184,7 @@ ideas = {
 				can_create_factions = yes
 			}
 		}
-		
+
 		general_staff = {
 			
 			allowed = {
@@ -5071,20 +5234,21 @@ ideas = {
 			}
 
 			visible = {
-				NOT = {
-					has_completed_focus = GER_42_crisis
-				}
+				always = yes
+				#NOT = {
+				#	has_completed_focus = GER_42_crisis
+				#}
 			}			
 
 			available = {
-				has_completed_focus = GER_ascension_of_speer
+				has_completed_focus = GER_42_crisis
 			}
 
 			research_bonus = {
 				cat_production = 0.06
 			}
 
-			traits = { GER_wirtschaftsminister_speer }
+			traits = { GER_wirtschaftsminister_speer_42 }
 
 			
 			removal_cost = -1		
@@ -5102,7 +5266,8 @@ ideas = {
 			}
 
 			visible = {
-				has_completed_focus = GER_42_crisis
+				#has_completed_focus = GER_42_crisis
+				always = no
 			}			
 
 			available = {
@@ -5130,13 +5295,14 @@ ideas = {
 			}
 
 			visible = {
-				NOT = {
-					has_completed_focus = GER_42_crisis
-				}
+				always = yes
+				#NOT = {
+				#	has_completed_focus = GER_42_crisis
+				#}
 			}
 
 			available = {
-				has_completed_focus = GER_ascension_of_todt
+				#has_completed_focus = GER_ascension_of_todt
 			}
 
 			research_bonus = {
@@ -5154,7 +5320,8 @@ ideas = {
 			}
 
 			visible = {
-				has_completed_focus = GER_42_crisis
+				#has_completed_focus = GER_42_crisis
+				always = no
 			}
 
 			available = {
@@ -5180,18 +5347,17 @@ ideas = {
 
 			visible = {
 				NOT = {
-					has_completed_focus = GER_42_crisis
+					has_country_flag = GER_schacht_compromise
 				}
-			}
-
-			available = {
-				has_completed_focus = GER_schacht
+				NOT = {
+					has_country_flag = GER_schacht_left
+				}
 			}
 
 			traits = { GER_wirtschaftsminister_schacht }	
 		}
 
-		GER_hjalmar_schacht_42 = {
+		GER_hjalmar_schacht_compromised = {
 			name = GER_hjalmar_schacht
 
 			allowed = {
@@ -5199,18 +5365,13 @@ ideas = {
 			}
 
 			visible = {
-				has_completed_focus = GER_42_crisis
-			}
-
-			available = {
-				AND = {
-					has_completed_focus = GER_ascension_of_speer
-					has_completed_focus = GER_42_crisis
+				has_country_flag = GER_schacht_compromise
+				NOT = {
+					has_country_flag = GER_schacht_left 
 				}
 			}
 
-
-			traits = { GER_wirtschaftsminister_schacht_42 }
+			traits = { GER_wirtschaftsminister_schacht_compromised }	
 		}
 
 		GER_hermann_göring = {
@@ -5221,13 +5382,14 @@ ideas = {
 			}
 
 			visible = {
-				NOT = {
-					has_completed_focus = GER_42_crisis
-				}
+				always = yes
+				#NOT = {
+				#	has_completed_focus = GER_42_crisis
+				#}
 			}
 			
 			available = {
-				has_completed_focus = GER_ascension_of_goring
+				#has_completed_focus = GER_ascension_of_goring
 			}
 
 			research_bonus = {
@@ -5246,7 +5408,8 @@ ideas = {
 			}
 
 			visible = {
-				has_completed_focus = GER_42_crisis
+				#has_completed_focus = GER_42_crisis
+				always = no
 			}
 
 			available = {
@@ -5257,9 +5420,9 @@ ideas = {
 			}
 
 			#remember this to buff if göring is weak modify_building_resources = {
-			   building = synthetic_refinery
-			   resource = rubber
-			   amount = 1
+			#   building = synthetic_refinery
+			#   resource = rubber
+			#   amount = 1
 			#}
 
 			research_bonus = {

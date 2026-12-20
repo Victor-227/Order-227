@@ -1,0 +1,684 @@
+guitypes = {
+	containerwindowtype = {
+		name = "GER_konzerne_button_container"
+		position = { x = 450 y = 250 }
+		size = { width = 46 height = 46 }
+
+		buttontype = {
+			name = "konzerne_open_button"
+			quadTextureSprite = "GFX_idea_GER_konzerne"
+			position = { x = 0 y = -25 }
+			pdx_tooltip = "konzerne_button_tt"
+			pdx_tooltip_delayed = "konzerne_button_delayed_tt"
+			clicksound = click_ok
+			oversound = ui_menu_over
+		}
+
+		instanttextboxtype = {
+			name = "konzerne_button_label"
+			position = { x = -8 y = 35 }
+			font = "hoi_16mbs"
+			text = "GER_konzerne_button_label"
+			maxWidth = 80
+			maxHeight = 18
+			format = center
+			alwaystransparent = yes
+		}
+	}
+
+	containerwindowtype = {
+		name = "GER_konzerne_window"
+		position = { x = 0 y = 0 }
+		size = { width = 1330 height = 800 }
+		orientation = center
+		origo = center
+		moveable = yes
+		fade_time = 200
+		fade_type = linear
+		click_to_front = yes
+		clipping = no
+
+		background = {
+			name = "background"
+			quadtexturesprite = "GFX_tiled_window_1b_border"
+		}
+
+		buttontype = {
+			name = "konzerne_close_button"
+			position = { x = -38 y = 8 }
+			quadTextureSprite = "GFX_closebutton"
+			buttonFont = "Main_14_black"
+			shortcut = "ESCAPE"
+			Orientation = "UPPER_RIGHT"
+			clicksound = click_close
+			pdx_tooltip = "CLOSE"
+		}
+
+		icontype = {
+			name = "GER_konzerne_header_bg"
+			spritetype = "GFX_header_bg"
+			position = { x = 5 y = 7 }
+		}
+		instanttextboxtype = {
+			name = "GER_konzerne_title"
+			position = { x = 45 y = 8 }
+			font = "hoi_36header"
+			text = "GER_konzerne_title"
+			maxWidth = 600
+			maxHeight = 30
+			format = left
+		}
+	}
+
+	containerwindowtype = {
+		name = "GER_treasury_graph"
+		position = { x = 985 y = 50 }
+		size = { width = 320 height = 215 }
+
+		instanttextboxtype = {
+			name = "GER_treasury_graph_title"
+			position = { x = 20 y = 8 }
+			font = "hoi_18mbs"
+			text = "GER_graph_title_treasury"
+			maxWidth = 224
+			maxHeight = 20
+			format = centre
+		}
+
+		icontype = {
+			name = "GER_treasury_graph_bg"
+			spritetype = "GFX_strategicair_details_linechart_bg"
+			position = { x = 20 y = 35 }
+		}
+
+		gridboxtype = {
+			name = "GER_treasury_segments"
+			position = { x = 22 y = 35 }
+			size = { width = 220 height = 150 }
+			slotsize = { width = 20 height = 150 }
+			max_slots_horizontal = 11
+			add_horizontal = yes
+			format = "UPPER_LEFT"
+		}
+
+		icontype = {
+			name = "GER_treasury_graph_frame"
+			spritetype = "GFX_linechart_frame"
+			position = { x = 16 y = 30 }
+		}
+
+		# --- y-axis labels (right side, like vanilla) ---
+		instanttextboxtype = {
+			name = "GER_treasury_label_top"
+			position = { x = 256 y = 35 }
+			font = "hoi_18mbs"
+			text = "GER_treasury_label_top"
+			maxWidth = 60
+			maxHeight = 20
+			fixedsize = yes
+		}
+		instanttextboxtype = {
+			name = "GER_treasury_label_mid"
+			position = { x = 256 y = 99 }
+			font = "hoi_18mbs"
+			text = "GER_treasury_label_mid"
+			maxWidth = 60
+			maxHeight = 20
+			fixedsize = yes
+		}
+		instanttextboxtype = {
+			name = "GER_treasury_label_bottom"
+			position = { x = 256 y = 167 }
+			font = "hoi_18mbs"
+			text = "GER_graph_label_zero"
+			maxWidth = 60
+			maxHeight = 20
+			fixedsize = yes
+		}
+
+		# --- x-axis labels ---
+		instanttextboxtype = {
+			name = "GER_treasury_x_min"
+			position = { x = 19 y = 190 }
+			font = "hoi_18mbs"
+			text = "GER_graph_x_min"
+			maxWidth = 40
+			maxHeight = 20
+		}
+		instanttextboxtype = {
+			name = "GER_treasury_x_type"
+			position = { x = 44 y = 190 }
+			font = "hoi_18mbs"
+			text = "LINECHART_DETAILS_MONTHS"	# vanilla's own "Months"
+			maxWidth = 180
+			maxHeight = 20
+			format = centre
+		}
+		instanttextboxtype = {
+			name = "GER_treasury_x_max"
+			position = { x = 208 y = 190 }
+			font = "hoi_18mbs"
+			text = "GER_graph_x_max"
+			maxWidth = 40
+			maxHeight = 20
+			format = right
+		}
+	}
+
+	containerwindowtype = {
+		name = "GER_treasury_segment_entry"
+		size = { width = 20 height = 150 }
+
+		icontype = {
+			name = "GER_treasury_segment"
+			spritetype = "GFX_GER_graph_segment_treasury"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+	containerwindowtype = {
+		name = "GER_mefo_panel"
+		position = { x = 985 y = 550 }
+		size = { width = 320 height = 230 }
+		background = { name = "GER_mefo_bg" quadTextureSprite = "GFX_tiled_window2_1b_border" }
+
+		instanttextboxtype = { name = "GER_finances_title" position = { x = 0 y = 10 } font = "hoi_18mbs" text = "GER_finances_title" maxWidth = 320 maxHeight = 20 format = centre }
+
+		# issuance row: < text >
+		buttontype = { name = "GER_mefo_minus" position = { x = 18 y = 44 } quadTextureSprite = "button_left" clicksound = click_default }
+		instanttextboxtype = { name = "GER_mefo_rate_text" position = { x = 48 y = 45 } font = "hoi_16mbs" text = "GER_mefo_rate_text" maxWidth = 220 maxHeight = 18 format = centre }
+		buttontype = { name = "GER_mefo_plus" position = { x = 272 y = 44 } quadTextureSprite = "button_right" clicksound = click_default }
+
+		# ledger: label left, value right
+		instanttextboxtype = { name = "GER_ledger_owed_l" position = { x = 20 y = 85 } font = "hoi_16mbs" text = "GER_ledger_owed_l" maxWidth = 200 maxHeight = 18 format = left }
+		instanttextboxtype = { name = "GER_ledger_owed_v" position = { x = 90 y = 85 } font = "hoi_16mbs" text = "GER_ledger_owed_v" maxWidth = 200 maxHeight = 18 format = right }
+		instanttextboxtype = { name = "GER_ledger_due_l" position = { x = 20 y = 107 } font = "hoi_16mbs" text = "GER_ledger_due_l" maxWidth = 200 maxHeight = 18 format = left }
+		instanttextboxtype = { name = "GER_ledger_due_v" position = { x = 90 y = 107 } font = "hoi_16mbs" text = "GER_ledger_due_v" maxWidth = 200 maxHeight = 18 format = right }
+		instanttextboxtype = { name = "GER_ledger_tax_l" position = { x = 20 y = 129 } font = "hoi_16mbs" text = "GER_ledger_tax_l" maxWidth = 200 maxHeight = 18 format = left }
+		instanttextboxtype = { name = "GER_ledger_tax_v" position = { x = 90 y = 129 } font = "hoi_16mbs" text = "GER_ledger_tax_v" maxWidth = 200 maxHeight = 18 format = right }
+		instanttextboxtype = { name = "GER_ledger_spent_l" position = { x = 20 y = 151 } font = "hoi_16mbs" text = "GER_ledger_spent_l" maxWidth = 200 maxHeight = 18 format = left }
+		instanttextboxtype = { name = "GER_ledger_spent_v" position = { x = 90 y = 151 } font = "hoi_16mbs" text = "GER_ledger_spent_v" maxWidth = 200 maxHeight = 18 format = right }
+
+		# generic action
+		buttontype = { name = "GER_btn_research_grant" position = { x = 20 y = 185 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_research_grant" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_research_grant_tt" clicksound = click_default }
+		instanttextboxtype = { name = "GER_grant_hint" position = { x = 105 y = 178 } font = "hoi_16mbs" text = "GER_grant_hint" maxWidth = 200 maxHeight = 54 }
+	}
+
+	containerwindowtype = {
+		name = "GER_inflation_graph"
+		position = { x = 985 y = 280 }
+		size = { width = 320 height = 215 }
+
+		instanttextboxtype = {
+			name = "GER_inflation_graph_title"
+			position = { x = 20 y = 8 }
+			font = "hoi_18mbs"
+			text = "GER_graph_title_inflation"
+			maxWidth = 224
+			maxHeight = 20
+			format = centre
+		}
+
+		icontype = {
+			name = "GER_inflation_graph_bg"
+			spritetype = "GFX_strategicair_details_linechart_bg"
+			position = { x = 20 y = 35 }
+		}
+
+		gridboxtype = {
+			name = "GER_inflation_segments"
+			position = { x = 22 y = 35 }
+			size = { width = 220 height = 150 }
+			slotsize = { width = 20 height = 150 }
+			max_slots_horizontal = 11
+			add_horizontal = yes
+			format = "UPPER_LEFT"
+		}
+
+		icontype = {
+			name = "GER_inflation_graph_frame"
+			spritetype = "GFX_linechart_frame"
+			position = { x = 16 y = 30 }
+		}
+
+		instanttextboxtype = {
+			name = "GER_inflation_label_top"
+			position = { x = 256 y = 35 }
+			font = "hoi_18mbs"
+			text = "GER_inflation_label_top"
+			maxWidth = 60
+			maxHeight = 20
+			fixedsize = yes
+		}
+
+		instanttextboxtype = {
+			name = "GER_inflation_label_mid"
+			position = { x = 256 y = 99 }
+			font = "hoi_18mbs"
+			text = "GER_inflation_label_mid"
+			maxWidth = 60
+			maxHeight = 20
+			fixedsize = yes
+		}
+
+		instanttextboxtype = {
+			name = "GER_inflation_label_bottom"
+			position = { x = 256 y = 167 }
+			font = "hoi_18mbs"
+			text = "GER_graph_label_zero"
+			maxWidth = 60
+			maxHeight = 20
+			fixedsize = yes
+		}
+
+		instanttextboxtype = {
+			name = "GER_inflation_x_min"
+			position = { x = 19 y = 190 }
+			font = "hoi_18mbs"
+			text = "GER_graph_x_min"
+			maxWidth = 40
+			maxHeight = 20
+		}
+
+		instanttextboxtype = {
+			name = "GER_inflation_x_type"
+			position = { x = 44 y = 190 }
+			font = "hoi_18mbs"
+			text = "LINECHART_DETAILS_MONTHS"
+			maxWidth = 180
+			maxHeight = 20
+			format = centre
+		}
+
+		instanttextboxtype = {
+			name = "GER_inflation_x_max"
+			position = { x = 208 y = 190 }
+			font = "hoi_18mbs"
+			text = "GER_graph_x_max"
+			maxWidth = 40
+			maxHeight = 20
+			format = right
+		}
+	}
+
+	containerwindowtype = {
+		name = "GER_inflation_segment_entry"
+		size = { width = 20 height = 150 }
+
+		icontype = {
+			name = "GER_inflation_segment"
+			spritetype = "GFX_GER_graph_segment_inflation"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+	}
+
+
+	# Generated by tools/region_preview/export_gui_assets_map2.py from regions_map2.json. Do not edit by hand.
+	# Snippet: paste the containerwindowtype inside a window (e.g. GER_konzerne_window).
+	# Region frames: 1=unowned  2=krupp  3=vereinigte_stahlwerke  4=ig_farben  5=siemens  6=reichswerke  7=independent
+	# Region icons are alwaystransparent so their overlapping bounding boxes never swallow clicks;
+	# the pin buttons are the click targets.
+	containerwindowtype = {
+		name = "GER_region_map"
+		position = { x = 13 y = 45 }
+		size = { width = 686 height = 492 }
+
+		icontype = {
+			name = "GER_region_map_background"
+			spritetype = "GFX_GER_region_map_background"
+			position = { x = 0 y = 0 }
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 1
+			name = "GER_region_ruhr"
+			spritetype = "GFX_GER_region_ruhr"
+			position = { x = 257 y = 255 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 2
+			name = "GER_region_rhine_main"
+			spritetype = "GFX_GER_region_rhine_main"
+			position = { x = 260 y = 280 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 3
+			name = "GER_region_northern_germany"
+			spritetype = "GFX_GER_region_northern_germany"
+			position = { x = 273 y = 179 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 4
+			name = "GER_region_central_germany"
+			spritetype = "GFX_GER_region_central_germany"
+			position = { x = 347 y = 229 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 5
+			name = "GER_region_southern_germany"
+			spritetype = "GFX_GER_region_southern_germany"
+			position = { x = 291 y = 306 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 6
+			name = "GER_region_silesia"
+			spritetype = "GFX_GER_region_silesia"
+			position = { x = 456 y = 267 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 6 (expansion part, no pin)
+			name = "GER_region_silesia_ext"
+			spritetype = "GFX_GER_region_silesia_ext"
+			position = { x = 534 y = 302 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 7
+			name = "GER_region_pomerania_prussia"
+			spritetype = "GFX_GER_region_pomerania_prussia"
+			position = { x = 404 y = 152 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 7 (expansion part, no pin)
+			name = "GER_region_pomerania_prussia_ext"
+			spritetype = "GFX_GER_region_pomerania_prussia_ext"
+			position = { x = 512 y = 152 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 8
+			name = "GER_region_vienna_upper_austria"
+			spritetype = "GFX_GER_region_vienna_upper_austria"
+			position = { x = 411 y = 358 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 9
+			name = "GER_region_alpine_styria"
+			spritetype = "GFX_GER_region_alpine_styria"
+			position = { x = 336 y = 391 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 9 (expansion part, no pin)
+			name = "GER_region_alpine_styria_ext"
+			spritetype = "GFX_GER_region_alpine_styria_ext"
+			position = { x = 433 y = 423 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 10
+			name = "GER_region_bohemia"
+			spritetype = "GFX_GER_region_bohemia"
+			position = { x = 395 y = 293 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 11
+			name = "GER_region_moravia"
+			spritetype = "GFX_GER_region_moravia"
+			position = { x = 467 y = 312 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 12
+			name = "GER_region_wartheland"
+			spritetype = "GFX_GER_region_wartheland"
+			position = { x = 479 y = 231 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 13
+			name = "GER_region_general_government"
+			spritetype = "GFX_GER_region_general_government"
+			position = { x = 542 y = 251 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 14
+			name = "GER_region_netherlands"
+			spritetype = "GFX_GER_region_netherlands"
+			position = { x = 195 y = 226 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 15
+			name = "GER_region_belgium_luxembourg"
+			spritetype = "GFX_GER_region_belgium_luxembourg"
+			position = { x = 179 y = 287 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 16
+			name = "GER_region_denmark"
+			spritetype = "GFX_GER_region_denmark"
+			position = { x = 305 y = 90 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 17
+			name = "GER_region_norway"
+			spritetype = "GFX_GER_region_norway"
+			position = { x = 233 y = 0 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 18
+			name = "GER_region_nord"
+			spritetype = "GFX_GER_region_nord"
+			position = { x = 155 y = 299 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 19
+			name = "GER_region_alsace_lorraine"
+			spritetype = "GFX_GER_region_alsace_lorraine"
+			position = { x = 242 y = 345 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 20
+			name = "GER_region_paris_basin"
+			spritetype = "GFX_GER_region_paris_basin"
+			position = { x = 127 y = 328 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		icontype = {	# region_id 21
+			name = "GER_region_atlantic_coast"
+			spritetype = "GFX_GER_region_atlantic_coast"
+			position = { x = 14 y = 328 }
+			frame = 1
+			alwaystransparent = yes
+		}
+
+		buttontype = { name = "GER_region_ruhr_pin" spritetype = "GFX_GER_region_pin" position = { x = 271 y = 280 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_rhine_main_pin" spritetype = "GFX_GER_region_pin" position = { x = 286 y = 328 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_northern_germany_pin" spritetype = "GFX_GER_region_pin" position = { x = 339 y = 236 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_central_germany_pin" spritetype = "GFX_GER_region_pin" position = { x = 402 y = 262 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_southern_germany_pin" spritetype = "GFX_GER_region_pin" position = { x = 357 y = 350 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_silesia_pin" spritetype = "GFX_GER_region_pin" position = { x = 474 y = 276 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_pomerania_prussia_pin" spritetype = "GFX_GER_region_pin" position = { x = 477 y = 208 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_vienna_upper_austria_pin" spritetype = "GFX_GER_region_pin" position = { x = 469 y = 368 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_alpine_styria_pin" spritetype = "GFX_GER_region_pin" position = { x = 446 y = 405 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_bohemia_pin" spritetype = "GFX_GER_region_pin" position = { x = 435 y = 318 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_moravia_pin" spritetype = "GFX_GER_region_pin" position = { x = 501 y = 332 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_wartheland_pin" spritetype = "GFX_GER_region_pin" position = { x = 500 y = 248 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_general_government_pin" spritetype = "GFX_GER_region_pin" position = { x = 601 y = 294 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_netherlands_pin" spritetype = "GFX_GER_region_pin" position = { x = 237 y = 248 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_belgium_luxembourg_pin" spritetype = "GFX_GER_region_pin" position = { x = 219 y = 298 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_denmark_pin" spritetype = "GFX_GER_region_pin" position = { x = 316 y = 137 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_norway_pin" spritetype = "GFX_GER_region_pin" position = { x = 364 y = 15 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_nord_pin" spritetype = "GFX_GER_region_pin" position = { x = 172 y = 322 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_alsace_lorraine_pin" spritetype = "GFX_GER_region_pin" position = { x = 259 y = 375 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_paris_basin_pin" spritetype = "GFX_GER_region_pin" position = { x = 194 y = 383 } clicksound = click_ok oversound = ui_menu_over }
+		buttontype = { name = "GER_region_atlantic_coast_pin" spritetype = "GFX_GER_region_pin" position = { x = 91 y = 386 } clicksound = click_ok oversound = ui_menu_over }
+	}
+
+	containerwindowtype = {
+		name = "GER_konzerne_panel"
+		position = { x = 712 y = 50 }
+		size = { width = 260 height = 430 }
+
+		instanttextboxtype = {
+			name = "GER_konzerne_panel_title"
+			position = { x = 0 y = 0 }
+			font = "hoi_18mbs"
+			text = "GER_konzerne_panel_title"
+			maxWidth = 260
+			maxHeight = 20
+			format = centre
+		}
+
+		# ---------- Krupp (1) ----------
+		buttontype = { name = "GER_konzern_icon_1" position = { x = -5 y = 25 } spritetype = "GFX_GER_konzern_icon_krupp" clicksound = click_default }
+		icontype = { name = "GER_konzern_swatch_1" position = { x = 70 y = 32 } spritetype = "GFX_GER_konzern_swatch" frame = 2 alwaystransparent = yes }
+		instantTextboxtype = { name = "GER_konzern_name_1" position = { x = 92 y = 31 } font = "hoi_16mbs" text = "GER_konzern_name_1" maxWidth = 168 maxHeight = 18 }
+		icontype = { name = "GER_grievance_bar_1" position = { x = 70 y = 56 } spritetype = "GFX_GER_grievance_bar" pdx_tooltip = "GER_grievance_tt_1" }
+
+		# ---------- Vereinigte Stahlwerke (2) ----------
+		buttontype = { name = "GER_konzern_icon_2" position = { x = -5 y = 95 } spritetype = "GFX_GER_konzern_icon_vs" clicksound = click_default }
+		icontype = { name = "GER_konzern_swatch_2" position = { x = 70 y = 102 } spritetype = "GFX_GER_konzern_swatch" frame = 3 alwaystransparent = yes }
+		instantTextboxtype = { name = "GER_konzern_name_2" position = { x = 92 y = 101 } font = "hoi_16mbs" text = "GER_konzern_name_2" maxWidth = 168 maxHeight = 18 }
+		icontype = { name = "GER_grievance_bar_2" position = { x = 70 y = 126 } spritetype = "GFX_GER_grievance_bar" pdx_tooltip = "GER_grievance_tt_2" }
+
+		# ---------- IG Farben (3) ----------
+		buttontype = { name = "GER_konzern_icon_3" position = { x = -5 y = 165 } spritetype = "GFX_GER_konzern_icon_igf" clicksound = click_default }
+		icontype = { name = "GER_konzern_swatch_3" position = { x = 70 y = 172 } spritetype = "GFX_GER_konzern_swatch" frame = 4 alwaystransparent = yes }
+		instantTextboxtype = { name = "GER_konzern_name_3" position = { x = 92 y = 171 } font = "hoi_16mbs" text = "GER_konzern_name_3" maxWidth = 168 maxHeight = 18 }
+		icontype = { name = "GER_grievance_bar_3" position = { x = 70 y = 196 } spritetype = "GFX_GER_grievance_bar" pdx_tooltip = "GER_grievance_tt_3" }
+
+		# ---------- Siemens (4) ----------
+		buttontype = { name = "GER_konzern_icon_4" position = { x = -5 y = 235 } spritetype = "GFX_GER_konzern_icon_siemens" clicksound = click_default }
+		icontype = { name = "GER_konzern_swatch_4" position = { x = 70 y = 242 } spritetype = "GFX_GER_konzern_swatch" frame = 5 alwaystransparent = yes }
+		instantTextboxtype = { name = "GER_konzern_name_4" position = { x = 92 y = 241 } font = "hoi_16mbs" text = "GER_konzern_name_4" maxWidth = 168 maxHeight = 18 }
+		icontype = { name = "GER_grievance_bar_4" position = { x = 70 y = 266 } spritetype = "GFX_GER_grievance_bar" pdx_tooltip = "GER_grievance_tt_4" }
+
+		# ---------- Reichswerke (5): no grievance ----------
+		buttontype = { name = "GER_konzern_icon_5" position = { x = -5 y = 305 } spritetype = "GFX_GER_konzern_icon_rw" clicksound = click_default }
+		icontype = { name = "GER_konzern_swatch_5" position = { x = 70 y = 312 } spritetype = "GFX_GER_konzern_swatch" frame = 6 alwaystransparent = yes }
+		instantTextboxtype = { name = "GER_konzern_name_5" position = { x = 92 y = 311 } font = "hoi_16mbs" text = "GER_konzern_name_5" maxWidth = 168 maxHeight = 18 }
+		instantTextboxtype = { name = "GER_konzern_rw_note" position = { x = 70 y = 340 } font = "hoi_16mbs" text = "GER_konzern_rw_note" maxWidth = 190 maxHeight = 18 }
+
+		# ---------- colour key ----------
+		icontype = { name = "GER_key_swatch_indep" position = { x = 70 y = 380 } spritetype = "GFX_GER_konzern_swatch" frame = 7 alwaystransparent = yes }
+		instantTextboxtype = { name = "GER_key_indep" position = { x = 92 y = 379 } font = "hoi_16mbs" text = "GER_key_indep" maxWidth = 168 maxHeight = 18 }
+		icontype = { name = "GER_key_swatch_none" position = { x = 70 y = 402 } spritetype = "GFX_GER_konzern_swatch" frame = 1 alwaystransparent = yes }
+		instantTextboxtype = { name = "GER_key_none" position = { x = 92 y = 401 } font = "hoi_16mbs" text = "GER_key_none" maxWidth = 168 maxHeight = 18 }
+	}
+
+	# ---------- region: empty / details ----------
+	containerwindowtype = {
+		name = "GER_region_empty"
+		position = { x = 13 y = 550 }
+		size = { width = 686 height = 230 }
+		background = { name = "GER_region_empty_bg" quadTextureSprite = "GFX_tiled_window2_1b_border" }
+		instanttextboxtype = { name = "GER_region_empty_text" position = { x = 0 y = 105 } font = "hoi_16mbs" text = "GER_region_empty_text" maxWidth = 686 maxHeight = 20 format = centre }
+	}
+
+	containerwindowtype = {
+		name = "GER_region_details"
+		position = { x = 13 y = 550 }
+		size = { width = 686 height = 230 }
+		background = { name = "GER_region_details_bg" quadTextureSprite = "GFX_tiled_window2_1b_border" }
+
+		instanttextboxtype = { name = "GER_region_panel_title" position = { x = 18 y = 12 } font = "hoi_18mbs" text = "GER_region_panel_title" maxWidth = 420 maxHeight = 20 }
+		instanttextboxtype = { name = "GER_region_panel_info" position = { x = 18 y = 38 } font = "hoi_16mbs" text = "GER_region_panel_info" maxWidth = 440 maxHeight = 18 }
+
+		instanttextboxtype = { name = "GER_region_shares_label" position = { x = 18 y = 70 } font = "hoi_16mbs" text = "GER_region_shares_label" maxWidth = 200 maxHeight = 18 }
+		icontype = { name = "GER_rs_swatch_1" position = { x = 18 y = 95 } spritetype = "GFX_GER_konzern_swatch" frame = 2 alwaystransparent = yes }
+		instanttextboxtype = { name = "GER_rs_text_1" position = { x = 40 y = 94 } font = "hoi_16mbs" text = "GER_rs_text_1" maxWidth = 160 maxHeight = 18 }
+		icontype = { name = "GER_rs_swatch_2" position = { x = 18 y = 117 } spritetype = "GFX_GER_konzern_swatch" frame = 3 alwaystransparent = yes }
+		instanttextboxtype = { name = "GER_rs_text_2" position = { x = 40 y = 116 } font = "hoi_16mbs" text = "GER_rs_text_2" maxWidth = 160 maxHeight = 18 }
+		icontype = { name = "GER_rs_swatch_3" position = { x = 18 y = 139 } spritetype = "GFX_GER_konzern_swatch" frame = 4 alwaystransparent = yes }
+		instanttextboxtype = { name = "GER_rs_text_3" position = { x = 40 y = 138 } font = "hoi_16mbs" text = "GER_rs_text_3" maxWidth = 160 maxHeight = 18 }
+		icontype = { name = "GER_rs_swatch_4" position = { x = 215 y = 95 } spritetype = "GFX_GER_konzern_swatch" frame = 5 alwaystransparent = yes }
+		instanttextboxtype = { name = "GER_rs_text_4" position = { x = 237 y = 94 } font = "hoi_16mbs" text = "GER_rs_text_4" maxWidth = 160 maxHeight = 18 }
+		icontype = { name = "GER_rs_swatch_5" position = { x = 215 y = 117 } spritetype = "GFX_GER_konzern_swatch" frame = 6 alwaystransparent = yes }
+		instanttextboxtype = { name = "GER_rs_text_5" position = { x = 237 y = 116 } font = "hoi_16mbs" text = "GER_rs_text_5" maxWidth = 160 maxHeight = 18 }
+		icontype = { name = "GER_rs_swatch_6" position = { x = 215 y = 139 } spritetype = "GFX_GER_konzern_swatch" frame = 7 alwaystransparent = yes }
+		instanttextboxtype = { name = "GER_rs_text_6" position = { x = 237 y = 138 } font = "hoi_16mbs" text = "GER_rs_text_6" maxWidth = 160 maxHeight = 18 }
+
+		instanttextboxtype = { name = "GER_project_label" position = { x = 18 y = 185 } font = "hoi_16mbs" text = "GER_project_label" maxWidth = 80 maxHeight = 18 }
+		icontype = { name = "GER_project_bar" position = { x = 110 y = 187 } spritetype = "GFX_GER_project_bar" }
+		instanttextboxtype = { name = "GER_project_pct_text" position = { x = 220 y = 185 } font = "hoi_16mbs" text = "GER_project_pct_text" maxWidth = 60 maxHeight = 18 }
+
+		buttontype = { name = "GER_btn_project" position = { x = 480 y = 94 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_project" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_project_tt" clicksound = click_default }
+		buttontype = { name = "GER_btn_concession" position = { x = 580 y = 94 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_concession" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_concession_tt" clicksound = click_default }
+		buttontype = { name = "GER_btn_audit" position = { x = 480 y = 138 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_audit" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_audit_tt" clicksound = click_default }
+		buttontype = { name = "GER_btn_takeover" position = { x = 580 y = 138 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_takeover" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_takeover_tt" clicksound = click_default }
+	}
+
+	# ---------- Konzern: empty / details ----------
+	containerwindowtype = {
+		name = "GER_konzern_empty"
+		position = { x = 712 y = 550 }
+		size = { width = 260 height = 230 }
+		background = { name = "GER_konzern_empty_bg" quadTextureSprite = "GFX_tiled_window2_1b_border" }
+		instanttextboxtype = { name = "GER_konzern_empty_text" position = { x = 0 y = 105 } font = "hoi_16mbs" text = "GER_konzern_empty_text" maxWidth = 260 maxHeight = 20 format = centre }
+	}
+
+	containerwindowtype = {
+		name = "GER_konzern_details"
+		position = { x = 712 y = 550 }
+		size = { width = 260 height = 230 }
+		background = { name = "GER_konzern_details_bg" quadTextureSprite = "GFX_tiled_window2_1b_border" }
+
+		instanttextboxtype = { name = "GER_konzern_detail_name" position = { x = 14 y = 12 } font = "hoi_18mbs" text = "GER_konzern_detail_name" maxWidth = 232 maxHeight = 20 }
+		instanttextboxtype = { name = "GER_konzern_detail_points" position = { x = 14 y = 38 } font = "hoi_16mbs" text = "GER_konzern_detail_points" maxWidth = 232 maxHeight = 18 }
+		instanttextboxtype = { name = "GER_konzern_detail_bonuses" position = { x = 14 y = 66 } font = "hoi_16mbs" text = "GER_konzern_detail_bonuses" maxWidth = 232 maxHeight = 56 }
+		instanttextboxtype = { name = "GER_konzern_detail_mood" position = { x = 14 y = 132 } font = "hoi_16mbs" text = "GER_konzern_detail_mood" maxWidth = 232 maxHeight = 18 }
+
+		buttontype = { name = "GER_btn_contract" position = { x = 12 y = 180 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_contract" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_contract_tt" clicksound = click_default }
+		buttontype = { name = "GER_btn_decree" position = { x = 92 y = 180 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_decree" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_decree_tt" clicksound = click_default }
+		buttontype = { name = "GER_btn_cartel" position = { x = 172 y = 180 } spritetype = "GFX_GER_action_button" buttonText = "GER_btn_cartel" buttonFont = "hoi_16mbs" pdx_tooltip = "GER_btn_cartel_tt" clicksound = click_default }
+	}
+
+	containerwindowtype = {
+		name = "GER_build_popup"
+		position = { x = 0 y = -150 }
+		size = { width = 400 height = 150 }
+		orientation = center
+		origo = center
+		moveable = yes
+		background = { name = "GER_build_popup_bg" quadTextureSprite = "GFX_tiled_window_1b_border" }
+
+		instanttextboxtype = { name = "GER_build_popup_title" position = { x = 0 y = 14 } font = "hoi_18mbs" text = "GER_build_popup_title" maxWidth = 400 maxHeight = 22 format = centre }
+		instanttextboxtype = { name = "GER_build_popup_body" position = { x = 20 y = 46 } font = "hoi_16mbs" text = "GER_build_popup_body" maxWidth = 360 maxHeight = 50 format = centre }
+
+		buttontype = { name = "GER_build_popup_goto" position = { x = 40 y = 102 } quadTextureSprite = "GFX_button_148x34" buttonText = "GER_build_popup_goto" buttonFont = "hoi_16mbs" clicksound = click_ok }
+		buttontype = { name = "GER_build_popup_ok" position = { x = 212 y = 102 } quadTextureSprite = "GFX_button_148x34" buttonText = "GER_build_popup_ok" buttonFont = "hoi_16mbs" clicksound = click_close }
+	}
+}

@@ -1,0 +1,7 @@
+GER_debug_category = {
+	allowed = { original_tag = GER }
+	visible = { #has_country_flag = GER_debug
+		#always = yes
+		always = no
+	}
+}

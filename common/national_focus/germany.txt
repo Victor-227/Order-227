@@ -27,7 +27,7 @@ focus_tree = {
 		factor = 0
 		
 		modifier = {
-			add = 10
+			add = 10000
 			tag = GER
 		}
 	}
@@ -68,7 +68,7 @@ focus_tree = {
 
 	shortcut = {
 		name = GER_economic_path_shortcut
-		target = GER_construct_the_reichsautobahn 
+		target = GER_construct_the_reichsautobahn_old 
 		scroll_wheel_factor = 0.75
 	}
 
@@ -124,12 +124,15 @@ focus_tree = {
 		id = GER_prioritize_economic_growth
 		icon = GFX_focus_usa_reestablish_the_gold_standard
 		
-		mutually_exclusive = { focus = GER_the_four_year_plan }
+		mutually_exclusive = { focus = GER_the_four_year_plan_old }
 		x = 43
 		y = 0
 		cost = 5
 		#relative_position_id = GER_strengthen_the_kriegsmarine
 
+		allow_branch = {
+			always = no
+		}	
 		available = {
 
 		}
@@ -143,8 +146,8 @@ focus_tree = {
 
 			add_stability = -0.1
 			add_popularity = {
-			    ideology = ROOT
-			    popularity = -0.1
+				ideology = ROOT
+				popularity = -0.1
 			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -242,8 +245,8 @@ focus_tree = {
 		completion_reward = {
 			add_stability = 0.05
 			add_popularity = {
-			    ideology = ROOT
-			    popularity = 0.05
+				ideology = ROOT
+				popularity = 0.05
 			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -415,8 +418,8 @@ focus_tree = {
 
 		completion_reward = {
 			add_popularity = {
-			    ideology = ROOT
-			    popularity = 0.05
+				ideology = ROOT
+				popularity = 0.05
 			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -499,10 +502,10 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 
 			modify_building_resources = {
-        	   building = synthetic_refinery
-        	   resource = rubber
-        	   amount = 1
-        	}
+			   building = synthetic_refinery
+			   resource = rubber
+			   amount = 1
+			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
@@ -984,9 +987,9 @@ focus_tree = {
 
 
 	focus = {
-		id = GER_construct_the_reichsautobahn
+		id = GER_construct_the_reichsautobahn_old
 		icon = GFX_focus_generic_road_investment
-		prerequisite = { focus = GER_prioritize_economic_growth focus = GER_the_four_year_plan }
+		prerequisite = { focus = GER_prioritize_economic_growth focus = GER_the_four_year_plan_old }
 
 		x = 3
 		y = 1
@@ -1001,9 +1004,9 @@ focus_tree = {
 		completion_reward = {
 			every_owned_state = {
 				limit = {
-				    OR = {
-					    state = 64
-					    state = 59
+					OR = {
+						state = 64
+						state = 59
 						state = 60
 						state = 54
 					}
@@ -1011,7 +1014,7 @@ focus_tree = {
 				set_building_level = {
 					type = infrastructure
 					level = 10
-			    }
+				}
 			}
 		}
 	}
@@ -1019,11 +1022,11 @@ focus_tree = {
 	focus = {
 		id = GER_build_the_rur_dam
 		icon = GFX_focus_generic_hydroelectric_energy
-		prerequisite = { focus = GER_construct_the_reichsautobahn }
+		prerequisite = { focus = GER_construct_the_reichsautobahn_old }
 
 		x = -2
 		y = 1
-		relative_position_id = GER_construct_the_reichsautobahn
+		relative_position_id = GER_construct_the_reichsautobahn_old
 		cost = 5
 		available = {
 			
@@ -1072,11 +1075,11 @@ focus_tree = {
 	focus = {
 		id = GER_trade_deal_with_sweden
 		icon = GFX_focus_generic_befriend_sweden
-		prerequisite = { focus = GER_construct_the_reichsautobahn }
+		prerequisite = { focus = GER_construct_the_reichsautobahn_old }
 
 		x = 2
 		y = 1
-		relative_position_id = GER_construct_the_reichsautobahn
+		relative_position_id = GER_construct_the_reichsautobahn_old
 		cost = 5
 		available = {
 
@@ -1102,13 +1105,13 @@ focus_tree = {
 	}
 	
 	focus = {
-		id = GER_kdf_wagen_factories
+		id = GER_kdf_wagen_factories_old
 		icon = GFX_focus_GER_kdf_wagen
-		prerequisite = { focus = GER_construct_the_reichsautobahn }
+		prerequisite = { focus = GER_construct_the_reichsautobahn_old }
 
 		x = 0
 		y = 1
-		relative_position_id = GER_construct_the_reichsautobahn
+		relative_position_id = GER_construct_the_reichsautobahn_old
 		cost = 5
 		available = {
 		}
@@ -1206,11 +1209,11 @@ focus_tree = {
 	focus = {
 		id = GER_expand_the_reichsautobahn_south
 		icon = GFX_goal_generic_construct_infrastructure
-		prerequisite = { focus = GER_kdf_wagen_factories }
+		prerequisite = { focus = GER_kdf_wagen_factories_old }
 
 		x = -1
 		y = 1
-		relative_position_id = GER_kdf_wagen_factories
+		relative_position_id = GER_kdf_wagen_factories_old
 		cost = 2.9
 		available = {
 			NOT = {
@@ -1276,11 +1279,11 @@ focus_tree = {
 	focus = {
 		id = GER_expand_the_reichsautobahn_east
 		icon = GFX_goal_generic_construct_infrastructure
-		prerequisite = { focus = GER_kdf_wagen_factories }
+		prerequisite = { focus = GER_kdf_wagen_factories_old }
 
 		x = 1
 		y = 1
-		relative_position_id = GER_kdf_wagen_factories
+		relative_position_id = GER_kdf_wagen_factories_old
 		cost =2.95
 		available = {
 			POL = {
@@ -1344,11 +1347,11 @@ focus_tree = {
 	focus = {
 		id = GER_develop_heraeus_facilities
 		icon = GFX_focus_research
-		prerequisite = { focus = GER_kdf_wagen_factories }
+		prerequisite = { focus = GER_kdf_wagen_factories_old }
 
 		x = 0
 		y = 2
-		relative_position_id = GER_kdf_wagen_factories
+		relative_position_id = GER_kdf_wagen_factories_old
 		cost = 5
 		available = {
 			industrial_complex > 69
@@ -1390,10 +1393,10 @@ focus_tree = {
 	}
 	
 	focus = {
-		id = GER_the_four_year_plan
+		id = GER_the_four_year_plan_old
 
-		icon = GFX_focus_GER_the_four_year_plan
-		alternate_icon = GFX_focus_GER_the_four_year_plan_historical
+		icon = GFX_focus_GER_the_four_year_plan_old
+		alternate_icon = GFX_focus_GER_the_four_year_plan_old_historical
 
 		mutually_exclusive = { focus = GER_prioritize_economic_growth }
 		x = 6
@@ -1402,6 +1405,10 @@ focus_tree = {
 		cost = 5
 		available = {
 
+		}
+
+		allow_branch = { 
+			always = no 
 		}
 		
 		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY FOCUS_FILTER_HISTORICAL }
@@ -1428,7 +1435,7 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 
 			add_tech_bonus = {
-				name = GER_the_four_year_plan
+				name = GER_the_four_year_plan_old
 				bonus = 1
 				uses = 1
 				category = industry
@@ -1441,11 +1448,11 @@ focus_tree = {
 	focus = {
 		id = GER_autarky_efforts
 		icon = GFX_focus_GER_autarky_ambitions
-		prerequisite = { focus = GER_the_four_year_plan  }
+		prerequisite = { focus = GER_the_four_year_plan_old  }
 
 		x = 2
 		y = 1
-		relative_position_id = GER_the_four_year_plan
+		relative_position_id = GER_the_four_year_plan_old
 		cost = 5
 		available = {
 		}
@@ -1528,8 +1535,8 @@ focus_tree = {
 		completion_reward = {
 			add_stability = -0.05
 			add_popularity = {
-			    ideology = ROOT
-			    popularity = -0.05
+				ideology = ROOT
+				popularity = -0.05
 			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -1973,7 +1980,7 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_RESEARCH FOCUS_FILTER_INDUSTRY FOCUS_FILTER_HISTORICAL }
 
 		completion_reward = {
-        	random_core_state = {
+			random_core_state = {
 				limit = {
 					is_fully_controlled_by = ROOT
 					free_building_slots = {
@@ -1994,10 +2001,10 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 
 			modify_building_resources = {
-        	   building = synthetic_refinery
-        	   resource = rubber
-        	   amount = 2
-        	}
+				building = synthetic_refinery
+				resource = rubber
+				amount = 2
+			}
 
 			custom_effect_tooltip = generic_skip_one_line_tt
 
@@ -2119,11 +2126,11 @@ focus_tree = {
 	focus = {
 		id = GER_accelerate_the_rearmament_program
 		icon = GFX_focus_generic_combined_arms
-		prerequisite = { focus = GER_the_four_year_plan }
+		prerequisite = { focus = GER_the_four_year_plan_old }
 
 		x = 6
 		y = 1
-		relative_position_id = GER_the_four_year_plan
+		relative_position_id = GER_the_four_year_plan_old
 		cost = 5
 		available = {
 		}
@@ -2517,7 +2524,7 @@ focus_tree = {
 		icon = GFX_focus_GER_army
 		#prerequisite = { focus = }
 
-		x = 6
+		x = 28
 		y = 0
 		#relative_position_id = GER_prioritize_economic_growth
 		cost = 5
@@ -2704,8 +2711,8 @@ focus_tree = {
 						}
 					}
 					add_trait = {
-					    character = GER_oswald_lutz
-					    trait = trickster
+						character = GER_oswald_lutz
+						trait = trickster
 					}
 				}
 			}
@@ -3996,6 +4003,13 @@ focus_tree = {
 					value = 1 
 				}
 				add_faction_goal = faction_goal_an_armored_fist
+			}
+			add_tech_bonus = {
+				name = GER_adopt_new_panzer_doctrine
+				#ahead_reduction = 1
+				bonus = 0.75
+				uses = 2
+				category = tank_modules
 			}
 		}
 	}
@@ -6733,7 +6747,7 @@ focus_tree = {
 					province = {
 						all_provinces = yes
 						limit_to_naval_base = yes
-				    }
+					}
 				}
 			}
 			every_state = {
@@ -6763,7 +6777,7 @@ focus_tree = {
 					province = {
 						all_provinces = yes
 						limit_to_naval_base = yes
-				    }
+					}
 				}
 			}
 		}
@@ -6861,7 +6875,7 @@ focus_tree = {
 					province = {
 						all_provinces = yes
 						limit_to_naval_base = yes
-				    }
+					}
 				}
 			}
 			every_state = {
@@ -6898,7 +6912,7 @@ focus_tree = {
 					province = {
 						all_provinces = yes
 						limit_to_naval_base = yes
-				    }
+					}
 				}
 			}
 		}
@@ -7020,8 +7034,8 @@ focus_tree = {
 						}
 					}
 					add_trait = {
-					    character = GER_erich_raeder
-					    trait = superior_tactician
+						character = GER_erich_raeder
+						trait = superior_tactician
 					}
 				}
 				else_if = {
@@ -7031,8 +7045,8 @@ focus_tree = {
 						}
 					}
 					add_trait = { 
-					    character = GER_erich_raeder
-					    trait = cruiser_captain
+						character = GER_erich_raeder
+						trait = cruiser_captain
 					}
 				}
 			}
@@ -7223,8 +7237,8 @@ focus_tree = {
 						}
 					}
 					add_trait = {
-					    character = GER_karl_donitz
-					    trait = bold
+						character = GER_karl_donitz
+						trait = bold
 					}
 				}
 				else_if = {
@@ -7234,8 +7248,8 @@ focus_tree = {
 						}
 					}
 					add_trait = {
-					    character = GER_karl_donitz
-					    trait = spotter
+						character = GER_karl_donitz
+						trait = spotter
 					}
 				}
 			}
@@ -9551,7 +9565,9 @@ focus_tree = {
 
 		prerequisite = { focus = GER_around_maginot }
 		prerequisite = { focus = GER_operation_weserubung}
-
+		allow_branch = {
+			always = no
+		}
 		x = 1
 		y = 1
 		relative_position_id = GER_around_maginot
@@ -9607,7 +9623,7 @@ focus_tree = {
 		available = {
 			144 = { 
 				is_fully_controlled_by = GER
-		    }
+			}
 		}
 
 		ai_will_do = {
@@ -9651,10 +9667,11 @@ focus_tree = {
 	focus = {
 		id = GER_reintegrate_luxemburg_and_alsace_lorraine
 		icon = GFX_goal_generic_position_armies
-		prerequisite = { focus = GER_war_with_france }
+		prerequisite = { focus = GER_around_maginot }
+		prerequisite = { focus = GER_operation_weserubung }
 
-		x = 4
-		y = 1
+		x = 6
+		y = 0
 		relative_position_id = GER_war_with_france
 		cost = 5
 
@@ -9719,10 +9736,11 @@ focus_tree = {
 	focus = {
 		id = GER_the_swiss_gold
 		icon = GFX_focus_GER_the_swiss_gold
-		prerequisite = { focus = GER_war_with_france }
+		prerequisite = { focus = GER_around_maginot }
+		prerequisite = { focus = GER_operation_weserubung }
 		mutually_exclusive = { focus = GER_operation_tannenbaum }
-		x = 2
-		y = 1
+		x = 4
+		y = 0
 		relative_position_id = GER_war_with_france
 		cost = 5
 		available = {
@@ -10283,7 +10301,7 @@ focus_tree = {
 		prerequisite = { focus = GER_fate_of_greece }
 
 		x = 0
-		y = 2
+		y = 1
 		relative_position_id = GER_war_with_france
 
 		cost = 1
@@ -10323,15 +10341,16 @@ focus_tree = {
 		icon = GFX_focus_GER_fate_of_greece
 		#alternate_icon = GFX_focus_GER_fate_of_greece_historical
 
-		prerequisite = { focus = GER_war_with_france}
-
+		prerequisite = { focus = GER_around_maginot }
+		prerequisite = { focus = GER_operation_weserubung }
+		available = { FRA = { has_capitulated = yes } }
 		x = 0
-		y = 1
+		y = 0
 		relative_position_id = GER_war_with_france
 		cost = 1
 		
 		available = {
-
+			
 		}
 
 		will_lead_to_war_with = GRE
@@ -10731,10 +10750,11 @@ focus_tree = {
 	focus = {
 		id = GER_befriend_turkey
 		icon = GFX_focus_generic_befriend_turkey
-		prerequisite = { focus = GER_war_with_france }
+		prerequisite = { focus = GER_around_maginot }
+		prerequisite = { focus = GER_operation_weserubung }
 
 		x = -2
-		y = 1
+		y = 0
 		relative_position_id = GER_war_with_france
 		cost = 5
 		
@@ -10768,9 +10788,9 @@ focus_tree = {
 					modifier = GER_trading_partners
 				}
 				give_resource_rights = {
-				    receiver = GER
-				    state = 347
-			    }
+					receiver = GER
+					state = 347
+				}
 			}
 		}
 	}
@@ -11443,7 +11463,7 @@ focus_tree = {
 		icon = GFX_focus_GER_support_the_fuhrer
 
 		prerequisite = { focus = GER_remilitarize_the_rhineland }
-		x = 13
+		x = 4
 		y = 1
 		relative_position_id = GER_remilitarize_the_rhineland
 		cost = 5
@@ -11525,6 +11545,9 @@ focus_tree = {
 		prerequisite = { focus = GER_fuhrerprinzip }
 		mutually_exclusive = { focus = GER_ascension_of_todt focus = GER_ascension_of_speer focus = GER_ascension_of_goring }
 
+		allow_branch = {
+			always = no
+		}
 		x = -9
 		y = 1
 		relative_position_id = GER_fuhrerprinzip
@@ -11848,6 +11871,9 @@ focus_tree = {
 		prerequisite = { focus = GER_fuhrerprinzip }
 		mutually_exclusive = { focus = GER_schacht focus = GER_ascension_of_speer focus = GER_ascension_of_goring }
 
+		allow_branch = {
+			always = no
+		}
 		x = -7
 		y = 1
 		relative_position_id = GER_fuhrerprinzip
@@ -12215,6 +12241,9 @@ focus_tree = {
 		prerequisite = { focus = GER_fuhrerprinzip }
 		mutually_exclusive = { focus = GER_schacht focus = GER_ascension_of_todt focus = GER_ascension_of_goring }
 
+		allow_branch = {
+			always = no
+		}
 		x = 2
 		y = 0
 		relative_position_id = GER_ascension_of_todt
@@ -12727,6 +12756,9 @@ focus_tree = {
 		prerequisite = { focus = GER_fuhrerprinzip }
 		mutually_exclusive = { focus = GER_schacht focus = GER_ascension_of_todt focus = GER_ascension_of_speer }
 
+		allow_branch = {
+			always = no
+		}
 		x = 2
 		y = 0
 		relative_position_id = GER_ascension_of_speer
@@ -12742,7 +12774,7 @@ focus_tree = {
 				}
 			}
 
-			has_completed_focus = GER_the_four_year_plan
+			has_completed_focus = GER_the_four_year_plan_old
 			if = {
 				limit = {
 					has_country_flag = GER_inner_circle_event_pending_flag
@@ -13661,8 +13693,8 @@ focus_tree = {
 			}
 			else = { #If Waffen-SS Division already exists, unlock it
 				set_division_template_lock = {
-				    division_template = "Waffen-SS Division"
-				    is_locked = no
+					division_template = "Waffen-SS Division"
+					is_locked = no
 				}
 			}
 			if = {
@@ -13728,8 +13760,8 @@ focus_tree = {
 			}
 			else = { #If Waffen-SS Division already exists, unlock it
 				set_division_template_lock = {
-				    division_template = "SS-Verfügungstruppe"
-				    is_locked = no
+					division_template = "SS-Verfügungstruppe"
+					is_locked = no
 				}
 			}
 			if = {
@@ -15089,7 +15121,7 @@ focus_tree = {
 		}
 
 		x = 65
-		y = 13
+		y = 12
 
 		cost = 5
 
@@ -15099,6 +15131,1369 @@ focus_tree = {
 			custom_effect_tooltip = generic_skip_one_line_tt
 
 			custom_effect_tooltip = ger_42_crisis_tt
+		}
+	}
+	focus = {
+		id = GER_construct_the_reichsautobahn
+		icon = GFX_focus_generic_road_investment
+		x = 9
+		y = 0
+		cost = 5
+
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = GER_autobahn_money_tt
+				check_variable = { GER_treasury > 249 }
+			}
+		}
+
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 64
+						state = 59
+						state = 60
+						state = 54
+					}
+				}	
+				set_building_level = {
+					type = infrastructure
+					level = 10
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = {
+				GER_eco_infra_build = 0.1
+				tooltip = production_speed_infrastructure_factor_tt
+			}
+			hidden_effect = {
+				set_temp_variable = { cost = 250 }
+				GER_spend = yes
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_autobahn_new_tt
+		}
+	}
+
+	focus = {
+		id = GER_kdf_wagen_factories
+		icon = GFX_focus_GER_kdf_wagen
+		x = 11
+		y = 0
+		cost = 5
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 59 }
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 3
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_kdf_tt
+			hidden_effect = { set_temp_variable = { gain = 300 } GER_gain = yes }
+		}
+	}
+
+	focus = {
+		id = GER_defence_economy
+		icon = GFX_focus_CHI_planned_economy
+		prerequisite = { focus = GER_construct_the_reichsautobahn focus = GER_kdf_wagen_factories }
+		x = 10
+		y = 1
+		cost = 5
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 64 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = { 
+				name = GER_defence_economy 
+				bonus = 0.5 
+				uses = 1 
+				category = industry 
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = {
+				GER_eco_output  = 0.03
+				tooltip = industrial_capacity_factory_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_reich_economy_tt
+			hidden_effect = {
+				set_temp_variable = { gain = 750 }
+				GER_gain = yes
+			}
+		}
+	}
+
+	###########################################################
+	# FINANCING (Schacht, MEFO, Reichsbank)
+	###########################################################
+	focus = {
+		id = GER_mefo_bills
+		icon = GFX_focus_generic_money_for_equipment
+		prerequisite = { focus = GER_defence_economy }
+		x = 3
+		y = 2
+		cost = 5
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 51 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { 
+					type = arms_factory 
+					level = 2
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = {
+				GER_eco_mil_build  = 0.07
+				tooltip = production_speed_arms_factory_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_mefo_bills_tt
+			hidden_effect = {
+				set_temp_variable = { k = 1 } set_temp_variable = { amount = -10 } GER_add_grievance = yes
+				set_temp_variable = { k = 4 } set_temp_variable = { amount = -10 } GER_add_grievance = yes
+				set_temp_variable = { gain = 500 }
+				GER_gain = yes
+			}
+		}
+	}
+
+	focus = {
+		id = GER_reichsbank_discount
+		icon = GFX_focus_generic_currency_reforms
+		prerequisite = { focus = GER_mefo_bills }
+		x = 2
+		y = 3
+		cost = 2.9
+
+		completion_reward = {
+			if = {
+				limit = {
+					NOT = {
+						has_country_flag = GER_schacht_compromise
+						NOT = { has_country_flag = GER_reichsbank_phase }
+					}
+				}
+				set_variable = { GER_mefo_max_rate = 1000 }
+			}
+
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = {
+				GER_eco_civ_build  = 0.04
+				tooltip = production_speed_industrial_complex_factor_tt
+			}
+
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_reichsbank_discount_tt
+
+			hidden_effect = {
+				set_temp_variable = { k = 2 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+				set_temp_variable = { k = 3 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+				set_temp_variable = { gain = 250 }
+				GER_gain = yes
+			}
+		}
+	}
+
+	focus = {
+		id = GER_prolongation_agreements
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_mefo_bills }
+		x = 4
+		y = 3
+		cost = 4.3
+
+		available = {
+			NOT = { 
+				has_country_flag = GER_reichsbank_phase
+			} 
+		}
+	
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				prioritize = { 66 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_prolongation_tt
+			hidden_effect = {
+				set_variable = { GER_mefo_interest = 1.02 }
+				# bills due in the next 3 months move to the back of the queue, interest-free
+				set_temp_variable = { moved = GER_mefo_due^0 }
+				add_to_temp_variable = { moved = GER_mefo_due^1 }
+				add_to_temp_variable = { moved = GER_mefo_due^2 }
+				set_variable = { GER_mefo_due^0 = 0 }
+				set_variable = { GER_mefo_due^1 = 0 }
+				set_variable = { GER_mefo_due^2 = 0 }
+				add_to_variable = { GER_mefo_due^11 = moved }
+				GER_update_mefo_display = yes
+			}
+		}
+	}
+
+	focus = {
+		id = GER_debt_consolidation
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_prolongation_agreements }
+		x = 5
+		y = 4
+		cost = 4.3
+
+		available = {
+			NOT = { 
+				has_country_flag = GER_reichsbank_phase
+			} 
+		}
+	
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 52 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_debt_consolidation_tt
+			hidden_effect = {
+				set_variable = { GER_rollover_inf_div = 400 }
+				subtract_from_variable = { GER_tax_per_civ = 2 }
+				for_loop_effect = { start = 0 end = 12 value = i multiply_variable = { GER_mefo_due^i = 0.85 } }
+				subtract_from_variable = { GER_inflation = 2 }
+				clamp_variable = { var = GER_inflation min = 0 max = 100 }
+				GER_update_mefo_display = yes
+			}
+		}
+	}
+
+	# --- the Schacht split ---
+	focus = {
+		id = GER_schachts_resignation
+		icon = GFX_focus_GER_schachts_resignation
+		prerequisite = { focus = GER_reichsbank_discount }
+		mutually_exclusive = { focus = GER_reichsbank_compromise }
+		x = 1
+		y = 4
+		cost = 0
+
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = schacht_event_tt
+				always = no
+			}
+		}
+	
+		completion_reward = {
+			custom_effect_tooltip = GER_mefo_stop_tt
+			hidden_effect = { set_country_flag = GER_mefo_stopped GER_end_mefo = yes }
+		}
+	}
+
+	focus = {
+		id = GER_reichsbank_compromise
+		icon = GFX_focus_GER_reichleiter_schacht
+		prerequisite = { focus = GER_reichsbank_discount }
+		mutually_exclusive = { focus = GER_schachts_resignation }
+		x = 3
+		y = 4
+		cost = 0
+
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = schacht_event_tt
+				always = no
+			}
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = GER_compromise_tt
+			hidden_effect = { 
+				set_country_flag = GER_schacht_compromise
+				set_variable = { GER_mefo_max_rate = 500 }
+				if = { limit = { check_variable = { GER_mefo_rate > 500 } } set_variable = { GER_mefo_rate = 500 } }
+			}
+		}
+	}
+
+	# historical path (longer)
+	focus = {
+		id = GER_delivery_bills
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_schachts_resignation }
+		x = 1
+		y = 5
+		cost = 2.9
+
+		completion_reward = {
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_mil_build = 0.03 tooltip = production_speed_arms_factory_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_delivery_bills_tt
+			hidden_effect = {
+				multiply_variable = { GER_rb_inf_rate = 0.8 }
+				set_temp_variable = { gain = 500 }
+				GER_gain = yes
+			}
+			# Lieferschatzanweisungen: lower Reichsbank inflation rate slightly
+		}
+	}
+
+	focus = {
+		id = GER_new_finance_plan
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_delivery_bills }
+		x = 1
+		y = 6
+		cost = 4.3
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 65 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_new_finance_plan_tt
+			hidden_effect = {
+				subtract_from_variable = { GER_tax_per_civ = 8 }
+				country_event = { id = GER_konzerne.303 days = 365 }
+				set_temp_variable = { gain = 1500 }
+				GER_gain = yes
+			}
+			# tax certificates: one-time treasury boost, tax per civ lowered for a while
+		}
+	}
+
+	focus = {
+		id = GER_reichsbank_law
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_new_finance_plan }
+		x = 1
+		y = 7
+		cost = 4.3
+
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				prioritize = { 59 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_reichsbank_law_tt
+			hidden_effect = {
+				set_variable = { GER_mefo_max_rate = 1250 }
+				GER_update_mefo_display = yes
+			}
+			# 1939 Reichsbank law: unlock 1250M step in Reichsbank phase
+		}
+	}
+
+	# compromise path (shorter, converges earlier)
+	focus = {
+		id = GER_schachts_conditions
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = GER_reichsbank_compromise }
+		x = 3
+		y = 5
+		cost = 2.9
+
+		available = { 
+			NOT = { 
+				has_country_flag = GER_schacht_left 
+			} 
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = GER_schachts_conditions_tt
+			hidden_effect = {
+				set_country_flag = GER_schacht_conditions_active
+				subtract_from_variable = { GER_inflation_decay = 0.03 }		# faster cooling while he stays
+				for_loop_effect = {
+					start = 1
+					end = 5
+					value = gk
+					set_temp_variable = { k = gk }
+					set_temp_variable = { amount = -10 }
+					GER_add_grievance = yes
+				}
+			}
+			# Schacht's balanced budget: faster inflation decay while he stays
+		}
+	}
+
+	focus = {
+		id = GER_export_drive
+		icon = GFX_focus_GER_export_drive
+		prerequisite = { focus = GER_schachts_conditions }
+		x = 3
+		y = 6
+		cost = 2.9
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 55 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { 
+				GER_trade_boost = 2
+				tooltip = resource_trade_cost_bonus_per_factory_tt
+			}
+			add_to_variable = { GER_eco_resources = -0.05 tooltip = production_lack_of_resource_penalty_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_export_drive_tt
+			hidden_effect = {
+				add_to_variable = { GER_tax_per_civ = 3 }
+			}
+		}
+	}
+
+	focus = {
+		id = GER_silent_financing
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_reichsbank_law focus = GER_export_drive }
+		available = { has_war = yes }
+		x = 2
+		y = 8
+		cost = 5
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 54 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { 
+					type = arms_factory 
+					level = 2
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_silent_financing_tt
+			hidden_effect = {
+				multiply_variable = { GER_rb_inf_rate = 0.75 }
+				subtract_from_variable = { GER_inflation = 3 }
+				clamp_variable = { var = GER_inflation min = 0 max = 100 }
+				GER_update_mefo_display = yes
+			}
+			# savings absorb war debt: Reichsbank inflation per RM reduced
+		}
+	}
+
+	###########################################################
+	# PRICES & TAXES
+	###########################################################
+	focus = {
+		id = GER_price_commissioner
+		icon = GFX_focus_generic_economic_recovery
+		prerequisite = { focus = GER_defence_economy }
+		x = 8
+		y = 2
+		cost = 2.9
+
+		completion_reward = {
+			add_stability = 0.025
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				prioritize = { 60 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 2
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_price_commissioner_tt
+			hidden_effect = {
+				set_variable = { GER_cartel_inf_div = 75 }
+				subtract_from_variable = { GER_inflation = 3 }
+				clamp_variable = { var = GER_inflation min = 0 max = 100 }
+				GER_update_mefo_display = yes
+			}
+			# Reich Commissioner for Price Formation
+		}
+	}
+
+	focus = {
+		id = GER_price_stop_decree
+		icon = GFX_focus_generic_price_controls
+		prerequisite = { focus = GER_price_commissioner }
+		x = 7
+		y = 3
+		cost = 4.4
+
+		completion_reward = {
+			add_stability = 0.03
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				prioritize = { 53 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 1
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_price_stop_tt
+			hidden_effect = { 
+				set_variable = { GER_inflation_penalty_rate = -0.0025 }
+				add_to_variable = { GER_inflation_decay = 0.02 }
+				GER_update_mefo_display = yes
+			}
+			# DOWNSIDE (to build): slower inflation decay
+		}
+	}
+
+	focus = {
+		id = GER_tax_adjustment_law
+		icon = GFX_focus_RAJ_special_economic_zones
+		prerequisite = { focus = GER_price_commissioner }
+		x = 9
+		y = 3
+		cost = 5
+
+		completion_reward = {
+			add_stability = -0.02
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				prioritize = { 64 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 2
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_tax_adjustment_tt
+			hidden_effect = { add_to_variable = { GER_tax_per_civ = 4 } set_temp_variable = { gain = 300 } GER_gain = yes }
+			# tax per civ +
+		}
+	}
+
+	focus = {
+		id = GER_corporate_tax_increase
+		icon = GFX_focus_INS_economic_integration
+		prerequisite = { focus = GER_tax_adjustment_law }
+		x = 9
+		y = 4
+
+		cost = 5
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 57 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 2
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_corporate_tax_tt
+			hidden_effect = {
+				set_variable = { GER_audit_mult = 3 }
+				add_to_variable = { GER_tax_per_civ = 4 }
+				for_loop_effect = {
+					start = 1
+					end = 5
+					value = gk
+					set_temp_variable = { k = gk }
+					set_temp_variable = { amount = 20 }
+					GER_add_grievance = yes
+				}
+			}
+			# tax per civ ++, Konzerne grievance +
+		}
+	}
+
+	focus = {
+		id = GER_wage_stop
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = GER_price_stop_decree }
+		x = 7
+		y = 4
+
+		cost = 5
+		completion_reward = {
+			add_stability = -0.05
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				prioritize = { 57 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { 
+					type = industrial_complex 
+					level = 2
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_wage_stop_tt
+			hidden_effect = { 
+				for_loop_effect = {
+					start = 1
+					end = 5
+					value = gk
+					set_temp_variable = { k = gk }
+					set_temp_variable = { amount = -5 }
+					GER_add_grievance = yes
+				}
+				subtract_from_variable = { GER_inflation_decay = 0.02 } }
+			# faster inflation decay, stability -
+		}
+	}
+
+	focus = {
+		id = GER_rationing
+		icon = GFX_focus_SWE_rations
+		prerequisite = { focus = GER_wage_stop }
+		available = { has_war = yes }
+		x = 7
+		y = 5
+		cost = 5
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 51 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { 
+					type = arms_factory 
+					level = 2
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_cg = -0.04 tooltip = consumer_goods_expected_value_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_rationing_tt
+			hidden_effect = {
+				subtract_from_variable = { GER_inflation_decay = 0.01 }
+				subtract_from_variable = { GER_tax_per_civ = 2 }
+			}
+			# consumer goods -, tax per civ - (less to buy)
+		}
+	}
+
+	focus = {
+		id = GER_war_economy_decree
+		icon = GFX_focus_GER_integration_of_puppet_economies
+		prerequisite = { focus = GER_rationing }
+		prerequisite = { focus = GER_corporate_tax_increase }
+		x = 8
+		y = 6
+		cost = 5
+
+		completion_reward = {
+			add_stability = -0.1
+			custom_effect_tooltip = generic_skip_one_line_tt
+			random_owned_controlled_state = {
+				prioritize = { 55 }
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = { 
+					type = arms_factory 
+					level = 3
+					instant_build = yes 
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_war_economy_tt
+			hidden_effect = { add_to_variable = { GER_tax_per_civ = 6 } }
+			# war tax surcharges: tax per civ ++, stability -
+		}
+	}
+
+	###########################################################
+	# FOUR YEAR PLAN (Konzerne)
+	###########################################################
+	focus = {
+		id = GER_the_four_year_plan
+		icon = GFX_focus_GER_the_four_year_plan
+		alternate_icon = GFX_focus_GER_the_four_year_plan_historical
+		prerequisite = { focus = GER_defence_economy}
+		x = 13
+		y = 2
+		cost = 5
+
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 64
+						state = 55
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = {
+				GER_eco_build_speed = 0.03
+				tooltip = production_speed_buildings_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_tech_bonus = {
+				name = GER_the_four_year_plan
+				bonus = 1
+				uses = 1
+				category = industry
+			}
+		}
+	}
+
+	focus = {
+		id = GER_reich_research_council
+		icon = GFX_goal_generic_scientific_exchange
+		prerequisite = { focus = GER_defence_economy }
+		x = 16
+		y = 2
+		cost = 5
+		completion_reward = {
+			add_research_slot = 1
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_research_council_tt
+			hidden_effect = {
+				set_temp_variable = { k = 4 } set_temp_variable = { amount = -10 } GER_add_grievance = yes
+				set_temp_variable = { k = 3 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+			}
+		}
+	}
+
+	focus = {
+		id = GER_reichswerke
+		icon = GFX_focus_GER_reichswerke
+		prerequisite = { focus = GER_the_four_year_plan }
+		x = 11
+		y = 3
+		cost = 5
+
+		completion_reward = {
+			set_country_flag = GER_reichswerke_unlocked
+			random_owned_controlled_state = {
+				prioritize = { 64 }		# Berlin HQ
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_reichswerke_tt
+			hidden_effect = {
+				set_temp_variable = { cr = 3 } set_temp_variable = { pk = 5 } set_temp_variable = { need = 5 }
+				GER_give_share = yes
+				set_temp_variable = { cr = 4 } set_temp_variable = { pk = 5 } set_temp_variable = { need = 5 }
+				GER_give_share = yes
+				set_temp_variable = { k = 1 } set_temp_variable = { amount = 5 } GER_add_grievance = yes
+				set_temp_variable = { k = 2 } set_temp_variable = { amount = 5 } GER_add_grievance = yes
+				GER_recalc_all = yes
+			}
+			# unlock Reichswerke takeovers
+		}
+	}
+
+	focus = {
+		id = GER_synthetic_fuel
+		icon = GFX_focus_GER_subsidize_hoesch_benzin
+		prerequisite = { focus = GER_the_four_year_plan }
+		x = 13
+		y = 3
+		cost = 5
+
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = GER_fuel_money_tt
+				check_variable = { GER_treasury > 999 }
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { check_variable = { region_id = 4 } check_variable = { building_level@synthetic_refinery < 2 } }		# Leuna
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = synthetic_refinery level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_refinery = 0.05 tooltip = production_speed_synthetic_refinery_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_synthetic_fuel_tt
+			hidden_effect = {
+				set_temp_variable = { cr = 4 } set_temp_variable = { pk = 3 } set_temp_variable = { need = 10 }
+				GER_give_share = yes
+				set_temp_variable = { cost = 1000 } GER_spend = yes
+				set_temp_variable = { k = 3 } set_temp_variable = { amount = -10 } GER_add_grievance = yes
+				GER_recalc_all = yes
+			}
+			# IG Farben contract, costs treasury
+		}
+	}
+
+	focus = {
+		id = GER_steel_quotas
+		icon = GFX_focus_generic_central_planning
+		prerequisite = { focus = GER_the_four_year_plan }
+		x = 15
+		y = 3
+		cost = 5
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { check_variable = { region_id = 1 } }		# Ruhr
+				add_resource = { type = steel amount = 20 }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_resources = -0.05 tooltip = production_lack_of_resource_penalty_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_steel_quotas_tt
+			hidden_effect = {
+				set_temp_variable = { cr = 1 } set_temp_variable = { pk = 1 } set_temp_variable = { need = 5 }
+				GER_give_share = yes
+				set_temp_variable = { cr = 1 } set_temp_variable = { pk = 2 } set_temp_variable = { need = 5 }
+				GER_give_share = yes
+				set_temp_variable = { k = 1 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+				set_temp_variable = { k = 2 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+				set_variable = { GER_konzern_cd^1 = 0 }
+				set_variable = { GER_konzern_cd^2 = 0 }
+				GER_recalc_all = yes
+			}
+			# Krupp / VS shares +
+		}
+	}
+
+	focus = {
+		id = GER_autarky
+		icon = GFX_focus_GER_autarky_ambitions
+		prerequisite = { focus = GER_steel_quotas }
+		x = 15
+		y = 4
+		cost = 5
+	
+		completion_reward = {
+			add_stability = -0.02
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_resource_efficiency = 0.1 tooltip = local_resources_factor_tt }
+			add_to_variable = { GER_eco_resources = -0.1 tooltip = production_lack_of_resource_penalty_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_autarky_tt
+			hidden_effect = {
+				set_temp_variable = { k = 3 } set_temp_variable = { amount = -10 } GER_add_grievance = yes
+			}
+		}
+	}
+
+	focus = {
+		id = GER_salzgitter_ore
+		icon = GFX_focus_generic_reorient_production
+		prerequisite = { focus = GER_reichswerke }
+		x = 11
+		y = 4
+		cost = 5
+
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = GER_salzgitter_money_tt
+				check_variable = { GER_treasury > 999 }
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { check_variable = { region_id = 3 } }
+				prioritize = { 59 }		# Lower Saxony
+				add_resource = { type = steel amount = 16 }
+				add_resource = { type = tungsten amount = 10 }
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_salzgitter_tt
+			hidden_effect = {
+				set_temp_variable = { cr = 3 } set_temp_variable = { pk = 5 } set_temp_variable = { need = 15 }
+				GER_give_share = yes
+				set_temp_variable = { cost = 1000 } GER_spend = yes
+				set_temp_variable = { k = 2 } set_temp_variable = { amount = 5 } GER_add_grievance = yes
+				GER_recalc_all = yes
+			}
+			# Reichswerke share in Northern Germany +
+		}
+	}
+
+	focus = {
+		id = GER_buna_rubber
+		icon = GFX_focus_generic_rubber
+		prerequisite = { focus = GER_synthetic_fuel }
+		x = 13
+		y = 4
+		cost = 5
+
+		available = { 
+			custom_trigger_tooltip = {
+				tooltip = GER_buna_money_tt
+				check_variable = { GER_treasury > 749 }
+			}
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				limit = { check_variable = { region_id = 4 } }		# Schkopau
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			modify_building_resources = { building = synthetic_refinery resource = rubber amount = 1 }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_buna_tt
+			hidden_effect = {
+				set_temp_variable = { cr = 4 } set_temp_variable = { pk = 3 } set_temp_variable = { need = 5 }
+				GER_give_share = yes
+				set_temp_variable = { cost = 750 } GER_spend = yes
+				GER_recalc_all = yes
+			}
+			# IG Farben share +, costs treasury
+		}
+	}
+
+	focus = {
+		id = GER_alpine_montan
+		icon = GFX_focus_GER_alpine_montan
+		prerequisite = { focus = GER_salzgitter_ore }
+		x = 11
+		y = 5
+		cost = 5
+
+		available = { owns_state = 4 }	# Vienna region (Austria annexed)
+
+		completion_reward = {
+			976 = {
+				add_resource = { type = steel amount = 18 }
+				add_resource = { type = chromium amount = 10 }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_resource_efficiency = 0.04 tooltip = local_resources_factor_tt }
+			add_to_variable = { GER_eco_resources = -0.05 tooltip = production_lack_of_resource_penalty_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_alpine_montan_tt
+			hidden_effect = {
+				set_temp_variable = { k = 1 } set_temp_variable = { amount = 5 } GER_add_grievance = yes
+				set_temp_variable = { k = 2 } set_temp_variable = { amount = 5 } GER_add_grievance = yes
+				set_variable = { GER_konzern_cd^5 = 0 }
+			}
+			# Reichswerke takes over Austrian heavy industry
+		}
+	}
+
+	focus = {
+		id = GER_armaments_ministry
+		icon = GFX_focus_generic_mass_production
+		prerequisite = { focus = GER_buna_rubber }
+		prerequisite = { focus = GER_steel_quotas }
+		x = 14
+		y = 5
+		cost = 5
+
+		completion_reward = {
+			every_owned_state = {
+				limit = {
+					is_core_of = GER
+					free_building_slots = { building = arms_factory size > 0 include_locked = yes }
+				}
+				random_select_amount = 3
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_output = 0.05 tooltip = industrial_capacity_factory_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_armaments_ministry_tt
+			hidden_effect = {
+				# every Konzern lock -90 days (never below 0)
+				for_loop_effect = {
+					start = 1
+					end = 6
+					value = ack
+					subtract_from_variable = { GER_konzern_cd^ack = 45 }
+					if = { limit = { check_variable = { GER_konzern_cd^ack < 0 } } set_variable = { GER_konzern_cd^ack = 0 } }
+				}
+				GER_update_action_frames = yes
+			}
+			# Todt's ministry
+		}
+	}
+
+	focus = {
+		id = GER_central_planning
+		icon = GFX_focus_GER_central_planning
+		prerequisite = { focus = GER_armaments_ministry focus = GER_alpine_montan }
+		x = 12
+		y = 6
+		cost = 5
+
+		available = {
+			has_war = yes
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_max_eff = 0.03 tooltip = production_factory_max_efficiency_factor_tt }
+			add_to_variable = { GER_eco_output = 0.03 tooltip = industrial_capacity_factory_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_central_planning_tt
+			hidden_effect = {
+				set_variable = { GER_grievance_decay = 4 }
+				set_variable = { GER_lock_mult = 0.85 }
+			}
+			# Speer's Central Planning
+		}
+	}
+
+	###########################################################
+	# CONQUEST ECONOMY
+	###########################################################
+	focus = {
+		id = GER_clearing_agreements
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_defence_economy }
+		x = 18
+		y = 2
+		cost = 5
+		completion_reward = {
+			HUN = {
+				add_ideas = HUN_cheap_trade
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			ROM = {
+				add_ideas = ROM_cheap_trade
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			BUL = {
+				add_ideas = BUL_cheap_trade
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_modify_economy_modifier_tt
+			add_to_variable = { GER_eco_resources = -0.05 tooltip = production_lack_of_resource_penalty_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_clearing_tt
+			hidden_effect = {
+				set_temp_variable = { k = 3 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+				set_temp_variable = { k = 4 } set_temp_variable = { amount = -5 } GER_add_grievance = yes
+				force_update_dynamic_modifier = yes
+			}
+			# bilateral clearing with southeast Europe: imports on credit
+		}
+	}
+
+	focus = {
+		id = GER_austrian_gold
+		icon = GFX_focus_AUS_economic_resuscitation
+		prerequisite = { focus = GER_clearing_agreements }
+		available = { owns_state = 4 }
+		x = 18
+		y = 3
+		cost = 2.9
+
+		completion_reward = {
+			add_timed_idea = { idea = GER_austrian_gold_idea days = 180 }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			4 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_austrian_gold_tt
+			hidden_effect = { set_temp_variable = { gain = 1000 } GER_gain = yes }
+			# one-time treasury boost
+		}
+	}
+
+	focus = {
+		id = GER_czech_gold
+		icon = GFX_focus_GER_czech_gold
+		prerequisite = { focus = GER_austrian_gold }
+		available = { owns_state = 9 }	# Bohemia
+		x = 18
+		y = 4
+		cost = 2.9
+
+		completion_reward = {
+			add_timed_idea = { idea = GER_czech_gold_idea days = 180 }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			9 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = GER_czech_gold_tt
+			hidden_effect = { set_temp_variable = { gain = 750 } GER_gain = yes }
+			# one-time treasury boost, Skoda asset allocation
+		}
+	}
+
+	focus = {
+		id = GER_plunder_poland
+		icon = GFX_focus_GER_plunder_poland
+		prerequisite = { focus = GER_czech_gold }
+		x = 18
+		y = 5
+		cost = 5
+
+		available = { POL = { OR = { has_capitulated = yes exists = no } } }
+
+		completion_reward = {
+			custom_effect_tooltip = GER_plunder_poland_tt
+			hidden_effect = {
+				every_state = {
+					limit = { is_core_of = POL is_controlled_by = GER NOT = { is_core_of = GER } }
+					set_state_flag = GER_plunder_src
+					add_compliance = 40
+					add_resistance = 25
+				}
+				set_temp_variable = { moves = 4 }
+				set_temp_variable = { gain = 500 }
+				set_temp_variable = { d_out = 0.03 }
+				set_temp_variable = { d_gain = 0.03 }
+				set_temp_variable = { d_res = 0.03 }
+				set_temp_variable = { d_comp = -0.03 }
+				set_temp_variable = { d_pp = -0.05 }
+				GER_plunder = yes
+			}
+			# one-time treasury boost, Polish industry allocation
+		}
+	}
+
+	focus = {
+		id = GER_plunder_nordics
+		icon = GFX_focus_GER_operation_wesserubung
+		prerequisite = { focus = GER_plunder_poland }
+		available = {
+			DEN = { OR = { has_capitulated = yes exists = no } }
+			NOR = { OR = { has_capitulated = yes exists = no } }
+		}
+		x = 17
+		y = 6
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = GER_plunder_nordics_tt
+			hidden_effect = {
+				every_state = {
+					limit = { OR = { is_core_of = DEN is_core_of = NOR } is_controlled_by = GER NOT = { is_core_of = GER } }
+					set_state_flag = GER_plunder_src
+					add_compliance = 50
+					add_resistance = 20
+				}
+				set_temp_variable = { moves = 3 }
+				set_temp_variable = { gain = 750 }
+				set_temp_variable = { d_out = 0.02 }
+				set_temp_variable = { d_gain = 0.02 }
+				set_temp_variable = { d_res = 0.02 }
+				set_temp_variable = { d_comp = -0.02 }
+				set_temp_variable = { d_pp = -0.05 }
+				GER_plunder = yes
+			}
+			# one-time treasury boost, Norwegian ore/aluminium
+		}
+	}
+
+	focus = {
+		id = GER_plunder_benelux
+		icon = GFX_focus_GER_plunder_benelux
+		prerequisite = { focus = GER_plunder_poland }
+		available = {
+			HOL = { OR = { has_capitulated = yes exists = no } }
+			BEL = { OR = { has_capitulated = yes exists = no } }
+		}
+		x = 19
+		y = 6
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = GER_plunder_benelux_tt
+			hidden_effect = {
+				every_state = {
+					limit = { OR = { is_core_of = HOL is_core_of = BEL } is_controlled_by = GER NOT = { is_core_of = GER } }
+					set_state_flag = GER_plunder_src
+					add_compliance = 45
+					add_resistance = 25
+				}
+				set_temp_variable = { moves = 6 }
+				set_temp_variable = { gain = 2000 }
+				set_temp_variable = { d_out = 0.04 }
+				set_temp_variable = { d_gain = 0.03 }
+				set_temp_variable = { d_res = 0.03 }
+				set_temp_variable = { d_comp = -0.03 }
+				set_temp_variable = { d_pp = -0.05 }
+				GER_plunder = yes
+			}
+			# one-time treasury boost, Belgian/Dutch gold and industry
+		}
+	}
+
+	focus = {
+		id = GER_plunder_france
+		icon = GFX_focus_GER_plunder_france
+		prerequisite = { focus = GER_plunder_benelux }
+		prerequisite = { focus = GER_plunder_nordics }
+		available = { FRA = { has_capitulated = yes } }
+		x = 18
+		y = 7
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = GER_plunder_france_tt
+			hidden_effect = {
+				every_state = {
+					limit = { is_core_of = FRA is_controlled_by = GER NOT = { is_core_of = GER } }
+					set_state_flag = GER_plunder_src
+					add_compliance = 35
+					add_resistance = 30
+				}
+				set_temp_variable = { moves = 8 }
+				set_temp_variable = { gain = 2000 }
+				set_temp_variable = { d_out = 0.06 }
+				set_temp_variable = { d_gain = 0.04 }
+				set_temp_variable = { d_res = 0.05 }
+				set_temp_variable = { d_comp = -0.05 }
+				set_temp_variable = { d_pp = -0.1 }
+				GER_plunder = yes
+			}
+			# one-time treasury boost, French industry allocation
+		}
+	}
+
+	focus = {
+		id = GER_occupation_costs
+		icon = GFX_goal_generic_occupy_states_ongoing_war
+		prerequisite = { focus = GER_plunder_france }
+		x = 18
+		y = 8
+		cost = 5
+		completion_reward = {
+			custom_effect_tooltip = GER_occupation_costs_tt
+			hidden_effect = {
+				set_country_flag = GER_occupation_costs
+				every_state = {
+					limit = { is_core_of = FRA is_controlled_by = GER }
+					add_compliance = 10
+				}
+			}
+			# monthly treasury income from France
+		}
+	}
+
+	focus = {
+		id = GER_plunder_balkans
+		icon = GFX_focus_GER_plunder_balkans
+		prerequisite = { focus = GER_plunder_poland }
+		x = 21
+		y = 6
+		cost = 5
+
+		available = {
+			YUG = { OR = { has_capitulated = yes exists = no } }
+			GRE = { OR = { has_capitulated = yes exists = no } }
+		}
+
+		completion_reward = {
+			custom_effect_tooltip = GER_plunder_balkans_tt
+			hidden_effect = {
+				every_state = {
+					limit = { OR = { is_core_of = YUG is_core_of = GRE } is_controlled_by = GER NOT = { is_core_of = GER } }
+					set_state_flag = GER_plunder_src
+					add_compliance = 30
+					add_resistance = 30
+				}
+				set_temp_variable = { moves = 3 }
+				set_temp_variable = { gain = 500 }
+				set_temp_variable = { d_out = 0.02 }
+				set_temp_variable = { d_gain = 0.02 }
+				set_temp_variable = { d_res = 0.04 }
+				set_temp_variable = { d_comp = -0.03 }
+				set_temp_variable = { d_pp = -0.05 }
+				GER_plunder = yes
+			}
+			# one-time treasury boost, Yugoslav copper/bauxite
+		}
+	}
+
+	focus = {
+		id = GER_grossraumwirtschaft
+		icon = GFX_goal_generic_trade
+		prerequisite = { focus = GER_occupation_costs }
+		prerequisite = { focus = GER_plunder_balkans }
+		x = 19
+		y = 9
+		cost = 10
+		completion_reward = {
+			custom_effect_tooltip = GER_grossraum_tt
+			hidden_effect = {
+				# conquest drawbacks halved
+				multiply_variable = { GER_conq_res = 0.5 }
+				multiply_variable = { GER_conq_comp = 0.5 }
+				multiply_variable = { GER_conq_pp = 0.5 }
+				# occupied regions 12-21: tier +50 (max 600)
+				for_loop_effect = {
+					start = 12
+					end = 22
+					value = gr
+					add_to_variable = { GER_region_tier^gr = 50 }
+					if = { limit = { check_variable = { GER_region_tier^gr > 600 } } set_variable = { GER_region_tier^gr = 600 } }
+				}
+				force_update_dynamic_modifier = yes
+				GER_recalc_all = yes
+			}
+			# occupied industry feeds the Konzerne
 		}
 	}
 }

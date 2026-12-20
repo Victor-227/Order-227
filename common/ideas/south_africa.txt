@@ -913,7 +913,7 @@ ideas = {
 
 	industrial_output = {
 
-		aioc_1 = {
+		aioc_2 = {
 			name = "AIOC"
 			picture = aioc 
 
@@ -922,7 +922,7 @@ ideas = {
 			}
 
 			available  = {
-				has_completed_focus  = SAF_Foreign_experts
+				has_completed_focus = SAF_Foreign_experts
 			}
 
 			traits = { SAF_industrial_conglomerate }
@@ -943,9 +943,9 @@ ideas = {
 		}
 	}
 
-	industrial_theorist = { 
+	industrial_theorist = {
 
-		ENG_leslie_hore_belisha = {
+		SAF_leslie_hore_belisha = {
 			name = ENG_leslie_hore_belisha
 
 			allowed = {
@@ -957,7 +957,7 @@ ideas = {
 			}
 		}
 
-		ENG_maxwell_aitken = {
+		SAF_maxwell_aitken = {
 			name = ENG_maxwell_aitken
 
 			allowed = {
