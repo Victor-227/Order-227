@@ -640,7 +640,7 @@ characters={
 	}
 
 		CAN_truck_freak ={
-		name= CAN_truck_freak
+		name= CAN_john_murchie
 		portraits={
 			army={
 				small="GFX_idea_CAN_john_murchie" #small="GFX_idea_generic_army_europe_2"
@@ -648,9 +648,9 @@ characters={
 		}
 		advisor={
 			slot = high_command
-			idea_token = CAN_john_murchie
+			idea_token = CAN_truck_freak
 			ledger = army
-			visible = {allways = yes }
+			visible = { always = yes }
 			allowed = {
                has_completed_focus = CAN_motorized
 				original_tag = CAN
@@ -945,23 +945,67 @@ characters={
 		name=CAN_c_d_howe
 		portraits={
 			army={
-				small="GFX_idea_CAN_c_d_howe" #small="GFX_idea_generic_political_advisor_europe_3"
+				small="GFX_idea_CAN_c_d_howe_industrial_theorist" #small="GFX_idea_generic_political_advisor_europe_3"
 			}
 		}
 		advisor={
 			slot = political_advisor
-			idea_token = CAN_c_d_howe
+			idea_token = CAN_c_d_howe_industrial_theorist
 			cost = 50.000
 			allowed = {
 				original_tag = CAN
 				has_dlc = "Together for Victory"
 			}
-			available = {
-				has_completed_focus = CAN_crown_corporations 
-			}
 			traits = {
 				captain_of_industry 
 			}
+		}
+	}
+
+	CAN_Guy_Simmonds={
+		name=CAN_Guy_Simmonds
+		portraits={
+			army={
+				large=GFX_Portrait_Europe_Generic_1
+				small=GFX_Portrait_Europe_Generic_1_small
+			}
+		}
+		corps_commander={
+			traits={ infantry_leader }
+			skill=3
+			attack_skill=4
+			defense_skill=3
+			planning_skill=3
+			logistics_skill=3
+			legacy_id=-1
+		}
+	}
+
+	CAN_hh_stevens={
+		name=CAN_hh_stevens
+		portraits={
+			civilian={
+				large=GFX_Portrait_Europe_Generic_1
+			}
+		}
+		country_leader={
+			ideology=conservatism
+			expire="1965.1.1.1"
+			id=-1
+		}
+	}
+
+	CAN_william_aberhart={
+		name=CAN_william_aberhart
+		portraits={
+			civilian={
+				large=GFX_Portrait_Europe_Generic_2
+			}
+		}
+		country_leader={
+			ideology=populism
+			expire="1965.1.1.1"
+			id=-1
 		}
 	}
 

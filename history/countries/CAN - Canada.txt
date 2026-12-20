@@ -1,4 +1,4 @@
-﻿capital = 276
+capital = 276
 set_oob = "CAN_1936"
 if = {
 	limit = { has_dlc = "Man the Guns" }
@@ -123,9 +123,6 @@ if = {
 	add_to_tech_sharing_group = commonwealth_research
 }
 
-add_dynamic_modifier = { modifier = CAN_armed_forces_of_canada }
-force_update_dynamic_modifier = yes
-
 
 
 
@@ -144,7 +141,7 @@ set_popularities = {
 }
 
 set_convoys = 100
-set_stability = 0.75
+set_stability = 0.50
 
 ### VARIANTS ###
 # 1936 Start #
@@ -232,7 +229,14 @@ Set_variable = {Can_production_speed_infrastructure_factor = 0.05}
 Set_variable = {Can_resource_gain_efficiency = 0.00}
 Set_variable = {Can_extra_trade_to_overlord_factor = 0.50}
 Set_variable = {Can_stability_factor = -0.50}
+Set_variable = {Can_war_support_factor = 0.00}
 Set_variable = {Can_local_building_slots_factor = 0.00}
+Set_variable = {Can_min_export = 0.00}
+Set_variable = {Can_global_building_slots_factor = 0.00}
+Set_variable = {Can_democratic_drift = 0.00}
+Set_variable = {Can_communism_drift = 0.00}
+Set_variable = {Can_fascism_drift = 0.00}
+Set_variable = {Can_foreign_subversive_activites = 0.00}
 
 # type the variables here
 Set_variable = { CAN_armed_forces_acclimatization_cold_climate_gain_factor = 0 }
@@ -761,3 +765,7 @@ Set_variable = { CAN_armed_forces_weekly_convoys_war_support = 0 }
 Set_variable = { CAN_armed_forces_weekly_manpower = 0 }
 Set_variable = { CAN_armed_forces_winter_attrition = 0 }
 Set_variable = { CAN_armed_forces_winter_attrition_factor = 0 }
+
+# Armed Forces of Canada spirit: added after all variables are initialized so it evaluates with defined values on day one.
+add_dynamic_modifier = { modifier = CAN_armed_forces_of_canada }
+force_update_dynamic_modifier = yes

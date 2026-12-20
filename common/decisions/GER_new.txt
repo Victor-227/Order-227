@@ -1,4 +1,13 @@
 GER_oberkommando_der_wehrmacht_dec_cat = {
+	GER_konzerne_tutorial = {
+		icon = generic_research		# swap
+		allowed = { original_tag = GER }
+		complete_effect = {
+			hidden_effect = { country_event = { id = GER_konzerne.400 } }
+		}
+		ai_will_do = { factor = 0 }
+	}
+
 	GER_fall_weiss = {
 		icon = GFX_decision_ger_reichskommissariats
 

@@ -2304,17 +2304,6 @@ characters = {
 				original_tag = GER
 			}
 			cost = 75 #as soon as the MEFO Bills are gone, so is Schacht
-			available = {
-				has_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
-				NOT = { has_government = communism }
-				GER_walther_funk = {
-					is_hired_as_advisor  = no 
-				}
-			}
-			visible = {
-				has_dynamic_modifier = { modifier = GER_mefo_bills_modifier }
-				NOT = { has_government = communism }
-			}
 			traits = {
 				GER_mefo_bills_architect 
 			}
@@ -2336,7 +2325,7 @@ characters = {
 					}
 				}
 			}
-		}		
+		}
 	}
 
 	GER_walther_funk = {
@@ -2354,19 +2343,7 @@ characters = {
 			}
 			available = {
 				NOT = {
-					has_idea = GER_hjalmar_schacht
-				}
-				GER_ludwig_erhard = {
-					is_hired_as_advisor = no
-				}
-			}
-			visible = {
-				has_government = fascism
-				NOT = {
-					OR = {
-						has_completed_focus = GER_oppose_hitler
-						has_completed_focus = GER_oppose_hitler_ww
-					}
+					has_character = GER_hjalmar_schacht
 				}
 			}
 			traits = {
@@ -2379,7 +2356,7 @@ characters = {
 					has_war = yes
 				}
 			}
-		}		
+		}
 	}
 
 	GER_joseph_goebbels = {

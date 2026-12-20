@@ -1,5 +1,4 @@
 capital = 3
-add_ideas= { ai_nation }
 recruit_character = SWI_federal_assembly
 set_politics = {
 	ruling_party = democratic
@@ -12,3 +11,4 @@ set_popularities = {
 	fascism = 2
 	communism = 2
 }
+add_ideas = ai_nation

@@ -1,16 +1,5 @@
 capital = 113
-add_ideas= {ai_nation}
-
-
-set_research_slots = 3
-
-
-
-set_convoys = 10
-
 recruit_character = IRE_Éamon_de_valera
-
-
 set_politics = {
 	ruling_party = democratic
 	last_election = "1933.1.24"
@@ -22,4 +11,4 @@ set_popularities = {
 	fascism = 1
 	communism = 1
 }
-
+add_ideas = ai_nation

@@ -84,6 +84,12 @@ on_actions = {
 					}
 				}
 
+				BLT = {
+					annex_country = {
+						target = SIA
+					}
+				}
+
 				every_state = {
 					limit = {
 						is_owned_by = BLT
@@ -121,20 +127,20 @@ on_actions = {
 	}
 
 
-	on_capitulation = {
-		effect = {
-			if = {
-				limit = {
-					FROM = { tag = GER }
-					NOT = { tag = FRA }
-				}
-				every_state = {
-					limit = {
-						is_core_of = ROOT
-					}
-					add_compliance = 50
-				}
-			}
-		}
-	}
+	#on_capitulation = {
+	#	effect = {
+	#		if = {
+	#			limit = {
+	#				FROM = { tag = GER }
+	#				NOT = { tag = FRA }
+	#			}
+	#			every_state = {
+	#				limit = {
+	#					is_core_of = ROOT
+	#				}
+	#				add_compliance = 50
+	#			}
+	#		}
+	#	}
+	#}
 }

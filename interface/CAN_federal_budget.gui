@@ -1,0 +1,345 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "CAN_federal_budget_window"
+		position = { x = 0 y = 0 }
+		size = { width = 500 height = 246 }
+		clipping = no
+
+		background = {
+			name = "CAN_fb_background"
+			quadTextureSprite = "GFX_tiled_window_transparent"
+			alwaystransparent = yes
+		}
+
+		# ---------------- HEADER ----------------
+		instantTextBoxType = {
+			name = "CAN_fb_title"
+			position = { x = 10 y = 6 }
+			font = "hoi_16b"
+			text = "CAN_fb_title"
+			format = left
+			maxWidth = 300
+			maxHeight = 22
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_session"
+			position = { x = 330 y = 7 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_session"
+			format = right
+			maxWidth = 160
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_summary"
+			position = { x = 10 y = 28 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_summary"
+			format = left
+			maxWidth = 480
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# ---------------- ROW 1: PUBLIC WORKS & RELIEF ----------------
+		instantTextBoxType = {
+			name = "CAN_fb_label_relief"
+			position = { x = 10 y = 60 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_label_relief"
+			format = left
+			maxWidth = 175
+			maxHeight = 20
+			pdx_tooltip = "CAN_fb_label_relief_tt"
+		}
+
+		buttonType = {
+			name = "CAN_fb_relief_sub"
+			position = { x = 195 y = 57 }
+			spriteType = "GFX_subtract_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_sub_tt"
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_val_relief"
+			position = { x = 220 y = 59 }
+			font = "hoi_16b"
+			text = "CAN_fb_val_relief"
+			format = center
+			maxWidth = 30
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "CAN_fb_relief_add"
+			position = { x = 254 y = 57 }
+			spriteType = "GFX_add_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_add_tt"
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_bg_relief"
+			position = { x = 295 y = 62 }
+			spriteType = "GFX_progress_bar_background"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_relief"
+			position = { x = 295 y = 62 }
+			spriteType = "GFX_efficiency_progressbar"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_frame_relief"
+			position = { x = 295 y = 62 }
+			spriteType = "GFX_efficiency_progressbar_frame"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_end_relief"
+			position = { x = 389 y = 61 }
+			spriteType = "GFX_progress_marker"
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_health_relief"
+			position = { x = 402 y = 60 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_health_relief"
+			format = left
+			maxWidth = 88
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# ---------------- ROW 2: HEAVY INDUSTRY & RAIL ----------------
+		instantTextBoxType = {
+			name = "CAN_fb_label_heavy"
+			position = { x = 10 y = 96 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_label_heavy"
+			format = left
+			maxWidth = 175
+			maxHeight = 20
+			pdx_tooltip = "CAN_fb_label_heavy_tt"
+		}
+
+		buttonType = {
+			name = "CAN_fb_heavy_sub"
+			position = { x = 195 y = 93 }
+			spriteType = "GFX_subtract_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_sub_tt"
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_val_heavy"
+			position = { x = 220 y = 95 }
+			font = "hoi_16b"
+			text = "CAN_fb_val_heavy"
+			format = center
+			maxWidth = 30
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "CAN_fb_heavy_add"
+			position = { x = 254 y = 93 }
+			spriteType = "GFX_add_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_add_tt"
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_bg_heavy"
+			position = { x = 295 y = 98 }
+			spriteType = "GFX_progress_bar_background"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_heavy"
+			position = { x = 295 y = 98 }
+			spriteType = "GFX_efficiency_progressbar"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_frame_heavy"
+			position = { x = 295 y = 98 }
+			spriteType = "GFX_efficiency_progressbar_frame"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_end_heavy"
+			position = { x = 389 y = 97 }
+			spriteType = "GFX_progress_marker"
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_health_heavy"
+			position = { x = 402 y = 96 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_health_heavy"
+			format = left
+			maxWidth = 88
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# ---------------- ROW 3: AGRARIAN & EXPORTS ----------------
+		instantTextBoxType = {
+			name = "CAN_fb_label_agrarian"
+			position = { x = 10 y = 132 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_label_agrarian"
+			format = left
+			maxWidth = 175
+			maxHeight = 20
+			pdx_tooltip = "CAN_fb_label_agrarian_tt"
+		}
+
+		buttonType = {
+			name = "CAN_fb_agrarian_sub"
+			position = { x = 195 y = 129 }
+			spriteType = "GFX_subtract_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_sub_tt"
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_val_agrarian"
+			position = { x = 220 y = 131 }
+			font = "hoi_16b"
+			text = "CAN_fb_val_agrarian"
+			format = center
+			maxWidth = 30
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "CAN_fb_agrarian_add"
+			position = { x = 254 y = 129 }
+			spriteType = "GFX_add_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_add_tt"
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_bg_agrarian"
+			position = { x = 295 y = 134 }
+			spriteType = "GFX_progress_bar_background"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_agrarian"
+			position = { x = 295 y = 134 }
+			spriteType = "GFX_efficiency_progressbar"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_frame_agrarian"
+			position = { x = 295 y = 134 }
+			spriteType = "GFX_efficiency_progressbar_frame"
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CAN_fb_bar_end_agrarian"
+			position = { x = 389 y = 133 }
+			spriteType = "GFX_progress_marker"
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_health_agrarian"
+			position = { x = 402 y = 132 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_health_agrarian"
+			format = left
+			maxWidth = 88
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# ---------------- ROW 4: BANKING & RESTRAINT ----------------
+		instantTextBoxType = {
+			name = "CAN_fb_label_restraint"
+			position = { x = 10 y = 168 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_label_restraint"
+			format = left
+			maxWidth = 175
+			maxHeight = 20
+			pdx_tooltip = "CAN_fb_label_restraint_tt"
+		}
+
+		buttonType = {
+			name = "CAN_fb_restraint_sub"
+			position = { x = 195 y = 165 }
+			spriteType = "GFX_subtract_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_sub_tt"
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_val_restraint"
+			position = { x = 220 y = 167 }
+			font = "hoi_16b"
+			text = "CAN_fb_val_restraint"
+			format = center
+			maxWidth = 30
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "CAN_fb_restraint_add"
+			position = { x = 254 y = 165 }
+			spriteType = "GFX_add_one"
+			clicksound = click_default
+			pdx_tooltip = "CAN_fb_add_tt"
+		}
+
+		instantTextBoxType = {
+			name = "CAN_fb_deficit_readout"
+			position = { x = 295 y = 168 }
+			font = "hoi_14mbs"
+			text = "CAN_fb_deficit_readout"
+			format = left
+			maxWidth = 195
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# ---------------- FOOTER ----------------
+		instantTextBoxType = {
+			name = "CAN_fb_footer"
+			position = { x = 10 y = 204 }
+			font = "hoi_12mbs"
+			text = "CAN_fb_footer"
+			format = left
+			maxWidth = 480
+			maxHeight = 32
+			alwaystransparent = yes
+		}
+	}
+}

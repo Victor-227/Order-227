@@ -17,7 +17,7 @@ ideas = {
 			modifier = {
 				stability_factor = 0.15
 				political_power_factor = 0.10
-				consumer_goods_factor = -0.05 
+				consumer_goods_expected_value = -0.05 
 			}
 		}
 
@@ -27,7 +27,7 @@ ideas = {
 			modifier = {
 				stability_factor = 0.25
 				political_power_factor = 0.30
-				consumer_goods_factor = -0.05 
+				consumer_goods_expected_value = -0.05 
 			}
 		}
 
@@ -51,7 +51,7 @@ ideas = {
 			picture = generic_pp_unity
 			allowed = { always = no }
 			modifier = {
-				consumer_goods_factor = -0.05
+				consumer_goods_expected_value = -0.05
 				production_speed_buildings_factor = 0.05
 			}
 		}
@@ -76,7 +76,7 @@ ideas = {
 			allowed = { always = no }
 			modifier = {
 				stability_factor = 0.05
-				consumer_goods_factor = -0.10
+				consumer_goods_expected_value = -0.10
 			}
 		}
 		CAN_aberhart_alberta_plan = {
@@ -227,7 +227,7 @@ ideas = {
 			picture = great_depression
 
 			equipment_bonus = {
-					lc_super_heavy_howitzer = {
+					super_heavy_artillery_equipment = {
 					build_cost_ic = -0.05
 					soft_attack = 0.10
 					breakthrough = 0.05
@@ -362,7 +362,7 @@ ideas = {
 				production_speed_buildings_factor = 0.05
 				production_cost_arms_factory_factor = -0.05
 				consumer_goods_expected_value = -0.05
-				production_efficiency_cap_factor = 0.1
+				production_factory_max_efficiency_factor = 0.1
 				
 			}
 		}
@@ -387,7 +387,7 @@ ideas = {
 				production_speed_buildings_factor = 0.05
 				production_cost_arms_factory_factor = -0.05
 				consumer_goods_expected_value = -0.025
-				production_efficiency_cap_factor = 0.05
+				production_factory_max_efficiency_factor = 0.05
 				
 			}
 		}
@@ -551,7 +551,7 @@ ideas = {
 			picture = great_depression
 
 			modifier = {
-				add_stability = -0,15
+				stability_factor = -0.15
 			}
 		}
 
@@ -830,6 +830,30 @@ ideas = {
 		}
 
 		CAN_the_plan = {
+
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				is_in_faction_with = ENG
+			}
+
+			removal_cost = -1
+
+			picture = generic_air_bonus
+            
+			equipment_bonus = {
+				armor = {
+					build_cost_ic = -0.05 instant = yes
+				}
+			}
+
+			
+		}
+
+
+				CAN_the_plan2 = {
 
 			allowed = {
 				always = no
@@ -1179,7 +1203,7 @@ ideas = {
 
 			modifier = {
 				consumer_goods_expected_value = -0.05
-				stability = 0.10
+				stability_factor = 0.10
 				industrial_capacity_factory = 0.05 
 			}
 		}
@@ -1223,7 +1247,7 @@ ideas = {
 
 			modifier = {
 				
-				consumer_goods_factor = -0.15
+				consumer_goods_expected_value = -0.15
 				
 			}
 		}
@@ -1324,24 +1348,101 @@ ideas = {
 			traits = { refinery_concern }
 		}
 
-		canadian_pacific_railway = {
+		CAN_shawinigan_water_power = {
 
-			picture = CAN_canadian_pacific_railway
+			picture = CAN_shawinigan_logo
 
 			allowed = {
 				original_tag = CAN
-				has_dlc = "Together for Victory"
 			}
 
 			available = {
-				has_completed_focus = CAN_canada_pacific_railway
+				has_completed_focus = CAN_rowell_sirois_commission
+				NOT = { has_country_flag = CAN_shawinigan_bankrupt }
+			}
+
+			research_bonus = {
+				electronics = 0.15
+			}
+
+			traits = { electronics_concern }
+
+			modifier = {
+				production_speed_buildings_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
+
+		CAN_cbc_radio_canada = {
+
+			picture = CAN_cbc_logo
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			available = {
+				has_country_flag = CAN_shawinigan_bankrupt
+			}
+
+			research_bonus = {
+				electronics = 0.10
+			}
+
+			traits = { electronics_concern }
+
+			modifier = {
+				production_speed_buildings_factor = 0.03
+			}
+		}
+
+		CAN_united_grain_growers = {
+
+			picture = CAN_ugg_logo
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			available = {
+				has_completed_focus = CAN_rowell_sirois_commission
+				NOT = { has_country_flag = CAN_ugg_bankrupt }
+			}
+
+			research_bonus = {
+				industry = 0.10
+				synth_resources = 0.10
+			}
+
+			traits = { industrial_concern }
+
+			modifier = {
+				consumer_goods_expected_value = -0.05
+				local_resources_factor = 0.10
+			}
+		}
+
+		CAN_canadian_wheat_board = {
+
+			picture = CAN_wheat_board_logo
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			available = {
+				has_country_flag = CAN_ugg_bankrupt
 			}
 
 			research_bonus = {
 				industry = 0.05
 			}
 
-			traits = { railway_company }
+			traits = { industrial_concern }
+
+			modifier = {
+				consumer_goods_expected_value = -0.02
+			}
 		}
 
 	}
@@ -1590,6 +1691,186 @@ ideas = {
 			#make this company give 5% more output and less resource needs for production 
 		}
 
+		canadian_pacific_railway = {
+
+			picture = CAN_cpr_logo
+
+			allowed = {
+				original_tag = CAN
+				has_dlc = "Together for Victory"
+			}
+
+			available = {
+				NOT = { has_country_flag = CAN_cpr_bankrupt }
+				OR = {
+					has_completed_focus = CAN_canada_pacific_railway
+					has_completed_focus = CAN_rowell_sirois_commission
+				}
+			}
+
+			research_bonus = {
+				industry = 0.10
+			}
+
+			traits = { railway_company }
+
+			modifier = {
+				production_speed_infrastructure_factor = 0.10
+				production_speed_arms_factory_factor = 0.05
+			}
+		}
+
+		CAN_canadian_national_railways = {
+
+			picture = CAN_cnr_logo
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			available = {
+				has_country_flag = CAN_cpr_bankrupt
+			}
+
+			research_bonus = {
+				industry = 0.05
+			}
+
+			traits = { generic_industrial_conglomerate }
+
+			modifier = {
+				production_speed_infrastructure_factor = 0.05
+				production_speed_rail_way_factor = 0.10
+			}
+		}
+
+		CAN_bank_of_montreal = {
+
+			picture = CAN_bom_logo
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			available = {
+				has_completed_focus = CAN_rowell_sirois_commission
+				NOT = { has_country_flag = CAN_bom_bankrupt }
+			}
+
+			research_bonus = {
+				industry = 0.10
+			}
+
+			traits = { generic_industrial_conglomerate }
+
+			modifier = {
+				consumer_goods_expected_value = -0.05
+				political_power_factor = 0.10
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+
+		CAN_nationalized_bank_of_canada = {
+
+			picture = CAN_boc_logo
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			available = {
+				has_country_flag = CAN_bom_bankrupt
+			}
+
+			research_bonus = {
+				industry = 0.05
+			}
+
+			traits = { central_bank }
+
+			modifier = {
+				consumer_goods_expected_value = -0.02
+			}
+		}
+
+		CAN_armaments_production_board = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_production_bonus
+
+			modifier = {
+				production_speed_arms_factory_factor = 0.10
+				production_speed_industrial_complex_factor = 0.05
+			}
+		}
+
+		CAN_young_economists = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_pp_unity_bonus
+
+			modifier = {
+				production_factory_efficiency_gain_factor = 0.05
+				stability_factor = 0.05
+				consumer_goods_expected_value = -0.025
+			}
+		}
+
+		CAN_debt_management_agency = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = great_depression
+
+			modifier = {
+				industrial_capacity_factory = 0.05
+				production_factory_efficiency_gain_factor = 0.025
+			}
+		}
+
+		CAN_rowell_sirois_recovery = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = great_depression
+
+			modifier = {
+				consumer_goods_expected_value = -0.05
+				industrial_capacity_factory = 0.10
+				production_speed_buildings_factor = 0.10
+				stability_factor = 0.05
+			}
+		}
 	}
 
 
@@ -1603,13 +1884,6 @@ ideas = {
 				original_tag = CAN
 			}
 
-			visible = {
-				has_completed_focus = CAN_new_deal_1
-			}
-
-			available = {
-				has_completed_focus = CAN_new_deal_1
-			}
 
 			ai_will_do = {
 				factor = 100
@@ -1626,6 +1900,36 @@ ideas = {
 			}
 
 			removal_cost = -1
+		}
+
+		CAN_edward_beatty_industrial_theorist = {
+			name = CAN_edward_beatty
+			picture = generic_captain_of_industry_commonwealth_2d
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			cost = 150
+
+			traits = {
+				captain_of_industry
+			}
+		}
+
+		CAN_samuel_mclaughlin_industrial_theorist = {
+			name = CAN_samuel_mclaughlin
+			picture = generic_war_industrialist_commonwealth_2d
+
+			allowed = {
+				original_tag = CAN
+			}
+
+			cost = 150
+
+			traits = {
+				war_industrialist
+			}
 		}
 	}
 }

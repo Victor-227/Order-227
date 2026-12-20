@@ -1,8 +1,8 @@
-CAN_young_economists = {
-    icon = generic_political_actions 
-    scripted_gui = CAN_gui
+CAN_federal_budget = {
+    icon = generic_economy
+    scripted_gui = CAN_federal_budget_gui
     allowed = {
-        tag  =  CAN 
+        tag = CAN
     }
     priority = { base = 5 }
     visible_when_empty = no

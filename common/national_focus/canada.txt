@@ -1,4 +1,4 @@
-﻿focus_tree = {
+focus_tree = {
 	id = canadian_focus
 	
 	country = {
@@ -18,7 +18,7 @@
 	}
 	
 	default = no
-
+    continuous_focus_position = { x = 0  y = 2000}
 
 
 
@@ -31,18 +31,14 @@
 	focus = {
 		id = CAN_rowell_sirois_commission
 		icon = GFX_goal_generic_consumer_goods
-		mutually_exclusive = {focus = CAN_new_deal}
+		mutually_exclusive = { focus = CAN_new_deal focus = CAN_stay_the_course }
 		x = 10
 		y = 0
 
-		cost = 1000
+		cost = 4
 
 		ai_will_do = {
 			factor = 24
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_crown_corporations
-			}
 		}
 
 		available = {
@@ -62,145 +58,884 @@
 			add_political_power = 100
 			add_ideas = low_economic_mobilisation
 
-			# Economic Recovery Ledger minigame: initial company solvency
-			set_country_flag = CAN_minigame_active
-			activate_mission = CAN_house_of_commons_36
-			set_variable = { CAN_minigame_phase = 1 }
-			set_variable = { CAN_mg_selected_company = 1 }
-			set_variable = { CAN_cpr_score = 50 }
-			set_variable = { CAN_dsc_score = 50 }
-			set_variable = { CAN_pgc_score = 50 }
-			set_variable = { CAN_ntc_score = 50 }
-			set_variable = { CAN_dmw_score = 50 }
-			set_variable = { CAN_mtc_score = 50 }
-			add_to_variable = { CAN_recovery_ui_tick = 1 }
+			# Federal Budget minigame: initial budget pool and session state
+			set_country_flag = CAN_federal_budget_active
+			set_variable = { CAN_budget_session = 1 }
+			set_variable = { CAN_budget_points = 5 }
+			set_variable = { CAN_budget_max_points = 8 }
+			set_variable = { CAN_budget_deficit = 0 }
+			set_variable = { CAN_budget_relief = 0 }
+			set_variable = { CAN_budget_heavy_industry = 0 }
+			set_variable = { CAN_budget_agrarian = 0 }
+			set_variable = { CAN_budget_restraint = 0 }
+			set_variable = { CAN_sector_relief_health = 50 }
+			set_variable = { CAN_sector_heavy_health = 50 }
+			set_variable = { CAN_sector_agrarian_health = 50 }
+			set_variable = { CAN_budget_ui_tick = 1 }
+			activate_mission = CAN_budget_session_timer
 		}
 	}
 
 	focus = {
-		id = CAN_salvage_crown_corporations
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_rowell_sirois_commission }
-		x = 1
-		y = 1
-		relative_position_id = CAN_rowell_sirois_commission
+		id = CAN_rearm_the_dominion
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = CAN_combat_unemployement }
+		x = 9
+		y = 4
 
 		cost = 5
 
 		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
+			factor = 30
 		}
 
 		available = {
-
 		}
 		
 		bypass = {
-
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
+			add_political_power = 25
+			custom_effect_tooltip = CAN_rearm_the_dominion_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.10 }
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.05 }
+			}
 		}
 	}
 
-
-		focus = {
-		id = CAN_salvage_crown_corporations2
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_salvage_crown_corporations }
+	focus = {
+		id = CAN_armaments_production_board
+		icon = GFX_focus_generic_military_industry
+		prerequisite = { focus = CAN_rearm_the_dominion }
+		relative_position_id = CAN_rearm_the_dominion
 		x = 0
 		y = 1
-		relative_position_id = CAN_salvage_crown_corporations
 
 		cost = 5
 
 		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
+			factor = 30
 		}
 
 		available = {
-
+			GER = { has_completed_focus = GER_anschluss }
 		}
 		
 		bypass = {
-
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
+			add_ideas = CAN_armaments_production_board
+			custom_effect_tooltip = CAN_armaments_production_board_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.15 }
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.05 }
+			}
 		}
 	}
 
-
-		focus = {
-		id = CAN_auction_of_royal_corps
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_salvage_crown_corporations2 }
-		x = 0
+	focus = {
+		id = CAN_retool_angus_shops
+		icon = GFX_goal_generic_construct_mil_factory
+		prerequisite = { focus = CAN_armaments_production_board }
+		relative_position_id = CAN_rearm_the_dominion
+		x = -1
 		y = 2
-		relative_position_id = CAN_salvage_crown_corporations
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-	focus = {
-		id = CAN_national_housing_act
-		icon = GFX_goal_generic_construct_civilian
-		prerequisite = { focus = CAN_rearrange_fiscal_policies }
-		
-		x = 0
-		y = 1
-		relative_position_id = CAN_rearrange_fiscal_policies
 
 		cost = 5
 
 		ai_will_do = {
 			factor = 75
+		}
+
+		available = {
+			GER = { has_completed_focus = GER_demand_sudetenland }
+		}
+		
+		bypass = {
+			custom_trigger_tooltip = {
+				tooltip = production_effort_tt
+				all_owned_state = {
+					free_building_slots = {
+						building = arms_factory
+						size < 1
+						include_locked = yes
+					}					
+				}
+			}
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		complete_tooltip = {
+			random_state = {
+				limit = {
+					has_state_flag = CAN_retool_angus_shops_AF
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_retool_angus_shops_tt
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 276 862 468 }
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = arms_factory
+					level = 3
+					instant_build = yes
+				}
+				set_state_flag = CAN_retool_angus_shops_AF
+			}
+			custom_effect_tooltip = CAN_retool_angus_shops_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.05 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_munitions_expansion
+		icon = GFX_goal_generic_small_arms
+		prerequisite = { focus = CAN_armaments_production_board }
+		relative_position_id = CAN_rearm_the_dominion
+		x = 1
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+			GER = { has_completed_focus = GER_demand_sudetenland }
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		complete_tooltip = {
+			random_state = {
+				limit = {
+					has_state_flag = CAN_munitions_expansion_AF
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_munitions_expansion_tt
+		}
+
+		completion_reward = {
+			random_owned_controlled_state = {
+				prioritize = { 276 468 862 }
+				limit = {
+					free_building_slots = {
+						building = arms_factory
+						size > 1
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = CAN_munitions_expansion_AF
+			}
+			custom_effect_tooltip = CAN_munitions_expansion_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.10 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_mobilize_war_industry
+		icon = GFX_goal_generic_construct_military
+		prerequisite = { focus = CAN_retool_angus_shops }
+		prerequisite = { focus = CAN_munitions_expansion }
+		relative_position_id = CAN_rearm_the_dominion
+		x = 0
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 75
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = CAN_mobilize_war_industry_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_arms_factory_factor = 0.15 }
+				add_to_variable = { Can_industrial_capacity_factory = 0.05 }
+				add_to_variable = { Can_production_factory_efficiency_gain_factor = 0.03 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_trust_the_young_economists
+		icon = GFX_focus_generic_industrial_experts
+		prerequisite = { focus = CAN_rearrange_fiscal_policies }
+		x = 4
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 40
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = available_political_advisor
+			show_ideas_tooltip = CAN_c_d_howe_industrial_theorist
+			custom_effect_tooltip = CAN_trust_the_young_economists_tt
+			hidden_effect = {
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_trust_the_young_economists2
+		icon = GFX_focus_generic_economic_recovery
+		prerequisite = { focus = CAN_trust_the_young_economists }
+		x = 4
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 35
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_POLITICAL }
+
+		completion_reward = {
+			add_political_power = 50
+			
+			add_ideas = CAN_young_economists
+			custom_effect_tooltip = CAN_trust_the_young_economists2_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_factory_max_efficiency_factor = 0.05 }
+				add_to_variable = { Can_stability_factor = 0.15 }
+				add_to_variable = { Can_production_factory_efficiency_gain_factor = 0.025 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_rearrange_fiscal_policies
+		icon = GFX_focus_generic_currency_reforms
+		prerequisite = { focus = CAN_rowell_sirois_commission }
+		x = 5
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 45
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 50
+			custom_effect_tooltip = CAN_rearrange_fiscal_policies_tt
+			hidden_effect = {
+				add_to_variable = { CAN_budget_max_points = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_tackle_interest
+		icon = GFX_goal_generic_political_pressure
+		prerequisite = { focus = CAN_rearrange_fiscal_policies }
+		x = 7
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 35
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_stability = 0.05
+			custom_effect_tooltip = CAN_tackle_interest_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_factory_efficiency_gain_factor = 0.025 }
+				add_to_variable = { Can_consumer_goods = -0.015 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_form_debt_management_agency
+		icon = GFX_focus_generic_stockpile_currency
+		prerequisite = { focus = CAN_rearrange_fiscal_policies }
+		x = 0
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 50
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_form_debt_management_agency_tt
+			hidden_effect = {
+				set_country_flag = CAN_fb_debt_agency
+				add_to_variable = { CAN_budget_max_points = 2 }
+				add_to_variable = { CAN_budget_points = 1 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_tackle_interest2
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = CAN_tackle_interest }
+		x = 7
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 40
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = CAN_tackle_interest2_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.05 }
+				add_to_variable = { Can_production_factory_max_efficiency_factor = 0.025 }
+				add_to_variable = { Can_production_factory_start_efficiency_factor = 0.025 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_form_debt_management_agency1
+		icon = GFX_focus_generic_industry_investment
+		prerequisite = { focus = CAN_form_debt_management_agency }
+		mutually_exclusive = { focus = CAN_form_debt_management_agency2 }
+		x = -1
+		y = 5
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 40
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_form_debt_management_agency1_tt
+			hidden_effect = {
+				set_country_flag = CAN_fb_debt_centralized
+				add_to_variable = { CAN_budget_max_points = 1 }
+				add_to_variable = { CAN_budget_points = 1 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_form_debt_management_agency2
+		icon = GFX_focus_generic_worker_administration
+		prerequisite = { focus = CAN_form_debt_management_agency }
+		mutually_exclusive = { focus = CAN_form_debt_management_agency1 }
+		x = 1
+		y = 5
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 40
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_stability = 0.05
+			custom_effect_tooltip = CAN_form_debt_management_agency2_tt
+			hidden_effect = {
+				set_country_flag = CAN_fb_debt_regional
+				add_to_variable = { CAN_budget_max_points = 1 }
+				add_to_variable = { CAN_budget_points = 1 }
+				add_to_variable = { CAN_sector_relief_health = 10 }
+				add_to_variable = { CAN_sector_heavy_health = 10 }
+				add_to_variable = { CAN_sector_agrarian_health = 10 }
+				clamp_variable = { var = CAN_sector_relief_health min = 0 max = 100 }
+				clamp_variable = { var = CAN_sector_heavy_health min = 0 max = 100 }
+				clamp_variable = { var = CAN_sector_agrarian_health min = 0 max = 100 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_tackle_interest3
+		icon = GFX_focus_generic_resource_extraction
+		prerequisite = { focus = CAN_tackle_interest2 }
+		x = 7
+		y = 4
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 45
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = CAN_tackle_interest3_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+				add_to_variable = { Can_production_speed_buildings_factor = 0.05 }
+				add_to_variable = { Can_line_change_production_efficiency_factor = 0.05 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_austerity_measures
+		icon = GFX_focus_generic_currency_reforms
+		prerequisite = { focus = CAN_form_debt_management_agency1 focus = CAN_form_debt_management_agency2 }
+		x = -2
+		y = 7
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 35
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.05
+			custom_effect_tooltip = CAN_austerity_measures_tt
+			hidden_effect = {
+				subtract_from_variable = { CAN_budget_deficit = 2 }
+				clamp_variable = { var = CAN_budget_deficit min = 0 max = 6 }
+				add_to_variable = { Can_consumer_goods = 0.025 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_mutual_relieft
+		icon = GFX_focus_generic_welfare
+		prerequisite = { focus = CAN_form_debt_management_agency2 }
+		x = -0
+		y = 6
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 40
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 25
+			add_stability = 0.05
+			custom_effect_tooltip = CAN_mutual_relieft_tt
+			hidden_effect = {
+				add_to_variable = { CAN_sector_relief_health = 10 }
+				add_to_variable = { CAN_sector_heavy_health = 10 }
+				add_to_variable = { CAN_sector_agrarian_health = 10 }
+				clamp_variable = { var = CAN_sector_relief_health min = 0 max = 100 }
+				clamp_variable = { var = CAN_sector_heavy_health min = 0 max = 100 }
+				clamp_variable = { var = CAN_sector_agrarian_health min = 0 max = 100 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_subsidize_civilians
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = CAN_form_debt_management_agency1 focus = CAN_subsidize_civilians }
+		x = 2
+		y = 6
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 40
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_stability = 0.05
+			custom_effect_tooltip = CAN_subsidize_civilians_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+				add_to_variable = { CAN_sector_relief_health = 10 }
+				clamp_variable = { var = CAN_sector_relief_health min = 0 max = 100 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_government_relief_programs
+		icon = GFX_focus_generic_welfare
+		prerequisite = { focus = CAN_mutual_relieft }
+		x = 0
+		y = 8
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 45
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = CAN_government_relief_programs_tt
+			hidden_effect = {
+				add_to_variable = { CAN_sector_relief_health = 10 }
+				add_to_variable = { CAN_sector_agrarian_health = 10 }
+				clamp_variable = { var = CAN_sector_relief_health min = 0 max = 100 }
+				clamp_variable = { var = CAN_sector_agrarian_health min = 0 max = 100 }
+				add_to_variable = { Can_stability_factor = 0.05 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_government_relief_programs2
+		icon = GFX_focus_generic_welfare
+		prerequisite = { focus = CAN_subsidize_civilians }
+		x = 2
+		y = 7
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 45
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 25
+			custom_effect_tooltip = CAN_government_relief_programs2_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+				add_to_variable = { CAN_sector_relief_health = 10 }
+				add_to_variable = { CAN_sector_heavy_health = 5 }
+				clamp_variable = { var = CAN_sector_relief_health min = 0 max = 100 }
+				clamp_variable = { var = CAN_sector_heavy_health min = 0 max = 100 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_government_relief_finished
+		icon = GFX_goal_generic_national_unity
+		prerequisite = { focus = CAN_government_relief_programs }
+		x = 0
+		y = 9
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 55
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 50
+			add_stability = 0.10
+			custom_effect_tooltip = CAN_government_relief_finished_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+				add_to_variable = { CAN_sector_relief_health = 10 }
+				add_to_variable = { CAN_sector_heavy_health = 5 }
+				clamp_variable = { var = CAN_sector_relief_health min = 0 max = 100 }
+				clamp_variable = { var = CAN_sector_heavy_health min = 0 max = 100 }
+				add_to_variable = { CAN_budget_ui_tick = 1 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_combat_unemployement
+		icon = GFX_focus_generic_public_works
+		prerequisite = { focus = CAN_rowell_sirois_commission }
+		x = 13
+		y = 1
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 55
+		}
+
+		available = {
+		}
+		
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_stability = 0.05
+			random_owned_state = {
+				prioritize = { 468 }
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				prioritize = { 276 }
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_combat_unemployement_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_buildings_factor = 0.10 }
+				add_to_variable = { Can_consumer_goods = -0.015 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_national_housing_act
+		icon = GFX_goal_generic_construct_civilian
+		prerequisite = { focus = CAN_combat_unemployement }
+		x = 11
+		y = 2
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
 		}
 
 		available = {
@@ -229,14 +964,13 @@
 				limit = {
 					has_state_flag = CAN_national_housing_act_IC
 				}
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = industrial_complex
 					level = 2
 					instant_build = yes
 				}
 			}
-
 			IF = {
 				limit = {
 					has_country_leader = {
@@ -251,6 +985,7 @@
 					ideology = liberalism 
 				}
 			}
+			custom_effect_tooltip = CAN_national_housing_act_tt
 		}
 
 		completion_reward = {
@@ -262,10 +997,10 @@
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 3
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = industrial_complex
-					level = 1
+					level = 2
 					instant_build = yes
 				}
 				set_state_flag = CAN_national_housing_act_IC
@@ -286,124 +1021,67 @@
 				}
 				
 			}
-		}
-	}
 
-
-	focus = {
-		id = CAN_dollar_a_year_men
-		icon = GFX_goal_generic_construction
-		prerequisite = { focus = CAN_retool_angus_shops}
-		x = 0
-		y = 3
-		relative_position_id = CAN_rearrange_fiscal_policies
-
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 75
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_ideas = CAN_dollar_a_year_men
-			add_tech_bonus = {
-				name = CAN_dollar_a_year_men
-				bonus = 1.0
-				uses = 2
-				category = industry
+			custom_effect_tooltip = CAN_national_housing_act_tt
+			hidden_effect = {
+				add_to_variable = { Can_local_building_slots_factor = 0.05 }
 			}
 		}
 	}
 
-
 	focus = {
-		id = CAN_dollar_a_year_men1
-		icon = GFX_goal_generic_construction
-		prerequisite = { focus = CAN_dollar_a_year_men}
-		x = 0
-		y = 4
-		relative_position_id = CAN_rearrange_fiscal_policies
-
+		id = CAN_public_works_administration
+		icon = GFX_goal_generic_construction2
+		prerequisite = { focus = CAN_combat_unemployement }
+		x = 14
+		y = 2
 
 		cost = 5
 
 		ai_will_do = {
-			factor = 75
+			factor = 55
 		}
 
 		available = {
-
 		}
 		
 		bypass = {
-
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			add_ideas = CAN_dollar_a_year_men
-			add_tech_bonus = {
-				name = CAN_dollar_a_year_men
-				bonus = 1.0
-				uses = 2
-				category = industry
+			random_owned_state = {
+				prioritize = { 468 }
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
 			}
-		}
-	}
-
-
-	focus = {
-		id = CAN_dollar_a_year_men2
-		icon = GFX_goal_generic_construction
-		prerequisite = { focus = CAN_newfoundland_act}
-		x = 0
-		y = 3
-		relative_position_id = CAN_canada_pacific_railway
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 75
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_ideas = CAN_dollar_a_year_men
-			add_tech_bonus = {
-				name = CAN_dollar_a_year_men
-				bonus = 1.0
-				uses = 2
-				category = industry
+			random_owned_state = {
+				prioritize = { 276 }
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			random_owned_state = {
+				prioritize = { 862 }
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_public_works_administration_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_infrastructure_factor = 0.15 }
+				add_to_variable = { Can_production_speed_buildings_factor = 0.05 }
 			}
 		}
 	}
@@ -412,9 +1090,8 @@
 		id = CAN_canada_pacific_railway
 		icon = GFX_goal_generic_construct_infrastructure
 		prerequisite = { focus = CAN_combat_unemployement }
-		x = -1
-		y = 3
-		relative_position_id = CAN_rowell_sirois_commission
+		x = 16
+		y = 2
 
 		cost = 5
 
@@ -459,16 +1136,57 @@
 			}
 			custom_effect_tooltip = available_industrial_concern
 			show_ideas_tooltip = canadian_pacific_railway
+			custom_effect_tooltip = CAN_canada_pacific_railway_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_infrastructure_factor = 0.05 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_dollar_a_year_men
+		icon = GFX_focus_generic_industrialists
+		prerequisite = { focus = CAN_national_housing_act }
+		x = 11
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_political_power = 25
+			add_ideas = CAN_dollar_a_year_men
+			add_tech_bonus = {
+				name = CAN_dollar_a_year_men
+				bonus = 1.0
+				uses = 2
+				category = industry
+			}
 		}
 	}
 
 	focus = {
 		id = CAN_maritime_colonial_railway
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_focus_generic_railroad
 		prerequisite = { focus = CAN_canada_pacific_railway }
-		x = 0
-		y = 1
-		relative_position_id = CAN_canada_pacific_railway
+		x = 18
+		y = 3
 
 		cost = 5
 
@@ -492,8 +1210,6 @@
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			
-
 			random_owned_state = {
 				limit = {
 					free_building_slots = {
@@ -503,31 +1219,39 @@
 					}
 				}
 
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 
 				add_building_construction = {
 					type = industrial_complex
 					level = 2
 					instant_build = yes
 				}
+
+				add_building_construction = {
+					type = infrastructure
+					level = 1
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_maritime_colonial_railway_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_infrastructure_factor = 0.05 }
+				add_to_variable = { Can_local_building_slots_factor = 0.05 }
 			}
 		}
 	}
 
 	focus = {
-		id = CAN_retool_angus_shops
-		icon = GFX_goal_generic_construct_mil_factory
-		prerequisite = { focus = CAN_national_housing_act }
-		
-		x = 0
-		y = 2
-		relative_position_id = CAN_rearrange_fiscal_policies
-
+		id = CAN_newfoundland_development_act
+		icon = GFX_goal_generic_positive_trade_relations
+		prerequisite = { focus = CAN_canada_pacific_railway }
+		x = 20
+		y = 3
 
 		cost = 5
 
 		ai_will_do = {
-			factor = 75
+			factor = 60
 		}
 
 		available = {
@@ -535,16 +1259,7 @@
 		}
 		
 		bypass = {
-			custom_trigger_tooltip = {
-				tooltip = production_effort_tt
-				all_owned_state = {
-					free_building_slots = {
-						building = arms_factory
-						size < 1
-						include_locked = yes
-					}					
-				}
-			}
+
 		}
 
 		cancel_if_invalid = yes
@@ -555,40 +1270,241 @@
 		complete_tooltip = {
 			random_state = {
 				limit = {
-					has_state_flag = CAN_retool_angus_shops_AF
+					has_state_flag = CAN_newfoundland_development_act_IC
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 3
 				add_building_construction = {
-					type = arms_factory
+					type = industrial_complex
 					level = 2
 					instant_build = yes
 				}
 			}
+			custom_effect_tooltip = CAN_newfoundland_development_act_tt
+		}
+
+		completion_reward = {
+			add_political_power = 25
+			random_owned_controlled_state = {
+				limit = {
+					is_coastal = yes
+					free_building_slots = {
+						building = industrial_complex
+						size > 0
+						include_locked = yes
+					}
+				}
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+				set_state_flag = CAN_newfoundland_development_act_IC
+			}
+			custom_effect_tooltip = CAN_newfoundland_development_act_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.05 }
+				add_to_variable = { Can_production_speed_infrastructure_factor = 0.05 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_dollar_a_year_men1
+		icon = GFX_focus_generic_mass_production
+		prerequisite = { focus = CAN_dollar_a_year_men }
+		x = 11
+		y = 4
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 65
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			add_tech_bonus = {
+				name = CAN_dollar_a_year_men1
+				bonus = 0.75
+				uses = 2
+				category = industry
+			}
+			custom_effect_tooltip = CAN_dollar_a_year_men1_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_factory_efficiency_gain_factor = 0.05 }
+				add_to_variable = { Can_production_factory_start_efficiency_factor = 0.05 }
+				add_to_variable = { Can_production_factory_max_efficiency_factor = 0.025 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_consumer_goods_modernization
+		icon = GFX_goal_generic_consumer_goods
+		prerequisite = { focus = CAN_public_works_administration }
+		x = 14
+		y = 3
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 65
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			468 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			276 = {
+				add_extra_state_shared_building_slots = 3
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_consumer_goods_modernization_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.10 }
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_dollar_a_year_men2
+		icon = GFX_focus_generic_resource_extraction
+		prerequisite = { focus = CAN_newfoundland_development_act }
+		x = 20
+		y = 4
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 60
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		complete_tooltip = {
+			random_state = {
+				limit = {
+					has_state_flag = CAN_dollar_a_year_men2_IC
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = industrial_complex
+					level = 2
+					instant_build = yes
+				}
+			}
+			custom_effect_tooltip = CAN_dollar_a_year_men2_tt
 		}
 
 		completion_reward = {
 			random_owned_controlled_state = {
-				prioritize = { 285 517 }
 				limit = {
+					is_coastal = yes
 					free_building_slots = {
-						building = arms_factory
-						size > 1
+						building = industrial_complex
+						size > 0
 						include_locked = yes
 					}
 				}
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
-					type = arms_factory
+					type = industrial_complex
 					level = 2
 					instant_build = yes
 				}
-				set_state_flag = CAN_retool_angus_shops_AF
+				set_state_flag = CAN_dollar_a_year_men2_IC
+			}
+			custom_effect_tooltip = CAN_dollar_a_year_men2_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_industrial_complex_factor = 0.10 }
+				add_to_variable = { Can_local_building_slots_factor = 0.05 }
 			}
 		}
 	}
 
-	
+	focus = {
+		id = CAN_civilian_economy_complete
+		icon = GFX_focus_generic_economic_recovery
+		prerequisite = { focus = CAN_dollar_a_year_men1 focus = CAN_consumer_goods_modernization focus = CAN_dollar_a_year_men2 }
+		x = 18
+		y = 6
 
+		cost = 5
+
+		ai_will_do = {
+			factor = 80
+		}
+
+		available = {
+
+		}
+		
+		bypass = {
+
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_INDUSTRY }
+
+		completion_reward = {
+			add_political_power = 75
+			add_stability = 0.10
+			add_ideas = CAN_rowell_sirois_recovery
+			custom_effect_tooltip = CAN_civilian_economy_complete_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+			}
+		}
+	}
 
 	############################
 	#### WAR PREP SECTION ######
@@ -596,10 +1512,11 @@
 
 	focus = {
 		id = CAN_defence_of_canada_regulations
-		icon = GFX_goal_generic_construct_military
-		prerequisite = {focus = CAN_rowell_sirois_commission focus = CAN_stay_the_course}
-		x = 38
-		y = 8
+		icon = GFX_focus_SWE_defense_act
+		prerequisite = {focus = CAN_rowell_sirois_commission}
+		prerequisite = {focus = CAN_stay_the_course}
+		x = 28
+		y = 2
 
 		cost = 5
 
@@ -608,7 +1525,7 @@
 		}
 
 		available = {
-			threat > 0.20
+			threat > 0.30
 		}
 		bypass = {
 
@@ -621,22 +1538,35 @@
 		completion_reward = {
 			if = {
 				limit = { has_government = democratic }
-				add_ideas = CAN_defence_of_canada_regulations_democratic
+				custom_effect_tooltip = CAN_defence_of_canada_regulations_democratic_tt
+				hidden_effect = {
+					add_to_variable = { CAN_armed_forces_war_support_factor = 0.10 }
+				}
 			}
 			if = {
 				limit = { has_government = communism }
-				add_ideas = CAN_defence_of_canada_regulations_communism
+				custom_effect_tooltip = CAN_defence_of_canada_regulations_communism_tt
+				hidden_effect = {
+					add_to_variable = { Can_democratic_drift = -0.01 }
+					add_to_variable = { Can_fascism_drift = -0.01 }
+					add_to_variable = { Can_foreign_subversive_activites = -0.50 }
+				}
 			}
 			if = {
 				limit = { has_government = fascism }
-				add_ideas = CAN_defence_of_canada_regulations_fascism
+				custom_effect_tooltip = CAN_defence_of_canada_regulations_fascism_tt
+				hidden_effect = {
+					add_to_variable = { Can_democratic_drift = -0.01 }
+					add_to_variable = { Can_communism_drift = -0.01 }
+					add_to_variable = { Can_foreign_subversive_activites = -0.50 }
+				}
 			}
 		}
 	}
 
 	focus = {
 		id = CAN_war_bonds
-		icon = GFX_goal_generic_consumer_goods
+		icon = GFX_focus_SWI_issue_war_bonds
 		prerequisite = { focus = CAN_department_of_munitions_and_supply }
 		x = -2
 		y = 2
@@ -662,13 +1592,16 @@
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			add_ideas = CAN_war_bonds_1
+			custom_effect_tooltip = CAN_war_bonds_tt
+			hidden_effect = {
+				add_to_variable = { Can_consumer_goods = -0.025 }
+			}
 		}
 	}
 
 	focus = {
 		id = CAN_department_of_munitions_and_supply
-		icon = GFX_goal_generic_build_tank
+		icon = GFX_focus_ENG_econ_ministry_of_supply
 		prerequisite = { focus = CAN_defence_of_canada_regulations }
 		
 		x = -2
@@ -766,7 +1699,7 @@
 
 	focus = {
 		id = CAN_national_resources_mobilization_act
-		icon = GFX_goal_generic_demand_territory
+		icon = GFX_focus_SOV_mobilization_plan
 		prerequisite = { focus = CAN_defence_of_canada_regulations }
 		x = 0
 		y = 1
@@ -792,13 +1725,18 @@
 		search_filters = { FOCUS_FILTER_INDUSTRY FOCUS_FILTER_MANPOWER }
 
 		completion_reward = {
-			add_ideas = CAN_national_resources_mobilization_act
+			custom_effect_tooltip = CAN_national_resources_mobilization_act_tt
+			hidden_effect = {
+				add_to_variable = { Can_industrial_capacity_factory = 0.05 }
+				add_to_variable = { Can_industrial_capacity_dockyard = 0.05 }
+				add_to_variable = { CAN_armed_forces_conscription_factor = 0.10 }
+			}
 		}
 	}
 
 	focus = {
 		id = CAN_wartime_prices_and_trade_board
-		icon = GFX_goal_generic_positive_trade_relations
+		icon = GFX_focus_generic_price_controls
 		prerequisite = { focus = CAN_defence_of_canada_regulations }
 		
 		x = 2
@@ -825,14 +1763,18 @@
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			add_ideas = CAN_wartime_prices_and_trade_board
+			custom_effect_tooltip = CAN_wartime_prices_and_trade_board_tt
+			hidden_effect = {
+				add_to_variable = { Can_min_export = -0.10 }
+				add_to_variable = { Can_global_building_slots_factor = 0.15 }
+			}
 		}
 	}
 
 
 	focus = {
 		id = CAN_fund_the_national_research_council
-		icon = GFX_focus_research
+		icon = GFX_focus_SWE_institute_of_technology
 		prerequisite = { focus = CAN_department_of_munitions_and_supply focus = CAN_national_resources_mobilization_act focus = CAN_wartime_prices_and_trade_board }
 		x = 0
 		y = 2
@@ -864,7 +1806,7 @@
 
 	focus = {
 		id = CAN_mine_the_shield
-		icon = GFX_goal_generic_construction2
+		icon = GFX_focus_generic_mining_industry
 		prerequisite = { focus = CAN_long_branch_arsenal focus = CAN_national_steel_car }
 		x = 1
 		y = 5
@@ -937,7 +1879,7 @@
 
 	focus = {
 		id = CAN_alberta_coal_towns
-		icon = GFX_goal_generic_construct_civ_factory
+		icon = GFX_focus_generic_coal_mining
 		prerequisite = { focus = CAN_wartime_prices_and_trade_board }		
 		x = 2
 		y = 2
@@ -1010,9 +1952,8 @@
 		id = CAN_commit_to_the_war
 		icon = GFX_goal_generic_attack_allies
 		prerequisite = { focus = CAN_strengthen_the_commonwealth_ties }
-		x = 0
-		y = 2
-		relative_position_id = CAN_strengthen_the_commonwealth_ties
+		x = 50
+		y = 14
 
 		cost = 10
 
@@ -1042,7 +1983,7 @@
 
 	focus = {
 		id = CAN_polymer_corporation
-		icon = GFX_goal_generic_oil_refinery
+		icon = GFX_focus_ROM_develop_synthetic_rubber
 		prerequisite = { focus = CAN_fund_the_national_research_council }
 		x = 0
 		y = 3
@@ -1194,7 +2135,7 @@
 
 	focus = {
 		id = CAN_national_steel_car
-		icon = GFX_goal_generic_construct_infrastructure
+		icon = GFX_goal_generic_construct_civ_factory
 		prerequisite = { focus = CAN_polymer_corporation }
 		x = 0
 		y = 4
@@ -1327,16 +2268,13 @@
 		search_filters = { FOCUS_FILTER_INDUSTRY }
 
 		completion_reward = {
-			swap_ideas = {
-				remove_idea = CAN_war_bonds_1
-				add_idea = CAN_war_bonds_2
-			}
+			add_to_variable = { CAN_armed_forces_conscription = 0.02 tooltip = CAN_af_tt_conscription }
 		}
 	}
 
 	focus = {
 		id = CAN_defense_research_grants
-		icon = GFX_focus_research
+		icon = GFX_focus_CZE_military_research_institute
 		prerequisite = { focus = CAN_if_day focus = CAN_national_steel_car }
 		x = -1
 		y = 5
@@ -1370,7 +2308,7 @@
 
 	focus = {
 		id = CAN_long_branch_arsenal
-		icon = GFX_goal_generic_small_arms
+		icon = GFX_focus_CAN_rifle_association
 		prerequisite = { focus = CAN_alberta_coal_towns  }
 		x = 2
 		y = 4
@@ -1409,9 +2347,8 @@
 		id = CAN_independent_command
 		icon = GFX_focus_eng_chiefs_of_staff_committee
 		prerequisite = { focus = CAN_red_deer_training_camp }
-		x = 0
-		y = 1
-		relative_position_id = CAN_red_deer_training_camp
+		x = 80
+		y = 7
 
 		cost = 5
 
@@ -1433,6 +2370,13 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_max_command_power = 10 tooltip = CAN_af_tt_max_command_power }
+			add_to_variable = { CAN_armed_forces_command_power_gain_mult = 0.05 tooltip = CAN_af_tt_command_power_gain }
+			add_to_variable = { CAN_armed_forces_initiative_factor = 0.05 tooltip = CAN_af_tt_initiative }
+			add_to_variable = { CAN_armed_forces_planning_speed = 0.05 tooltip = CAN_af_tt_planning_speed }
+			force_update_dynamic_modifier = yes
+
 			army_experience = 50
 			add_doctrine_cost_reduction = {
 				name = CAN_independent_command
@@ -1446,7 +2390,7 @@
 
 	focus = {
 		id = CAN_war_fueled_economy
-		icon = GFX_goal_generic_trade
+		icon = GFX_focus_ENG_total_war_economy
 		prerequisite = { focus = CAN_mine_the_shield }
 		prerequisite = { focus = CAN_defense_research_grants }
 		prerequisite = { focus = CAN_national_steel_car }
@@ -1511,11 +2455,13 @@
 		}
 
 		completion_reward = {
-				add_timed_idea = {
-					idea = CAN_booming_economy
-					days = 365
-				}
-			
+			custom_effect_tooltip = CAN_war_fueled_economy_tt
+			hidden_effect = {
+				add_to_variable = { Can_production_speed_buildings_factor = 0.10 }
+				add_to_variable = { Can_consumer_goods = -0.05 }
+			}
+			country_event = { id = CAN_booming_economy.1 days = 365 }
+
 			random_owned_controlled_state = {
 				limit = {
 					is_in_home_area = yes
@@ -1588,28 +2534,46 @@
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_land_doctrine_cost_factor = -0.05 tooltip = CAN_af_tt_land_doctrine_cost }
+			add_to_variable = { CAN_armed_forces_experience_gain_army_factor = 0.05 tooltip = CAN_af_tt_army_xp_gain }
+			force_update_dynamic_modifier = yes
+
 			682 = {
-				add_building_construction = {
-				type = land_facility
-				level = 1
-				instant_build = yes
+				if = {
+					limit = {
+						is_owned_and_controlled_by = ROOT
+						land_facility < 1
+					}
+					construct_building_in_random_province = {
+						land_facility = 1
+					}
 				}
+				else = {
+					random_owned_controlled_state = {
+						limit = {
+							is_owned_and_controlled_by = ROOT
+							land_facility < 1
+						}
+						construct_building_in_random_province = {
+							land_facility = 1
+						}
+					}
 				}
-			
-			army_experience = 50 
+			}
+			army_experience = 50
+			add_command_power = 25
 			add_doctrine_cost_reduction = {
 				name = CAN_army_modernization
 				cost_reduction = 0.5
@@ -1623,7 +2587,7 @@
 		id = CAN_canadian_infantry_corps
 		icon = GFX_focus_generic_commonwealth_build_infantry
 		prerequisite = { focus = CAN_army_modernization }
-		x = -6
+		x = -5.5
 		y = 1
 		relative_position_id = CAN_army_modernization
 
@@ -1634,20 +2598,23 @@
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-			add_ideas = CAN_canadian_army_inf 
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_infantry_attack_factor = 0.05 tooltip = CAN_af_tt_infantry_attack }
+			add_to_variable = { CAN_armed_forces_army_infantry_defence_factor = 0.05 tooltip = CAN_af_tt_infantry_defence }
+			force_update_dynamic_modifier = yes
+
+			army_experience = 25
 			add_tech_bonus = {
 				name = CAN_canadian_infantry_corps
 				bonus = 0.5
@@ -1657,84 +2624,14 @@
 		}
 	}
 
-		focus = {
-		id = CAN_motofreaks
-		icon = GFX_focus_generic_truck
+	focus = {
+		id = CAN_best_of_the_best
+		icon = GFX_goal_generic_army_artillery2
 		prerequisite = { focus = CAN_canadian_infantry_corps }
-		mutually_exclusive = { focus = CAN_best_of_the_best}
-		x = -6
-		y = 1
-		relative_position_id = CAN_canadian_infantry_corps
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_ideas = { CAN_cheap_trucks }
-			hidden_effect = {
-				add_to_variable = { CAN_armed_forces_army_strength_factor = 0.05 }
-			}
-			force_update_dynamic_modifier = yes
-			custom_effect_tooltip = CAN_tt_army_strength_5
-		}
-	}
-
-			focus = {
-		id = CAN_motorized
-		icon = GFX_focus_generic_motor_cycle
-		prerequisite = { focus = CAN_motofreaks }
-		x = 1
-		y = 1
-		relative_position_id = CAN_motofreaks
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-		#make the tt say it give u trcuk advisor
-        army_experience = 50
-		}
-	}
-
-				focus = {
-		id = CAN_motorized1
-		icon = GFX_focus_generic_supply_line
-		prerequisite = { focus = CAN_motorized }
-		x = 1
+		mutually_exclusive = { focus = CAN_motofreaks }
+		x = -8
 		y = 2
-		relative_position_id = CAN_motofreaks
+		relative_position_id = CAN_army_modernization
 
 		cost = 5
 
@@ -1743,111 +2640,41 @@
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-			mio:CAN_truck_organization = {
-				add_mio_size = 2
-				add_mio_funds = 800
-				}
-				}
-	}
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_artillery_attack_factor = 0.05 tooltip = CAN_af_tt_artillery_attack }
+			add_to_variable = { CAN_armed_forces_army_org_factor = 0.05 tooltip = CAN_af_tt_army_org }
+			add_to_variable = { CAN_armed_forces_conscription = 0.02 tooltip = CAN_af_tt_conscription }
+			force_update_dynamic_modifier = yes
 
-
-					focus = {
-		id = CAN_motorized2
-		icon = GFX_focus_generic_mechanized
-		prerequisite = { focus = CAN_motofreaks }
-		x = -1
-		y = 1
-		relative_position_id = CAN_motofreaks
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			army_experience = 25
+			army_experience = 50
 			add_tech_bonus = {
-				name = CAN_cmp_truck
-				bonus = 0.50
+				name = CAN_best_of_the_best
+				bonus = 0.5
 				uses = 2
 				category = artillery
 			}
 		}
 	}
 
-						focus = {
-		id = CAN_motorized3
-		icon = GFX_focus_generic_purchase_mechanized_equipment
-		prerequisite = { focus = CAN_motorized2 }
-		x = -1
-		y = 2
-		relative_position_id = CAN_motofreaks
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-          
-			hidden_effect = {
-				add_to_variable = { CAN_armed_forces_initiative_factor = 0.05 }
-				add_to_variable = { CAN_armed_forces_supply_consumption_factor = -0.1 }
-			}
-			force_update_dynamic_modifier = yes
-			custom_effect_tooltip = CAN_tt_initiative_5
-			custom_effect_tooltip = CAN_tt_supply_consumption_m10
-		}
-	}
-
-						focus = {
-		id = CAN_motorized4
-		icon = GFX_focus_generic_tankette
-		prerequisite = { focus = CAN_motorized3 }
-		x = -1
+	focus = {
+		id = CAN_AT
+		icon = GFX_focus_generic_anti_tank_guns
+		prerequisite = { focus = CAN_best_of_the_best }
+		mutually_exclusive = { focus = CAN_FORT_BUSTERS }
+		x = -9
 		y = 3
-		relative_position_id = CAN_motofreaks
+		relative_position_id = CAN_army_modernization
 
 		cost = 5
 
@@ -1856,34 +2683,409 @@
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-		set_technology = {
-			armored_car3 = 1
-			armored_car_at_upgrade = 1
-		}
-		
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_artillery_attack_factor = 0.05 tooltip = CAN_af_tt_artillery_attack }
+			add_to_variable = { CAN_armed_forces_initiative_factor = 0.05 tooltip = CAN_af_tt_initiative }
+			add_to_variable = { CAN_armed_forces_army_defence_factor = 0.15 tooltip = CAN_af_tt_army_defence }
+			force_update_dynamic_modifier = yes
 
+			army_experience = 25
+			add_tech_bonus = {
+				name = CAN_AT
+				ahead_reduction = 0.5
+				uses = 2
+				category = cat_anti_tank
+			}
 		}
 	}
-
 
 	focus = {
-		id = CAN_cmp_truck
-		icon = GFX_goal_generic_army_motorized
+		id = CAN_FORT_BUSTERS
+		icon = GFX_goal_generic_army_artillery
+		prerequisite = { focus = CAN_best_of_the_best }
+		mutually_exclusive = { focus = CAN_AT }
+		x = -7
+		y = 3
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_artillery_attack_factor = 0.08 tooltip = CAN_af_tt_artillery_attack }
+			add_to_variable = { CAN_armed_forces_fortification_collateral_chance = 0.25 tooltip = CAN_af_tt_fortification_chance }
+			add_to_variable = { CAN_armed_forces_army_strength_factor = -0.10 tooltip = CAN_af_tt_army_strength }
+			force_update_dynamic_modifier = yes
+
+			add_breakthrough_progress = {
+				specialization = specialization_land
+				value = 0.15
+			}
+			add_tech_bonus = {
+				name = CAN_FORT_BUSTERS
+				bonus = 0.5
+				uses = 1
+				category = artillery
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_infshared
+		icon = GFX_goal_generic_allies_build_infantry
+		prerequisite = { focus = CAN_FORT_BUSTERS focus = CAN_AT }
+		x = -8
+		y = 4
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_coordination_bonus = 0.05 tooltip = CAN_af_tt_coordination }
+			force_update_dynamic_modifier = yes
+
+			army_experience = 50
+            add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = land_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_infshared1
+		icon = GFX_focus_generic_army_attack
+		prerequisite = { focus = CAN_infshared }
+		x = -8
+		y = 5
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_breakthrough_factor = 0.05 tooltip = CAN_af_tt_breakthrough }
+			add_to_variable = { CAN_armed_forces_army_infantry_attack_factor = 0.05 tooltip = CAN_af_tt_infantry_attack }
+			add_to_variable = { CAN_armed_forces_planning_speed = 0.05 tooltip = CAN_af_tt_planning_speed }
+			force_update_dynamic_modifier = yes
+
+			add_breakthrough_progress = {
+				specialization = specialization_land
+				value = 0.20
+			}
+			add_tech_bonus = {
+				name = CAN_infshared1
+				bonus = 0.5
+				uses = 2
+				category = artillery
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_infshared2
+		icon = GFX_focus_generic_army_doctrines_2
+		prerequisite = { focus = CAN_infshared1 }
+		x = -8
+		y = 6
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_experience_gain_army_factor = 0.10 tooltip = CAN_af_tt_army_xp_gain }
+			add_to_variable = { CAN_armed_forces_army_org_factor = 0.025 tooltip = CAN_af_tt_army_org }
+			force_update_dynamic_modifier = yes
+			army_experience = 50
+			add_political_power = 50
+		}
+	}
+
+	focus = {
+		id = CAN_motofreaks
+		icon = GFX_focus_generic_truck
+		prerequisite = { focus = CAN_canadian_infantry_corps }
+		mutually_exclusive = { focus = CAN_best_of_the_best }
+		x = -3
+		y = 2
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_motorized_attack_factor = 0.05 tooltip = CAN_af_tt_motorized_attack }
+			add_to_variable = { CAN_armed_forces_motorized_defence_factor = 0.05 tooltip = CAN_af_tt_motorized_defence }
+			add_to_variable = { CAN_armed_forces_army_speed_factor = 0.05 tooltip = CAN_af_tt_army_speed }
+			force_update_dynamic_modifier = yes
+
+			army_experience = 25
+			add_tech_bonus = {
+				name = CAN_motofreaks
+				bonus = 0.5
+				uses = 2
+				category = motorized_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_motorized
+		icon = GFX_focus_generic_motor_cycle
+		prerequisite = { focus = CAN_motofreaks }
+		x = -3
+		y = 3
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_speed_factor = 0.05 tooltip = CAN_af_tt_army_speed }
+			add_to_variable = { CAN_armed_forces_supply_consumption_factor = -0.05 tooltip = CAN_af_tt_supply_consumption }
+			add_to_variable = { CAN_armed_forces_initiative_factor = 0.03 tooltip = CAN_af_tt_initiative }
+			force_update_dynamic_modifier = yes
+
+			army_experience = 50
+		}
+	}
+
+	focus = {
+		id = CAN_motorized1
+		icon = GFX_focus_generic_supply_line
+		prerequisite = { focus = CAN_motorized }
+		x = -3
+		y = 4
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_motorized_defence_factor = 0.05 tooltip = CAN_af_tt_motorized_defence }
+			add_to_variable = { CAN_armed_forces_army_org_factor = 0.03 tooltip = CAN_af_tt_army_org }
+			add_to_variable = { CAN_armed_forces_supply_consumption_factor = -0.05 tooltip = CAN_af_tt_supply_consumption }
+			force_update_dynamic_modifier = yes
+
+			mio:CAN_truck_organization = {
+				add_mio_size = 2
+				add_mio_funds = 800
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_motorized2
+		icon = GFX_focus_generic_mechanized
+		prerequisite = { focus = CAN_motorized1 }
+		x = -3
+		y = 5
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_mechanized_attack_factor = 0.05 tooltip = CAN_af_tt_mechanized_attack }
+			add_to_variable = { CAN_armed_forces_mechanized_defence_factor = 0.05 tooltip = CAN_af_tt_mechanized_defence }
+			add_to_variable = { CAN_armed_forces_army_org_factor = 0.03 tooltip = CAN_af_tt_army_org }
+			force_update_dynamic_modifier = yes
+
+			army_experience = 25
+			add_tech_bonus = {
+				name = CAN_motorized2
+				bonus = 0.5
+				uses = 2
+				category = cat_mechanized_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_a_motorized_army
+		icon = GFX_focus_generic_reinforcing_the_supply_network
+		prerequisite = { focus = CAN_motorized2 }
+		x = -3
+		y = 6
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_motorized_attack_factor = 0.05 tooltip = CAN_af_tt_motorized_attack }
+			add_to_variable = { CAN_armed_forces_motorized_defence_factor = 0.05 tooltip = CAN_af_tt_motorized_defence }
+			add_to_variable = { CAN_armed_forces_army_speed_factor = 0.05 tooltip = CAN_af_tt_army_speed }
+			add_to_variable = { CAN_armed_forces_army_org_factor = 0.03 tooltip = CAN_af_tt_army_org }
+			force_update_dynamic_modifier = yes
+
+			add_tech_bonus = {
+				name = CAN_a_motorized_army
+				bonus = 1.0
+				uses = 2
+				category = support_tech
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = 750
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_the_walkie_talkie
+		icon = GFX_focus_generic_radio_communication
 		prerequisite = { focus = CAN_army_modernization }
-		x = 5
+		x = 0
 		y = 1
 		relative_position_id = CAN_army_modernization
 
@@ -1894,11 +3096,9 @@
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
@@ -1907,44 +3107,13 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-			add_tech_bonus = {
-				name = CAN_cmp_truck
-				ahead_reduction = 2
-				bonus = 2.0
-				uses = 1
-				category = motorized_equipment
-			}
-		}
-	}
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_initiative_factor = 0.05 tooltip = CAN_af_tt_initiative }
+			add_to_variable = { CAN_armed_forces_coordination_bonus = 0.03 tooltip = CAN_af_tt_coordination }
+			add_to_variable = { CAN_armed_forces_recon_factor = 0.05 tooltip = CAN_af_tt_recon }
+			add_to_variable = { CAN_armed_forces_planning_speed = 0.03 tooltip = CAN_af_tt_planning_speed }
+			force_update_dynamic_modifier = yes
 
-	focus = {
-		id = CAN_the_walkie_talkie
-		icon = GFX_focus_generic_radio_communication
-		prerequisite = { focus = CAN_canadian_infantry_corps focus = CAN_cmp_truck }
-		x = 0
-		y = 2
-		relative_position_id = CAN_army_modernization 
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
 			add_tech_bonus = {
 				name = CAN_the_walkie_talkie
 				bonus = 1.0
@@ -1961,418 +3130,12 @@
 	}
 
 	focus = {
-		id = CAN_infshared
-		icon = GFX_goal_generic_allies_build_infantry
-		prerequisite = { focus = CAN_best_of_the_best focus = CAN_motofreaks }
-		x = -8
-		y = 3
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-         army_experience = 50
-		add_tech_bonus = {
-			name = CAN_cmp_truck
-			ahead_reduction = 2
-			bonus = 2.0
-			uses = 1
-			category = motorized_equipment
-			}
-		add_tech_bonus = {
-			
-			name = CAN_canadian_infantry_corps
-			bonus = 0.5
-			uses = 2
-			category = support_tech
-			}
-		}
-	}
-
-
-	focus = {
-		id = CAN_infshared1
-		icon = GFX_focus_generic_army_attack
-		prerequisite = { focus = CAN_infshared }
-		x = -8
-		y = 4
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_breakthrough_progress = {
-				specialization = specialization_land
-				value = 0.20
-			}
-			add_tech_bonus = {
-				name = CAN_royal_regiment_of_canadian_artillery
-				bonus = 0.5
-				uses = 2
-				category = artillery
-			}
-		}
-	}
-
-		focus = {
-		id = CAN_infshared2
-		icon = GFX_focus_generic_army_doctrines_2
-		prerequisite = { focus = CAN_infshared1  }
-		prerequisite = { focus = CAN_motorized1 focus = CAN_specops1}
-		x = -8
-		y = 5
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-        add_doctrine_cost_reduction = {
-	cost_reduction = 0.15
-	uses = 2
-	category = land_doctrine
-}
-		army_experience = 50
-		add_political_power = 50
-		}
-	}
-
-
-	focus = {
-		id = CAN_specops
-		icon = GFX_goal_generic_special_forces
-		prerequisite = { focus = CAN_best_of_the_best }
-		x = -5
-		y = 3
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_doctrine_cost_reduction = {
-	cost_reduction = 0.5
-	uses = 1
-	category = special_forces_doctrine
-}
-        
-		}
-	}
-
-		focus = {
-		id = CAN_specops3
-		icon = GFX_focus_generic_mountain_troops
-		prerequisite = { focus = CAN_best_of_the_best }
-		x = -3
-		y = 3
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			set_technology = {
-				mountain_gun = 1 
-			}
-			add_breakthrough_progress = {
-				specialization = specialization_land
-				value = 0.15
-			}
-			add_tech_bonus = {
-				name = CAN_royal_regiment_of_canadian_artillery
-				bonus = 1.0
-				uses = 1
-				category = artillery
-			}
-		}
-	}
-
-
-			focus = {
-		id = CAN_AT
-		icon = GFX_focus_generic_anti_tank_guns
-		prerequisite = { focus = CAN_specops3 }
-		mutually_exclusive = {focus =  CAN_FORT_BUSTERS}
-		x = -2
-		y = 5
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-        add_ideas = CAN_ANTITANK
-			hidden_effect = {
-				add_to_variable = { CAN_armed_forces_initiative_factor = 0.075 }
-			}
-			force_update_dynamic_modifier = yes
-			custom_effect_tooltip = CAN_tt_initiative_75
-		}
-	}
-
-
-			focus = {
-		id = CAN_FORT_BUSTERS
-		icon = GFX_goal_generic_army_artillery
-		prerequisite = { focus = CAN_specops3 }
-		mutually_exclusive = { focus =  CAN_AT }
-		x = -4
-		y = 5
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-          add_ideas = CAN_fortbusters
-			hidden_effect = {
-				add_to_variable = { CAN_armed_forces_army_strength_factor = -0.05 }
-			}
-			force_update_dynamic_modifier = yes
-			custom_effect_tooltip = CAN_tt_army_strength_m5
-		}
-	}
-
-
-
-	focus = {
-		id = CAN_specops1
-		icon = GFX_focus_generic_desert_training
-		prerequisite = { focus = CAN_specops }
-		x = -5
-		y = 4
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			hidden_effect = {
-				add_to_variable = { CAN_armed_forces_heat_attrition_factor = -0.2 }
-				add_to_variable = { CAN_armed_forces_no_supply_grace = 48 }
-				add_to_variable = { CAN_armed_forces_offence = 0.05 }
-			}
-			force_update_dynamic_modifier = yes
-			custom_effect_tooltip = CAN_tt_heat_attrition_m20
-			custom_effect_tooltip = CAN_tt_no_supply_grace_48
-			custom_effect_tooltip = CAN_tt_offence_5
-		}
-	}
-
-
-
-
-
-	focus = {
-		id = CAN_best_of_the_best
-		icon = GFX_goal_generic_army_artillery2
-		prerequisite = { focus = CAN_canadian_infantry_corps }
-		mutually_exclusive = { focus = CAN_motofreaks}
-		x = -5
-		y = 2
-		relative_position_id = CAN_army_modernization
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-           add_to_variable = {
-           CAN_armed_forces_army_artillery_attack_factor = 0.08
-		   }
-		}
-	}
-
-	focus = {
-		id = CAN_a_motorized_army
-		icon = GFX_focus_generic_reinforcing_the_supply_network
-		prerequisite = { focus = CAN_cmp_truck }
-		x = 4
-		y = 2
-		relative_position_id = CAN_army_modernization 
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
-
-		completion_reward = {
-			add_tech_bonus = {
-				name = CAN_a_motorized_army
-				bonus = 1.0
-				uses = 2
-				category = support_tech
-			}
-			add_equipment_to_stockpile = { type = motorized_equipment amount = 750 } 
-		}
-	}
-
-	focus = {
 		id = CAN_red_deer_training_camp
 		icon = GFX_focus_BEL_junior_officer_training
 		prerequisite = { focus = CAN_the_walkie_talkie }
 		x = 0
-		y = 3
-		relative_position_id = CAN_army_modernization 
+		y = 2
+		relative_position_id = CAN_army_modernization
 
 		cost = 5
 
@@ -2381,19 +3144,23 @@
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_experience_gain_army_factor = 0.10 tooltip = CAN_af_tt_army_xp_gain }
+			add_to_variable = { CAN_armed_forces_training_time_army_factor = -0.05 tooltip = CAN_af_tt_training_time }
+			add_to_variable = { CAN_armed_forces_army_org_factor = 0.03 tooltip = CAN_af_tt_army_org }
+			force_update_dynamic_modifier = yes
+
 			army_experience = 30
 			add_doctrine_cost_reduction = {
 				name = CAN_red_deer_training_camp
@@ -2404,27 +3171,148 @@
 		}
 	}
 
-
 	focus = {
-		id = CAN_the_valentine_tank
-		icon = GFX_focus_generic_tank_production
-		prerequisite = { focus = CAN_cmp_truck }
-		x = 1
-		y = 1
-		relative_position_id = CAN_cmp_truck
+		id = CAN_specops
+		icon = GFX_goal_generic_special_forces
+		prerequisite = { focus = CAN_independent_command }
+		x = 0
+		y = 4
+		relative_position_id = CAN_army_modernization
 
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 25
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_special_forces_cap = 0.02 tooltip = CAN_af_tt_special_forces_cap }
+			add_to_variable = { CAN_armed_forces_special_forces_attack_factor = 0.05 tooltip = CAN_af_tt_special_forces_attack }
+			add_to_variable = { CAN_armed_forces_special_forces_defence_factor = 0.05 tooltip = CAN_af_tt_special_forces_defence }
+			force_update_dynamic_modifier = yes
+
+			add_doctrine_cost_reduction = {
+				cost_reduction = 0.5
+				uses = 1
+				category = special_forces_doctrine
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_specops1
+		icon = GFX_focus_generic_desert_training
+		prerequisite = { focus = CAN_specops }
+		x = -1
+		y = 5
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_heat_attrition_factor = -0.20 tooltip = CAN_af_tt_heat_attrition }
+			add_to_variable = { CAN_armed_forces_no_supply_grace = 48 tooltip = CAN_af_tt_no_supply_grace }
+			add_to_variable = { CAN_armed_forces_special_forces_cap = 0.15 tooltip = CAN_af_tt_special_forces_cap }
+			force_update_dynamic_modifier = yes
+
+			army_experience = 25
+		}
+	}
+
+	focus = {
+		id = CAN_specops3
+		icon = GFX_focus_generic_mountain_troops
+		prerequisite = { focus = CAN_specops }
+		x = 1
+		y = 5
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_ARMY_XP FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_modifier_army_sub_unit_mountaineers_attack_factor = 0.05 tooltip = CAN_af_tt_mountaineer_attack }
+			add_to_variable = { CAN_armed_forces_modifier_army_sub_unit_mountaineers_defence_factor = 0.05 tooltip = CAN_af_tt_mountaineer_defence }
+			add_to_variable = { CAN_armed_forces_terrain_penalty_reduction = 0.05 tooltip = CAN_af_tt_terrain_penalty }
+			force_update_dynamic_modifier = yes
+
+			set_technology = {
+				mountain_gun = 1
+			}
+			add_breakthrough_progress = {
+				specialization = specialization_land
+				value = 0.15
+			}
+			add_tech_bonus = {
+				name = CAN_specops3
+				bonus = 1.0
+				uses = 1
+				category = artillery
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_cmp_truck
+		icon = GFX_goal_generic_army_motorized
+		prerequisite = { focus = CAN_army_modernization }
+		x = 6
+		y = 1
+		relative_position_id = CAN_army_modernization
+
+		cost = 5
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
@@ -2433,12 +3321,58 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_motorized_attack_factor = 0.03 tooltip = CAN_af_tt_motorized_attack }
+			add_to_variable = { CAN_armed_forces_motorized_defence_factor = 0.03 tooltip = CAN_af_tt_motorized_defence }
+			add_to_variable = { CAN_armed_forces_supply_consumption_factor = -0.03 tooltip = CAN_af_tt_supply_consumption }
+			force_update_dynamic_modifier = yes
+
+			add_tech_bonus = {
+				name = CAN_cmp_truck
+				ahead_reduction = 2
+				bonus = 2.0
+				uses = 1
+				category = motorized_equipment
+			}
+		}
+	}
+
+	focus = {
+		id = CAN_the_valentine_tank
+		icon = GFX_focus_generic_tank_production
+		prerequisite = { focus = CAN_cmp_truck }
+		x = 6
+		y = 2
+		relative_position_id = CAN_army_modernization
+
+		cost = 10
+
+		ai_will_do = {
+			factor = 25
+		}
+
+		available = {
+		}
+
+		bypass = {
+		}
+
+		cancel_if_invalid = yes
+		continue_if_invalid = no
+		available_if_capitulated = yes
+		search_filters = { FOCUS_FILTER_RESEARCH }
+
+		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_armor_attack_factor = 0.05 tooltip = CAN_af_tt_armor_attack }
+			add_to_variable = { CAN_armed_forces_army_armor_defence_factor = 0.05 tooltip = CAN_af_tt_armor_defence }
+			add_to_variable = { CAN_armed_forces_army_armor_speed_factor = -0.05 tooltip = CAN_af_tt_armor_speed }
+			force_update_dynamic_modifier = yes
 
 			add_breakthrough_progress = {
 				specialization = specialization_land
 				value = 0.5
 			}
-
 			add_tech_bonus = {
 				name = CAN_the_valentine_tank
 				ahead_reduction = 0.5
@@ -2446,21 +3380,16 @@
 				uses = 1
 				category = armor
 			}
-
-
 		}
 	}
-
-
 
 	focus = {
 		id = CAN_tankograd1
 		icon = GFX_focus_generic_tank_assembly
-		prerequisite = { focus = CAN_the_valentine_tank  }
-		prerequisite = { focus = CAN_a_motorized_army}
-		x = 0
-		y = 2
-		relative_position_id = CAN_cmp_truck
+		prerequisite = { focus = CAN_the_valentine_tank }
+		x = 6
+		y = 3
+		relative_position_id = CAN_army_modernization
 
 		cost = 10
 
@@ -2469,11 +3398,9 @@
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
@@ -2482,22 +3409,32 @@
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-        add_Ideas = { CAN_tankograd}
-      
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_production_speed_arms_factory_factor = 0.05 tooltip = CAN_af_tt_mil_factory_output }
+			add_to_variable = { CAN_armed_forces_production_factory_efficiency_gain_factor = 0.05 tooltip = CAN_af_tt_production_efficiency }
+			force_update_dynamic_modifier = yes
 
+			mio:CAN_tankograd_organization = {
+				add_mio_size = 1
+				add_mio_funds = 500
+			}
+			add_tech_bonus = {
+				name = CAN_tankograd1
+				bonus = 0.5
+				uses = 2
+				category = armor
+			}
 		}
 	}
 
-
-focus = {
+	focus = {
 		id = CAN_Iwantmech
 		icon = GFX_focus_generic_tank_air_support
-		prerequisite = { focus = CAN_tankograd1  }
-		mutually_exclusive = {focus = CAN_Iwanttanks}
-
-		x = -1
-		y = 3
-		relative_position_id = CAN_cmp_truck
+		prerequisite = { focus = CAN_tankograd1 }
+		mutually_exclusive = { focus = CAN_Iwanttanks }
+		x = 4
+		y = 4
+		relative_position_id = CAN_army_modernization
 
 		cost = 10
 
@@ -2506,11 +3443,9 @@ focus = {
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
@@ -2519,21 +3454,29 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_mechanized_attack_factor = 0.05 tooltip = CAN_af_tt_mechanized_attack }
+			add_to_variable = { CAN_armed_forces_mechanized_defence_factor = 0.05 tooltip = CAN_af_tt_mechanized_defence }
+			add_to_variable = { CAN_armed_forces_army_armor_defence_factor = 0.03 tooltip = CAN_af_tt_armor_defence }
+			add_to_variable = { CAN_armed_forces_army_armor_speed_factor = -0.05 tooltip = CAN_af_tt_armor_speed }
+			force_update_dynamic_modifier = yes
 
-       swap_ideas = {remove_idea = CAN_tankograd add_idea = CAN_tankograd_fat}
-
+			add_tech_bonus = {
+				name = CAN_Iwantmech
+				bonus = 0.5
+				uses = 2
+				category = cat_mechanized_equipment
+			}
 		}
 	}
 
-
-focus = {
+	focus = {
 		id = CAN_Iwantmech1
 		icon = GFX_focus_generic_armored_air_support
-		prerequisite = { focus = CAN_Iwantmech  }
-
-		x = -1
-		y = 4
-		relative_position_id = CAN_cmp_truck
+		prerequisite = { focus = CAN_Iwantmech }
+		x = 4
+		y = 5
+		relative_position_id = CAN_army_modernization
 
 		cost = 10
 
@@ -2542,11 +3485,9 @@ focus = {
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
@@ -2555,20 +3496,28 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-       swap_ideas = {remove_idea = CAN_tankograd_fat add_idea = CAN_tankograd_fat2}
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_mechanized_attack_factor = 0.05 tooltip = CAN_af_tt_mechanized_attack }
+			add_to_variable = { CAN_armed_forces_mechanized_defence_factor = 0.05 tooltip = CAN_af_tt_mechanized_defence }
+			add_to_variable = { CAN_armed_forces_army_armor_defence_factor = 0.05 tooltip = CAN_af_tt_armor_defence }
+			add_to_variable = { CAN_armed_forces_army_speed_factor = -0.03 tooltip = CAN_af_tt_army_speed }
+			force_update_dynamic_modifier = yes
 
+			mio:CAN_tankograd_organization = {
+				add_mio_size = 2
+				add_mio_funds = 800
+			}
 		}
 	}
-
 
 	focus = {
 		id = CAN_Iwanttanks
 		icon = GFX_focus_generic_tank_assault
-		prerequisite = { focus = CAN_tankograd1  }
-		mutually_exclusive = {focus = CAN_Iwantmech}
-		x = 1
-		y = 3
-		relative_position_id = CAN_cmp_truck
+		prerequisite = { focus = CAN_tankograd1 }
+		mutually_exclusive = { focus = CAN_Iwantmech }
+		x = 8
+		y = 4
+		relative_position_id = CAN_army_modernization
 
 		cost = 10
 
@@ -2577,11 +3526,9 @@ focus = {
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
@@ -2590,19 +3537,28 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_armor_attack_factor = 0.025 tooltip = CAN_af_tt_armor_attack }
+			add_to_variable = { CAN_armed_forces_army_armor_speed_factor = 0.05 tooltip = CAN_af_tt_armor_speed }
+			add_to_variable = { CAN_armed_forces_army_armor_defence_factor = -0.05 tooltip = CAN_af_tt_armor_defence }
+			force_update_dynamic_modifier = yes
 
-        swap_ideas = { remove_idea = CAN_tankograd add_idea = CAN_tankograd_sexy}
-
+			add_tech_bonus = {
+				name = CAN_Iwanttanks
+				bonus = 0.5
+				uses = 2
+				category = armor
+			}
 		}
 	}
 
-		focus = {
+	focus = {
 		id = CAN_Iwanttanks1
 		icon = GFX_focus_generic_heavy_tank
 		prerequisite = { focus = CAN_Iwanttanks }
-		x = 1
-		y = 4
-		relative_position_id = CAN_cmp_truck
+		x = 8
+		y = 5
+		relative_position_id = CAN_army_modernization
 
 		cost = 10
 
@@ -2611,11 +3567,9 @@ focus = {
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
@@ -2624,20 +3578,22 @@ focus = {
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
 		completion_reward = {
-        			mio:CAN_truck_organization = {
+	      add_ideas = CAN_the_plan2
+
+			mio:CAN_tankograd_organization = {
 				add_mio_size = 2
 				add_mio_funds = 800
-				}
+			}
 		}
 	}
 
-		focus = {
+	focus = {
 		id = CAN_fast
 		icon = GFX_focus_generic_army_tanks2
-		prerequisite = { focus = CAN_Iwanttanks1 focus = CAN_Iwantmech1 }
-		x = 0
-		y = 5
-		relative_position_id = CAN_cmp_truck
+		prerequisite = { focus = CAN_Iwantmech1  focus = CAN_Iwanttanks1 }
+		x = 6
+		y = 6
+		relative_position_id = CAN_army_modernization
 
 		cost = 10
 
@@ -2646,35 +3602,33 @@ focus = {
 		}
 
 		available = {
-
 		}
-		
-		bypass = {
 
+		bypass = {
 		}
 
 		cancel_if_invalid = yes
 		continue_if_invalid = no
 		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_RESEARCH }
+		search_filters = { FOCUS_FILTER_ARMY_XP }
 
 		completion_reward = {
-			add_war_support = 0.05
-        			276 = {
+			custom_effect_tooltip = CAN_af_tt_header
+			add_to_variable = { CAN_armed_forces_army_armor_speed_factor = 0.08 tooltip = CAN_af_tt_armor_speed }
+			add_to_variable = { CAN_armed_forces_army_attack_speed_factor = 0.05 tooltip = CAN_af_tt_attack_speed }
+			add_to_variable = { CAN_armed_forces_breakthrough_factor = 0.05 tooltip = CAN_af_tt_breakthrough }
+			add_to_variable = { CAN_armed_forces_war_support_factor = 0.05 tooltip = CAN_af_tt_war_support }
+			force_update_dynamic_modifier = yes
+			276 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
-				type = arms_factory
-				level = 2
-				instant_build = yes
+					type = arms_factory
+					level = 2
+					instant_build = yes
 				}
-				}
-
+			}
 		}
 	}
-
-
-
-
 
 
 	############################
@@ -2685,9 +3639,8 @@ focus = {
 		id = CAN_strengthen_the_commonwealth_ties
 		icon = GFX_goal_tfv_strengthen_commonwealth_ties
 		prerequisite = {focus = CAN_new_deal_complete}
-		x = 0
-		y = 1
-		relative_position_id = CAN_new_deal_complete 
+		x = 50
+		y = 10
 
 		cost = 5
 
@@ -3134,9 +4087,8 @@ focus = {
 		id = CAN_stay_the_course
 		icon = GFX_focus_eng_the_kings_party
 		mutually_exclusive = { focus = CAN_rowell_sirois_commission }
-		x = 0
-		y = -3
-		relative_position_id = CAN_new_deal
+		x = 50
+		y = 0
 
 		cost = 5
 
@@ -3208,7 +4160,7 @@ focus = {
 	}
 
 		focus = {
-		id = CAN_Assure_the_aristocracy
+		id = CAN_A_deal_with_the_kingpin
 		icon = GFX_focus_generic_court
 		prerequisite = { focus = CAN_The_conservative_candidate }
 		x = 2
@@ -3222,6 +4174,7 @@ focus = {
 		}
 
 		available = {
+			has_political_power > 75
 		}
 
 		bypass = {
@@ -3234,10 +4187,11 @@ focus = {
 		search_filters = { FOCUS_FILTER_POLITICAL }
 
 		completion_reward = {
-			add_political_power = 75 
-			custom_effect_tooltip = CAN_Assure_the_aristocracy_tt
+			add_political_power = -75
+			custom_effect_tooltip = CAN_A_deal_with_the_kingpin_tt
 			hidden_effect = {
-				add_to_variable = { Can_stability_factor = 0.15 }
+				add_to_variable = { Can_consumer_goods = 0.025 }
+				remove_ideas = { CAN_conscription_crisis}
 			}
 		}
 	}
@@ -3246,7 +4200,7 @@ focus = {
 			focus = {
 		id = CAN_calm_and_prosperity
 		icon = GFX_focus_generic_welfare
-		prerequisite = { focus = CAN_Assure_the_aristocracy }
+		prerequisite = { focus = CAN_A_deal_with_the_kingpin }
 		x = 1
 		y = 2
 		relative_position_id = CAN_The_conservative_candidate
@@ -3328,7 +4282,7 @@ focus = {
 		}
 
 		available = {
-		threat > 0.15
+		threat > 0.20
 		}
 
 		bypass = {
@@ -3437,6 +4391,7 @@ focus = {
 		id = CAN_the_liberal_candidate
 		icon = GFX_focus_generic_election
 		prerequisite = { focus = CAN_stay_the_course }
+		mutually_exclusive = { focus = CAN_The_conservative_candidate }
 		x = 6
 		y = 1
 		relative_position_id = CAN_stay_the_course
@@ -3630,249 +4585,11 @@ focus = {
 	}
 
 	focus = {
-		id = CAN_impeach_mackenzie
-		icon = GFX_goal_generic_dangerous_deal
-		mutually_exclusive = { focus = CAN_ride_dih }
-		x = 12
-		y = 1
-		relative_position_id = CAN_supply_the_empire
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 3
-		}
-
-		available = {
-			has_political_power > 99
-			has_country_leader = {
-				character = CAN_mackenzie_king
-				ruling_only = yes
-			}
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			add_political_power = -100
-			add_stability = -0.05
-			add_timed_idea = { idea = CAN_impeachment_turmoil days = 120 }
-			set_country_flag = CAN_king_impeached
-		}
-	}
-
-	focus = {
-		id = CAN_call_stevens
-		icon = GFX_goal_generic_political_pressure
-		prerequisite = { focus = CAN_impeach_mackenzie }
-		mutually_exclusive = { focus = CAN_call_aberhart }
-		x = -1
-		y = 1
-		relative_position_id = CAN_impeach_mackenzie
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 5
-		}
-
-		available = {
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			promote_character = CAN_hh_stevens
-			add_ideas = CAN_stevens_reconstruction_mandate
-			set_country_flag = CAN_stevens_in_power
-		}
-	}
-
-	focus = {
-		id = CAN_stevens_price_spreads
-		icon = GFX_goal_generic_consumer_goods
-		prerequisite = { focus = CAN_call_stevens }
-		x = 0
-		y = 1
-		relative_position_id = CAN_call_stevens
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 20
-		}
-
-		available = {
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			add_ideas = CAN_stevens_price_spreads
-		}
-	}
-
-	focus = {
-		id = CAN_stevens_economic_nationalism
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_stevens_price_spreads }
-		x = 0
-		y = 2
-		relative_position_id = CAN_call_stevens
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 20
-		}
-
-		available = {
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			add_ideas = CAN_stevens_economic_nationalism
-			add_tech_bonus = {
-				name = CAN_stevens_economic_nationalism
-				bonus = 1.0
-				uses = 1
-				category = industry
-			}
-		}
-	}
-
-	focus = {
-		id = CAN_call_aberhart
-		icon = GFX_goal_generic_propaganda
-		prerequisite = { focus = CAN_impeach_mackenzie }
-		mutually_exclusive = { focus = CAN_call_stevens }
-		x = 1
-		y = 1
-		relative_position_id = CAN_impeach_mackenzie
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 5
-		}
-
-		available = {
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			promote_character = CAN_william_aberhart
-			add_ideas = CAN_aberhart_social_credit_mandate
-			set_country_flag = CAN_aberhart_in_power
-		}
-	}
-
-	focus = {
-		id = CAN_aberhart_social_credit_dividends
-		icon = GFX_goal_generic_consumer_goods
-		prerequisite = { focus = CAN_call_aberhart }
-		x = 0
-		y = 1
-		relative_position_id = CAN_call_aberhart
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 20
-		}
-
-		available = {
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			add_ideas = CAN_aberhart_social_credit_dividends
-		}
-	}
-
-	focus = {
-		id = CAN_aberhart_alberta_plan
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_aberhart_social_credit_dividends }
-		x = 0
-		y = 2
-		relative_position_id = CAN_call_aberhart
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 20
-		}
-
-		available = {
-		}
-
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-		search_filters = { FOCUS_FILTER_POLITICAL }
-
-		completion_reward = {
-			add_ideas = CAN_aberhart_alberta_plan
-			add_political_power = 50
-		}
-	}
-
-	focus = {
 		id = CAN_newfoundland_act
 		icon = GFX_focus_chi_british_cooperation
 		x = 0
 		y = 2
-		prerequisite = { focus = CAN_maritime_colonial_railway  focus = CAN_government_relief_programs2}
+		prerequisite = { focus = CAN_maritime_colonial_railway  focus = CAN_consumer_goods_modernization}
 		relative_position_id = CAN_canada_pacific_railway
 
 		cost = 5
@@ -4070,7 +4787,7 @@ focus = {
 		mutually_exclusive = {focus = CAN_rowell_sirois_commission}
 		prerequisite = { focus = CAN_stay_the_course }
 		x = 40
-		y = 5
+		y = 3
 		relative_position_id = CAN_rowell_sirois_commission
 
 		cost = 5
@@ -4869,10 +5586,6 @@ focus = {
 			}
 		}
 
-		available = {
-          NOT = {has_idea = CAN_heavy_industry_prioritized}
-		}
-		
 		bypass = {
 
 		}
@@ -5108,614 +5821,4 @@ focus = {
 		}
 	}
 
-		focus = {
-		id = CAN_trust_the_young_economists
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_rowell_sirois_commission }
-		x = -5
-		y = 1
-		relative_position_id = CAN_rowell_sirois_commission
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-		focus = {
-		id = CAN_combat_unemployement
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_trust_the_young_economists }
-		x = 2
-		y = 1
-		relative_position_id = CAN_trust_the_young_economists
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-		focus = {
-		id = CAN_trust_the_young_economists2
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_trust_the_young_economists }
-		x = -1
-		y = 1
-		relative_position_id = CAN_trust_the_young_economists
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-	
-			focus = {
-		id = CAN_rearrange_fiscal_policies
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_trust_the_young_economists }
-		x = -4
-		y = 1
-		relative_position_id = CAN_trust_the_young_economists
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-			focus = {
-		id = CAN_tackle_interest
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_trust_the_young_economists2 }
-		x = 0
-		y = 1
-		relative_position_id = CAN_trust_the_young_economists2
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-			focus = {
-		id = CAN_tackle_interest2
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_tackle_interest }
-		x = 0
-		y = 2
-		relative_position_id = CAN_trust_the_young_economists2
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-			focus = {
-		id = CAN_tackle_interest3
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_tackle_interest2 }
-		x = 0
-		y = 3
-		relative_position_id = CAN_trust_the_young_economists2
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-			focus = {
-		id = CAN_government_relief_programs
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_combat_unemployement }
-		x = 2
-		y = 1
-		relative_position_id = CAN_trust_the_young_economists2
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-				focus = {
-		id = CAN_government_relief_programs2
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_government_relief_programs}
-		x = 2
-		y = 2
-		relative_position_id = CAN_trust_the_young_economists2
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-					focus = {
-		id = CAN_government_relief_finished
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_government_relief_programs2 }
-		prerequisite = { focus = CAN_tackle_interest3}
-		x = 1
-		y = 4
-		relative_position_id = CAN_trust_the_young_economists2
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-						focus = {
-		id = CAN_form_debt_management_agency
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_rearrange_fiscal_policies }
-		
-		x = -4
-		y = 1
-		relative_position_id = CAN_rearrange_fiscal_policies
-
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-							focus = {
-		id = CAN_form_debt_management_agency1
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_form_debt_management_agency }
-				mutually_exclusive = {focus = CAN_form_debt_management_agency2}
-		
-		x = -1
-		y = 1
-		relative_position_id = CAN_form_debt_management_agency
-
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-								focus = {
-		id = CAN_form_debt_management_agency2
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_form_debt_management_agency }
-		mutually_exclusive = {focus = CAN_form_debt_management_agency1}
-		
-		x = 1
-		y = 1
-		relative_position_id = CAN_form_debt_management_agency
-
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-								focus = {
-		id = CAN_subsidize_civilians
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_form_debt_management_agency2 }
-		
-		mutually_exclusive = {focus = CAN_mutual_relieft}
-		x = 2
-		y = 2
-		relative_position_id = CAN_form_debt_management_agency
-
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-
-								focus = {
-		id = CAN_mutual_relieft
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_form_debt_management_agency2 focus = CAN_form_debt_management_agency1 }
-		mutually_exclusive = {focus = CAN_austerity_measures}
-		mutually_exclusive = {focus = CAN_subsidize_civilians}
-		
-		x = 0
-		y = 2
-		relative_position_id = CAN_form_debt_management_agency
-
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
-
-	
-
-
-
-									focus = {
-		id = CAN_austerity_measures
-		icon = GFX_goal_generic_construct_civ_factory
-		prerequisite = { focus = CAN_form_debt_management_agency1 }
-		
-		mutually_exclusive = {focus = CAN_mutual_relieft}
-		
-		
-		x = -2
-		y = 2
-		relative_position_id = CAN_form_debt_management_agency
-
-
-		cost = 5
-
-		ai_will_do = {
-			factor = 25
-			modifier = {
-				factor = 3
-				has_completed_focus = CAN_rowell_sirois_commission
-			}
-		}
-
-		available = {
-
-		}
-		
-		bypass = {
-
-		}
-
-		cancel_if_invalid = yes
-		continue_if_invalid = no
-		available_if_capitulated = yes
-
-		completion_reward = {
-			custom_effect_tooltip = available_political_advisor
-			show_ideas_tooltip = CAN_c_d_howe
-		}
-	}
-
 }
-		

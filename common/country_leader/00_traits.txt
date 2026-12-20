@@ -13286,9 +13286,10 @@ leader_traits = {
 	GER_mefo_bills_architect = { #Schacht
 		sprite = 10
 		random = no
+		production_speed_industrial_complex_factor = 0.1
 		production_speed_arms_factory_factor = 0.1
 		production_speed_dockyard_factor = 0.1
-		consumer_goods_factor = -0.1
+		consumer_goods_expected_value = -0.05
 	}
 
 	GER_reich_minister_of_economy = { #Funk 
@@ -13297,6 +13298,8 @@ leader_traits = {
 		production_speed_supply_node_factor = 0.15
 		production_lack_of_resource_penalty_factor = -0.05
 		industry_free_repair_factor = 0.15
+		production_speed_arms_factory_factor = 0.1
+		consumer_goods_expected_value = -0.01
 	}
 
 	GER_director_reich_security = { #Himmler - Gestapo

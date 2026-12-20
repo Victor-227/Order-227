@@ -1,0 +1,5 @@
+# State scope. True if this state feeds the Konzerne system.
+GER_state_counts = {
+	check_variable = { GER_allocated = 1 }
+	is_controlled_by = GER
+}

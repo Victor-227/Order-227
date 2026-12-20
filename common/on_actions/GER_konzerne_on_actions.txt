@@ -1,0 +1,79 @@
+on_actions = {
+	on_startup = {
+		effect = {
+			GER = {
+				GER_initialise_regions = yes
+				GER_initialise_mefo = yes
+			}
+		}
+	}
+
+	on_monthly_GER = {
+		effect = {
+			GER_monthly_tax_tick = yes
+		}
+	}
+
+	on_state_control_changed = {
+		effect = {
+			if = {
+				limit = {
+					OR = {
+						tag = GER
+						FROM = { tag = GER }
+					}
+					FROM.FROM = { check_variable = { region_id > 0 } }
+				}
+				GER = { GER_recalc_all = yes }
+			}
+		}
+	}
+
+	on_capitulation = {		# ROOT = the country that capitulated
+		effect = {
+			if = {
+				limit = { original_tag = POL country_exists = GER }
+				GER = {
+					GER_allocate_expansion_poland = yes
+					set_temp_variable = { qr = 12 } GER_alloc_enqueue = yes
+					set_temp_variable = { qr = 13 } GER_alloc_enqueue = yes
+				}
+			}
+			else_if = { limit = { original_tag = YUG country_exists = GER } GER = { GER_allocate_expansion_yugoslavia = yes } }
+			else_if = { limit = { original_tag = DEN country_exists = GER } GER = { set_temp_variable = { qr = 16 } GER_alloc_enqueue = yes } }
+			else_if = { limit = { original_tag = NOR country_exists = GER } GER = { set_temp_variable = { qr = 17 } GER_alloc_enqueue = yes } }
+			else_if = { limit = { original_tag = HOL country_exists = GER } GER = { set_temp_variable = { qr = 14 } GER_alloc_enqueue = yes } }
+			else_if = { limit = { original_tag = BEL country_exists = GER } GER = { set_temp_variable = { qr = 15 } GER_alloc_enqueue = yes } }
+			else_if = {
+				limit = { original_tag = FRA country_exists = GER }
+				GER = {
+					set_temp_variable = { qr = 19 } GER_alloc_enqueue = yes
+					set_temp_variable = { qr = 18 } GER_alloc_enqueue = yes
+					set_temp_variable = { qr = 20 } GER_alloc_enqueue = yes
+					set_temp_variable = { qr = 21 } GER_alloc_enqueue = yes
+				}
+			}
+		}
+	}
+
+	on_daily_GER = {
+		effect = {
+			GER_daily_tick = yes
+		}
+	}
+
+	on_annex = {
+		effect = {
+			if = {
+				limit = { tag = GER FROM = { original_tag = AUS } }
+				set_temp_variable = { qr = 8 } GER_alloc_enqueue = yes
+				set_temp_variable = { qr = 9 } GER_alloc_enqueue = yes
+			}
+			else_if = {
+				limit = { tag = GER FROM = { original_tag = CZE } }
+				set_temp_variable = { qr = 10 } GER_alloc_enqueue = yes
+				set_temp_variable = { qr = 11 } GER_alloc_enqueue = yes
+			}
+		}
+	}
+}

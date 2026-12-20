@@ -1,0 +1,127 @@
+scripted_gui = {
+
+	CAN_federal_budget_gui = {
+		context_type = decision_category
+		window_name = "CAN_federal_budget_window"
+
+		visible = {
+			tag = CAN
+			has_completed_focus = CAN_rowell_sirois_commission
+		}
+
+		effects = {
+			CAN_fb_relief_sub_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_relief > 0 } }
+					add_to_variable = { CAN_budget_relief = -1 }
+					add_to_variable = { CAN_budget_points = 1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+			CAN_fb_relief_add_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_points > 0 } }
+					add_to_variable = { CAN_budget_relief = 1 }
+					add_to_variable = { CAN_budget_points = -1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+
+			CAN_fb_heavy_sub_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_heavy_industry > 0 } }
+					add_to_variable = { CAN_budget_heavy_industry = -1 }
+					add_to_variable = { CAN_budget_points = 1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+			CAN_fb_heavy_add_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_points > 0 } }
+					add_to_variable = { CAN_budget_heavy_industry = 1 }
+					add_to_variable = { CAN_budget_points = -1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+
+			CAN_fb_agrarian_sub_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_agrarian > 0 } }
+					add_to_variable = { CAN_budget_agrarian = -1 }
+					add_to_variable = { CAN_budget_points = 1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+			CAN_fb_agrarian_add_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_points > 0 } }
+					add_to_variable = { CAN_budget_agrarian = 1 }
+					add_to_variable = { CAN_budget_points = -1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+
+			CAN_fb_restraint_sub_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_restraint > 0 } }
+					add_to_variable = { CAN_budget_restraint = -1 }
+					add_to_variable = { CAN_budget_points = 1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+			CAN_fb_restraint_add_click = {
+				if = {
+					limit = { check_variable = { CAN_budget_points > 0 } }
+					add_to_variable = { CAN_budget_restraint = 1 }
+					add_to_variable = { CAN_budget_points = -1 }
+					add_to_variable = { CAN_budget_ui_tick = 1 }
+				}
+			}
+		}
+
+		triggers = {
+			CAN_fb_relief_sub_click_enabled = {
+				check_variable = { CAN_budget_relief > 0 }
+			}
+			CAN_fb_relief_add_click_enabled = {
+				check_variable = { CAN_budget_points > 0 }
+			}
+			CAN_fb_heavy_sub_click_enabled = {
+				check_variable = { CAN_budget_heavy_industry > 0 }
+			}
+			CAN_fb_heavy_add_click_enabled = {
+				check_variable = { CAN_budget_points > 0 }
+			}
+			CAN_fb_agrarian_sub_click_enabled = {
+				check_variable = { CAN_budget_agrarian > 0 }
+			}
+			CAN_fb_agrarian_add_click_enabled = {
+				check_variable = { CAN_budget_points > 0 }
+			}
+			CAN_fb_restraint_sub_click_enabled = {
+				check_variable = { CAN_budget_restraint > 0 }
+			}
+			CAN_fb_restraint_add_click_enabled = {
+				check_variable = { CAN_budget_points > 0 }
+			}
+		}
+
+		properties = {
+			CAN_fb_bar_relief = {
+				frame = CAN_sector_relief_health
+			}
+			CAN_fb_bar_heavy = {
+				frame = CAN_sector_heavy_health
+			}
+			CAN_fb_bar_agrarian = {
+				frame = CAN_sector_agrarian_health
+			}
+		}
+
+		dirty = CAN_budget_ui_tick
+
+		ai_enabled = {
+			always = no
+		}
+	}
+}

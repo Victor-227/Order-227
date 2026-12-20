@@ -1,0 +1,476 @@
+scripted_gui = {
+    GER_konzerne_button = {
+		context_type = player_context
+		window_name = "GER_konzerne_button_container"
+		parent_window_name = countrypoliticsview
+
+		visible = {
+			original_tag = GER
+		}
+
+		effects = {
+			konzerne_open_button_click = {
+				if = {
+					limit = {
+						NOT = { has_country_flag = GER_konzerne_open }
+					}
+					set_country_flag = GER_konzerne_open
+					GER_update_action_frames = yes
+					add_to_variable = { GER_region_map_dirty = 1}
+				}
+				else = {
+					clr_country_flag = GER_konzerne_open
+				}
+			}
+		}
+	}
+
+	GER_konzerne_window = {
+		context_type = player_context
+		window_name = "GER_konzerne_window"
+
+		visible = {
+			original_tag = GER
+			has_country_flag = GER_konzerne_open
+		}
+
+		effects = {
+			konzerne_close_button_click = {
+				clr_country_flag = GER_konzerne_open
+			}
+		}
+	}
+
+	GER_treasury_graph = {
+		context_type = player_context
+		window_name = "GER_treasury_graph"
+		parent_window_name = GER_konzerne_window
+
+		visible = {
+			original_tag = GER
+		}
+
+		dirty = GER_region_map_dirty
+
+		dynamic_lists = {
+			GER_treasury_segments = {
+				array = GER_treasury_frames
+				entry_container = GER_treasury_segment_entry
+				value = v
+				index = i
+			}
+		}
+
+		properties = {
+			GER_treasury_segment = { frame = v }
+		}
+	}
+
+	GER_inflation_graph = {
+		context_type = player_context
+		window_name = "GER_inflation_graph"
+		parent_window_name = GER_konzerne_window
+
+		visible = {
+			original_tag = GER
+		}
+
+		dirty = GER_region_map_dirty
+
+		dynamic_lists = {
+			GER_inflation_segments = {
+				array = GER_inflation_frames
+				entry_container = GER_inflation_segment_entry
+				value = v
+				index = i
+			}
+		}
+
+		properties = {
+			GER_inflation_segment = { frame = v }
+		}
+	}
+
+	GER_mefo_panel = {
+		context_type = player_context
+		window_name = "GER_mefo_panel"
+		parent_window_name = GER_konzerne_window
+
+		visible = {
+			original_tag = GER
+		}
+
+		dirty = GER_region_map_dirty
+
+		effects = {
+			GER_mefo_minus_click = {
+				if = {
+					limit = { check_variable = { GER_mefo_rate > 0 } }
+					subtract_from_variable = { GER_mefo_rate = 250 }
+				}
+				GER_update_mefo_display = yes
+			}
+
+			GER_mefo_plus_click = {
+				if = {
+					limit = { check_variable = { GER_mefo_rate < GER_mefo_max_rate } }
+					add_to_variable = { GER_mefo_rate = 250 }
+				}
+				GER_update_mefo_display = yes
+			}
+
+			GER_btn_research_grant_click = { GER_do_grant = yes }
+		}
+
+		triggers = {
+			GER_btn_research_grant_click_enabled = { check_variable = { GER_btn_grant_frame = 2 } }
+		}
+
+		properties = {
+			GER_btn_research_grant = { frame = GER_btn_grant_frame }
+		}
+	}
+
+	GER_konzerne_window_map = {
+		context_type = player_context
+		window_name = "GER_region_map"
+		parent_window_name = GER_konzerne_window
+
+		visible = {
+			original_tag = GER
+		}
+
+		dirty = GER_region_map_dirty
+
+		properties = {
+			GER_region_ruhr = {
+				frame = GER_region_frame^1
+			}
+
+			GER_region_rhine_main = {
+				frame = GER_region_frame^2
+			}
+
+			GER_region_northern_germany = {
+				frame = GER_region_frame^3
+			}
+
+			GER_region_central_germany = {
+				frame = GER_region_frame^4
+			}
+
+			GER_region_southern_germany = {
+				frame = GER_region_frame^5
+			}
+
+			GER_region_silesia = {
+				frame = GER_region_frame^6
+			}
+
+			GER_region_pomerania_prussia = {
+				frame = GER_region_frame^7
+			}
+
+			GER_region_vienna_upper_austria = {
+				frame = GER_region_frame^8
+			}
+
+			GER_region_alpine_styria = {
+				frame = GER_region_frame^9
+			}
+
+			GER_region_bohemia = {
+				frame = GER_region_frame^10
+			}
+
+			GER_region_moravia = {
+				frame = GER_region_frame^11
+			}
+			
+			GER_region_wartheland = {
+				frame = GER_region_frame^12
+			}
+
+			GER_region_general_government = {
+				frame = GER_region_frame^13
+			}
+
+			GER_region_netherlands = {
+				frame = GER_region_frame^14
+			}
+
+			GER_region_belgium_luxembourg = {
+				frame = GER_region_frame^15
+			}
+
+			GER_region_denmark = {
+				frame = GER_region_frame^16
+			}
+
+			GER_region_norway = {
+				frame = GER_region_frame^17
+			}
+
+			GER_region_nord = {
+				frame = GER_region_frame^18
+			}
+
+			GER_region_alsace_lorraine = {
+				frame = GER_region_frame^19
+			}
+
+			GER_region_paris_basin = {
+				frame = GER_region_frame^20
+			}
+
+			GER_region_atlantic_coast = {
+				frame = GER_region_frame^21
+			}
+
+			# expansion pieces
+			GER_region_silesia_ext = { 
+				frame = GER_region_ext_frame^6 
+			}
+
+			GER_region_pomerania_prussia_ext = { 
+				frame = GER_region_ext_frame^7 
+			}
+
+			GER_region_alpine_styria_ext = { 
+				frame = GER_region_ext_frame^9 
+			}
+
+
+
+			GER_region_ruhr_pin = { frame = GER_pin_frame^1 }
+			GER_region_rhine_main_pin = { frame = GER_pin_frame^2 }
+			GER_region_northern_germany_pin = { frame = GER_pin_frame^3 }
+			GER_region_central_germany_pin = { frame = GER_pin_frame^4 }
+			GER_region_southern_germany_pin = { frame = GER_pin_frame^5 }
+			GER_region_silesia_pin = { frame = GER_pin_frame^6 }
+			GER_region_pomerania_prussia_pin = { frame = GER_pin_frame^7 }
+			GER_region_vienna_upper_austria_pin = { frame = GER_pin_frame^8 }
+			GER_region_alpine_styria_pin = { frame = GER_pin_frame^9 }
+			GER_region_bohemia_pin = { frame = GER_pin_frame^10 }
+			GER_region_moravia_pin = { frame = GER_pin_frame^11 }
+			GER_region_wartheland_pin = { frame = GER_pin_frame^12 }
+			GER_region_general_government_pin = { frame = GER_pin_frame^13 }
+			GER_region_netherlands_pin = { frame = GER_pin_frame^14 }
+			GER_region_belgium_luxembourg_pin = { frame = GER_pin_frame^15 }
+			GER_region_denmark_pin = { frame = GER_pin_frame^16 }
+			GER_region_norway_pin = { frame = GER_pin_frame^17 }
+			GER_region_nord_pin = { frame = GER_pin_frame^18 }
+			GER_region_alsace_lorraine_pin = { frame = GER_pin_frame^19 }
+			GER_region_paris_basin_pin = { frame = GER_pin_frame^20 }
+			GER_region_atlantic_coast_pin = { frame = GER_pin_frame^21 }
+		}
+
+		effects = {
+			GER_region_ruhr_pin_click = { set_temp_variable = { sel = 1 } GER_select_region = yes }
+			GER_region_rhine_main_pin_click = { set_temp_variable = { sel = 2 } GER_select_region = yes }
+			GER_region_northern_germany_pin_click = { set_temp_variable = { sel = 3 } GER_select_region = yes }
+			GER_region_central_germany_pin_click = { set_temp_variable = { sel = 4 } GER_select_region = yes }
+			GER_region_southern_germany_pin_click = { set_temp_variable = { sel = 5 } GER_select_region = yes }
+			GER_region_silesia_pin_click = { set_temp_variable = { sel = 6 } GER_select_region = yes }
+			GER_region_pomerania_prussia_pin_click = { set_temp_variable = { sel = 7 } GER_select_region = yes }
+			GER_region_vienna_upper_austria_pin_click = { set_temp_variable = { sel = 8 } GER_select_region = yes }
+			GER_region_alpine_styria_pin_click = { set_temp_variable = { sel = 9 } GER_select_region = yes }
+			GER_region_bohemia_pin_click = { set_temp_variable = { sel = 10 } GER_select_region = yes }
+			GER_region_moravia_pin_click = { set_temp_variable = { sel = 11 } GER_select_region = yes }
+			GER_region_wartheland_pin_click = { set_temp_variable = { sel = 12 } GER_select_region = yes }
+			GER_region_general_government_pin_click = { set_temp_variable = { sel = 13 } GER_select_region = yes }
+			GER_region_netherlands_pin_click = { set_temp_variable = { sel = 14 } GER_select_region = yes }
+			GER_region_belgium_luxembourg_pin_click = { set_temp_variable = { sel = 15 } GER_select_region = yes }
+			GER_region_denmark_pin_click = { set_temp_variable = { sel = 16 } GER_select_region = yes }
+			GER_region_norway_pin_click = { set_temp_variable = { sel = 17 } GER_select_region = yes }
+			GER_region_nord_pin_click = { set_temp_variable = { sel = 18 } GER_select_region = yes }
+			GER_region_alsace_lorraine_pin_click = { set_temp_variable = { sel = 19 } GER_select_region = yes }
+			GER_region_paris_basin_pin_click = { set_temp_variable = { sel = 20 } GER_select_region = yes }
+			GER_region_atlantic_coast_pin_click = { set_temp_variable = { sel = 21 } GER_select_region = yes }
+		}
+	}
+
+
+	GER_konzerne_panel = {
+		context_type = player_context
+		window_name = "GER_konzerne_panel"
+		parent_window_name = GER_konzerne_window
+
+		visible = { original_tag = GER }
+		dirty = GER_region_map_dirty
+
+		effects = {
+			GER_konzern_icon_1_click = { set_temp_variable = { sel = 1 } GER_select_konzern = yes }
+			GER_konzern_icon_2_click = { set_temp_variable = { sel = 2 } GER_select_konzern = yes }
+			GER_konzern_icon_3_click = { set_temp_variable = { sel = 3 } GER_select_konzern = yes }
+			GER_konzern_icon_4_click = { set_temp_variable = { sel = 4 } GER_select_konzern = yes }
+			GER_konzern_icon_5_click = { set_temp_variable = { sel = 5 } GER_select_konzern = yes }
+		}
+
+		properties = {
+			GER_konzern_icon_1 = { frame = GER_konzern_frame^1 }
+			GER_konzern_icon_2 = { frame = GER_konzern_frame^2 }
+			GER_konzern_icon_3 = { frame = GER_konzern_frame^3 }
+			GER_konzern_icon_4 = { frame = GER_konzern_frame^4 }
+			GER_konzern_icon_5 = { frame = GER_konzern_frame^5 }
+
+			GER_grievance_bar_1 = { frame = GER_grievance^1 }
+			GER_grievance_bar_2 = { frame = GER_grievance^2 }
+			GER_grievance_bar_3 = { frame = GER_grievance^3 }
+			GER_grievance_bar_4 = { frame = GER_grievance^4 }
+		}
+	}
+
+	GER_region_details = {
+		context_type = player_context
+		window_name = "GER_region_details"
+		parent_window_name = GER_konzerne_window
+
+		visible = {
+			original_tag = GER
+			check_variable = { GER_selected_region > 0 }
+		}
+
+		dirty = GER_region_map_dirty
+
+		effects = {
+			# actions: wired up in the next steps
+			GER_btn_project_click = {
+				set_temp_variable = { r = GER_selected_region }
+				GER_start_build = yes
+			}
+
+			GER_btn_concession_click = {
+				set_variable = { GER_concession_region = GER_selected_region }
+				set_temp_variable = { cr = GER_selected_region }
+				set_variable = { GER_region_cd^cr = 180 }
+				set_temp_variable = { cost = GER_cost_concession }
+				GER_spend = yes
+				country_event = { id = GER_konzerne.1 }
+			}
+
+			GER_btn_audit_click = {
+				set_temp_variable = { cr = GER_selected_region }
+				GER_do_audit = yes
+			}
+
+			GER_btn_takeover_click = {
+				set_temp_variable = { cr = GER_selected_region }
+				GER_do_takeover = yes
+			}
+		}
+
+		triggers = {
+			GER_btn_project_click_enabled = { check_variable = { GER_btn_project_frame = 2 } }
+			GER_btn_concession_click_enabled = { check_variable = { GER_btn_concession_frame = 2 } }
+			GER_btn_audit_click_enabled = { check_variable = { GER_btn_audit_frame = 2 } }
+			GER_btn_takeover_click_enabled = { check_variable = { GER_btn_takeover_frame = 2 } }
+		}
+
+		properties = {
+			GER_project_bar = { frame = GER_sel_project_pct }
+			GER_btn_project = { frame = GER_btn_project_frame }
+			GER_btn_concession = { frame = GER_btn_concession_frame }
+			GER_btn_audit = { frame = GER_btn_audit_frame }
+			GER_btn_takeover = { frame = GER_btn_takeover_frame }
+		}
+	}
+
+	GER_region_empty = {
+		context_type = player_context
+		window_name = "GER_region_empty"
+		parent_window_name = GER_konzerne_window
+		visible = {
+			original_tag = GER
+			check_variable = { GER_selected_region = 0 }
+		}
+
+		dirty = GER_region_map_dirty
+	}
+
+	GER_konzern_details = {
+		context_type = player_context
+		window_name = "GER_konzern_details"
+		parent_window_name = GER_konzerne_window
+		visible = {
+			original_tag = GER
+			check_variable = { GER_selected_konzern > 0 }
+		}
+		dirty = GER_region_map_dirty
+
+		effects = {
+			GER_btn_contract_click = {
+				set_temp_variable = { ck = GER_selected_konzern }
+				GER_do_contract = yes
+			}
+
+			GER_btn_decree_click = {
+				set_temp_variable = { ck = GER_selected_konzern }
+				GER_do_decree = yes
+			}
+
+			GER_btn_cartel_click = {
+				set_temp_variable = { ck = GER_selected_konzern }
+				GER_do_cartel = yes
+			}
+		}
+
+		triggers = {
+			GER_btn_contract_click_enabled = { check_variable = { GER_btn_contract_frame = 2 } }
+			GER_btn_decree_click_enabled = { check_variable = { GER_btn_decree_frame = 2 } }
+			GER_btn_cartel_click_enabled = { check_variable = { GER_btn_cartel_frame = 2 } }
+		}
+
+		properties = {
+			GER_btn_contract = { frame = GER_btn_contract_frame }
+			GER_btn_decree = { frame = GER_btn_decree_frame }
+			GER_btn_cartel = { frame = GER_btn_cartel_frame }
+		}
+	}
+
+	GER_konzern_empty = {
+		context_type = player_context
+		window_name = "GER_konzern_empty"
+		parent_window_name = GER_konzerne_window
+		visible = {
+			original_tag = GER
+			check_variable = { GER_selected_konzern = 0 }
+		}
+
+		dirty = GER_region_map_dirty
+	}
+
+	GER_build_popup = {
+		context_type = player_context
+		window_name = "GER_build_popup"
+
+		visible = {
+			original_tag = GER
+			has_country_flag = GER_show_build_popup
+		}
+
+		effects = {
+			GER_build_popup_ok_click = {
+				clr_country_flag = GER_show_build_popup
+			}
+			# open the Konzerne window with that region selected
+			GER_build_popup_goto_click = {
+				clr_country_flag = GER_show_build_popup
+				set_country_flag = GER_konzerne_open
+				if = {
+					limit = { check_variable = { GER_popup_region > 0 } }
+					set_variable = { GER_selected_region = 0 }			# so selecting doesn't toggle it off
+					set_temp_variable = { sel = GER_popup_region }
+					GER_select_region = yes
+				}
+				if = {
+					limit = { check_variable = { GER_popup_konzern > 0 } }
+					set_variable = { GER_selected_konzern = 0 }
+					set_temp_variable = { sel = GER_popup_konzern }
+					GER_select_konzern = yes
+				}
+				GER_update_action_frames = yes
+			}
+		}
+	}
+}

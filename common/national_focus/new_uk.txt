@@ -85,7 +85,22 @@ wrapped ENG_war_operation_torch focus_tree = {
 						instant_build = yes
 					}
 				}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 464 #change to uk states
+					}
+				}
+				add_extra_state_shared_building_slots = 4
+				add_building_construction = {
+					type = dockyard
+					level = 4
+					instant_build = yes
+				}
 			}
+			}
+			
+
 		}
 	}
 
@@ -112,7 +127,26 @@ wrapped ENG_war_operation_torch focus_tree = {
 						instant_build = yes
 					}
 				}
+				random_owned_controlled_state = {
+					priroitize = { 681 }
+					add_extra_state_shared_building_slots = 4
+					add_building_construction = {
+						type = dockyard
+						level = 4
+						instant_build = yes
+					}
+				}
+							every_owned_state = {
+				limit = {
+					OR = {
+						state = 681 #change to uk states
+
+					}
+				}
+
 			}
+			}
+
 		}
 	}
 
@@ -152,7 +186,7 @@ wrapped ENG_war_operation_torch focus_tree = {
 		x = 0
 		y = 2
 
-		cost = 5
+		cost = 3
 
 		prerequisite = { focus = ENG_navy_senior_service }
 
@@ -164,6 +198,23 @@ wrapped ENG_war_operation_torch focus_tree = {
 				add_to_variable = { ENG_rn_positioning = 0.05 }
 				add_to_variable = { ENG_rn_coordination = 0.05 }
 				ENG_ensure_service_modifiers = yes
+			}
+			118 = {
+				add_building_construction = { type = coastal_bunker level = 4 province = 4135 instant_build = yes }
+				add_building_construction = { type = air_base level = 2 instant_build = yes }
+				add_building_construction = { type = anti_air_building level = 3 instant_build = yes }
+			}
+			447 = {
+				add_building_construction = { type = coastal_bunker level = 2 province = 4076 instant_build = yes }
+				add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+			}
+			446 = {
+				add_building_construction = { type = coastal_bunker level = 2 province = 12049 instant_build = yes }
+				add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+			}
+			454 = {
+				add_building_construction = { type = coastal_bunker level = 2 province = 4206 instant_build = yes }
+				add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
 			}
 		}
 	}
@@ -193,6 +244,20 @@ wrapped ENG_war_operation_torch focus_tree = {
 				add_to_variable = { ENG_econ_dockyard_speed = 0.10 }
 				ENG_ensure_economy_modifier = yes
 			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 127 #change to uk states
+						state = 132
+					}
+				}
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = dockyard
+					level = 2
+					instant_build = yes
+				}
+			}
 		}
 	}
 
@@ -200,24 +265,114 @@ wrapped ENG_war_operation_torch focus_tree = {
 		id = ENG_navy_trade_routes
 		icon = GFX_focus_ENG_navy_trade_routes
 
-		x = 6
+		x = 9
 		y = 2
 
-		cost = 5
+		cost = 3
 
 		prerequisite = { focus = ENG_navy_senior_service }
 
 		completion_reward = {
+		add_equipment_to_stockpile = { type = convoy amount = 200 producer = ENG }
 			# Half of Britain's food and almost all of its oil come by sea
-			custom_effect_tooltip = ENG_TRADE_ROUTES_TT
+
+			add_tech_bonus = {
+				name = ENG_navy_trade_protecc
+				bonus = 1.0
+				uses = 1
+				category = dd_tech
+			}
+		}
+	}
+	focus = {
+		id = ENG_Protect_Northern_Route
+		icon = GFX_focus_ENG_navy_trade_routes
+
+		x = 10
+		y = 3
+
+		cost = 2
+		available = {
+			date > 1940.5.10
+		}
+		prerequisite = { focus = ENG_navy_trade_routes }
+
+		completion_reward = {
+
+			transfer_state = 100
+			100 = {
+				add_building_construction = { type = naval_base level = 3 province = 12674 instant_build = yes }
+				add_building_construction = { type = coastal_bunker level = 2 province = 12674 instant_build = yes }
+				add_building_construction = { type = air_base level = 6 instant_build = yes }
+				add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+			}
+		}
+	}
+		focus = {
+		id = ENG_Western_Approaches_Command
+		icon = GFX_focus_ENG_navy_trade_routes
+
+		x = 9
+		y = 4
+
+		cost = 3
+
+		prerequisite = { focus = ENG_Protect_Southern_Route }
+		prerequisite = { focus = ENG_Protect_Northern_Route}
+
+		completion_reward = {
+			# From the first day of war, merchant ships sail in escorted convoy
+			custom_effect_tooltip = ENG_CONVOY_SYSTEM_TT
 			hidden_effect = {
 				add_to_variable = { ENG_rn_convoy_escort = 0.10 }
 				add_to_variable = { ENG_rn_detection = 0.10 }
 				ENG_ensure_service_modifiers = yes
 			}
+			every_owned_state = {
+				limit = {
+					OR = {
+						state = 127
+						state = 132
+					}
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = dockyard
+					level = 1
+					instant_build = yes
+				}
+			}
+			132 = {
+				add_building_construction = { type = bunker level = 1 province = 6384 instant_build = yes }
+				add_building_construction = { type = coastal_bunker level = 1 province = 6384 instant_build = yes }
+			}
 		}
 	}
+			focus = {
+		id = ENG_Protect_Southern_Route
+		icon = GFX_focus_ENG_navy_trade_routes
 
+		x = 8
+		y = 3
+
+		cost = 2
+		available = {
+			date > 1940.5.10
+		}
+		prerequisite = { focus = ENG_navy_trade_routes }
+
+		completion_reward = {
+
+			698 = {
+				add_building_construction = { type = coastal_bunker level = 1 province = 12674 instant_build = yes }
+				add_building_construction = { type = air_base level = 5 instant_build = yes }
+				add_building_construction = { type = anti_air_building level = 1 instant_build = yes }
+			}
+			701 = {
+				add_building_construction = { type = air_base level = 1 instant_build = yes }
+			}
+		}
+	}
 	focus = {
 		id = ENG_navy_fortify_malta
 		icon = GFX_focus_generic_coastal_fort
@@ -225,7 +380,7 @@ wrapped ENG_war_operation_torch focus_tree = {
 		x = 0
 		y = 3
 
-		cost = 5
+		cost = 3
 
 		prerequisite = { focus = ENG_navy_mediterranean_fleet }
 
@@ -233,7 +388,7 @@ wrapped ENG_war_operation_torch focus_tree = {
 			# Guns, shelters and fighter airfields for the island fortress
 			116 = {
 				add_building_construction = { type = naval_base level = 2 province = 12003 instant_build = yes }
-				add_building_construction = { type = coastal_bunker level = 2 province = 12003 instant_build = yes }
+				add_building_construction = { type = coastal_bunker level = 4 province = 12003 instant_build = yes }
 				add_building_construction = { type = air_base level = 2 instant_build = yes }
 				add_building_construction = { type = anti_air_building level = 3 instant_build = yes }
 			}
@@ -255,9 +410,16 @@ wrapped ENG_war_operation_torch focus_tree = {
 			# Five battleships with 14-inch guns
 			add_tech_bonus = {
 				name = ENG_navy_king_george_v_class
-				bonus = 1.0
+				bonus = 1.5
 				uses = 1
 				category = bb_tech
+			}
+			add_tech_bonus = {
+				name = ENG_navy_king_george_v_class
+				bonus = 1.5
+				uses = 1
+				category = cat_ship_medium_battery
+				category = cat_ship_heavy_battery
 			}
 			custom_effect_tooltip = ENG_KING_GEORGE_V_TT
 			hidden_effect = {
@@ -282,7 +444,7 @@ wrapped ENG_war_operation_torch focus_tree = {
 			# The Illustrious class: fewer aircraft, but a deck that can take a bomb
 			add_tech_bonus = {
 				name = ENG_navy_armoured_flight_decks
-				bonus = 1.0
+				bonus = 1.5
 				uses = 1
 				category = cv_tech
 			}
@@ -304,13 +466,13 @@ wrapped ENG_war_operation_torch focus_tree = {
 		cost = 5
 
 		prerequisite = { focus = ENG_navy_trade_routes }
-
+		prerequisite = { focus = ENG_navy_1936_programme }
 		completion_reward = {
 			# More escorts fitted with ASDIC, and more crews trained to use it
 			add_tech_bonus = {
 				name = ENG_navy_asdic
-				bonus = 1.0
-				uses = 1
+				bonus = 0.75
+				uses = 3
 				category = asw_tech
 			}
 			custom_effect_tooltip = ENG_ASDIC_TT
@@ -328,7 +490,7 @@ wrapped ENG_war_operation_torch focus_tree = {
 		x = 0
 		y = 4
 
-		cost = 5
+		cost = 3
 
 		prerequisite = { focus = ENG_navy_fortify_malta }
 
@@ -338,6 +500,7 @@ wrapped ENG_war_operation_torch focus_tree = {
 			447 = {
 				add_building_construction = { type = naval_base level = 2 province = 4076 instant_build = yes }
 				add_building_construction = { type = coastal_bunker level = 2 province = 4076 instant_build = yes }
+				add_building_construction = { type = coastal_bunker level = 2 province = 7019 instant_build = yes }
 			}
 			custom_effect_tooltip = ENG_ALEXANDRIA_TT
 			hidden_effect = {
@@ -351,18 +514,19 @@ wrapped ENG_war_operation_torch focus_tree = {
 		id = ENG_navy_singapore_strategy
 		icon = GFX_focus_ENG_navy_singapore_strategy
 
-		x = 2
-		y = 4
+		x = -2
+		y = 2
 
 		cost = 5
 
-		prerequisite = { focus = ENG_navy_king_george_v_class }
+		prerequisite = { focus = ENG_navy_senior_service }
 
 		completion_reward = {
 			# The base must be ready to receive the Main Fleet
 			1021 = {
 				add_building_construction = { type = naval_base level = 2 province = 12299 instant_build = yes }
 				add_building_construction = { type = coastal_bunker level = 2 province = 12299 instant_build = yes }
+
 			}
 			336 = {
 				add_building_construction = { type = naval_base level = 2 province = 10297 instant_build = yes }
@@ -434,93 +598,80 @@ wrapped ENG_war_operation_torch focus_tree = {
 	}
 
 	focus = {
-		id = ENG_navy_escalator_clause
+		id = ENG_Vanguard_Class
 		icon = GFX_focus_generic_navy_battleship2
 
-		x = 3
-		y = 5
+		x = 2
+		y = 4
 
 		cost = 5
-
-		prerequisite = { focus = ENG_navy_singapore_strategy }
-		prerequisite = { focus = ENG_navy_fleet_air_arm }
+		available = {
+			date > 1942.1.1
+		}
+		prerequisite = { focus = ENG_navy_king_george_v_class }
 
 		completion_reward = {
 			# Free of the London Treaty's limits on battleship size and guns
-			add_tech_bonus = {
-				name = ENG_navy_escalator_clause
-				bonus = 1.0
-				uses = 1
-				category = cat_ship_heavy_battery
-			}
+			set_technology = { advanced_ship_hull_heavy = 1 }
+			set_technology = { advanced_heavy_battery = 1 }
+			add_tech
 			custom_effect_tooltip = ENG_ESCALATOR_CLAUSE_TT
 			hidden_effect = {
 				add_to_variable = { ENG_rn_capital_attack = 0.05 }
 				add_to_variable = { ENG_rn_anti_air = 0.10 }
 				ENG_ensure_service_modifiers = yes
 			}
+					create_equipment_variant = {
+						name = "Vanguard Class"
+						type = ship_hull_heavy_4
+						name_group = ENG_BB_4
+						parent_version = 0
+						allow_without_tech = yes #Makes no difference since focus grants appropriate tech (above), but it improves tooltip
+						modules = {
+							fixed_ship_battery_slot = ship_heavy_battery_4
+							fixed_ship_anti_air_slot = ship_anti_air_4
+							fixed_ship_radar_slot = ship_radar_4
+							fixed_ship_engine_slot = heavy_ship_engine_4
+							fixed_ship_armor_slot = ship_armor_bb_3
+							fixed_ship_secondaries_slot = dp_ship_secondaries_3
+							fixed_ship_fire_control_system_slot = ship_fire_control_system_3
+							front_1_custom_slot = ship_heavy_battery_4
+							mid_1_custom_slot = dp_ship_secondaries_3
+							mid_2_custom_slot = dp_ship_secondaries_3
+							mid_3_custom_slot = dp_ship_secondaries_3
+							rear_1_custom_slot = ship_heavy_battery_4
+					}
+				}
+				add_equipment_production = {
+					equipment = {
+						type = ship_hull_heavy_4
+						creator = "ENG"
+						version_name = "Vanguard Class"
+					}
+					name = "Vanguard"
+					requested_factories = 1
+					progress = 0.40
+					amount = 1
+				}
 		}
 	}
 
-	focus = {
-		id = ENG_navy_two_ocean_fleet
-		icon = GFX_focus_generic_large_navy
 
-		x = 2
-		y = 6
 
-		cost = 5
 
-		prerequisite = { focus = ENG_navy_escalator_clause }
-		prerequisite = { focus = ENG_navy_alexandria }
-
-		completion_reward = {
-			# Germany in the North Sea, Italy in the Mediterranean, Japan in the Far East
-			navy_experience = 50
-			custom_effect_tooltip = ENG_TWO_OCEAN_FLEET_TT
-			hidden_effect = {
-				add_to_variable = { ENG_rn_doctrine_cost = -0.10 }
-				add_to_variable = { ENG_rn_org = 0.05 }
-				add_to_variable = { ENG_rn_max_range = 0.10 }
-				ENG_ensure_service_modifiers = yes
-			}
-		}
-	}
-
-	focus = {
-		id = ENG_navy_convoy_system
-		icon = GFX_focus_ENG_navy_convoy_system
-
-		x = 6
-		y = 6
-
-		cost = 5
-
-		prerequisite = { focus = ENG_navy_flower_class }
-
-		completion_reward = {
-			# From the first day of war, merchant ships sail in escorted convoys
-			add_equipment_to_stockpile = { type = convoy amount = 100 producer = ENG }
-			custom_effect_tooltip = ENG_CONVOY_SYSTEM_TT
-			hidden_effect = {
-				add_to_variable = { ENG_rn_convoy_escort = 0.15 }
-				add_to_variable = { ENG_rn_sub_detection = 0.10 }
-				ENG_ensure_service_modifiers = yes
-			}
-		}
-	}
 
 	focus = {
 		id = ENG_navy_rule_britannia
 		icon = GFX_focus_ENG_navy_rule_britannia
 
 		x = 4
-		y = 7
+		y = 5
 
 		cost = 5
 
-		prerequisite = { focus = ENG_navy_two_ocean_fleet }
-		prerequisite = { focus = ENG_navy_convoy_system }
+		prerequisite = { focus = ENG_navy_alexandria }
+		prerequisite = { focus = ENG_Western_Approaches_Command }
+
 
 		completion_reward = {
 			# The Royal Navy holds the seas for the Empire once more

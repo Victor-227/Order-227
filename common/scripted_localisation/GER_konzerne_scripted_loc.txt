@@ -1,0 +1,297 @@
+defined_text = {
+	name = GER_GetSelectedRegionName
+	text = { trigger = { check_variable = { GER_selected_region = 1 } } localization_key = GER_region_name_1 }
+	text = { trigger = { check_variable = { GER_selected_region = 2 } } localization_key = GER_region_name_2 }
+	text = { trigger = { check_variable = { GER_selected_region = 3 } } localization_key = GER_region_name_3 }
+	text = { trigger = { check_variable = { GER_selected_region = 4 } } localization_key = GER_region_name_4 }
+	text = { trigger = { check_variable = { GER_selected_region = 5 } } localization_key = GER_region_name_5 }
+	text = { trigger = { check_variable = { GER_selected_region = 6 } } localization_key = GER_region_name_6 }
+	text = { trigger = { check_variable = { GER_selected_region = 7 } } localization_key = GER_region_name_7 }
+	text = { trigger = { check_variable = { GER_selected_region = 8 } } localization_key = GER_region_name_8 }
+	text = { trigger = { check_variable = { GER_selected_region = 9 } } localization_key = GER_region_name_9 }
+	text = { trigger = { check_variable = { GER_selected_region = 10 } } localization_key = GER_region_name_10 }
+	text = { trigger = { check_variable = { GER_selected_region = 11 } } localization_key = GER_region_name_11 }
+	text = { trigger = { check_variable = { GER_selected_region = 12 } } localization_key = GER_region_name_12 }
+	text = { trigger = { check_variable = { GER_selected_region = 13 } } localization_key = GER_region_name_13 }
+	text = { trigger = { check_variable = { GER_selected_region = 14 } } localization_key = GER_region_name_14 }
+	text = { trigger = { check_variable = { GER_selected_region = 15 } } localization_key = GER_region_name_15 }
+	text = { trigger = { check_variable = { GER_selected_region = 16 } } localization_key = GER_region_name_16 }
+	text = { trigger = { check_variable = { GER_selected_region = 17 } } localization_key = GER_region_name_17 }
+	text = { trigger = { check_variable = { GER_selected_region = 18 } } localization_key = GER_region_name_18 }
+	text = { trigger = { check_variable = { GER_selected_region = 19 } } localization_key = GER_region_name_19 }
+	text = { trigger = { check_variable = { GER_selected_region = 20 } } localization_key = GER_region_name_20 }
+	text = { trigger = { check_variable = { GER_selected_region = 21 } } localization_key = GER_region_name_21 }
+}
+
+defined_text = {
+	name = GER_GetSelectedRegionLeader
+	text = { trigger = { check_variable = { GER_sel_frame = 1 } } localization_key = GER_leader_none }
+	text = { trigger = { check_variable = { GER_sel_winner = 2 } } localization_key = GER_leader_1 }
+	text = { trigger = { check_variable = { GER_sel_winner = 3 } } localization_key = GER_leader_2 }
+	text = { trigger = { check_variable = { GER_sel_winner = 4 } } localization_key = GER_leader_3 }
+	text = { trigger = { check_variable = { GER_sel_winner = 5 } } localization_key = GER_leader_4 }
+	text = { trigger = { check_variable = { GER_sel_winner = 6 } } localization_key = GER_leader_5 }
+	text = { localization_key = GER_leader_indep }
+}
+
+defined_text = {
+	name = GER_GetSelectedKonzernName
+	text = { trigger = { check_variable = { GER_selected_konzern = 1 } } localization_key = GER_konzern_name_1 }
+	text = { trigger = { check_variable = { GER_selected_konzern = 2 } } localization_key = GER_konzern_name_2 }
+	text = { trigger = { check_variable = { GER_selected_konzern = 3 } } localization_key = GER_konzern_name_3 }
+	text = { trigger = { check_variable = { GER_selected_konzern = 4 } } localization_key = GER_konzern_name_4 }
+	text = { localization_key = GER_konzern_name_5 }
+}
+
+defined_text = {
+	name = GER_GetSelectedKonzernBonuses
+	text = { trigger = { check_variable = { GER_selected_konzern = 1 } } localization_key = GER_konzern_bonus_1 }
+	text = { trigger = { check_variable = { GER_selected_konzern = 2 } } localization_key = GER_konzern_bonus_2 }
+	text = { trigger = { check_variable = { GER_selected_konzern = 3 } } localization_key = GER_konzern_bonus_3 }
+	text = { trigger = { check_variable = { GER_selected_konzern = 4 } } localization_key = GER_konzern_bonus_4 }
+	text = { localization_key = GER_konzern_bonus_5 }
+}
+
+defined_text = {
+	name = GER_GetSelectedKonzernMood
+	text = { trigger = { check_variable = { GER_selected_konzern = 5 } } localization_key = GER_mood_state }
+	text = { trigger = { check_variable = { GER_sel_k_grievance < 25 } } localization_key = GER_mood_content }
+	text = { trigger = { check_variable = { GER_sel_k_grievance < 50 } } localization_key = GER_mood_uneasy }
+	text = { trigger = { check_variable = { GER_sel_k_grievance < 75 } } localization_key = GER_mood_resentful }
+	text = { trigger = { check_variable = { GER_sel_k_grievance < 100 } } localization_key = GER_mood_hostile }
+	text = { localization_key = GER_mood_crisis }
+}
+
+
+
+
+# ---------------- Project / Expansion ----------------
+defined_text = {
+	name = GER_GetProjectButtonLabel
+	text = { trigger = { check_variable = { GER_sel_is_expansion = 1 } } localization_key = GER_btn_expansion_name }
+	text = { localization_key = GER_btn_project_name }
+}
+
+defined_text = {
+	name = GER_project_tt_body
+	text = { trigger = { check_variable = { GER_sel_is_expansion = 1 } } localization_key = GER_expansion_desc }
+	text = { localization_key = GER_project_desc }
+}
+
+defined_text = {
+	name = GER_project_status
+	text = { trigger = { check_variable = { GER_sel_states_held = 0 } } localization_key = GER_status_no_states }
+	text = { trigger = { check_variable = { GER_sel_build_days > 0 } } localization_key = GER_status_building }
+	text = { trigger = { check_variable = { GER_treasury < GER_sel_build_cost } } localization_key = GER_status_no_money }
+	text = { localization_key = GER_status_ready }
+}
+
+# ---------------- region-lock actions ----------------
+defined_text = {
+	name = GER_concession_status
+	text = { trigger = { check_variable = { GER_sel_states_held = 0 } } localization_key = GER_status_no_states }
+	text = { trigger = { check_variable = { GER_sel_region_cd > 0 } } localization_key = GER_status_region_cd }
+	text = { trigger = { check_variable = { GER_treasury < GER_cost_concession } } localization_key = GER_status_no_money }
+	text = { localization_key = GER_status_ready }
+}
+
+defined_text = {
+	name = GER_audit_status
+	text = { trigger = { check_variable = { GER_sel_states_held = 0 } } localization_key = GER_status_no_states }
+	text = { trigger = { check_variable = { GER_sel_region_cd > 0 } } localization_key = GER_status_region_cd }
+	text = {
+		trigger = {
+			OR = {
+				check_variable = { GER_sel_winner < 2 }
+				check_variable = { GER_sel_winner > 5 }
+			}
+		}
+		localization_key = GER_status_no_private_leader
+	}
+	text = { trigger = { NOT = { has_political_power > 39.99 } } localization_key = GER_status_no_pp }
+	text = { localization_key = GER_status_ready }
+}
+
+defined_text = {
+	name = GER_takeover_status
+	text = { trigger = { NOT = { has_country_flag = GER_reichswerke_unlocked } } localization_key = GER_status_need_rw_focus }
+	text = { trigger = { check_variable = { GER_sel_states_held = 0 } } localization_key = GER_status_no_states }
+	text = { trigger = { check_variable = { GER_sel_region_cd > 0 } } localization_key = GER_status_region_cd }
+	text = { trigger = { check_variable = { GER_sel_winner = 6 } } localization_key = GER_status_rw_leads }
+	text = { trigger = { NOT = { has_political_power > 74.99 } } localization_key = GER_status_no_pp }
+	text = { trigger = { check_variable = { GER_treasury < GER_cost_takeover } } localization_key = GER_status_no_money }
+	text = { localization_key = GER_status_ready }
+}
+
+# ---------------- Konzern actions ----------------
+defined_text = {
+	name = GER_contract_status
+	text = { trigger = { check_variable = { GER_selected_konzern = 5 } NOT = { has_country_flag = GER_reichswerke_unlocked } } localization_key = GER_status_need_rw_focus }
+	text = { trigger = { check_variable = { GER_sel_k_cd > 0 } } localization_key = GER_status_konzern_cd }
+	text = { trigger = { check_variable = { GER_treasury < GER_cost_contract } } localization_key = GER_status_no_money }
+	text = { localization_key = GER_status_ready }
+}
+
+defined_text = {
+	name = GER_decree_status
+	text = { trigger = { check_variable = { GER_selected_konzern = 5 } NOT = { has_country_flag = GER_reichswerke_unlocked } } localization_key = GER_status_need_rw_focus }
+	text = { trigger = { check_variable = { GER_sel_k_cd > 0 } } localization_key = GER_status_konzern_cd }
+	text = {
+		trigger = {
+			OR = {
+				AND = { check_variable = { GER_selected_konzern < 5 } NOT = { has_political_power > 49.99 } }
+				AND = { check_variable = { GER_selected_konzern = 5 } NOT = { has_political_power > 99.99 } }
+			}
+		}
+		localization_key = GER_status_no_pp
+	}
+	text = { localization_key = GER_status_ready }
+}
+
+defined_text = {
+	name = GER_decree_cost
+	text = { trigger = { check_variable = { GER_selected_konzern = 5 } } localization_key = GER_decree_cost_rw }
+	text = { localization_key = GER_decree_cost_normal }
+}
+
+defined_text = {
+	name = GER_cartel_status
+	text = { trigger = { check_variable = { GER_selected_konzern = 5 } } localization_key = GER_status_rw_no_cartel }
+	text = { trigger = { check_variable = { GER_sel_k_cd > 0 } } localization_key = GER_status_konzern_cd }
+	text = { trigger = { NOT = { has_political_power > 99.99 } } localization_key = GER_status_no_pp }
+	text = { trigger = { check_variable = { GER_treasury < GER_cost_cartel } } localization_key = GER_status_no_money }
+	text = { localization_key = GER_status_ready }
+}
+
+# deliveries of the selected Konzern
+defined_text = {
+	name = GER_small_delivery
+	text = { trigger = { check_variable = { GER_selected_konzern = 1 } } localization_key = GER_small_delivery_krupp }
+	text = { trigger = { check_variable = { GER_selected_konzern = 2 } } localization_key = GER_small_delivery_vs }
+	text = { trigger = { check_variable = { GER_selected_konzern = 3 } } localization_key = GER_small_delivery_igf }
+	text = { trigger = { check_variable = { GER_selected_konzern = 4 } } localization_key = GER_small_delivery_siemens }
+	text = { localization_key = GER_small_delivery_rw }
+}
+
+defined_text = {
+	name = GER_big_delivery
+	text = { trigger = { check_variable = { GER_selected_konzern = 1 } } localization_key = GER_big_delivery_krupp }
+	text = { trigger = { check_variable = { GER_selected_konzern = 2 } } localization_key = GER_big_delivery_vs }
+	text = { trigger = { check_variable = { GER_selected_konzern = 3 } } localization_key = GER_big_delivery_igf }
+	text = { trigger = { check_variable = { GER_selected_konzern = 4 } } localization_key = GER_big_delivery_siemens }
+	text = { localization_key = GER_big_delivery_rw }
+}
+
+# ---------------- Grant ----------------
+defined_text = {
+	name = GER_grant_status
+	text = { trigger = { check_variable = { GER_grant_cd > 0 } } localization_key = GER_status_grant_cd }
+	text = { trigger = { check_variable = { GER_treasury < GER_cost_grant } } localization_key = GER_status_no_money }
+	text = { localization_key = GER_status_ready }
+}
+
+defined_text = {
+	name = GER_GetPopupRegionName
+	text = { trigger = { check_variable = { GER_popup_region = 1 } } localization_key = GER_region_name_1 }
+	text = { trigger = { check_variable = { GER_popup_region = 2 } } localization_key = GER_region_name_2 }
+	text = { trigger = { check_variable = { GER_popup_region = 3 } } localization_key = GER_region_name_3 }
+	text = { trigger = { check_variable = { GER_popup_region = 4 } } localization_key = GER_region_name_4 }
+	text = { trigger = { check_variable = { GER_popup_region = 5 } } localization_key = GER_region_name_5 }
+	text = { trigger = { check_variable = { GER_popup_region = 6 } } localization_key = GER_region_name_6 }
+	text = { trigger = { check_variable = { GER_popup_region = 7 } } localization_key = GER_region_name_7 }
+	text = { trigger = { check_variable = { GER_popup_region = 8 } } localization_key = GER_region_name_8 }
+	text = { trigger = { check_variable = { GER_popup_region = 9 } } localization_key = GER_region_name_9 }
+	text = { trigger = { check_variable = { GER_popup_region = 10 } } localization_key = GER_region_name_10 }
+	text = { trigger = { check_variable = { GER_popup_region = 11 } } localization_key = GER_region_name_11 }
+	text = { trigger = { check_variable = { GER_popup_region = 12 } } localization_key = GER_region_name_12 }
+	text = { trigger = { check_variable = { GER_popup_region = 13 } } localization_key = GER_region_name_13 }
+	text = { trigger = { check_variable = { GER_popup_region = 14 } } localization_key = GER_region_name_14 }
+	text = { trigger = { check_variable = { GER_popup_region = 15 } } localization_key = GER_region_name_15 }
+	text = { trigger = { check_variable = { GER_popup_region = 16 } } localization_key = GER_region_name_16 }
+	text = { trigger = { check_variable = { GER_popup_region = 17 } } localization_key = GER_region_name_17 }
+	text = { trigger = { check_variable = { GER_popup_region = 18 } } localization_key = GER_region_name_18 }
+	text = { trigger = { check_variable = { GER_popup_region = 19 } } localization_key = GER_region_name_19 }
+	text = { trigger = { check_variable = { GER_popup_region = 20 } } localization_key = GER_region_name_20 }
+	text = { localization_key = GER_region_name_21 }
+}
+
+defined_text = {
+	name = GER_GetPopupTitle
+	text = { trigger = { check_variable = { GER_popup_type < 3 } } localization_key = GER_popup_title_build }
+	text = { trigger = { check_variable = { GER_popup_type < 20 } } localization_key = GER_popup_title_grant }
+	text = { trigger = { check_variable = { GER_popup_type = 20 } } localization_key = GER_popup_title_contract }
+	text = { trigger = { check_variable = { GER_popup_type = 21 } } localization_key = GER_popup_title_decree }
+	text = { trigger = { check_variable = { GER_popup_type = 30 } } localization_key = GER_popup_title_g50 }
+	text = { localization_key = GER_popup_title_g75 }
+}
+
+defined_text = {
+	name = GER_GetPopupBody
+	text = { trigger = { check_variable = { GER_popup_type = 1 } } localization_key = GER_build_popup_body_project }
+	text = { trigger = { check_variable = { GER_popup_type = 2 } } localization_key = GER_build_popup_body_expansion }
+	text = { trigger = { check_variable = { GER_popup_type = 10 } } localization_key = GER_popup_body_grant_civ }
+	text = { trigger = { check_variable = { GER_popup_type = 11 } } localization_key = GER_popup_body_grant_output }
+	text = { trigger = { check_variable = { GER_popup_type = 12 } } localization_key = GER_popup_body_grant_bonus }
+	text = { trigger = { check_variable = { GER_popup_type = 13 } } localization_key = GER_popup_body_grant_speed }
+	text = { trigger = { check_variable = { GER_popup_type = 14 } } localization_key = GER_popup_body_grant_perm }
+	text = { trigger = { check_variable = { GER_popup_type = 20 } } localization_key = GER_popup_body_contract }
+	text = { trigger = { check_variable = { GER_popup_type = 21 } } localization_key = GER_popup_body_decree }
+	text = { trigger = { check_variable = { GER_popup_type = 30 } } localization_key = GER_popup_body_g50 }
+	text = { localization_key = GER_popup_body_g75 }
+}
+
+defined_text = {
+	name = GER_GetPopupKonzernName
+	text = { trigger = { check_variable = { GER_popup_konzern = 1 } } localization_key = GER_konzern_name_1 }
+	text = { trigger = { check_variable = { GER_popup_konzern = 2 } } localization_key = GER_konzern_name_2 }
+	text = { trigger = { check_variable = { GER_popup_konzern = 3 } } localization_key = GER_konzern_name_3 }
+	text = { trigger = { check_variable = { GER_popup_konzern = 4 } } localization_key = GER_konzern_name_4 }
+	text = { localization_key = GER_konzern_name_5 }
+}
+
+defined_text = {
+	name = GER_alloc_rw_note
+	text = { trigger = { NOT = { has_country_flag = GER_reichswerke_unlocked } } localization_key = GER_alloc_rw_missing }
+	text = { localization_key = GER_empty }
+}
+
+defined_text = {
+	name = GER_GetConcessionRegionName
+	text = { trigger = { check_variable = { GER_concession_region = 1 } } localization_key = GER_region_name_1 }
+	text = { trigger = { check_variable = { GER_concession_region = 2 } } localization_key = GER_region_name_2 }
+	text = { trigger = { check_variable = { GER_concession_region = 3 } } localization_key = GER_region_name_3 }
+	text = { trigger = { check_variable = { GER_concession_region = 4 } } localization_key = GER_region_name_4 }
+	text = { trigger = { check_variable = { GER_concession_region = 5 } } localization_key = GER_region_name_5 }
+	text = { trigger = { check_variable = { GER_concession_region = 6 } } localization_key = GER_region_name_6 }
+	text = { trigger = { check_variable = { GER_concession_region = 7 } } localization_key = GER_region_name_7 }
+	text = { trigger = { check_variable = { GER_concession_region = 8 } } localization_key = GER_region_name_8 }
+	text = { trigger = { check_variable = { GER_concession_region = 9 } } localization_key = GER_region_name_9 }
+	text = { trigger = { check_variable = { GER_concession_region = 10 } } localization_key = GER_region_name_10 }
+	text = { trigger = { check_variable = { GER_concession_region = 11 } } localization_key = GER_region_name_11 }
+	text = { trigger = { check_variable = { GER_concession_region = 12 } } localization_key = GER_region_name_12 }
+	text = { trigger = { check_variable = { GER_concession_region = 13 } } localization_key = GER_region_name_13 }
+	text = { trigger = { check_variable = { GER_concession_region = 14 } } localization_key = GER_region_name_14 }
+	text = { trigger = { check_variable = { GER_concession_region = 15 } } localization_key = GER_region_name_15 }
+	text = { trigger = { check_variable = { GER_concession_region = 16 } } localization_key = GER_region_name_16 }
+	text = { trigger = { check_variable = { GER_concession_region = 17 } } localization_key = GER_region_name_17 }
+	text = { trigger = { check_variable = { GER_concession_region = 18 } } localization_key = GER_region_name_18 }
+	text = { trigger = { check_variable = { GER_concession_region = 19 } } localization_key = GER_region_name_19 }
+	text = { trigger = { check_variable = { GER_concession_region = 20 } } localization_key = GER_region_name_20 }
+	text = { localization_key = GER_region_name_21 }
+}
+
+defined_text = {
+	name = GER_GetIssuanceText
+	text = { trigger = { has_country_flag = GER_reichsbank_phase } localization_key = GER_rb_rate_text }
+	text = { localization_key = GER_mefo_rate_text_mefo }
+}
+defined_text = {
+	name = GER_GetLedgerOwedL
+	text = { trigger = { has_country_flag = GER_reichsbank_phase } localization_key = GER_ledger_rbinf_l }
+	text = { localization_key = GER_ledger_owed_l_mefo }
+}
+defined_text = {
+	name = GER_GetLedgerOwedV
+	text = { trigger = { has_country_flag = GER_reichsbank_phase } localization_key = GER_ledger_rbinf_v }
+	text = { localization_key = GER_ledger_owed_v_mefo }
+}

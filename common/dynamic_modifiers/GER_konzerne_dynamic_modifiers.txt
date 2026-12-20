@@ -1,0 +1,125 @@
+GER_state_krupp = {
+	icon = GFX_idea_krupp
+	state_production_speed_arms_factory_factor = GER_state_bonus
+	state_production_speed_dockyard_factor = GER_state_bonus
+	local_building_slots_factor = GER_state_bonus
+}
+
+GER_state_vs = {
+	icon = GFX_idea_GER_vereinigte_stahlwerke
+	state_production_speed_industrial_complex_factor = GER_state_bonus
+	state_production_speed_bunker_factor = GER_state_bonus
+	state_resources_factor = GER_state_bonus_small
+	local_building_slots_factor = GER_state_bonus
+	local_supplies = GER_state_bonus_small
+}
+
+GER_state_igf = {
+	icon = GFX_idea_ig_faben
+	state_production_speed_synthetic_refinery_factor = GER_state_bonus
+	state_production_speed_fuel_silo_factor = GER_state_bonus
+	state_production_speed_industrial_complex_factor = GER_state_bonus
+	local_building_slots_factor = GER_state_bonus
+}
+
+GER_state_siemens = {
+	icon = GFX_idea_siemens
+	state_production_speed_infrastructure_factor = GER_state_bonus
+	state_production_speed_radar_station_factor = GER_state_bonus
+	local_supplies = GER_state_bonus_small
+	local_building_slots_factor = GER_state_bonus
+}
+
+GER_state_rw = {
+	icon = GFX_idea_GER_reichswerke
+	state_production_speed_buildings_factor = GER_state_bonus_small
+	local_building_slots_factor = GER_state_bonus
+}
+
+GER_state_indep = {
+	icon = GFX_idea_GER_deutsche_werke
+	state_production_speed_air_base_factor = GER_state_bonus
+	state_production_speed_industrial_complex_factor = GER_state_bonus_small
+	local_building_slots_factor = GER_state_bonus_small
+}
+
+GER_nat_krupp = {
+	production_factory_max_efficiency_factor = GER_nat_krupp_eff
+	industrial_capacity_dockyard = GER_nat_krupp_dock
+	production_factory_start_efficiency_factor = GER_nat_krupp_start
+	political_power_cost = GER_nat_krupp_pp
+}
+
+GER_nat_vs = {
+	production_lack_of_resource_penalty_factor = GER_nat_vs_res
+	industrial_capacity_factory = GER_nat_vs_out
+	production_speed_rail_way_factor = GER_nat_vs_rail
+	political_power_cost = GER_nat_vs_pp
+}
+
+GER_nat_igf = {
+	fuel_gain_factor = GER_nat_igf_fuel
+	fuel_gain_factor_from_states = GER_nat_igf_fuel
+	max_fuel_factor = GER_nat_igf_max
+	production_cost_synthetic_refinery_factor = GER_nat_igf_ref
+	political_power_cost = GER_nat_igf_pp
+}
+
+GER_nat_siemens = {
+	research_speed_factor = GER_nat_siemens_res
+	special_project_speed_factor = GER_nat_siemens_res
+	encryption_factor = GER_nat_siemens_enc
+	industry_repair_factor = GER_nat_siemens_repair
+	political_power_cost = GER_nat_siemens_pp
+}
+
+GER_nat_rw = {
+	production_factory_efficiency_gain_factor = GER_nat_rw_gain
+	production_speed_buildings_factor = GER_nat_rw_build
+	compliance_growth = GER_nat_rw_comp
+	political_power_cost = GER_nat_rw_pp
+}
+
+GER_inflation_modifier = {
+	icon = GFX_idea_chi_hyper_inflation5		# swap for any icon you like
+
+	industrial_capacity_factory = GER_inflation_penalty
+	industrial_capacity_dockyard = GER_inflation_penalty
+}
+
+GER_grievance_modifier = {
+	icon = GFX_idea_CHI_inefficient_economy
+	political_power_gain = GER_grievance_pp
+}
+
+GER_grant_research_modifier = {
+	icon = GFX_idea_generic_research_bonus		# swap for any icon
+	research_speed_factor = GER_grant_research
+}
+
+GER_economy_modifier = {
+	icon = GFX_idea_generic_production_bonus		# swap for any icon
+	industrial_capacity_factory = GER_eco_output
+	production_lack_of_resource_penalty_factor = GER_eco_resources
+	production_speed_industrial_complex_factor = GER_eco_civ_build
+	production_speed_arms_factory_factor = GER_eco_mil_build
+	production_speed_infrastructure_factor = GER_eco_infra_build
+	production_speed_synthetic_refinery_factor = GER_eco_refinery
+	production_factory_max_efficiency_factor = GER_eco_max_eff
+	resource_trade_cost_bonus_per_factory = GER_trade_boost
+	consumer_goods_expected_value = GER_eco_cg
+	production_speed_buildings_factor = GER_eco_build_speed
+	local_resources_factor = GER_eco_resource_efficiency
+	military_industrial_organization_funds_gain = GER_eco_fund_gain
+}
+
+GER_conquest_modifier = {
+	enable = { always = yes }
+	icon = GFX_idea_generic_production_bonus		# swap
+	industrial_capacity_factory = GER_conq_output
+	production_factory_efficiency_gain_factor = GER_conq_gain
+	line_change_production_efficiency_factor = GER_conq_retention
+	resistance_target = GER_conq_res
+	compliance_growth = GER_conq_comp
+	political_power_gain = GER_conq_pp
+}

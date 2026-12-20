@@ -1,20 +1,20 @@
 characters = {
 
-    CZE_milan_hodza = {
+	CZE_milan_hodza = {
 		name = CZE_milan_hodza
-		portraits ={
+		portraits = {
 			civilian = {
 				large = GFX_portrait_CZE_milan_hodza
 			}
 		}
-		country_leader={
+		country_leader = {
 			ideology = conservatism
 			expire = "1965.1.1.1"
 			id = -1
 		}
 	}
-    
-    POR_antonio_de_oliveira_salazar = {
+	
+	POR_antonio_de_oliveira_salazar = {
 		name = POR_antonio_de_oliveira_salazar
 		portraits = {
 			civilian = {
@@ -28,7 +28,7 @@ characters = {
 		}
 	}
 
-    TUR_mustafa_kemal_ataturk = {
+	TUR_mustafa_kemal_ataturk = {
 		name = TUR_mustafa_kemal_ataturk
 		portraits = {
 			civilian = {
@@ -42,21 +42,21 @@ characters = {
 		}
 	}
 
-    GRE_konstantinos_demertzis={
+	GRE_konstantinos_demertzis={
 		name = GRE_konstantinos_demertzis
 		portraits = {
 			civilian = {
 				large = GFX_portrait_gre_konstantinos_demertzis
 			}
 		}
-		country_leader={
+		country_leader = {
 			ideology = centrism
 			expire = "1965.1.1.1"
 			id = -1
 		}
 	}
 
-    ALB_king_zog = {
+	ALB_king_zog = {
 		name = ALB_king_zog
 		portraits = {
 			civilian = {
@@ -70,7 +70,7 @@ characters = {
 		}
 	}
 
-    AUS_kurt_schuschnigg = {
+	AUS_kurt_schuschnigg = {
 		name = AUS_kurt_schuschnigg
 		portraits = {
 			civilian = {
@@ -84,7 +84,7 @@ characters = {
 		}
 	}
 
-    DEN_thorvald_stauning = {
+	DEN_thorvald_stauning = {
 		name = DEN_thorvald_stauning
 		portraits = {
 			civilian = {
@@ -98,7 +98,7 @@ characters = {
 		}
 	}
 
-    BEL_paul_van_zeeland = {
+	BEL_paul_van_zeeland = {
 		name = BEL_paul_van_zeeland
 		portraits = {
 			civilian = {
@@ -112,7 +112,7 @@ characters = {
 		}
 	}
 
-    CHI_chiang_kaishek = {
+	CHI_chiang_kaishek = {
 		name = CHI_chiang_kaishek
 		portraits = {
 			civilian = {
@@ -126,7 +126,7 @@ characters = {
 		}
 	}
 
-    FIN_pehr_evind_svinhufvud = {
+	FIN_pehr_evind_svinhufvud = {
 		name = FIN_pehr_evind_svinhufvud
 		portraits = {
 			civilian = {
@@ -140,7 +140,7 @@ characters = {
 		}
 	}
 
-    HOL_hendrikus_colijn = {
+	HOL_hendrikus_colijn = {
 		name = HOL_hendrikus_colijn
 		portraits = {
 			civilian = {
@@ -154,7 +154,7 @@ characters = {
 		}
 	}
 
-    NOR_johan_nygaardsvold = {
+	NOR_johan_nygaardsvold = {
 		name = NOR_johan_nygaardsvold
 		portraits = {
 			civilian = {
@@ -168,7 +168,7 @@ characters = {
 		}
 	}
 
-    PER_reza_shah_pahlavi = {
+	PER_reza_shah_pahlavi = {
 		name = PER_reza_shah_pahlavi
 		portraits = {
 			civilian = {
@@ -229,6 +229,20 @@ characters = {
 		portraits = {
 			civilian = {
 				large = GFX_portrait_SWI_federal_assembly
+			}
+		}
+		country_leader = {
+			ideology = conservatism
+			expire = "1965.1.1.1"
+			id = -1
+		}
+	}
+
+	IRE_Éamon_de_valera = {
+		name = "Éamon de Valera"
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Eamon_de_Valera
 			}
 		}
 		country_leader = {

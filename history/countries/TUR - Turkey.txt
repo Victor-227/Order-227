@@ -9,4 +9,4 @@ set_popularities = {
 	democratic = 6
 	neutrality = 94
 }
-add_ideas= { ai_nation }
+add_ideas = ai_nation

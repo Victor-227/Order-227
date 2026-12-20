@@ -1,0 +1,2662 @@
+GER_initialise_regions = {
+	# --- arrays: size 22 = slot 0 unused + 21 regions ---
+	resize_array = { array = GER_region_tier	value = 0 size = 22 }
+	resize_array = { array = GER_share_krupp	value = 0 size = 22 }
+	resize_array = { array = GER_share_vs	value = 0 size = 22 }
+	resize_array = { array = GER_share_igf	value = 0 size = 22 }
+	resize_array = { array = GER_share_siemens	value = 0 size = 22 }
+	resize_array = { array = GER_share_rw	value = 0 size = 22 }
+	resize_array = { array = GER_share_indep	value = 0 size = 22 }
+	resize_array = { array = GER_region_winner	value = 1 size = 22 }
+	resize_array = { array = GER_region_frame	value = 1 size = 22 }
+	resize_array = { array = GER_region_ext_frame	value = 1 size = 22 }	# only 6, 7, 9 use it
+	resize_array = { array = GER_region_winner_share	value = 0 size = 22 }
+	resize_array = { array = GER_contract_days value = 0 size = 6 }	# Contract left, per Konzern 1-5
+	resize_array = { array = GER_decree_days value = 0 size = 6 }	# Decree left, per Konzern 1-5
+	resize_array = { array = GER_alloc_queued value = 0 size = 22 }	# 1 = already queued
+	clear_array = GER_alloc_queue
+	set_variable = { GER_alloc_cd = 0 }
+
+	#igf rubber effect
+	set_variable = { GER_igf_rubber_given = 0 }
+
+	# --- tiers ---
+	set_variable = { GER_region_tier^1 = 500 }   # Ruhr
+	set_variable = { GER_region_tier^2 = 300 }   # Rhine-Main
+	set_variable = { GER_region_tier^3 = 300 }   # Northern Germany
+	set_variable = { GER_region_tier^4 = 400 }   # Central Germany
+	set_variable = { GER_region_tier^5 = 400 }   # Southern Germany
+	set_variable = { GER_region_tier^6 = 200 }   # Silesia
+	set_variable = { GER_region_tier^7 = 100 }   # Pomerania & Prussia
+	set_variable = { GER_region_tier^8 = 300 }   # Vienna & Upper Austria
+	set_variable = { GER_region_tier^9 = 200 }   # Alpine & Styria
+	set_variable = { GER_region_tier^10 = 400 }  # Bohemia
+	set_variable = { GER_region_tier^11 = 300 }  # Moravia
+	set_variable = { GER_region_tier^12 = 200 }  # Wartheland
+	set_variable = { GER_region_tier^13 = 200 }  # General Government
+	set_variable = { GER_region_tier^14 = 200 }  # Netherlands
+	set_variable = { GER_region_tier^15 = 300 }  # Belgium & Luxembourg
+	set_variable = { GER_region_tier^16 = 100 }  # Denmark
+	set_variable = { GER_region_tier^17 = 200 }  # Norway
+	set_variable = { GER_region_tier^18 = 400 }  # Nord
+	set_variable = { GER_region_tier^19 = 400 }  # Alsace-Lorraine
+	set_variable = { GER_region_tier^20 = 400 }  # Paris Basin
+	set_variable = { GER_region_tier^21 = 200 }  # Atlantic Coast
+
+	# --- 1: Ruhr ---
+	set_variable = { GER_share_krupp^1 = 30 }
+	set_variable = { GER_share_vs^1 = 45 }
+	set_variable = { GER_share_igf^1 = 10 }
+	set_variable = { GER_share_indep^1 = 15 }
+
+	# --- 2: Rhine-Main ---
+	set_variable = { GER_share_igf^2 = 70 }
+	set_variable = { GER_share_siemens^2 = 5 }
+	set_variable = { GER_share_indep^2 = 25 }
+
+	# --- 3: Northern Germany ---
+	set_variable = { GER_share_krupp^3 = 25 }
+	set_variable = { GER_share_siemens^3 = 5 }
+	set_variable = { GER_share_indep^3 = 70 }
+
+	# --- 4: Central Germany ---
+	set_variable = { GER_share_krupp^4 = 10 }
+	set_variable = { GER_share_igf^4 = 35 }
+	set_variable = { GER_share_siemens^4 = 25 }
+	set_variable = { GER_share_indep^4 = 30 }
+
+	# --- 5: Southern Germany ---
+	set_variable = { GER_share_siemens^5 = 10 }
+	set_variable = { GER_share_indep^5 = 90 }
+
+	# --- 6: Silesia ---
+	set_variable = { GER_share_indep^6 = 100 }
+
+	# --- 7: Pomerania & Prussia ---
+	set_variable = { GER_share_indep^7 = 100 }
+
+	# --- 8-11: Austria and Czechoslovakia stay 0 until allocated ---
+
+	# --- region_id on every state (fill in from Claude Code's mapping) ---
+	# 123 = { set_variable = { region_id = 1 } }
+	# ...
+
+	#ruhr
+	51 = { set_variable = { region_id = 1 } }
+	57 = { set_variable = { region_id = 1 } }
+
+	#rhine am main
+	42 = { set_variable = { region_id = 2 } }
+	55 = { set_variable = { region_id = 2 } }
+
+	#northern Germany
+	56 = { set_variable = { region_id = 3 } }
+	58 = { set_variable = { region_id = 3 } }
+	59 = { set_variable = { region_id = 3 } }
+	61 = { set_variable = { region_id = 3 } }
+	909 = { set_variable = { region_id = 3 } }
+
+	#central Germany
+	60 = { set_variable = { region_id = 4 } }
+	64 = { set_variable = { region_id = 4 } }
+	65 = { set_variable = { region_id = 4 } }
+	68 = { set_variable = { region_id = 4 } }
+
+	#southern Germany
+	50 = { set_variable = { region_id = 5 } }
+	52 = { set_variable = { region_id = 5 } }
+	53 = { set_variable = { region_id = 5 } }
+	54 = { set_variable = { region_id = 5 } }
+	978 = { set_variable = { region_id = 5 } }
+
+	# --- 6 silesia ---
+	66 = { set_variable = { region_id = 6 } }	# Lower Silesia
+	67 = { set_variable = { region_id = 6 } }	# Upper Silesia
+	72 = { set_variable = { region_id = 6 } set_variable = { GER_ext_tier = 50 } }	# Trans-Olza
+	762 = { set_variable = { region_id = 6 } set_variable = { GER_ext_tier = 150 } }	# Katowice
+
+	# --- 7 pomerania_prussia ---
+	5 = { set_variable = { region_id = 7 } }	# Ermland-Masuren
+	62 = { set_variable = { region_id = 7 } }	# Vorpommern
+	63 = { set_variable = { region_id = 7 } }	# Hinterpommern
+	85 = { set_variable = { region_id = 7 } set_variable = { GER_ext_tier = 50 } }	# Danzig
+	98 = { set_variable = { region_id = 7 } set_variable = { GER_ext_tier = 25 } }	# Płock
+	188 = { set_variable = { region_id = 7 } set_variable = { GER_ext_tier = 25 } }	# Memel
+	763 = { set_variable = { region_id = 7 } }	# Königsberg
+	807 = { set_variable = { region_id = 7 } set_variable = { GER_ext_tier = 50 } }	# Gdynia
+
+	#vienna
+	4 = { set_variable = { region_id = 8 } }
+	152 = { set_variable = { region_id = 8 } }
+	975 = { set_variable = { region_id = 8 } }
+
+	#alpine
+	102 = { set_variable = { region_id = 9 } set_variable = { GER_ext_tier = 50 } }	# North Slovenia
+	153 = { set_variable = { region_id = 9 } }	# Tyrol
+	848 = { set_variable = { region_id = 9 } }	# Vorarlberg
+	976 = { set_variable = { region_id = 9 } }	# Steiermark-Kärnten
+
+	#bohemia
+	9 = { set_variable = { region_id = 10 } }
+	69 = { set_variable = { region_id = 10 } }
+	972 = { set_variable = { region_id = 10 } }
+	
+	#moravia
+	75 = { set_variable = { region_id = 11 } }
+	74 = { set_variable = { region_id = 11 } }
+
+	# Map 2: full state -> region_id list for regions 6, 7, 9, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21. Generated by export_gui_assets_map2.py.
+
+	# --- 12 wartheland ---
+	86 = { set_variable = { region_id = 12 } }	# Poznań
+	87 = { set_variable = { region_id = 12 } }	# Łódz
+
+	# --- 13 general_government ---
+	10 = { set_variable = { region_id = 13 } }	# Warsaw
+	90 = { set_variable = { region_id = 13 } }	# Kielce
+	88 = { set_variable = { region_id = 13 } }	# Kraków
+	92 = { set_variable = { region_id = 13 } }	# Lublin
+
+	# --- 14 netherlands ---
+	7 = { set_variable = { region_id = 14 } }	# Holland
+	35 = { set_variable = { region_id = 14 } }	# Brabant
+	36 = { set_variable = { region_id = 14 } }	# Friesland
+
+	# --- 15 belgium_luxembourg ---
+	6 = { set_variable = { region_id = 15 } }	# Flanders
+	34 = { set_variable = { region_id = 15 } }	# Wallonia
+	977 = { set_variable = { region_id = 15 } }	# Antwerp
+	980 = { set_variable = { region_id = 15 } }	# Ardennes
+	8 = { set_variable = { region_id = 15 } }	# Luxembourg
+
+	# --- 16 denmark ---
+	37 = { set_variable = { region_id = 16 } }	# Sjaelland
+	99 = { set_variable = { region_id = 16 } }	# Jutland
+	911 = { set_variable = { region_id = 16 } }	# Fyn
+	912 = { set_variable = { region_id = 16 } }	# Southern Jutland
+	910 = { set_variable = { region_id = 16 } }	# Bornholm
+
+	# --- 17 norway ---
+	110 = { set_variable = { region_id = 17 } }	# Oslofjord
+	142 = { set_variable = { region_id = 17 } }	# Vestlandet
+	143 = { set_variable = { region_id = 17 } }	# Trøndelag
+	144 = { set_variable = { region_id = 17 } }	# Nordland
+	920 = { set_variable = { region_id = 17 } }	# Opplandene
+	921 = { set_variable = { region_id = 17 } }	# Telemark
+	922 = { set_variable = { region_id = 17 } }	# Agder
+	923 = { set_variable = { region_id = 17 } }	# Helgeland
+	924 = { set_variable = { region_id = 17 } }	# Troms
+	925 = { set_variable = { region_id = 17 } }	# Finnmark
+
+	# --- 18 nord ---
+	29 = { set_variable = { region_id = 18 } }	# Nord-Pas-de-Calais
+	785 = { set_variable = { region_id = 18 } }	# Picardy
+
+	# --- 19 alsace_lorraine ---
+	28 = { set_variable = { region_id = 19 } }	# Alsace-Lorraine
+	17 = { set_variable = { region_id = 19 } }	# Franche-Comte
+
+	# --- 20 paris_basin ---
+	16 = { set_variable = { region_id = 20 } }	# Ile de France
+	18 = { set_variable = { region_id = 20 } }	# Champagne
+	27 = { set_variable = { region_id = 20 } }	# Bourgogne
+	24 = { set_variable = { region_id = 20 } }	# Centre
+
+	# --- 21 atlantic_coast ---
+	14 = { set_variable = { region_id = 21 } }	# Brittany
+	15 = { set_variable = { region_id = 21 } }	# Normandy
+	30 = { set_variable = { region_id = 21 } }	# Loire
+	23 = { set_variable = { region_id = 21 } }	# Poitou
+	19 = { set_variable = { region_id = 21 } }	# Aquitaine
+
+	# --- core states of regions 1-7 start allocated; expansion states and 8-21 do not ---
+	every_state = {
+		limit = {
+			has_variable = region_id
+			check_variable = { region_id < 8 }
+			NOT = { check_variable = { GER_ext_tier > 0 } }
+		}
+		set_variable = { GER_allocated = 1 }
+	}
+
+	add_dynamic_modifier = { modifier = GER_nat_krupp }
+	add_dynamic_modifier = { modifier = GER_nat_vs }
+	add_dynamic_modifier = { modifier = GER_nat_igf }
+	add_dynamic_modifier = { modifier = GER_nat_siemens }
+	add_dynamic_modifier = { modifier = GER_nat_rw }
+	set_variable = { GER_grievance_pp = 0 }
+	add_dynamic_modifier = { modifier = GER_grievance_modifier }
+
+	# --- selection / GUI state ---
+	set_variable = { GER_selected_region = 0 }		# 0 = none, 1-21
+	set_variable = { GER_selected_konzern = 0 }		# 0 = none, 1 Krupp 2 VS 3 IGF 4 Siemens 5 RW
+	resize_array = { array = GER_pin_frame value = 1 size = 22 }
+	resize_array = { array = GER_konzern_frame value = 1 size = 6 }
+	resize_array = { array = GER_grievance value = 0 size = 5 }		# 1-4, Reichswerke has none
+	resize_array = { array = GER_project_pct value = 0 size = 22 }	# project progress 0-100 per region
+	# --- countdowns (days, 0 = available) ---
+	resize_array = { array = GER_region_cd value = 0 size = 22 }		# region lock
+	resize_array = { array = GER_build_days value = 0 size = 22 }		# construction left
+	resize_array = { array = GER_build_total value = 0 size = 22 }		# length of current build (for the bar)
+	resize_array = { array = GER_build_type value = 0 size = 22 }		# 0 none, 1 Project, 2 Expansion
+	resize_array = { array = GER_project_count value = 0 size = 22 }	# Projects finished (max 2)
+	resize_array = { array = GER_konzern_cd value = 0 size = 6 }		# Konzern lock, 1-5
+	set_variable = { GER_grant_cd = 0 }
+	GER_update_action_frames = yes
+
+	GER_recalc_all = yes
+}
+
+###########################################################
+# MEFO & the Konzerne — funding economy
+# Part 1: tax revenue from consumer goods
+# Units: all money variables are in millions of Reichsmark (M RM)
+###########################################################
+
+GER_initialise_mefo = {
+	set_variable = { GER_treasury = 0 }			# current cash on hand
+	set_variable = { GER_tax_per_civ = 40 }
+	set_variable = { GER_mefo_max_rate = 750 }
+	set_variable = { GER_mefo_interest = 1.04 }
+	set_variable = { GER_rollover_inf_div = 200 }
+	set_variable = { GER_rb_inf_rate = 0.0016 }
+	set_variable = { GER_inflation_decay = 0.95 }
+	set_variable = { GER_inflation_penalty_rate = -0.005 }
+	set_variable = { GER_grievance_decay = 2 }
+	set_variable = { GER_eco_output = -0.05 }
+	set_variable = { GER_eco_resources = 0.10 }
+	set_variable = { GER_eco_civ_build = 0 }
+	set_variable = { GER_eco_mil_build = 0.05 }
+	set_variable = { GER_eco_infra_build = 0 }
+	set_variable = { GER_eco_refinery = 0 }
+	set_variable = { GER_eco_max_eff = 0 }
+	set_variable = { GER_trade_boost = 0 }
+	set_variable = { GER_eco_cg = 0 }
+	set_variable = { GER_eco_build_speed = 0 }
+	set_variable = { GER_eco_resource_efficiency = -0.1 }
+	set_variable = { GER_eco_fund_gain = -0.15 }
+	set_variable = { GER_conq_output = 0 }
+	set_variable = { GER_conq_gain = 0 }
+	set_variable = { GER_conq_retention = 0 }
+	set_variable = { GER_conq_res = 0 }
+	set_variable = { GER_conq_comp = 0 }
+	set_variable = { GER_conq_pp = 0 }
+	set_variable = { GER_tax_income = 0 }		# last month's tax revenue
+	set_variable = { GER_tax_total = 0 }		# lifetime tax revenue (stats / GUI)
+
+	set_variable = { GER_cartel_inf_div = 50 }
+	set_variable = { GER_audit_mult = 2 }
+	set_variable = { GER_lock_mult = 1 }
+	
+	# M RM per consumer-goods civ per month (the main tuning knob)
+	# anchor: ~900 M RM/month real 1936 revenue / ~21 CG civs at start ~= 40
+
+	set_variable = { GER_spent_month = 0 }		# running total of spending this month
+	set_variable = { GER_spent_last_month = 0 }
+
+	GER_calc_consumer_goods = yes
+
+	# start with one month of revenue so the player can act on day 1
+	# (scales automatically if you retune GER_tax_per_civ or the CG laws)
+	set_variable = { GER_treasury = GER_cg_civs }
+	multiply_variable = { GER_treasury = GER_tax_per_civ }
+	set_variable = { GER_tax_income = GER_treasury }
+
+	# --- graph history: 12 months, oldest at index 0, newest at 11 ---
+	# filled with the starting treasury so the line starts flat instead of at 0
+	resize_array = { array = GER_hist_treasury value = GER_treasury size = 12 }
+
+	resize_array = { array = GER_hist_inflation value = 0 size = 12 }
+
+	# --- MEFO ---
+	set_variable = { GER_mefo_rate = 0 }			# M RM issued per month (player setting)
+	set_variable = { GER_mefo_outstanding = 0 }
+	resize_array = { array = GER_mefo_due value = 0 size = 12 }	# slot 0 = due this month
+	GER_update_mefo_display = yes
+
+	# --- inflation (15 = 15%) ---
+	set_variable = { GER_inflation = 0 }
+	set_variable = { GER_inflation_penalty = 0 }
+	add_dynamic_modifier = { modifier = GER_inflation_modifier }
+	add_dynamic_modifier = { modifier = GER_economy_modifier }
+
+	GER_render_treasury_graph = yes
+	GER_render_inflation_graph = yes
+}
+
+GER_recalc_all = {
+	GER_update_region_frames = yes
+	GER_update_state_modifiers = yes
+	GER_update_national_points = yes
+	GER_update_action_frames = yes
+}
+
+# Pin clicked. Input: temp variable sel (1-21). Clicking the selected pin again deselects.
+GER_select_region = {
+	if = {
+		limit = { check_variable = { GER_selected_region = sel } }
+		set_variable = { GER_selected_region = 0 }
+	}
+	else = {
+		set_variable = { GER_selected_region = sel }
+	}
+	for_loop_effect = {
+		start = 1
+		end = 22
+		value = r
+		set_variable = { GER_pin_frame^r = 1 }
+	}
+	if = {
+		limit = { check_variable = { GER_selected_region > 0 } }
+		set_variable = { GER_pin_frame^sel = 2 }
+	}
+	GER_update_action_frames = yes
+}
+
+# Konzern icon clicked. Input: temp variable sel (1-5). Clicking again deselects.
+GER_select_konzern = {
+	if = {
+		limit = { check_variable = { GER_selected_konzern = sel } }
+		set_variable = { GER_selected_konzern = 0 }
+	}
+	else = {
+		set_variable = { GER_selected_konzern = sel }
+	}
+	for_loop_effect = {
+		start = 1
+		end = 6
+		value = k
+		set_variable = { GER_konzern_frame^k = 1 }
+	}
+	if = {
+		limit = { check_variable = { GER_selected_konzern > 0 } }
+		set_variable = { GER_konzern_frame^sel = 2 }
+	}
+	GER_update_action_frames = yes
+}
+
+# Button frames + every number the detail panels show, for the current selection.
+GER_update_action_frames = {
+	GER_set_action_costs = yes
+	# ---------------- region ----------------
+	set_variable = { GER_sel_audit_fine_b = 0 }
+	set_variable = { GER_sel_tier = 0 }
+	set_variable = { GER_sel_project_pct = 0 }
+	set_variable = { GER_sel_states_total = 0 }
+	set_variable = { GER_sel_states_held = 0 }
+	set_variable = { GER_sel_winner = 7 }
+	set_variable = { GER_sel_frame = 1 }
+	set_variable = { GER_sel_share_krupp = 0 }
+	set_variable = { GER_sel_share_vs = 0 }
+	set_variable = { GER_sel_share_igf = 0 }
+	set_variable = { GER_sel_share_siemens = 0 }
+	set_variable = { GER_sel_share_rw = 0 }
+	set_variable = { GER_sel_share_indep = 0 }
+	set_variable = { GER_sel_region_cd = 0 }
+	set_variable = { GER_sel_build_days = 0 }
+	set_variable = { GER_sel_build_type = 0 }
+	set_variable = { GER_sel_project_count = 0 }
+	set_variable = { GER_btn_project_frame = 1 }
+	set_variable = { GER_btn_concession_frame = 1 }
+	set_variable = { GER_btn_audit_frame = 1 }
+	set_variable = { GER_btn_takeover_frame = 1 }
+	set_variable = { GER_sel_build_cost = 0 }
+	set_variable = { GER_sel_is_expansion = 0 }
+
+	if = {
+		limit = { check_variable = { GER_selected_region > 0 } }
+		set_temp_variable = { sr = GER_selected_region }
+
+		set_variable = { GER_sel_tier = GER_region_tier^sr }
+		set_variable = { GER_sel_project_pct = GER_project_pct^sr }
+		set_variable = { GER_sel_winner = GER_region_winner^sr }
+		set_variable = { GER_sel_frame = GER_region_frame^sr }
+		set_variable = { GER_sel_share_krupp = GER_share_krupp^sr }
+		set_variable = { GER_sel_share_vs = GER_share_vs^sr }
+		set_variable = { GER_sel_share_igf = GER_share_igf^sr }
+		set_variable = { GER_sel_share_siemens = GER_share_siemens^sr }
+		set_variable = { GER_sel_share_rw = GER_share_rw^sr }
+		set_variable = { GER_sel_share_indep = GER_share_indep^sr }
+		set_variable = { GER_sel_region_cd = GER_region_cd^sr }
+		set_variable = { GER_sel_build_days = GER_build_days^sr }
+		set_variable = { GER_sel_build_type = GER_build_type^sr }
+		set_variable = { GER_sel_project_count = GER_project_count^sr }
+
+		every_state = {
+			limit = { check_variable = { region_id = sr } }
+			add_to_variable = { GER.GER_sel_states_total = 1 }
+			if = {
+				limit = { GER_state_counts = yes }
+				add_to_variable = { GER.GER_sel_states_held = 1 }
+			}
+		}
+
+		# --- Audit: expected fine, in billions ---
+		if = {
+			limit = {
+				check_variable = { GER_region_winner^sr > 1 }
+				check_variable = { GER_region_winner^sr < 6 }
+			}
+			set_temp_variable = { cr = sr }
+			set_temp_variable = { sk = GER_region_winner^sr }
+			subtract_from_temp_variable = { sk = 1 }
+			GER_get_share = yes
+			GER_region_value = yes
+			set_variable = { GER_sel_audit_fine_b = sh }
+			multiply_variable = { GER_sel_audit_fine_b = val }
+			multiply_variable = { GER_sel_audit_fine_b = GER_audit_mult }
+			divide_variable = { GER_sel_audit_fine_b = 1000 }	# x2M, then /1000 for billions
+		}
+
+		# --- action buttons (1 grey, 2 active) ---
+		# Project or Expansion? Project while < 2 done and tier < 600
+		set_variable = { GER_sel_build_cost = GER_cost_expansion }
+		set_variable = { GER_sel_is_expansion = 1 }
+		if = {
+			limit = {
+				check_variable = { GER_project_count^sr < 2 }
+				check_variable = { GER_region_tier^sr < 600 }
+			}
+			set_variable = { GER_sel_build_cost = GER_cost_project }
+			set_variable = { GER_sel_is_expansion = 0 }
+		}
+
+		# every action needs at least one counting state in the region
+		if = {
+			limit = { check_variable = { GER_sel_states_held > 0 } }
+
+			# Project / Expansion: nothing under construction, can pay
+			if = {
+				limit = {
+					check_variable = { GER_build_days^sr = 0 }
+					NOT = { check_variable = { GER_treasury < GER_sel_build_cost } }
+				}
+				set_variable = { GER_btn_project_frame = 2 }
+			}
+
+			# the other three share the region lock
+			if = {
+				limit = { check_variable = { GER_region_cd^sr = 0 } }
+
+				if = {
+					limit = { NOT = { check_variable = { GER_treasury < GER_cost_concession } } }
+					set_variable = { GER_btn_concession_frame = 2 }
+				}
+
+				# Audit: 40 PP, only if a private Konzern (Krupp-Siemens) wins the region
+				if = {
+					limit = {
+						has_political_power > 39.99
+						check_variable = { GER_region_winner^sr > 1 }
+						check_variable = { GER_region_winner^sr < 6 }
+					}
+					set_variable = { GER_btn_audit_frame = 2 }
+				}
+
+				# Takeover: 75 PP + money, Reichswerke focus done, RW not already the winner
+				if = {
+					limit = {
+						has_country_flag = GER_reichswerke_unlocked
+						has_political_power > 74.99
+						NOT = { check_variable = { GER_treasury < GER_cost_takeover } }
+						NOT = { check_variable = { GER_region_winner^sr = 6 } }
+					}
+					set_variable = { GER_btn_takeover_frame = 2 }
+				}
+			}
+		}
+	}
+
+	# ---------------- Konzern ----------------
+	set_variable = { GER_sel_k_points = 0 }
+	set_variable = { GER_sel_k_level = 0 }
+	set_variable = { GER_sel_k_grievance = 0 }
+	set_variable = { GER_sel_k_cd = 0 }
+	set_variable = { GER_btn_contract_frame = 1 }
+	set_variable = { GER_btn_decree_frame = 1 }
+	set_variable = { GER_btn_cartel_frame = 1 }
+
+	if = {
+		limit = { check_variable = { GER_selected_konzern > 0 } }
+
+		if = { limit = { check_variable = { GER_selected_konzern = 1 } } set_variable = { GER_sel_k_points = GER_points_krupp } }
+		else_if = { limit = { check_variable = { GER_selected_konzern = 2 } } set_variable = { GER_sel_k_points = GER_points_vs } }
+		else_if = { limit = { check_variable = { GER_selected_konzern = 3 } } set_variable = { GER_sel_k_points = GER_points_igf } }
+		else_if = { limit = { check_variable = { GER_selected_konzern = 4 } } set_variable = { GER_sel_k_points = GER_points_siemens } }
+		else = { set_variable = { GER_sel_k_points = GER_points_rw } }
+		set_temp_variable = { kc = GER_selected_konzern }
+		set_variable = { GER_sel_k_cd = GER_konzern_cd^kc }
+
+		set_temp_variable = { p = GER_sel_k_points }
+		GER_points_to_scale = yes
+		set_variable = { GER_sel_k_level = lvl }
+
+		if = {
+			limit = { check_variable = { GER_selected_konzern < 5 } }
+			set_temp_variable = { kk = GER_selected_konzern }
+			set_variable = { GER_sel_k_grievance = GER_grievance^kk }
+		}
+
+		if = {
+			limit = { 
+				check_variable = { GER_konzern_cd^kc = 0 }
+				OR = {
+					check_variable = { kc < 5 }
+					has_country_flag = GER_reichswerke_unlocked
+				} 
+			}
+
+			if = {
+				limit = { NOT = { check_variable = { GER_treasury < GER_cost_contract } } }
+				set_variable = { GER_btn_contract_frame = 2 }
+			}
+
+			# Decree: 50 PP, Reichswerke 100 PP
+			if = {
+				limit = {
+					OR = {
+						AND = { check_variable = { kc < 5 } has_political_power > 49.99 }
+						has_political_power > 99.99
+					}
+				}
+				set_variable = { GER_btn_decree_frame = 2 }
+			}
+
+			# Cartel: not for Reichswerke
+			if = {
+				limit = {
+					check_variable = { kc < 5 }
+					has_political_power > 99.99
+					NOT = { check_variable = { GER_treasury < GER_cost_cartel } }
+				}
+				set_variable = { GER_btn_cartel_frame = 2 }
+			}
+		}
+	}
+
+	# ---------------- Grant ----------------
+	set_variable = { GER_btn_grant_frame = 1 }
+	if = {
+		limit = {
+			check_variable = { GER_grant_cd = 0 }
+			NOT = { check_variable = { GER_treasury < GER_cost_grant } }
+		}
+		set_variable = { GER_btn_grant_frame = 2 }
+	}
+
+	add_to_variable = { GER_region_map_dirty = 1 }
+}
+
+GER_update_region_frames = {
+	for_loop_effect = {
+		start = 1
+		end = 22	# number of regions (Map 2: raise this)
+		value = r
+
+		# pick the highest share; later checks only win if strictly higher
+		set_temp_variable = { best = GER_share_krupp^r }
+		set_temp_variable = { f = 2 }
+		if = {
+			limit = {
+				check_variable = {
+					GER_share_vs^r > best
+				}
+			}
+			set_temp_variable = { best = GER_share_vs^r }
+			set_temp_variable = { f = 3 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					GER_share_igf^r > best
+				}
+			}
+			set_temp_variable = { best = GER_share_igf^r }
+			set_temp_variable = { f = 4 }
+		}
+		if = {
+			limit = {
+				check_variable = {
+					GER_share_siemens^r > best
+				}
+			}
+			set_temp_variable = { best = GER_share_siemens^r }
+			set_temp_variable = { f = 5 }
+		}
+		if = {
+			limit = { 
+				check_variable = { 
+					GER_share_rw^r > best 
+				}
+			}
+			set_temp_variable = { best = GER_share_rw^r }
+			set_temp_variable = { f = 6 }
+		}
+		if = { 
+			limit = { 
+				check_variable = {
+					GER_share_indep^r > best
+				}
+			}
+			set_temp_variable = { best = GER_share_indep^r }
+			set_temp_variable = { f = 7 }
+		}
+
+		# safety: no shares set yet (region not allocated) -> independents
+		if = {
+			limit = { check_variable = { best = 0 } }
+			set_temp_variable = { f = 7 }
+		}
+
+		set_variable = { GER_region_winner^r = f }
+		set_variable = { GER_region_winner_share^r = best }
+
+		# --- main piece: grey if Germany controls none of the CORE states ---
+		set_temp_variable = { main_f = f }
+		if = {
+			limit = {
+				NOT = {
+					any_controlled_state = {
+						check_variable = { region_id = r }
+						NOT = { check_variable = { GER_ext_tier > 0 } }
+						GER_state_counts = yes
+					}
+				}
+			}
+			set_temp_variable = { main_f = 1 }
+		}
+		set_variable = { GER_region_frame^r = main_f }
+
+		# --- expansion piece (6, 7, 9): coloured once Germany holds at least half of it ---
+		if = {
+			limit = {
+				OR = {
+					check_variable = { r = 6 }
+					check_variable = { r = 7 }
+					check_variable = { r = 9 }
+				}
+			}
+			set_temp_variable = { ext_total = 0 }
+			set_temp_variable = { ext_ctrl = 0 }
+			every_state = {
+				limit = {
+					check_variable = { region_id = r }
+					check_variable = { GER_ext_tier > 0 }
+				}
+				add_to_temp_variable = { ext_total = 1 }
+				if = { limit = { GER_state_counts = yes } add_to_temp_variable = { ext_ctrl = 1 } }
+			}
+			multiply_temp_variable = { ext_ctrl = 2 }
+			set_temp_variable = { ext_f = 1 }
+			if = {
+				limit = { NOT = { check_variable = { ext_ctrl < ext_total } } }
+				set_temp_variable = { ext_f = f }
+			}
+			set_variable = { GER_region_ext_frame^r = ext_f }
+		}
+	}
+	add_to_variable = { GER_region_map_dirty = 1 }		# tell the GUI to redraw
+}
+
+GER_update_state_modifiers = {
+	for_loop_effect = {
+		start = 1
+		end = 22	# number of regions + 1
+		value = r
+
+		# --- points = winner share x tier / 100 ---
+		set_temp_variable = { pts = GER_region_winner_share^r }
+		multiply_temp_variable = { pts = GER_region_tier^r }
+		divide_temp_variable = { pts = 100 }
+
+		# --- linear: 0.04% per point ---
+		set_temp_variable = { bonus = pts }
+		multiply_temp_variable = { bonus = 0.0004 }
+
+		set_temp_variable = { bonus_small = bonus }
+		multiply_temp_variable = { bonus_small = 0.5 }
+
+		set_temp_variable = { w = GER_region_winner^r }
+
+		# --- Decree running for this region's winner: state modifiers x1.5 ---
+		if = {
+			limit = {
+				check_variable = { w > 1 }
+				check_variable = { w < 7 }		# independents have no Decree
+			}
+			set_temp_variable = { dk = w }
+			subtract_from_temp_variable = { dk = 1 }	# frame 2-6 -> Konzern 1-5
+			if = {
+				limit = { check_variable = { GER_decree_days^dk > 0 } }
+				multiply_temp_variable = { bonus = 1.5 }
+				multiply_temp_variable = { bonus_small = 1.5 }
+			}
+		}
+
+		# --- go through EVERY state in the region, whoever controls it ---
+		every_state = {
+			limit = { check_variable = { region_id = r } }
+
+			# clear old modifiers first
+			remove_dynamic_modifier = { modifier = GER_state_krupp }
+			remove_dynamic_modifier = { modifier = GER_state_vs }
+			remove_dynamic_modifier = { modifier = GER_state_igf }
+			remove_dynamic_modifier = { modifier = GER_state_siemens }
+			remove_dynamic_modifier = { modifier = GER_state_rw }
+			remove_dynamic_modifier = { modifier = GER_state_indep }
+
+			# only German-controlled states get the new one
+			if = {
+				limit = { GER_state_counts = yes }
+
+				set_variable = { GER_state_bonus = bonus }
+				set_variable = { GER_state_bonus_small = bonus_small }
+
+				if = { limit = { check_variable = { w = 2 } } add_dynamic_modifier = { modifier = GER_state_krupp } }
+				else_if = { limit = { check_variable = { w = 3 } } add_dynamic_modifier = { modifier = GER_state_vs } }
+				else_if = { limit = { check_variable = { w = 4 } } add_dynamic_modifier = { modifier = GER_state_igf } }
+				else_if = { limit = { check_variable = { w = 5 } } add_dynamic_modifier = { modifier = GER_state_siemens } }
+				else_if = { limit = { check_variable = { w = 6 } } add_dynamic_modifier = { modifier = GER_state_rw } }
+				else_if = { limit = { check_variable = { w = 7 } } add_dynamic_modifier = { modifier = GER_state_indep } }
+
+				force_update_dynamic_modifier = yes
+			}
+		}
+	}
+}
+
+GER_update_national_points = {
+	# --- reset the totals ---
+	set_variable = { GER_points_krupp = 0 }
+	set_variable = { GER_points_vs = 0 }
+	set_variable = { GER_points_igf = 0 }
+	set_variable = { GER_points_siemens = 0 }
+	set_variable = { GER_points_rw = 0 }
+
+	for_loop_effect = {
+		start = 1
+		end = 22	# number of regions + 1
+		value = r
+
+		# --- core states: controlled fraction; expansion states: flat bonus while held ---
+		set_temp_variable = { total = 0 }
+		set_temp_variable = { ctrl = 0 }
+		set_temp_variable = { ext_bonus = 0 }
+		every_state = {
+			limit = { check_variable = { region_id = r } }
+			if = {
+				limit = { check_variable = { GER_ext_tier > 0 } }
+				if = {
+					limit = { GER_state_counts = yes }
+					add_to_temp_variable = { ext_bonus = GER_ext_tier }
+				}
+			}
+			else = {
+				add_to_temp_variable = { total = 1 }
+				if = { limit = { GER_state_counts = yes } add_to_temp_variable = { ctrl = 1 } }
+			}
+		}
+
+		if = {
+			limit = { check_variable = { total > 0 } }
+
+			# region value = (tier x core fraction + expansion bonus) / 100
+			set_temp_variable = { val = GER_region_tier^r }
+			multiply_temp_variable = { val = ctrl }
+			divide_temp_variable = { val = total }
+			add_to_temp_variable = { val = ext_bonus }
+			divide_temp_variable = { val = 100 }
+
+			# each Konzern: share x region value, added to its total
+			set_temp_variable = { tmp = GER_share_krupp^r }
+			multiply_temp_variable = { tmp = val }
+			add_to_variable = { GER_points_krupp = tmp }
+
+			set_temp_variable = { tmp = GER_share_vs^r }
+			multiply_temp_variable = { tmp = val }
+			add_to_variable = { GER_points_vs = tmp }
+
+			set_temp_variable = { tmp = GER_share_igf^r }
+			multiply_temp_variable = { tmp = val }
+			add_to_variable = { GER_points_igf = tmp }
+
+			set_temp_variable = { tmp = GER_share_siemens^r }
+			multiply_temp_variable = { tmp = val }
+			add_to_variable = { GER_points_siemens = tmp }
+
+			set_temp_variable = { tmp = GER_share_rw^r }
+			multiply_temp_variable = { tmp = val }
+			add_to_variable = { GER_points_rw = tmp }
+		}
+	}
+
+	# --- points -> scale -> bonuses (values = bonus at 2400 points) ---
+	# --- PP penalty is linear on raw points: -0.004% per point ---
+
+	# Krupp: +10% max efficiency, +10% dockyard output
+	set_temp_variable = { p = GER_points_krupp }
+	GER_points_to_scale = yes
+	set_variable = { GER_nat_krupp_eff = scale }
+	multiply_variable = { GER_nat_krupp_eff = 0.15 }
+	set_variable = { GER_nat_krupp_dock = scale }
+	multiply_variable = { GER_nat_krupp_dock = 0.10 }
+	set_variable = { GER_nat_krupp_start = scale }
+	multiply_variable = { GER_nat_krupp_start = 0.10 }
+	set_variable = { GER_nat_krupp_pp = GER_points_krupp }
+	multiply_variable = { GER_nat_krupp_pp = 0.0001 }
+
+	# VS: -25% resource shortage penalty, +5% factory output
+	set_temp_variable = { p = GER_points_vs }
+	GER_points_to_scale = yes
+	set_variable = { GER_nat_vs_res = scale }
+	multiply_variable = { GER_nat_vs_res = -0.25 }
+	set_variable = { GER_nat_vs_out = scale }
+	multiply_variable = { GER_nat_vs_out = 0.10 }
+	set_variable = { GER_nat_vs_rail = scale }
+	multiply_variable = { GER_nat_vs_rail = 0.20 }
+	set_variable = { GER_nat_vs_pp = GER_points_vs }
+	multiply_variable = { GER_nat_vs_pp = 0.0001 }
+
+	# IG Farben: +30% fuel gain, +25% max fuel
+	set_temp_variable = { p = GER_points_igf }
+	GER_points_to_scale = yes
+	set_variable = { GER_nat_igf_fuel = scale }
+	multiply_variable = { GER_nat_igf_fuel = 0.30 }
+	set_variable = { GER_nat_igf_max = scale }
+	multiply_variable = { GER_nat_igf_max = 0.25 }
+	set_variable = { GER_nat_igf_ref = scale }
+	multiply_variable = { GER_nat_igf_ref = -0.20 }
+	set_variable = { GER_nat_igf_pp = GER_points_igf }
+	multiply_variable = { GER_nat_igf_pp = 0.0001 }
+
+	# Siemens: +5% research, +25% encryption
+	set_temp_variable = { p = GER_points_siemens }
+	GER_points_to_scale = yes
+	set_variable = { GER_nat_siemens_res = scale }
+	multiply_variable = { GER_nat_siemens_res = 0.10 }
+	set_variable = { GER_nat_siemens_enc = scale }
+	multiply_variable = { GER_nat_siemens_enc = 0.25 }
+	set_variable = { GER_nat_siemens_repair = scale }
+	multiply_variable = { GER_nat_siemens_repair = 0.20 }
+	set_variable = { GER_nat_siemens_pp = GER_points_siemens }
+	multiply_variable = { GER_nat_siemens_pp = 0.0001 }
+
+	# Reichswerke: +20% efficiency growth, +7.5% construction speed
+	set_temp_variable = { p = GER_points_rw }
+	GER_points_to_scale = yes
+	set_variable = { GER_nat_rw_gain = scale }
+	multiply_variable = { GER_nat_rw_gain = 0.20 }
+	set_variable = { GER_nat_rw_build = scale }
+	multiply_variable = { GER_nat_rw_build = 0.075 }
+	set_variable = { GER_nat_rw_comp = scale }
+	multiply_variable = { GER_nat_rw_comp = 0.10 }
+	set_variable = { GER_nat_rw_pp = GER_points_rw }
+	multiply_variable = { GER_nat_rw_pp = 0.0001 }
+
+	# --- grievance 50+: national bonuses -25% (PP cost unchanged) ---
+	if = {
+		limit = { NOT = { check_variable = { GER_grievance^1 < 50 } } }
+		multiply_variable = { GER_nat_krupp_eff = 0.75 }
+		multiply_variable = { GER_nat_krupp_dock = 0.75 }
+		multiply_variable = { GER_nat_krupp_start = 0.75 }
+	}
+	if = {
+		limit = { NOT = { check_variable = { GER_grievance^2 < 50 } } }
+		multiply_variable = { GER_nat_vs_res = 0.75 }
+		multiply_variable = { GER_nat_vs_out = 0.75 }
+		multiply_variable = { GER_nat_vs_rail = 0.75 }
+	}
+	if = {
+		limit = { NOT = { check_variable = { GER_grievance^3 < 50 } } }
+		multiply_variable = { GER_nat_igf_fuel = 0.75 }
+		multiply_variable = { GER_nat_igf_max = 0.75 }
+		multiply_variable = { GER_nat_igf_ref = 0.75 }
+	}
+	if = {
+		limit = { NOT = { check_variable = { GER_grievance^4 < 50 } } }
+		multiply_variable = { GER_nat_siemens_res = 0.75 }
+		multiply_variable = { GER_nat_siemens_enc = 0.75 }
+		multiply_variable = { GER_nat_siemens_repair = 0.75 }
+	}
+
+	# --- Contract running: national bonuses x1.25 (PP cost unchanged) ---
+	if = {
+		limit = { check_variable = { GER_contract_days^1 > 0 } }
+		multiply_variable = { GER_nat_krupp_eff = 1.25 }
+		multiply_variable = { GER_nat_krupp_dock = 1.25 }
+		multiply_variable = { GER_nat_krupp_start = 1.25 }
+	}
+	if = {
+		limit = { check_variable = { GER_contract_days^2 > 0 } }
+		multiply_variable = { GER_nat_vs_res = 1.25 }
+		multiply_variable = { GER_nat_vs_out = 1.25 }
+		multiply_variable = { GER_nat_vs_rail = 1.25 }
+	}
+	if = {
+		limit = { check_variable = { GER_contract_days^3 > 0 } }
+		multiply_variable = { GER_nat_igf_fuel = 1.25 }
+		multiply_variable = { GER_nat_igf_max = 1.25 }
+		multiply_variable = { GER_nat_igf_ref = 1.25 }
+	}
+	if = {
+		limit = { check_variable = { GER_contract_days^4 > 0 } }
+		multiply_variable = { GER_nat_siemens_res = 1.25 }
+		multiply_variable = { GER_nat_siemens_enc = 1.25 }
+		multiply_variable = { GER_nat_siemens_repair = 1.25 }
+	}
+	if = {
+		limit = { check_variable = { GER_contract_days^5 > 0 } }
+		multiply_variable = { GER_nat_rw_gain = 1.25 }
+		multiply_variable = { GER_nat_rw_build = 1.25 }
+		multiply_variable = { GER_nat_rw_comp = 1.25 }
+	}
+
+	force_update_dynamic_modifier = yes
+	
+	GER_update_igf_rubber = yes
+}
+
+GER_points_to_scale = {
+	set_temp_variable = { eff = 0 }
+
+	# tier 1: 0-250 at 1.0
+	set_temp_variable = { s = p }
+	clamp_temp_variable = { var = s min = 0 max = 250 }
+	add_to_temp_variable = { eff = s }
+
+	# tier 2: 250-600 at 0.8
+	set_temp_variable = { s = p }
+	subtract_from_temp_variable = { s = 250 }
+	clamp_temp_variable = { var = s min = 0 max = 350 }
+	multiply_temp_variable = { s = 0.8 }
+	add_to_temp_variable = { eff = s }
+
+	# tier 3: 600-1000 at 0.6
+	set_temp_variable = { s = p }
+	subtract_from_temp_variable = { s = 600 }
+	clamp_temp_variable = { var = s min = 0 max = 400 }
+	multiply_temp_variable = { s = 0.6 }
+	add_to_temp_variable = { eff = s }
+
+	# tier 4: 1000-1600 at 0.45
+	set_temp_variable = { s = p }
+	subtract_from_temp_variable = { s = 1000 }
+	clamp_temp_variable = { var = s min = 0 max = 600 }
+	multiply_temp_variable = { s = 0.45 }
+	add_to_temp_variable = { eff = s }
+
+	# tier 5: 1600-2400 at 0.3
+	set_temp_variable = { s = p }
+	subtract_from_temp_variable = { s = 1600 }
+	clamp_temp_variable = { var = s min = 0 max = 800 }
+	multiply_temp_variable = { s = 0.3 }
+	add_to_temp_variable = { eff = s }
+
+	# tier 6: 2400+ at 0.15 (no top)
+	set_temp_variable = { s = p }
+	subtract_from_temp_variable = { s = 2400 }
+	clamp_temp_variable = { var = s min = 0 }
+	multiply_temp_variable = { s = 0.15 }
+	add_to_temp_variable = { eff = s }
+
+	# scale: 1.0 at 2400 real points (= 1280 effective)
+	set_temp_variable = { scale = eff }
+	divide_temp_variable = { scale = 1280 }
+
+	# tier count (breakpoints passed) for tier-based rewards
+	set_temp_variable = { lvl = 0 }
+	if = { limit = { check_variable = { p > 2399 } } set_temp_variable = { lvl = 5 } }
+	else_if = { limit = { check_variable = { p > 1599 } } set_temp_variable = { lvl = 4 } }
+	else_if = { limit = { check_variable = { p > 999 } } set_temp_variable = { lvl = 3 } }
+	else_if = { limit = { check_variable = { p > 599 } } set_temp_variable = { lvl = 2 } }
+	else_if = { limit = { check_variable = { p > 249 } } set_temp_variable = { lvl = 1 } }
+}
+
+GER_update_igf_rubber = {
+	set_temp_variable = { p = GER_points_igf }
+	GER_points_to_scale = yes
+	set_temp_variable = { target = lvl }	# +1 rubber per refinery per tier
+
+	while_loop_effect = {
+		limit = { check_variable = { GER_igf_rubber_given < target } }
+		modify_building_resources = { building = synthetic_refinery resource = rubber amount = 1 }
+		add_to_variable = { GER_igf_rubber_given = 1 }
+	}
+	while_loop_effect = {
+		limit = { check_variable = { GER_igf_rubber_given > target } }
+		modify_building_resources = { building = synthetic_refinery resource = rubber amount = -1 }
+		subtract_from_variable = { GER_igf_rubber_given = 1 }
+	}
+}
+
+# Monthly tick: called from on_monthly_GER
+GER_monthly_tax_tick = {
+	GER_calc_consumer_goods = yes
+
+	set_variable = { GER_tax_income = GER_cg_civs }
+	multiply_variable = { GER_tax_income = GER_tax_per_civ }
+
+	if = {
+		limit = { has_country_flag = GER_occupation_costs 16 = { is_controlled_by = GER } }
+		add_to_variable = { GER_tax_income = 300 }
+	}
+	add_to_variable = { GER_treasury = GER_tax_income }
+	add_to_variable = { GER_tax_total = GER_tax_income }
+
+	# close the month's spending ledger
+	set_variable = { GER_spent_last_month = GER_spent_month }
+	set_variable = { GER_spent_month = 0 }
+
+	GER_mefo_tick = yes
+
+	GER_grievance_tick = yes
+
+	GER_record_history = yes
+
+	GER_render_treasury_graph = yes
+
+	GER_render_inflation_graph = yes
+
+	GER_debug_consumer_goods = yes		# remove once the numbers check out
+}
+
+# Works out how many civs are currently going to consumer goods.
+# Must run in GER country scope. Cheap enough to call from the GUI too.
+GER_calc_consumer_goods = {
+	# the base the CG % is applied to: civs + mils
+	set_variable = { GER_cg_base = num_of_civilian_factories }
+	add_to_variable = { GER_cg_base = num_of_military_factories }
+	# if the debug log below shows a mismatch, dockyards probably count too:
+	# add_to_variable = { GER_cg_base = num_of_naval_factories }
+
+	# current consumer-goods % = every source stacked (law, spirits, dynamic modifiers)
+	set_variable = { GER_current_cgs = modifier@consumer_goods_expected_value }
+	clamp_variable = { var = GER_current_cgs min = 0 max = 1 }
+
+	# civs eaten by consumer goods
+	set_variable = { GER_cg_civs = GER_cg_base }
+	multiply_variable = { GER_cg_civs = GER_current_cgs }
+}
+
+# Monthly MEFO / Reichsbank tick. Runs from GER_monthly_tax_tick.
+GER_mefo_tick = {
+	# --- compromise branch: Schacht leaves at war or Danzig ---
+	if = {
+		limit = {
+			has_country_flag = GER_schacht_compromise
+			NOT = { has_country_flag = GER_reichsbank_phase }
+			has_war = yes
+		}
+		GER_end_mefo = yes
+	}
+
+	# --- inflation cools by 5% of its value ---
+	multiply_variable = { GER_inflation = GER_inflation_decay }
+	if = {
+		limit = { check_variable = { GER_inflation < 0.1 } }
+		set_variable = { GER_inflation = 0 }
+	}
+
+	if = {
+		limit = { NOT = { has_country_flag = GER_reichsbank_phase } }
+
+		# --- MEFO: the bill from 12 months ago comes due ---
+		set_temp_variable = { due = GER_mefo_due^0 }
+		remove_from_array = { array = GER_mefo_due index = 0 }
+
+		# pay what we can (never more than what's due, never below 0)
+		set_temp_variable = { pay = GER_treasury }
+		if = { limit = { check_variable = { pay > due } } set_temp_variable = { pay = due } }
+		if = { limit = { check_variable = { pay < 0 } } set_temp_variable = { pay = 0 } }
+		subtract_from_variable = { GER_treasury = pay }
+
+		# the rest is rolled over: +1% inflation per 200M, then 4% interest
+		set_temp_variable = { short = due }
+		subtract_from_temp_variable = { short = pay }
+		set_temp_variable = { inf = short }
+		divide_temp_variable = { inf = GER_rollover_inf_div }
+		add_to_variable = { GER_inflation = inf }
+		multiply_temp_variable = { short = GER_mefo_interest }
+
+		# --- this month's issue: cash now, due in 12 months (with any rollover) ---
+		add_to_variable = { GER_treasury = GER_mefo_rate }
+		set_temp_variable = { slot = GER_mefo_rate }
+		add_to_temp_variable = { slot = short }
+		add_to_array = { array = GER_mefo_due value = slot }
+	}
+	else = {
+		# --- Reichsbank financing: cash now, no repayment, inflation now ---
+		add_to_variable = { GER_treasury = GER_mefo_rate }
+		set_temp_variable = { inf = GER_mefo_rate }
+		multiply_temp_variable = { inf = GER_rb_inf_rate }	# +0.4% per 250M
+		add_to_variable = { GER_inflation = inf }
+	}
+
+	clamp_variable = { var = GER_inflation min = 0 max = 100 }
+	GER_update_mefo_display = yes
+}
+
+# Ends MEFO: outstanding bills become a one-time inflation hit, queue is cleared
+GER_end_mefo = {
+	set_temp_variable = { owed = 0 }
+	for_loop_effect = {
+		start = 0
+		end = 12
+		value = i
+		add_to_temp_variable = { owed = GER_mefo_due^i }
+	}
+	divide_temp_variable = { owed = 1000 }		# +1% per 1,000M
+	add_to_variable = { GER_inflation = owed }
+
+	clear_array = GER_mefo_due
+	resize_array = { array = GER_mefo_due value = 0 size = 12 }
+
+	set_country_flag = GER_reichsbank_phase
+	if = {
+		limit = { has_country_flag = GER_schacht_compromise }
+		set_variable = { GER_mefo_max_rate = 750 }
+		if = { limit = { has_completed_focus = GER_reichsbank_discount } set_variable = { GER_mefo_max_rate = 1000 } }
+	}
+	GER_update_mefo_display = yes
+}
+
+# Every system that costs money calls this with temp variable 'cost' set
+# e.g.  set_temp_variable = { cost = 250 }  GER_spend = yes
+# No separate expense line: spending happens at the point of action.
+GER_spend = {
+	subtract_from_variable = { GER_treasury = cost }
+	add_to_variable = { GER_spent_month = cost }
+	GER_update_mefo_display = yes
+	GER_update_action_frames = yes
+}
+
+# Outstanding total + inflation penalty
+GER_update_mefo_display = {
+	set_variable = { GER_mefo_outstanding = 0 }
+	for_loop_effect = {
+		start = 0
+		end = 12
+		value = i
+		add_to_variable = { GER_mefo_outstanding = GER_mefo_due^i }
+	}
+
+	set_variable = { GER_inflation_penalty = GER_inflation }
+	#multiply_variable = { GER_inflation_penalty = -0.005 }	# 20% inflation = -10% output
+	multiply_variable = { GER_inflation_penalty = GER_inflation_penalty_rate }
+	force_update_dynamic_modifier = yes
+
+	set_variable = { GER_rb_inf_month = GER_mefo_rate }
+	multiply_variable = { GER_rb_inf_month = GER_rb_inf_rate }		# % inflation per month from credit
+
+	# --- billions for display ---
+	set_variable = { GER_treasury_b = GER_treasury }
+	divide_variable = { GER_treasury_b = 1000 }
+	set_variable = { GER_tax_income_b = GER_tax_income }
+	divide_variable = { GER_tax_income_b = 1000 }
+	set_variable = { GER_mefo_rate_b = GER_mefo_rate }
+	divide_variable = { GER_mefo_rate_b = 1000 }
+	set_variable = { GER_mefo_outstanding_b = GER_mefo_outstanding }
+	divide_variable = { GER_mefo_outstanding_b = 1000 }
+	set_variable = { GER_mefo_due_b = GER_mefo_due^0 }
+	divide_variable = { GER_mefo_due_b = 1000 }
+	set_variable = { GER_spent_month_b = GER_spent_month }
+	divide_variable = { GER_spent_month_b = 1000 }
+	add_to_variable = { GER_region_map_dirty = 1 }
+}
+
+# Push this month's treasury onto the end, drop the oldest -> always 12 entries
+GER_record_history = {
+	add_to_array = { array = GER_hist_treasury value = GER_treasury }
+	remove_from_array = { array = GER_hist_treasury index = 0 }
+
+	add_to_array = { array = GER_hist_inflation value = GER_inflation }
+	remove_from_array = { array = GER_hist_inflation index = 0 }
+}
+
+# Turns GER_hist_treasury into 11 line-segment frames + axis labels
+GER_render_treasury_graph = {
+	# --- 1. highest value in the last 12 months ---
+	set_temp_variable = { max = 0 }
+	for_loop_effect = {
+		start = 0
+		end = 12
+		value = i
+		if = {
+			limit = { check_variable = { GER_hist_treasury^i > max } }
+			set_temp_variable = { max = GER_hist_treasury^i }
+		}
+	}
+	multiply_temp_variable = { max = 1.05 }		# 5% headroom so the line never touches the top edge
+
+	# --- 2. round the top of the axis up: 100, 250, 500, 1000, 2500, 5000 ... ---
+	set_temp_variable = { top = 100 }
+	set_temp_variable = { k = 0 }
+	while_loop_effect = {
+		limit = { check_variable = { top < max } }
+		if = {
+			limit = { check_variable = { k = 1 } } #k = 0 was changed to k = 1 for some reason
+			multiply_temp_variable = { top = 2.5 }
+		}
+		else = {
+			multiply_temp_variable = { top = 2 }
+		}
+		add_to_temp_variable = { k = 1 }
+		if = {
+			limit = { check_variable = { k = 3 } }
+			set_temp_variable = { k = 0 }
+		}
+	}
+	set_variable = { GER_treasury_top = top }		# top label
+	divide_variable = { GER_treasury_top = 1000 }
+	set_variable = { GER_treasury_mid = GER_treasury_top }	#top was changed to GER_treasury_top
+	divide_variable = { GER_treasury_mid = 2 }		# middle label
+
+	# --- 3. one frame per segment: left height x 1000 + right height (pixels, 0-150) ---
+	clear_array = GER_treasury_frames
+	for_loop_effect = {
+		start = 0
+		end = 11
+		value = i
+
+		set_temp_variable = { j = i }
+		add_to_temp_variable = { j = 1 }
+
+		set_temp_variable = { lo = GER_hist_treasury^i }
+		multiply_temp_variable = { lo = 150 }
+		divide_temp_variable = { lo = top }
+		round_temp_variable = lo
+		clamp_temp_variable = { var = lo min = 0 max = 150 }
+
+		set_temp_variable = { hi = GER_hist_treasury^j }
+		multiply_temp_variable = { hi = 150 }
+		divide_temp_variable = { hi = top }
+		round_temp_variable = hi
+		clamp_temp_variable = { var = hi min = 0 max = 150 }
+
+		set_temp_variable = { fr = lo }
+		multiply_temp_variable = { fr = 1000 }
+		add_to_temp_variable = { fr = hi }
+		add_to_array = { GER_treasury_frames = fr }
+	}
+
+	add_to_variable = { GER_region_map_dirty = 1 }	# your panel's existing dirty variable
+}
+
+# Turns GER_hist_inflation into 11 line-segment frames + axis labels
+GER_render_inflation_graph = {
+	# --- 1. highest value in the last 12 months ---
+	set_temp_variable = { max = 0 }
+	for_loop_effect = {
+		start = 0
+		end = 12
+		value = i
+		if = {
+			limit = { check_variable = { GER_hist_inflation^i > max } }
+			set_temp_variable = { max = GER_hist_inflation^i }
+		}
+	}
+	multiply_temp_variable = { max = 1.05 }
+
+	# --- 2. top of the axis: 5, 10, 25, 50, 100 % ---
+	set_temp_variable = { top = 5 }
+	if = { limit = { check_variable = { max > 5 } } set_temp_variable = { top = 10 } }
+	if = { limit = { check_variable = { max > 10 } } set_temp_variable = { top = 25 } }
+	if = { limit = { check_variable = { max > 25 } } set_temp_variable = { top = 50 } }
+	if = { limit = { check_variable = { max > 50 } } set_temp_variable = { top = 100 } }
+	set_variable = { GER_inflation_top = top }
+	set_variable = { GER_inflation_mid = top }
+	divide_variable = { GER_inflation_mid = 2 }
+
+	# --- 3. frames ---
+	clear_array = GER_inflation_frames
+	for_loop_effect = {
+		start = 0
+		end = 11
+		value = i
+
+		set_temp_variable = { j = i }
+		add_to_temp_variable = { j = 1 }
+
+		set_temp_variable = { lo = GER_hist_inflation^i }
+		multiply_temp_variable = { lo = 150 }
+		divide_temp_variable = { lo = top }
+		round_temp_variable = lo
+		clamp_temp_variable = { var = lo min = 0 max = 150 }
+
+		set_temp_variable = { hi = GER_hist_inflation^j }
+		multiply_temp_variable = { hi = 150 }
+		divide_temp_variable = { hi = top }
+		round_temp_variable = hi
+		clamp_temp_variable = { var = hi min = 0 max = 150 }
+
+		set_temp_variable = { fr = lo }
+		multiply_temp_variable = { fr = 1000 }
+		add_to_temp_variable = { fr = hi }
+		add_to_array = { GER_inflation_frames = fr }
+	}
+
+	add_to_variable = { GER_region_map_dirty = 1 }
+}
+
+# --- DEBUG: checks our CG number against the game's own count ---
+# num_of_civilian_factories_available_for_projects = total civs - CG - trade civs,
+# so "unavail" should equal GER_cg_civs + whatever is going to trade.
+# Test with no imports (or with trade civs known) and compare with the production tab.
+GER_debug_consumer_goods = {
+	set_temp_variable = { dbg_unavail = num_of_civilian_factories }
+	subtract_from_temp_variable = { dbg_unavail = num_of_civilian_factories_available_for_projects }
+
+	log = "[GetDateText] GER CG | civs [?num_of_civilian_factories] mils [?num_of_military_factories] docks [?num_of_naval_factories] | factor [?GER_current_cgs] | CG civs [?GER_cg_civs] | game unavailable (CG+trade) [?dbg_unavail] | tax [?GER_tax_income] treasury [?GER_treasury]"
+}
+
+# Expansion states: same shares as their region, they just start counting.
+GER_allocate_expansion_poland = {
+	72 = { set_variable = { GER_allocated = 1 } }	# Trans-Olza
+	762 = { set_variable = { GER_allocated = 1 } }	# Katowice
+	85 = { set_variable = { GER_allocated = 1 } }	# Danzig
+	98 = { set_variable = { GER_allocated = 1 } }	# Płock
+	188 = { set_variable = { GER_allocated = 1 } }	# Memel
+	807 = { set_variable = { GER_allocated = 1 } }	# Gdynia
+	GER_recalc_all = yes
+}
+
+GER_allocate_expansion_yugoslavia = {
+	102 = { set_variable = { GER_allocated = 1 } }	# North Slovenia
+	GER_recalc_all = yes
+}
+
+# Step 5 uses this. Input: temp variable r = region id. Call after its shares are set.
+GER_allocate_region = {
+	every_state = {
+		limit = {
+			check_variable = { region_id = r }
+			NOT = { check_variable = { GER_ext_tier > 0 } }
+		}
+		set_variable = { GER_allocated = 1 }
+	}
+	GER_recalc_all = yes
+}
+
+
+# Daily: count every countdown down by 1. Called from on_daily_GER.
+GER_daily_tick = {
+	for_loop_effect = {
+		start = 1
+		end = 22
+		value = r
+
+		# --- region lock ---
+		if = {
+			limit = { check_variable = { GER_region_cd^r > 0 } }
+			subtract_from_variable = { GER_region_cd^r = 1 }
+		}
+
+		# --- construction ---
+		if = {
+			limit = { check_variable = { GER_build_days^r > 0 } }
+
+			# an Expansion pauses while Germany has no counting state there
+			if = {
+				limit = {
+					OR = {
+						check_variable = { GER_build_type^r = 1 }
+						any_controlled_state = {
+							check_variable = { region_id = r }
+							GER_state_counts = yes
+						}
+					}
+				}
+				subtract_from_variable = { GER_build_days^r = 1 }
+			}
+
+			# progress % = 100 - days left x 100 / total
+			set_temp_variable = { left = GER_build_days^r }
+			multiply_temp_variable = { left = 100 }
+			divide_temp_variable = { left = GER_build_total^r }
+			set_temp_variable = { done = 100 }
+			subtract_from_temp_variable = { done = left }
+			round_temp_variable = done
+			set_variable = { GER_project_pct^r = done }
+
+			if = {
+				limit = { check_variable = { GER_build_days^r = 0 } }
+				GER_finish_build = yes		# temp r = the region
+			}
+		}
+	}
+
+	# --- Konzern lock ---
+	for_loop_effect = {
+		start = 1
+		end = 6
+		value = k
+		if = {
+			limit = { check_variable = { GER_konzern_cd^k > 0 } }
+			subtract_from_variable = { GER_konzern_cd^k = 1 }
+		}
+		if = {
+			limit = { check_variable = { GER_contract_days^k > 0 } }
+			subtract_from_variable = { GER_contract_days^k = 1 }
+			if = {
+				limit = { check_variable = { GER_contract_days^k = 0 } }
+				set_variable = { GER_recalc_pending = 1 }	# bonus ends: recalc after the loops
+				set_temp_variable = { ptype = 20 }
+				set_temp_variable = { preg = 0 }
+				set_temp_variable = { pkz = k }
+				GER_show_popup = yes
+			}
+		}
+		if = {
+			limit = { check_variable = { GER_decree_days^k > 0 } }
+			subtract_from_variable = { GER_decree_days^k = 1 }
+			if = {
+				limit = { check_variable = { GER_decree_days^k = 0 } }
+				set_variable = { GER_recalc_pending = 1 }
+				set_temp_variable = { ptype = 21 }
+				set_temp_variable = { preg = 0 }
+				set_temp_variable = { pkz = k }
+				GER_show_popup = yes
+			}
+		}
+	}
+
+	# --- Grant ---
+	if = {
+		limit = { check_variable = { GER_grant_cd > 0 } }
+		subtract_from_variable = { GER_grant_cd = 1 }
+	}
+
+	# --- allocation events: one at a time, 5 days apart ---
+	if = { limit = { check_variable = { GER_alloc_cd > 0 } } subtract_from_variable = { GER_alloc_cd = 1 } }
+	if = {
+		limit = {
+			check_variable = { GER_alloc_cd = 0 }
+			check_variable = { GER_alloc_queue^num > 0 }
+			NOT = { has_country_flag = GER_alloc_open }
+		}
+		set_variable = { GER_alloc_region = GER_alloc_queue^0 }
+		remove_from_array = { array = GER_alloc_queue index = 0 }
+		set_country_flag = GER_alloc_open
+		GER_fire_alloc_event = yes
+	}
+
+	# --- a finished Project changed a tier: recalc once, outside the loops ---
+	if = {
+		limit = { check_variable = { GER_recalc_pending = 1 } }
+		set_variable = { GER_recalc_pending = 0 }
+		GER_recalc_all = yes
+	}
+
+	# refresh the panel only while it's open
+	if = {
+		limit = { has_country_flag = GER_konzerne_open }
+		GER_update_action_frames = yes
+	}
+}
+
+# Action costs in M RM, plus billions for the tooltips.
+# Set on every refresh so they exist in any save and can be retuned without a new game.
+GER_set_action_costs = {
+	set_variable = { GER_cost_project = 1500 }
+	set_variable = { GER_cost_expansion = 1000 }
+	set_variable = { GER_cost_concession = 400 }
+	set_variable = { GER_cost_takeover = 600 }
+	if = { limit = { has_completed_focus = GER_alpine_montan } set_variable = { GER_cost_takeover = 450 } }
+	set_variable = { GER_cost_contract = 600 }
+	if = { limit = { has_completed_focus = GER_war_economy_decree } set_variable = { GER_cost_contract = 450 } }
+	set_variable = { GER_cost_cartel = 2000 }
+	set_variable = { GER_cost_grant = 750 }
+
+	set_variable = { GER_cost_project_b = GER_cost_project }
+	divide_variable = { GER_cost_project_b = 1000 }
+	set_variable = { GER_cost_expansion_b = GER_cost_expansion }
+	divide_variable = { GER_cost_expansion_b = 1000 }
+	set_variable = { GER_cost_concession_b = GER_cost_concession }
+	divide_variable = { GER_cost_concession_b = 1000 }
+	set_variable = { GER_cost_takeover_b = GER_cost_takeover }
+	divide_variable = { GER_cost_takeover_b = 1000 }
+	set_variable = { GER_cost_contract_b = GER_cost_contract }
+	divide_variable = { GER_cost_contract_b = 1000 }
+	set_variable = { GER_cost_cartel_b = GER_cost_cartel }
+	divide_variable = { GER_cost_cartel_b = 1000 }
+	set_variable = { GER_cost_grant_b = GER_cost_grant }
+	divide_variable = { GER_cost_grant_b = 1000 }
+}
+
+# Change a Konzern's grievance. Input: temp k (1-4), temp amount (+ or -). Reichswerke (5) is ignored.
+GER_add_grievance = {
+	if = {
+		limit = { check_variable = { k < 5 } }
+		set_temp_variable = { g_old = GER_grievance^k }
+		add_to_variable = { GER_grievance^k = amount }
+		if = { limit = { check_variable = { GER_grievance^k < 0 } } set_variable = { GER_grievance^k = 0 } }
+		if = {
+			limit = { NOT = { check_variable = { GER_grievance^k < 100 } } }
+			GER_konzern_crisis = yes		# temp k
+			set_variable = { GER_grievance^k = 50 }
+		}
+		# notice when a threshold is crossed upward (100 has its own event)
+		if = {
+			limit = {
+				check_variable = { g_old < 75 }
+				NOT = { check_variable = { GER_grievance^k < 75 } }
+			}
+			set_temp_variable = { ptype = 31 }
+			set_temp_variable = { preg = 0 }
+			set_temp_variable = { pkz = k }
+			GER_show_popup = yes
+		}
+		else_if = {
+			limit = {
+				check_variable = { g_old < 50 }
+				NOT = { check_variable = { GER_grievance^k < 50 } }
+			}
+			set_temp_variable = { ptype = 30 }
+			set_temp_variable = { preg = 0 }
+			set_temp_variable = { pkz = k }
+			GER_show_popup = yes
+		}
+		GER_update_national_points = yes	# the 50 threshold may have been crossed
+		GER_update_action_frames = yes
+	}
+}
+
+# Konzern k reached 100 grievance: fire its crisis event.
+GER_konzern_crisis = {
+	if = { limit = { check_variable = { k = 1 } } country_event = { id = GER_konzerne.11 } }
+	else_if = { limit = { check_variable = { k = 2 } } country_event = { id = GER_konzerne.12 } }
+	else_if = { limit = { check_variable = { k = 3 } } country_event = { id = GER_konzerne.13 } }
+	else = { country_event = { id = GER_konzerne.14 } }
+}
+
+# Crisis option: pay them off. Input: temp k.
+GER_crisis_appease = {
+	set_variable = { GER_grievance^k = 20 }
+	set_temp_variable = { cost = 1000 }
+	GER_spend = yes
+	GER_update_national_points = yes
+}
+
+# Crisis option: hold firm. Input: temp k.
+GER_crisis_hold = {
+	add_political_power = -50
+	if = { limit = { check_variable = { k = 1 } } add_timed_idea = { idea = GER_crisis_krupp days = 90 } }
+	else_if = { limit = { check_variable = { k = 2 } } add_timed_idea = { idea = GER_crisis_vs days = 90 } }
+	else_if = { limit = { check_variable = { k = 3 } } add_timed_idea = { idea = GER_crisis_igf days = 90 } }
+	else = { add_timed_idea = { idea = GER_crisis_siemens days = 90 } }
+}
+
+# Crisis option: seize assets. Up to 10 share in its strongest region goes to the Reichswerke. Input: temp k.
+GER_crisis_seize = {
+	set_temp_variable = { ck = k }
+	add_political_power = -100
+
+	# its strongest region (own loop variable: csr)
+	set_temp_variable = { best_r = 0 }
+	set_temp_variable = { best_sh = 0 }
+	for_loop_effect = {
+		start = 1
+		end = 22
+		value = csr
+		set_temp_variable = { cr = csr }
+		set_temp_variable = { sk = ck }
+		GER_get_share = yes
+		if = {
+			limit = { check_variable = { sh > best_sh } }
+			set_temp_variable = { best_r = csr }
+			set_temp_variable = { best_sh = sh }
+		}
+	}
+
+	if = {
+		limit = { check_variable = { best_r > 0 } }
+		set_temp_variable = { cr = best_r }
+		set_temp_variable = { take = 10 }
+		if = { limit = { check_variable = { take > best_sh } } set_temp_variable = { take = best_sh } }
+		set_temp_variable = { sk = ck }
+		set_temp_variable = { delta = take }
+		multiply_temp_variable = { delta = -1 }
+		GER_change_share = yes
+		set_temp_variable = { sk = 5 }
+		set_temp_variable = { delta = take }
+		GER_change_share = yes
+	}
+
+	# last: everyone else +10, recalc
+	for_loop_effect = {
+		start = 1
+		end = 5
+		value = gk
+		if = {
+			limit = { NOT = { check_variable = { gk = ck } } }
+			set_temp_variable = { k = gk }
+			set_temp_variable = { amount = 10 }
+			GER_add_grievance = yes
+		}
+	}
+	GER_recalc_all = yes
+}
+
+# Monthly: capital flight + PP penalty at 75+, then decay. Called from GER_monthly_tax_tick.
+GER_grievance_tick = {
+	set_variable = { GER_grievance_pp = 0 }
+	set_temp_variable = { flight = 0 }
+
+	for_loop_effect = {
+		start = 1
+		end = 5
+		value = k
+
+		if = {
+			limit = { NOT = { check_variable = { GER_grievance^k < 75 } } }
+			subtract_from_variable = { GER_grievance_pp = 0.1 }
+
+			# capital flight: 0.25M per point of this Konzern
+			if = { limit = { check_variable = { k = 1 } } set_temp_variable = { pts = GER_points_krupp } }
+			else_if = { limit = { check_variable = { k = 2 } } set_temp_variable = { pts = GER_points_vs } }
+			else_if = { limit = { check_variable = { k = 3 } } set_temp_variable = { pts = GER_points_igf } }
+			else = { set_temp_variable = { pts = GER_points_siemens } }
+			multiply_temp_variable = { pts = 0.25 }
+			add_to_temp_variable = { flight = pts }
+		}
+
+		# decay
+		subtract_from_variable = { GER_grievance^k = GER_grievance_decay }
+		if = { limit = { check_variable = { GER_grievance^k < 0 } } set_variable = { GER_grievance^k = 0 } }
+	}
+
+	if = {
+		limit = { check_variable = { flight > 0 } }
+		set_temp_variable = { cost = flight }
+		GER_spend_or_print = yes
+	}
+
+	force_update_dynamic_modifier = yes
+	GER_update_national_points = yes	# decay may drop someone below 50
+	GER_update_action_frames = yes
+}
+
+# Start a Project or an Expansion. Input: temp r = region.
+GER_start_build = {
+	if = {
+		limit = {
+			check_variable = { GER_project_count^r < 2 }
+			check_variable = { GER_region_tier^r < 600 }
+		}
+		set_variable = { GER_build_type^r = 1 }
+		set_variable = { GER_build_days^r = 270 }
+		set_variable = { GER_build_total^r = 270 }
+		set_temp_variable = { cost = GER_cost_project }
+	}
+	else = {
+		set_variable = { GER_build_type^r = 2 }
+		set_variable = { GER_build_days^r = 180 }
+		set_variable = { GER_build_total^r = 180 }
+		set_temp_variable = { cost = GER_cost_expansion }
+	}
+	set_variable = { GER_project_pct^r = 0 }
+	GER_spend = yes		# also refreshes the buttons
+}
+
+# A build in region r just finished. Runs inside the daily loop: no GER_recalc_all here.
+GER_finish_build = {
+	# --- popup data ---
+	set_variable = { GER_popup_region = r }
+	set_variable = { GER_popup_type = GER_build_type^r }
+	set_country_flag = GER_show_build_popup
+	set_variable = { GER_popup_konzern = 0 }
+	# --- Project: +100 tier, max 600 ---
+	if = {
+		limit = { check_variable = { GER_build_type^r = 1 } }
+		add_to_variable = { GER_region_tier^r = 100 }
+		if = {
+			limit = { check_variable = { GER_region_tier^r > 600 } }
+			set_variable = { GER_region_tier^r = 600 }
+		}
+		add_to_variable = { GER_project_count^r = 1 }
+		set_variable = { GER_recalc_pending = 1 }
+	}
+
+	# --- Expansion: +2 building slots and +2 civs in one counting state ---
+	else_if = {
+		limit = { check_variable = { GER_build_type^r = 2 } }
+		random_state = {
+			limit = {
+				check_variable = { region_id = r }
+				GER_state_counts = yes
+			}
+			add_extra_state_shared_building_slots = 2
+			add_building_construction = { type = industrial_complex level = 2 instant_build = yes }
+			set_variable = { GER.GER_popup_state = THIS }
+		}
+	}
+
+	set_variable = { GER_build_type^r = 0 }
+	set_variable = { GER_project_pct^r = 0 }
+}
+
+# Read a share. Input: temp cr (region), temp sk (1-5 Konzern, 6 independents). Output: temp sh.
+GER_get_share = {
+	if = { limit = { check_variable = { sk = 1 } } set_temp_variable = { sh = GER_share_krupp^cr } }
+	else_if = { limit = { check_variable = { sk = 2 } } set_temp_variable = { sh = GER_share_vs^cr } }
+	else_if = { limit = { check_variable = { sk = 3 } } set_temp_variable = { sh = GER_share_igf^cr } }
+	else_if = { limit = { check_variable = { sk = 4 } } set_temp_variable = { sh = GER_share_siemens^cr } }
+	else_if = { limit = { check_variable = { sk = 5 } } set_temp_variable = { sh = GER_share_rw^cr } }
+	else = { set_temp_variable = { sh = GER_share_indep^cr } }
+}
+
+# Change a share. Input: temp cr, temp sk, temp delta (+ or -).
+GER_change_share = {
+	if = { limit = { check_variable = { sk = 1 } } add_to_variable = { GER_share_krupp^cr = delta } }
+	else_if = { limit = { check_variable = { sk = 2 } } add_to_variable = { GER_share_vs^cr = delta } }
+	else_if = { limit = { check_variable = { sk = 3 } } add_to_variable = { GER_share_igf^cr = delta } }
+	else_if = { limit = { check_variable = { sk = 4 } } add_to_variable = { GER_share_siemens^cr = delta } }
+	else_if = { limit = { check_variable = { sk = 5 } } add_to_variable = { GER_share_rw^cr = delta } }
+	else = { add_to_variable = { GER_share_indep^cr = delta } }
+}
+
+# Largest Konzern in region cr other than pk. Output: temp big_k (0 = none), temp big_sh.
+GER_find_largest_other = {
+	set_temp_variable = { big_k = 0 }
+	set_temp_variable = { big_sh = 0 }
+	for_loop_effect = {
+		start = 1
+		end = 6
+		value = sk
+		if = {
+			limit = { NOT = { check_variable = { sk = pk } } }
+			GER_get_share = yes
+			if = {
+				limit = { check_variable = { sh > big_sh } }
+				set_temp_variable = { big_k = sk }
+				set_temp_variable = { big_sh = sh }
+			}
+		}
+	}
+}
+
+# Concession: Konzern k gets up to +10 share in GER_concession_region.
+GER_do_concession = {
+	set_temp_variable = { cr = GER_concession_region }
+	set_temp_variable = { pk = k }
+	set_temp_variable = { need = 10 }
+	GER_give_share = yes		# -> temp loser
+
+	# +1 building slot in a counting state of the region
+	random_state = {
+		limit = {
+			check_variable = { region_id = cr }
+			GER_state_counts = yes
+		}
+		add_extra_state_shared_building_slots = 1
+	}
+
+	# grievance: picked -10 (RW ignored by the helper), first loser +5
+	set_temp_variable = { k = pk }
+	set_temp_variable = { amount = -10 }
+	GER_add_grievance = yes
+	if = {
+		limit = { check_variable = { loser > 0 } }
+		set_temp_variable = { k = loser }
+		set_temp_variable = { amount = 5 }
+		GER_add_grievance = yes
+	}
+
+	GER_recalc_all = yes
+}
+
+# Withdraw: refund and unlock the region.
+GER_cancel_concession = {
+	set_temp_variable = { cost = GER_cost_concession }
+	multiply_temp_variable = { cost = -1 }
+	GER_spend = yes			# negative spend = refund, also corrects "Spent this month"
+	set_temp_variable = { cr = GER_concession_region }
+	set_variable = { GER_region_cd^cr = 0 }
+	GER_update_action_frames = yes
+}
+
+# Value of region cr: (tier x counting core fraction + counting expansion bonuses) / 100.
+# Input: temp cr. Output: temp val. Same formula as GER_update_national_points.
+GER_region_value = {
+	set_temp_variable = { rv_total = 0 }
+	set_temp_variable = { rv_ctrl = 0 }
+	set_temp_variable = { rv_ext = 0 }
+	every_state = {
+		limit = { check_variable = { region_id = cr } }
+		if = {
+			limit = { check_variable = { GER_ext_tier > 0 } }
+			if = {
+				limit = { GER_state_counts = yes }
+				add_to_temp_variable = { rv_ext = GER_ext_tier }
+			}
+		}
+		else = {
+			add_to_temp_variable = { rv_total = 1 }
+			if = { limit = { GER_state_counts = yes } add_to_temp_variable = { rv_ctrl = 1 } }
+		}
+	}
+	set_temp_variable = { val = 0 }
+	if = {
+		limit = { check_variable = { rv_total > 0 } }
+		set_temp_variable = { val = GER_region_tier^cr }
+		multiply_temp_variable = { val = rv_ctrl }
+		divide_temp_variable = { val = rv_total }
+		add_to_temp_variable = { val = rv_ext }
+		divide_temp_variable = { val = 100 }
+	}
+}
+
+# Audit region cr: fine the winner, 10 share to the independents. Input: temp cr.
+GER_do_audit = {
+	# winner frame 2-5 -> Konzern 1-4
+	set_temp_variable = { ak = GER_region_winner^cr }
+	subtract_from_temp_variable = { ak = 1 }
+
+	# fine = 2M x winner's points here (before the share drops)
+	set_temp_variable = { sk = ak }
+	GER_get_share = yes
+	set_temp_variable = { ash = sh }
+	GER_region_value = yes
+	set_temp_variable = { fine = ash }
+	multiply_temp_variable = { fine = val }
+	multiply_temp_variable = { fine = GER_audit_mult }
+	add_to_variable = { GER_treasury = fine }
+
+	# -10 share (or what's left) to the independents
+	set_temp_variable = { take = 10 }
+	if = { limit = { check_variable = { take > ash } } set_temp_variable = { take = ash } }
+	set_temp_variable = { sk = ak }
+	set_temp_variable = { delta = take }
+	multiply_temp_variable = { delta = -1 }
+	GER_change_share = yes
+	set_temp_variable = { sk = 6 }
+	set_temp_variable = { delta = take }
+	GER_change_share = yes
+
+	# cost and lock
+	add_political_power = -40
+	set_variable = { GER_region_cd^cr = 300 }
+	GER_update_mefo_display = yes
+
+	# last: grievance and recalc (they reuse temp names)
+	set_temp_variable = { k = ak }
+	set_temp_variable = { amount = 20 }
+	GER_add_grievance = yes
+	GER_recalc_all = yes
+}
+
+# Takeover in region cr: winner loses up to 15 share to the Reichswerke, +2 mils. Input: temp cr.
+GER_do_takeover = {
+	# winner frame 2-7 -> share index 1-6 (6 = independents)
+	set_temp_variable = { tk = GER_region_winner^cr }
+	subtract_from_temp_variable = { tk = 1 }
+
+	# up to 15 share from the winner to the Reichswerke
+	set_temp_variable = { sk = tk }
+	GER_get_share = yes
+	set_temp_variable = { take = 15 }
+	if = { limit = { check_variable = { take > sh } } set_temp_variable = { take = sh } }
+	set_temp_variable = { delta = take }
+	multiply_temp_variable = { delta = -1 }
+	GER_change_share = yes				# sk = tk
+	set_temp_variable = { sk = 5 }
+	set_temp_variable = { delta = take }
+	GER_change_share = yes
+
+	# +2 slots and +2 military factories in a counting state
+	random_state = {
+		limit = {
+			check_variable = { region_id = cr }
+			GER_state_counts = yes
+		}
+		add_extra_state_shared_building_slots = 2
+		add_building_construction = { type = arms_factory level = 2 instant_build = yes }
+	}
+
+	# PP and lock
+	add_political_power = -75
+	set_variable = { GER_region_cd^cr = 365 }
+
+	# last: money, grievance, recalc (they reuse temp names)
+	set_temp_variable = { cost = GER_cost_takeover }
+	GER_spend = yes
+
+	# nationalisation scares everyone: winner +25, every other private Konzern +5
+	for_loop_effect = {
+		start = 1
+		end = 5
+		value = gk
+		set_temp_variable = { k = gk }
+		set_temp_variable = { amount = 5 }
+		if = {
+			limit = { check_variable = { gk = tk } }
+			set_temp_variable = { amount = 25 }
+		}
+		GER_add_grievance = yes
+	}
+
+	GER_recalc_all = yes
+}
+
+# Pick a region for Konzern wk, weighted by its share, among regions with a counting state.
+# Input: temp wk (1-5). Output: temp pr (0 = none found).
+GER_pick_weighted_region = {
+	set_temp_variable = { pr = 0 }
+	set_temp_variable = { wsum = 0 }
+	set_temp_variable = { sk = wk }
+
+	for_loop_effect = {
+		start = 1
+		end = 22
+		value = wr
+		set_temp_variable = { cr = wr }
+		GER_get_share = yes
+		if = {
+			limit = {
+				check_variable = { sh > 0 }
+				any_state = { check_variable = { region_id = wr } GER_state_counts = yes }
+			}
+			add_to_temp_variable = { wsum = sh }
+		}
+	}
+
+	if = {
+		limit = { check_variable = { wsum > 0 } }
+		set_temp_variable_to_random = { var = roll min = 0 max = wsum }
+		set_temp_variable = { acc = 0 }
+		for_loop_effect = {
+			start = 1
+			end = 22
+			value = wr
+			if = {
+				limit = { check_variable = { pr = 0 } }
+				set_temp_variable = { cr = wr }
+				GER_get_share = yes
+				if = {
+					limit = {
+						check_variable = { sh > 0 }
+						any_state = { check_variable = { region_id = wr } GER_state_counts = yes }
+					}
+					add_to_temp_variable = { acc = sh }
+					if = {
+						limit = { check_variable = { acc > roll } }
+						set_temp_variable = { pr = wr }
+					}
+				}
+			}
+		}
+	}
+}
+
+# Small delivery (Contract). Input: temp wk (1-5). Best model Germany has researched.
+GER_small_delivery = {
+	# Krupp: artillery, rocket artillery, anti-tank, anti-air
+	if = {
+		limit = { check_variable = { wk = 1 } }
+
+		if = { limit = { has_tech = artillery4 } add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 100 producer = GER } }
+		else_if = { limit = { has_tech = artillery1 } add_equipment_to_stockpile = { type = artillery_equipment_2 amount = 100 producer = GER } }
+		else = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 100 producer = GER } }
+
+		if = { limit = { has_tech = rocket_artillery4 } add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 50 producer = GER } }
+		else_if = { limit = { has_tech = rocket_artillery } add_equipment_to_stockpile = { type = rocket_artillery_equipment_1 amount = 50 producer = GER } }
+
+		if = { limit = { has_tech = antitank5 } add_equipment_to_stockpile = { type = anti_tank_equipment_3 amount = 50 producer = GER } }
+		else_if = { limit = { has_tech = antitank2 } add_equipment_to_stockpile = { type = anti_tank_equipment_2 amount = 50 producer = GER } }
+		else_if = { limit = { has_tech = interwar_antitank } add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 50 producer = GER } }
+
+		if = { limit = { has_tech = antiair5 } add_equipment_to_stockpile = { type = anti_air_equipment_3 amount = 50 producer = GER } }
+		else_if = { limit = { has_tech = antiair2 } add_equipment_to_stockpile = { type = anti_air_equipment_2 amount = 50 producer = GER } }
+		else_if = { limit = { has_tech = interwar_antiair } add_equipment_to_stockpile = { type = anti_air_equipment_1 amount = 50 producer = GER } }
+	}
+	# VS: guns + 4 steel
+	else_if = {
+		limit = { check_variable = { wk = 2 } }
+
+		if = { limit = { has_tech = advanced_infantry_weapons } add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 1750 producer = GER } }
+		else_if = { limit = { has_tech = improved_infantry_weapons } add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 1750 producer = GER } }
+		else = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 1750 producer = GER } }
+
+		GER_pick_weighted_region = yes
+		if = {
+			limit = { check_variable = { pr > 0 } }
+			random_state = {
+				limit = { check_variable = { region_id = pr } GER_state_counts = yes }
+				add_resource = { type = steel amount = 4 }
+			}
+		}
+	}
+	# IG Farben: fuel + 2 rubber
+	else_if = {
+		limit = { check_variable = { wk = 3 } }
+		add_fuel = 200000
+		GER_pick_weighted_region = yes
+		if = {
+			limit = { check_variable = { pr > 0 } }
+			random_state = {
+				limit = { check_variable = { region_id = pr } GER_state_counts = yes }
+				add_resource = { type = rubber amount = 2 }
+			}
+		}
+	}
+	# Siemens: support equipment, +1 infrastructure, +1 radar level on the priority list
+	else_if = {
+		limit = { check_variable = { wk = 4 } }
+		add_equipment_to_stockpile = { type = support_equipment_1 amount = 300 producer = GER }
+		GER_siemens_infra = yes
+		GER_siemens_radar = yes
+	}
+	# Reichswerke: trucks, mechanised, light tanks
+	else = {
+		add_equipment_to_stockpile = { type = motorized_equipment_1 amount = 300 producer = GER }
+
+		if = { limit = { has_tech = mechanised_infantry3 } add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 300 producer = GER } }
+		else_if = { limit = { has_tech = mechanised_infantry2 } add_equipment_to_stockpile = { type = mechanized_equipment_2 amount = 300 producer = GER } }
+		else_if = { limit = { has_tech = mechanised_infantry } add_equipment_to_stockpile = { type = mechanized_equipment_1 amount = 300 producer = GER } }
+
+		if = { limit = { has_tech = advanced_light_tank_chassis } add_equipment_to_stockpile = { type = light_tank_chassis_3 amount = 225 producer = GER } }
+		else_if = { limit = { has_tech = improved_light_tank_chassis } add_equipment_to_stockpile = { type = light_tank_chassis_2 amount = 225 producer = GER } }
+		else_if = { limit = { has_tech = basic_light_tank_chassis } add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 225 producer = GER } }
+		else = { add_equipment_to_stockpile = { type = light_tank_chassis_0 amount = 225 producer = GER } }
+	}
+}
+
+# Contract with Konzern ck. Input: temp ck (1-5).
+GER_do_contract = {
+	set_variable = { GER_contract_days^ck = 180 }
+	set_temp_variable = { days = 270 }
+	GER_set_konzern_lock = yes
+
+	set_temp_variable = { wk = ck }
+	GER_small_delivery = yes
+
+	# last: money, grievance, recalc
+	set_temp_variable = { cost = GER_cost_contract }
+	GER_spend = yes
+	set_temp_variable = { k = ck }
+	set_temp_variable = { amount = -15 }
+	GER_add_grievance = yes			# ignores RW
+	GER_recalc_all = yes
+}
+
+# Siemens radar: +1 radar level on the first priority state below the level research allows.
+# ORDER = PRIORITY: Moselland, Rhineland, Hessen, Baden, Weser-Ems, Berlin.
+GER_siemens_radar = {
+	set_temp_variable = { radar_max = 0 }
+	if = { limit = { has_tech = monopulse_radar } set_temp_variable = { radar_max = 6 } }
+	else_if = { limit = { has_tech = phased_array } set_temp_variable = { radar_max = 5 } }
+	else_if = { limit = { has_tech = centimetric_radar } set_temp_variable = { radar_max = 4 } }
+	else_if = { limit = { has_tech = cavity_magnatron } set_temp_variable = { radar_max = 2 } }
+	else_if = { limit = { is_special_project_completed = sp:sp_air_radar } set_temp_variable = { radar_max = 1 } }
+
+	if = {
+		limit = { check_variable = { radar_max > 0 } }
+		if = {
+			limit = { 42 = { is_controlled_by = GER check_variable = { building_level@radar_station < radar_max } } }
+			42 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+		}
+		else_if = {
+			limit = { 51 = { is_controlled_by = GER check_variable = { building_level@radar_station < radar_max } } }
+			51 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+		}
+		else_if = {
+			limit = { 55 = { is_controlled_by = GER check_variable = { building_level@radar_station < radar_max } } }
+			55 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+		}
+		else_if = {
+			limit = { 978 = { is_controlled_by = GER check_variable = { building_level@radar_station < radar_max } } }
+			978 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+		}
+		else_if = {
+			limit = { 56 = { is_controlled_by = GER check_variable = { building_level@radar_station < radar_max } } }
+			56 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+		}
+		else_if = {
+			limit = { 64 = { is_controlled_by = GER check_variable = { building_level@radar_station < radar_max } } }
+			64 = { add_building_construction = { type = radar_station level = 1 instant_build = yes } }
+		}
+	}
+}
+
+# Big delivery (Decree). Input: temp wk (1-5). Best model Germany has researched.
+GER_big_delivery = {
+	# Krupp: artillery, rocket artillery, anti-tank, anti-air + 1 dockyard
+	if = {
+		limit = { check_variable = { wk = 1 } }
+
+		if = { limit = { has_tech = artillery4 } add_equipment_to_stockpile = { type = artillery_equipment_3 amount = 300 producer = GER } }
+		else_if = { limit = { has_tech = artillery1 } add_equipment_to_stockpile = { type = artillery_equipment_2 amount = 300 producer = GER } }
+		else = { add_equipment_to_stockpile = { type = artillery_equipment_1 amount = 300 producer = GER } }
+
+		if = { limit = { has_tech = rocket_artillery4 } add_equipment_to_stockpile = { type = rocket_artillery_equipment_2 amount = 130 producer = GER } }
+		else_if = { limit = { has_tech = rocket_artillery } add_equipment_to_stockpile = { type = rocket_artillery_equipment_1 amount = 130 producer = GER } }
+
+		if = { limit = { has_tech = antitank5 } add_equipment_to_stockpile = { type = anti_tank_equipment_3 amount = 150 producer = GER } }
+		else_if = { limit = { has_tech = antitank2 } add_equipment_to_stockpile = { type = anti_tank_equipment_2 amount = 150 producer = GER } }
+		else_if = { limit = { has_tech = interwar_antitank } add_equipment_to_stockpile = { type = anti_tank_equipment_1 amount = 150 producer = GER } }
+
+		if = { limit = { has_tech = antiair5 } add_equipment_to_stockpile = { type = anti_air_equipment_3 amount = 150 producer = GER } }
+		else_if = { limit = { has_tech = antiair2 } add_equipment_to_stockpile = { type = anti_air_equipment_2 amount = 150 producer = GER } }
+		else_if = { limit = { has_tech = interwar_antiair } add_equipment_to_stockpile = { type = anti_air_equipment_1 amount = 150 producer = GER } }
+
+		# dockyard (+1 slot): coastal state in a Krupp region if possible, otherwise any coastal counting state
+		GER_pick_weighted_region = yes
+		if = {
+			limit = {
+				any_state = {
+					check_variable = { region_id = pr }
+					GER_state_counts = yes
+					is_coastal = yes
+				}
+			}
+			random_state = {
+				limit = { check_variable = { region_id = pr } GER_state_counts = yes is_coastal = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 instant_build = yes }
+			}
+		}
+		else = {
+			random_state = {
+				limit = { GER_state_counts = yes is_coastal = yes }
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = dockyard level = 1 instant_build = yes }
+			}
+		}
+	}
+	# VS: guns + tungsten and/or chromium
+	else_if = {
+		limit = { check_variable = { wk = 2 } }
+
+		if = { limit = { has_tech = advanced_infantry_weapons } add_equipment_to_stockpile = { type = infantry_equipment_3 amount = 3000 producer = GER } }
+		else_if = { limit = { has_tech = improved_infantry_weapons } add_equipment_to_stockpile = { type = infantry_equipment_2 amount = 3000 producer = GER } }
+		else = { add_equipment_to_stockpile = { type = infantry_equipment_1 amount = 3000 producer = GER } }
+
+		GER_pick_weighted_region = yes
+		if = {
+			limit = { check_variable = { pr > 0 } }
+			random_state = {
+				limit = { check_variable = { region_id = pr } GER_state_counts = yes }
+				add_resource = { type = steel amount = 8 }
+				random_list = {
+					40 = { add_resource = { type = tungsten amount = 6 } }
+					40 = { add_resource = { type = chromium amount = 6 } }
+					20 = {
+						add_resource = { type = tungsten amount = 4 }
+						add_resource = { type = chromium amount = 4 }
+					}
+				}
+			}
+		}
+	}
+	# IG Farben: fuel + 1 synthetic refinery (+1 slot)
+	else_if = {
+		limit = { check_variable = { wk = 3 } }
+		add_fuel = 400000
+		GER_pick_weighted_region = yes
+		if = {
+			limit = {
+				check_variable = { pr > 0 }
+				any_state = {
+					check_variable = { region_id = pr }
+					GER_state_counts = yes
+					check_variable = { building_level@synthetic_refinery < 3 }
+				}
+			}
+			random_state = {
+				limit = {
+					check_variable = { region_id = pr }
+					GER_state_counts = yes
+					check_variable = { building_level@synthetic_refinery < 3 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes }
+			}
+		}
+		else = {
+			random_state = {
+				limit = {
+					GER_state_counts = yes
+					check_variable = { building_level@synthetic_refinery < 3 }
+				}
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = { type = synthetic_refinery level = 1 instant_build = yes }
+			}
+		}
+	}
+	# Siemens: support equipment, +2 infrastructure, 50% electronics bonus
+	else_if = {
+		limit = { check_variable = { wk = 4 } }
+		add_equipment_to_stockpile = { type = support_equipment_1 amount = 600 producer = GER }
+		GER_siemens_infra = yes
+		GER_siemens_infra = yes
+		add_tech_bonus = {
+			name = GER_siemens_decree_bonus
+			bonus = 0.5
+			uses = 1
+			category = electronics
+		}
+	}
+	# Reichswerke: mechanised, light tanks, +5 compliance in occupied states
+	else = {
+		if = { limit = { has_tech = mechanised_infantry3 } add_equipment_to_stockpile = { type = mechanized_equipment_3 amount = 400 producer = GER } }
+		else_if = { limit = { has_tech = mechanised_infantry2 } add_equipment_to_stockpile = { type = mechanized_equipment_2 amount = 400 producer = GER } }
+		else_if = { limit = { has_tech = mechanised_infantry } add_equipment_to_stockpile = { type = mechanized_equipment_1 amount = 400 producer = GER } }
+
+		if = { limit = { has_tech = advanced_light_tank_chassis } add_equipment_to_stockpile = { type = light_tank_chassis_3 amount = 350 producer = GER } }
+		else_if = { limit = { has_tech = improved_light_tank_chassis } add_equipment_to_stockpile = { type = light_tank_chassis_2 amount = 350 producer = GER } }
+		else_if = { limit = { has_tech = basic_light_tank_chassis } add_equipment_to_stockpile = { type = light_tank_chassis_1 amount = 350 producer = GER } }
+		else = { add_equipment_to_stockpile = { type = light_tank_chassis_0 amount = 350 producer = GER } }
+
+		every_state = {
+			limit = {
+				GER_state_counts = yes
+				NOT = { is_owned_by = GER }
+			}
+			add_compliance = 5
+		}
+	}
+}
+
+# Decree on Konzern ck. Input: temp ck (1-5).
+GER_do_decree = {
+	set_variable = { GER_decree_days^ck = 90 }
+	set_temp_variable = { days = 270 }
+	GER_set_konzern_lock = yes
+
+	if = {
+		limit = { check_variable = { ck = 5 } }
+		add_political_power = -100
+	}
+	else = {
+		add_political_power = -50
+	}
+
+	set_temp_variable = { wk = ck }
+	GER_big_delivery = yes
+
+	# last: grievance and recalc
+	set_temp_variable = { k = ck }
+	set_temp_variable = { amount = 20 }
+	GER_add_grievance = yes			# ignores RW
+	GER_recalc_all = yes
+}
+
+# +1 infrastructure in a Siemens state below the cap (picked by share), else any counting state below the cap.
+GER_siemens_infra = {
+	set_temp_variable = { wk = 4 }
+	GER_pick_weighted_region = yes
+	if = {
+		limit = {
+			check_variable = { pr > 0 }
+			any_state = {
+				check_variable = { region_id = pr }
+				GER_state_counts = yes
+				check_variable = { building_level@infrastructure < 10 }
+			}
+		}
+		random_state = {
+			limit = {
+				check_variable = { region_id = pr }
+				GER_state_counts = yes
+				check_variable = { building_level@infrastructure < 10 }
+			}
+			add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		}
+	}
+	else = {
+		random_state = {
+			limit = {
+				GER_state_counts = yes
+				check_variable = { building_level@infrastructure < 10 }
+			}
+			add_building_construction = { type = infrastructure level = 1 instant_build = yes }
+		}
+	}
+}
+
+# Give Konzern pk up to 'need' share in region cr: independents first, then the largest other Konzern.
+# Input: temp cr, pk, need. Output: temp loser (first Konzern that lost share, 0 = none).
+GER_give_share = {
+	set_temp_variable = { loser = 0 }
+
+	# never above 100%
+	set_temp_variable = { sk = pk }
+	GER_get_share = yes
+	set_temp_variable = { room = 100 }
+	subtract_from_temp_variable = { room = sh }
+	if = { limit = { check_variable = { need > room } } set_temp_variable = { need = room } }
+
+	# 1. from the independents
+	set_temp_variable = { sk = 6 }
+	GER_get_share = yes
+	set_temp_variable = { take = sh }
+	if = { limit = { check_variable = { take > need } } set_temp_variable = { take = need } }
+	if = {
+		limit = { check_variable = { take > 0 } }
+		set_temp_variable = { delta = take }
+		multiply_temp_variable = { delta = -1 }
+		GER_change_share = yes
+		set_temp_variable = { sk = pk }
+		set_temp_variable = { delta = take }
+		GER_change_share = yes
+		subtract_from_temp_variable = { need = take }
+	}
+
+	# 2. the rest from the largest other Konzern, then the next
+	while_loop_effect = {
+		limit = { check_variable = { need > 0 } }
+		GER_find_largest_other = yes
+		if = {
+			limit = { check_variable = { big_k = 0 } }
+			set_temp_variable = { need = 0 }
+		}
+		else = {
+			set_temp_variable = { take = big_sh }
+			if = { limit = { check_variable = { take > need } } set_temp_variable = { take = need } }
+			set_temp_variable = { sk = big_k }
+			set_temp_variable = { delta = take }
+			multiply_temp_variable = { delta = -1 }
+			GER_change_share = yes
+			set_temp_variable = { sk = pk }
+			set_temp_variable = { delta = take }
+			GER_change_share = yes
+			subtract_from_temp_variable = { need = take }
+			if = { limit = { check_variable = { loser = 0 } } set_temp_variable = { loser = big_k } }
+		}
+	}
+}
+
+# Read a Konzern's points. Input: temp qk (1-5). Output: temp qp.
+GER_get_points = {
+	if = { limit = { check_variable = { qk = 1 } } set_temp_variable = { qp = GER_points_krupp } }
+	else_if = { limit = { check_variable = { qk = 2 } } set_temp_variable = { qp = GER_points_vs } }
+	else_if = { limit = { check_variable = { qk = 3 } } set_temp_variable = { qp = GER_points_igf } }
+	else_if = { limit = { check_variable = { qk = 4 } } set_temp_variable = { qp = GER_points_siemens } }
+	else = { set_temp_variable = { qp = GER_points_rw } }
+}
+
+# Cartel for Konzern ck (1-4). Input: temp ck.
+GER_do_cartel = {
+	set_temp_variable = { qk = ck }
+	GER_get_points = yes
+	set_temp_variable = { before = qp }
+
+	# +5 share wherever it is present (own loop variable: cgr)
+	for_loop_effect = {
+		start = 1
+		end = 22
+		value = cgr
+		set_temp_variable = { cr = cgr }
+		set_temp_variable = { sk = ck }
+		GER_get_share = yes
+		if = {
+			limit = { check_variable = { sh > 0 } }
+			set_temp_variable = { pk = ck }
+			set_temp_variable = { need = 5 }
+			GER_give_share = yes
+		}
+	}
+
+	# inflation = points gained / 50, at least 1%  (recalc is outside the loop)
+	GER_update_national_points = yes
+	set_temp_variable = { qk = ck }
+	GER_get_points = yes
+	set_temp_variable = { gain = qp }
+	subtract_from_temp_variable = { gain = before }
+	divide_temp_variable = { gain = GER_cartel_inf_div }
+	if = { limit = { check_variable = { gain < 1 } } set_temp_variable = { gain = 1 } }
+	add_to_variable = { GER_inflation = gain }
+	clamp_variable = { var = GER_inflation min = 0 max = 100 }
+
+	add_political_power = -100
+	set_temp_variable = { days = 540 }
+	GER_set_konzern_lock = yes
+
+	# last: money, grievance, recalc
+	set_temp_variable = { cost = GER_cost_cartel }
+	GER_spend = yes			# also refreshes the inflation penalty
+	for_loop_effect = {
+		start = 1
+		end = 5
+		value = gk
+		if = {
+			limit = { NOT = { check_variable = { gk = ck } } }
+			set_temp_variable = { k = gk }
+			set_temp_variable = { amount = 10 }
+			GER_add_grievance = yes
+		}
+	}
+	GER_recalc_all = yes
+}
+
+# Show the notice popup. Input: temp ptype, temp preg (region or 0), temp pkz (Konzern or 0).
+GER_show_popup = {
+	set_variable = { GER_popup_type = ptype }
+	set_variable = { GER_popup_region = preg }
+	set_variable = { GER_popup_konzern = pkz }
+	set_country_flag = GER_show_build_popup
+}
+
+# Research Grant: one random result + notice popup.
+GER_do_grant = {
+	set_variable = { GER_grant_cd = 180 }
+	set_temp_variable = { preg = 0 }
+	set_temp_variable = { pkz = 0 }
+
+	random_list = {
+		30 = {	# +1 civilian factory (free slot preferred, else adds one)
+			if = {
+				limit = {
+					any_state = {
+						GER_state_counts = yes
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+				}
+				random_state = {
+					limit = {
+						GER_state_counts = yes
+						free_building_slots = { building = industrial_complex size > 0 include_locked = yes }
+					}
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					set_variable = { GER.GER_popup_state = THIS }
+				}
+			}
+			else = {
+				random_state = {
+					limit = { GER_state_counts = yes }
+					add_extra_state_shared_building_slots = 1
+					add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+					set_variable = { GER.GER_popup_state = THIS }
+				}
+			}
+			set_temp_variable = { ptype = 10 }
+		}
+		30 = {	# +5% factory output, 180 days
+			add_timed_idea = { idea = GER_grant_output days = 180 }
+			set_temp_variable = { ptype = 11 }
+		}
+		20 = {	# one 50% industry research bonus
+			add_tech_bonus = { name = GER_grant_industry_bonus bonus = 0.5 uses = 1 category = industry }
+			set_temp_variable = { ptype = 12 }
+		}
+		15 = {	# +15% industry research speed, 270 days
+			add_timed_idea = { idea = GER_grant_industry_research days = 270 }
+			set_temp_variable = { ptype = 13 }
+		}
+		5 = {	# permanent +2% research speed (stacks)
+			if = {
+				limit = { NOT = { has_dynamic_modifier = { modifier = GER_grant_research_modifier } } }
+				add_dynamic_modifier = { modifier = GER_grant_research_modifier }
+			}
+			add_to_variable = { GER_grant_research = 0.02 }
+			force_update_dynamic_modifier = yes
+			set_temp_variable = { ptype = 14 }
+		}
+	}
+	GER_show_popup = yes
+
+	set_temp_variable = { cost = GER_cost_grant }
+	GER_spend = yes
+}
+
+# Pay what the treasury covers; the rest is printed: +1% inflation per 200M.
+# Input: temp cost. Same rules as GER_spend: call it last.
+GER_spend_or_print = {
+	set_temp_variable = { paid = GER_treasury }
+	if = { limit = { check_variable = { paid < 0 } } set_temp_variable = { paid = 0 } }
+	if = { limit = { check_variable = { paid > cost } } set_temp_variable = { paid = cost } }
+	set_temp_variable = { unpaid = cost }
+	subtract_from_temp_variable = { unpaid = paid }
+	if = {
+		limit = { check_variable = { unpaid > 0 } }
+		divide_temp_variable = { unpaid = GER_rollover_inf_div }
+		add_to_variable = { GER_inflation = unpaid }
+		clamp_variable = { var = GER_inflation min = 0 max = 100 }
+	}
+	set_temp_variable = { cost = paid }
+	GER_spend = yes		# also refreshes the inflation penalty
+}
+
+# Queue region qr for its allocation event (once only). Input: temp qr.
+GER_alloc_enqueue = {
+	if = {
+		limit = { check_variable = { GER_alloc_queued^qr = 0 } }
+		set_variable = { GER_alloc_queued^qr = 1 }
+		add_to_array = { array = GER_alloc_queue value = qr }
+	}
+}
+
+GER_fire_alloc_event = {
+	if = { limit = { check_variable = { GER_alloc_region = 8 } } country_event = { id = GER_konzerne.108 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 9 } } country_event = { id = GER_konzerne.109 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 10 } } country_event = { id = GER_konzerne.110 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 11 } } country_event = { id = GER_konzerne.111 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 12 } } country_event = { id = GER_konzerne.112 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 13 } } country_event = { id = GER_konzerne.113 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 14 } } country_event = { id = GER_konzerne.114 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 15 } } country_event = { id = GER_konzerne.115 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 16 } } country_event = { id = GER_konzerne.116 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 17 } } country_event = { id = GER_konzerne.117 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 18 } } country_event = { id = GER_konzerne.118 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 19 } } country_event = { id = GER_konzerne.119 } }
+	else_if = { limit = { check_variable = { GER_alloc_region = 20 } } country_event = { id = GER_konzerne.120 } }
+	else = { country_event = { id = GER_konzerne.121 } }
+}
+
+# Allocation choice: Konzern ak gets 60%, the others 10%, independents 0.
+# Without the Reichswerke flag their 10% goes to the pick (70%). Input: temp ak (1-5).
+GER_allocate_to = {
+	set_temp_variable = { r = GER_alloc_region }
+	set_variable = { GER_share_krupp^r = 10 }
+	set_variable = { GER_share_vs^r = 10 }
+	set_variable = { GER_share_igf^r = 10 }
+	set_variable = { GER_share_siemens^r = 10 }
+	set_variable = { GER_share_rw^r = 10 }
+	set_variable = { GER_share_indep^r = 0 }
+	set_temp_variable = { extra = 50 }
+	if = {
+		limit = { NOT = { has_country_flag = GER_reichswerke_unlocked } }
+		set_variable = { GER_share_rw^r = 0 }
+		set_temp_variable = { extra = 60 }
+	}
+	set_temp_variable = { cr = r }
+	set_temp_variable = { sk = ak }
+	set_temp_variable = { delta = extra }
+	GER_change_share = yes
+
+	clr_country_flag = GER_alloc_open
+	set_variable = { GER_alloc_cd = 5 }
+	GER_allocate_region = yes		# temp r; recalcs, so last
+}
+
+# 204: Reichswerke +10 share in the Ruhr, VS and Krupp grievance +10
+GER_flav_duesseldorf = {
+	set_temp_variable = { cr = 1 } set_temp_variable = { pk = 5 } set_temp_variable = { need = 10 }
+	GER_give_share = yes
+	set_temp_variable = { k = 2 } set_temp_variable = { amount = 10 } GER_add_grievance = yes
+	set_temp_variable = { k = 1 } set_temp_variable = { amount = 10 } GER_add_grievance = yes
+	GER_recalc_all = yes
+}
+
+# 207: up to 15 VS share in the Ruhr confiscated (Reichswerke if founded, else independents), VS grievance +10
+GER_flav_thyssen = {
+	set_temp_variable = { take = 15 }
+	if = { limit = { check_variable = { GER_share_vs^1 < 15 } } set_temp_variable = { take = GER_share_vs^1 } }
+	subtract_from_variable = { GER_share_vs^1 = take }
+	if = { limit = { has_country_flag = GER_reichswerke_unlocked } add_to_variable = { GER_share_rw^1 = take } }
+	else = { add_to_variable = { GER_share_indep^1 = take } }
+	set_temp_variable = { k = 2 } set_temp_variable = { amount = 10 } GER_add_grievance = yes
+	GER_recalc_all = yes
+}
+
+# Money in (not tax). Input: temp gain (M RM). Call last.
+GER_gain = {
+	add_to_variable = { GER_treasury = gain }
+	GER_update_mefo_display = yes
+	GER_update_action_frames = yes
+}
+
+# Set Konzern ck's lock. Input: temp ck, temp days.
+GER_set_konzern_lock = {
+	set_temp_variable = { lock = days }
+	multiply_temp_variable = { lock = GER_lock_mult }
+	round_temp_variable = lock
+	set_variable = { GER_konzern_cd^ck = lock }
+}
+
+# Plunder. Before calling: set state flag GER_plunder_src on the source states (and add their compliance/resistance there).
+# Input: temp moves (civs relocated), gain (M RM), d_out, d_gain, d_res, d_comp, d_pp (conquest modifier changes).
+GER_plunder = {
+	# relocate civilian factories from the source states to German cores
+	# relocate civilian factories, then the same number of military factories, to German cores
+	set_temp_variable = { moved = 0 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { moved < moves }
+			any_state = { has_state_flag = GER_plunder_src check_variable = { building_level@industrial_complex > 0 } }
+		}
+		random_state = {
+			limit = { has_state_flag = GER_plunder_src check_variable = { building_level@industrial_complex > 0 } }
+			remove_building = { type = industrial_complex level = 1 }
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = GER }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = industrial_complex level = 1 instant_build = yes }
+		}
+		add_to_temp_variable = { moved = 1 }
+	}
+	set_temp_variable = { moved = 0 }
+	while_loop_effect = {
+		limit = {
+			check_variable = { moved < moves }
+			any_state = { has_state_flag = GER_plunder_src check_variable = { building_level@arms_factory > 0 } }
+		}
+		random_state = {
+			limit = { has_state_flag = GER_plunder_src check_variable = { building_level@arms_factory > 0 } }
+			remove_building = { type = arms_factory level = 1 }
+		}
+		random_owned_controlled_state = {
+			limit = { is_core_of = GER }
+			add_extra_state_shared_building_slots = 1
+			add_building_construction = { type = arms_factory level = 1 instant_build = yes }
+		}
+		add_to_temp_variable = { moved = 1 }
+	}
+	every_state = { limit = { has_state_flag = GER_plunder_src } clr_state_flag = GER_plunder_src }
+
+	# conquest modifier
+	if = {
+		limit = { NOT = { has_dynamic_modifier = { modifier = GER_conquest_modifier } } }
+		add_dynamic_modifier = { modifier = GER_conquest_modifier }
+	}
+	add_to_variable = { GER_conq_output = d_out }
+	add_to_variable = { GER_conq_gain = d_gain }
+	add_to_variable = { GER_conq_retention = 0.01 }
+	add_to_variable = { GER_conq_res = d_res }
+	add_to_variable = { GER_conq_comp = d_comp }
+	add_to_variable = { GER_conq_pp = d_pp }
+	force_update_dynamic_modifier = yes
+
+	GER_gain = yes		# temp gain; last
+}

@@ -371,7 +371,7 @@ equipment_modules = {
 		add_equipment_type = capital_ship
 		
 		add_stats = {
-			hg_attack = 18
+			hg_attack = 19
 			build_cost_ic = 1650
 		}
 		multiply_stats = {
@@ -403,7 +403,7 @@ equipment_modules = {
 		add_equipment_type = capital_ship
 		
 		add_stats = {
-			hg_attack = 22
+			hg_attack = 25
 			build_cost_ic = 1750
 		}
 		multiply_stats = {
@@ -436,7 +436,7 @@ equipment_modules = {
 		
 		add_stats = {
 			
-			hg_attack = 26
+			hg_attack = 29
 			build_cost_ic = 1850
 			
 		}

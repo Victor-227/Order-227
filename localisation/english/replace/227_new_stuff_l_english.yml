@@ -25,6 +25,7 @@
  tank_modules_folder_desc:0 "Main guns, special modules, engines, armor & radios."
  modifier_production_cost_arms_factory_factor:0 "Military Factory Construction Cost"
  modifier_production_cost_industrial_complex_factor:0 "Civilian Factory Construction Cost"
+ modifier_production_cost_synthetic_refinery_factor:0 "Synthetic Refinery Construction Cost"
  tank_designer:0 "Tank Designer"
  tank_module_designer:0 "Tank Module Designer"
  ship_designer:0 "Ship Designer"
@@ -92,6 +93,7 @@
  tank_high_velocity_cannon_3_tech_desc:0 "Experimental hyper-velocity cannons utilizing sabot ammunition for unparalleled kinetic penetration."
  tank_medium_cannon_2_tech:0 "Medium Cannon II"
  tank_medium_cannon_2_tech_desc:0 "Highly reliable, general-purpose 76mm and 85mm guns optimized for mass production and ergonomic turret integration."
+ tank_medium_cannon_3_tech:0 "Medium Cannon III"
  tank_heavy_cannon_tech:0 "Heavy Cannon I"
  tank_heavy_cannon_tech_desc:0 "Adapting massive 88mm and 90mm anti-aircraft guns into armored vehicles for overwhelming kinetic damage."
  tank_heavy_cannon_2_tech:0 "Heavy Cannon II"
@@ -176,3 +178,5 @@
  
  advanced_smoke_launchers:0 "Advanced Smoke Launchers"
  advanced_smoke_launchers_desc:0 "An upgraded launcher system capable of deploying dense smoke screens or anti-personnel charges."
+ tank_modules:0 "Tank Modules"
+ GER_wirtschaftsminister_schacht_compromised:0 "Reichsbankpräsident"

@@ -1888,7 +1888,7 @@ equipment_modules = {
 			weight = 1
 		}
 		build_cost_resources = {
-			rubber = 2
+			rubber = 1
 		}
 		dismantle_cost_ic = 1
 		xp_cost = 0

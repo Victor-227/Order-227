@@ -551,6 +551,12 @@ focus = {
 		id = BUL_united_front_against_fascism
 	}
 	focus = {
+		id = CAN_burn_the_royal_portraits
+	}
+	focus = {
+		id = CAN_swastika_clubs
+	}
+	focus = {
 		id = CAN_canada_wheat_board
 	}
 	focus = {
