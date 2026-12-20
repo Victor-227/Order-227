@@ -405,22 +405,35 @@ shortcut = {
 		prerequisite = {focus = BRA_DASP focus = BRA_isp_focus }
 		cost = 5
 		completion_reward = {
-			505 = { 
-			add_dynamic_modifier = { modifier = BRA_westward
-			 days = 160 }
+			505 = {
+				add_dynamic_modifier = {
+					modifier = BRA_westward
+					scope = BRA
+					days = 160
+				}
+			}	
+			941 = {
+				add_dynamic_modifier = {
+					modifier = BRA_westward
+					scope = BRA
+					days = 160
+				}
+			}
+			
+			504 = {
+				add_dynamic_modifier = {
+					modifier = BRA_westward
+					scope = BRA
+					days = 160
+				}
+			}
+			
+			
 		}
-			941 = { 
-			add_dynamic_modifier = { modifier = BRA_westward
-			 days = 160 }
-		}
-			504 = { 
-			add_dynamic_modifier = { modifier = BRA_westward
-			 days = 160 }
-		}
-		}	
 		x = -1
 		y = 1
 	}
+	
 
 	focus = {
 		id = BRA_queremos_vargas
@@ -632,7 +645,7 @@ shortcut = {
 	x = 0
 	y = 1
 	completion_reward = {
-		remove_ideas = BRA_cangaco_idea
+		custom_effect_tooltip = BRA_deal_with_cangaco_tt
 	}
 }
 	
@@ -651,6 +664,8 @@ shortcut = {
 			custom_effect_tooltip = BRA_rural_society_intro
 			add_to_variable  = { BRA_coffee_research_speed_factor = 0.15
 			tooltip = research_speed_factor_tt }
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = BRA_rural_literacy_tt
 
 		}
 		cost = 5
@@ -1109,6 +1124,7 @@ shortcut = {
 		relative_position_id = BRA_war_in_europe
 		prerequisite = { focus = BRA_war_in_europe }
 		completion_reward = { 
+			add_manpower = -20000
 			938 = {
 				
 				add_resource = {
@@ -1182,15 +1198,15 @@ shortcut = {
 		relative_position_id = BRA_mobilization2
 		prerequisite = { focus = BRA_mobilization2 }
 		available = {
-			POR = {has_capitulated = yes }
-		}
+    	112 = {
+        is_controlled_by = SPR
+    }
+}
 		x = -1
 		y = 1
 		cost = 5
 		completion_reward = {
-		add_ideas = {
-				idea = BRA_lusitania_brothers 	
-			}
+		add_ideas = BRA_lusitania_brothers 			
 		}
 	}
 
@@ -1230,7 +1246,14 @@ cost = 5
 		relative_position_id = BRA_war_in_europe
 		prerequisite = { focus = BRA_war_in_europe }
 		completion_reward = {
-			army_experience = 50
+			add_mastery = {
+				amount = 150
+				track = infantry
+			}
+			add_mastery = {
+				amount = 150
+				track = operations
+			}
 		}
 		cost = 3
 		x = -1
@@ -1243,7 +1266,19 @@ cost = 5
 		relative_position_id = BRA_war_in_europe
 		prerequisite = { focus = BRA_blood_baptism  focus = BRA_mobilization2 }
 		completion_reward = {
-			army_experience = 50
+			add_mastery_bonus = {
+				name = ROM_artillery_studies
+				bonus = 0.15
+				days = 240
+				track = combat_support
+			}
+
+			add_mastery_bonus = {
+				name = ROM_mobile_warfare_trials
+				bonus = 0.15
+				days = 240
+				track = armor
+			}
 		}
 		cost = 3
 		x = -1
@@ -1444,7 +1479,7 @@ cost = 5
 
 	focus = {
 		id = BRA_Modern_maneuver_warfare
-		icon = GFX_focus_generic_tank_assault
+		icon = GFX_focus_BRA_army_tanks
 		relative_position_id = BRA_amr_tankette
 		prerequisite = { focus = BRA_amr_tankette }
 		cost = 5
@@ -1691,7 +1726,7 @@ cost = 5
 	
 	focus = {
 		id = BRA_state_arsenals
-		icon = GFX_focus_BRA_jungle_war
+		icon = GFX_focus_AFG_adopt_nufus
 		relative_position_id = BRA_common_soldier
 		prerequisite = { focus = BRA_common_soldier }
 		mutually_exclusive = { focus = BRA_tank_assembly }
@@ -1707,7 +1742,7 @@ cost = 5
 
 	focus = {
 		id = BRA_war_of_attrition
-		icon = GFX_focus_SWE_varnplikt 
+		icon = GFX_focus_BRA_barricades
 		relative_position_id = BRA_state_arsenals
 		prerequisite = { focus = BRA_state_arsenals }
 		cost = 5
@@ -1888,7 +1923,12 @@ cost = 5
 		prerequisite = { focus = BRA_Fearless }
 		cost = 5
 		completion_reward = {
-		add_ideas = BRA_cada_brasileiro_tera_um_fuzil_idea 
+		add_mastery_bonus = {
+				name = ROM_mobile_warfare_trials
+				bonus = 0.1
+				days = 240
+				track = infantry
+			}
 		add_equipment_to_stockpile = {
         type = infantry_equipment
         amount = 2000
@@ -2372,6 +2412,9 @@ cost = 5
 		
 		add_to_variable  = { BRA_coffee_construction_speed = 0.05
 			tooltip = production_speed_buildings_factor_tt }
+
+		add_to_variable  = { BRA_coffee_factory_output = 0.05
+			tooltip = industrial_capacity_factory_tt } 
 	}
 	}
 
@@ -2401,6 +2444,8 @@ cost = 5
 					instant_build = yes
 				}
 	}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = BRA_ally_brazilian_industrialists_tt
 	}
 	}
 
@@ -2434,6 +2479,8 @@ cost = 5
 				uses = 2
 				category = electronics
 			}	
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = BRA_Desenvolvimento_tt
 		}
 	}
 
@@ -2445,15 +2492,15 @@ cost = 5
 			focus = BRA_ally_brazilian_industrialists
 			focus = BRA_curtail_coffee_baron_influence
 		}
-		x = 0
+		x = 0 
 		y = 2
 		cost = 5
 		completion_reward = {
 			custom_effect_tooltip = BRA_rural_society_intro
-			add_to_variable  = { BRA_estado_efficiency_cap = 0.1
+			add_to_variable  = { BRA_coffee_production_cap = 0.1
 			tooltip = production_factory_max_efficiency_factor_tt }
-			add_to_variable  = { BRA_estado_factory_output = 0.1	
-			tooltip = industrial_capacity_factory_tt }
+			add_to_variable  = { BRA_coffee_production_growth = 0.1	
+			tooltip = production_factory_efficiency_gain_factor_tt }
 		}
 	}
 
@@ -2473,12 +2520,14 @@ cost = 5
 				technology = improved_machine_tools
 				technology = advanced_machine_tools
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = BRA_conselho_tecnico_de_economia_e_financas_tt
 	}
 	}
 
 	focus = {
 		id = BRA_towards_a_modern_nation
-		icon = GFX_BRA_modernization
+		icon = GFX_focus_PRC_bolshevik_urbanization_completed
 		relative_position_id = BRA_improve_the_countryside
 		prerequisite = { focus = BRA_improve_the_countryside }
 		prerequisite = {
@@ -2497,6 +2546,8 @@ cost = 5
 				uses = 1
 				category = construction_tech
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = BRA_towards_a_modern_nation_tt
 			
 		}
 	}
@@ -2520,14 +2571,18 @@ cost = 5
 
 	focus = {
 		id = BRA_adopt_developmentalism
-		icon = GFX_focus_CHL_domestic_production_of_the_willys_mb
+		icon = GFX_BRA_modernization2 
 		relative_position_id = BRA_towards_a_modern_nation
 		prerequisite = { focus = BRA_towards_a_modern_nation }
+		available = {
+			has_completed_focus = BRA_rural_literacy
+		}
 		x = 0
 		y = 1
 		cost = 7
 		completion_reward = {
-		remove_dynamic_modifier = { modifier = BRA_coffee_eco }
+		custom_effect_tooltip = generic_skip_one_line_tt
+		custom_effect_tooltip = BRA_adopt_developmentalism_tt
 	}
 	}
 
@@ -2633,7 +2688,7 @@ cost = 5
 
 	focus = {
 		id = BRA_indigenous_arms_industry
-		icon = GFX_BRA_factory
+		icon = GFX_BRA_infantry
 		relative_position_id = BRA_adopt_developmentalism
 		prerequisite = {
 			focus = BRA_adopt_developmentalism
@@ -2669,7 +2724,7 @@ cost = 5
 
 	focus = {
 		id = BRA_private_arms_manufacturers
-		icon = GFX_BRA_infantry
+		icon = GFX_focus_generic_money_for_equipment
 		relative_position_id = BRA_indigenous_arms_industry
 		prerequisite = { focus = BRA_indigenous_arms_industry }
 		x = 0
@@ -2931,6 +2986,7 @@ focus = {
 		x = -1
 		y = 1
 		cost = 5
+		
 		completion_reward = {
 			
 			if = {

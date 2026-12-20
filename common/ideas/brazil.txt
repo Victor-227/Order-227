@@ -1235,6 +1235,60 @@ ideas = {
 				custom_modifier_tooltip = BRA_brown_water_navy_idea_bonus_tt
 			}
 		}
+
+		BRA_integralist_revolt_idea = {
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = FRA_scw_intervention_republicans_focus
+
+			modifier = {
+				stability_weekly = -0.005
+			}
+		}
+
+		BRA_european_refugees_idea = {
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = generic_manpower_bonus
+
+			modifier = {
+				stability_weekly = -0.005
+			}
+		}
+
+		BRA_axis_migrant_violence_idea = {
+			allowed = {
+				always = yes
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = chi_war_of_resistance3
+
+			modifier = {
+				stability_weekly = -0.005
+			}
+		}
 	}
 	
 

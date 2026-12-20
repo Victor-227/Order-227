@@ -1,0 +1,115 @@
+add_namespace = BRA_crisis_events
+
+# Integralist Revolt
+country_event = {
+	id = BRA_crisis_events.1
+	title = BRA_crisis_events.1.t
+	desc = BRA_crisis_events.1.d
+	picture = GFX_report_event_BRA_departamento_femininio
+
+	trigger = {
+		tag = BRA
+		NOT = { has_completed_focus = BRA_restoration }
+		OR = {
+			has_completed_focus = BRA_ban_parties
+			date > 1938.5.1
+		}
+	}
+
+	fire_only_once = yes
+
+	mean_time_to_happen = { days = 15 }
+
+	option = {
+		name = BRA_crisis_events.1.a
+		add_ideas = BRA_integralist_revolt_idea
+	}
+}
+
+# European Refugees
+country_event = {
+	id = BRA_crisis_events.2
+	title = BRA_crisis_events.2.t
+	desc = BRA_crisis_events.2.d
+	picture = GFX_report_event_merchant_ship_01
+
+	trigger = {
+		tag = BRA
+		OR = {
+			date > 1939.9.1
+			GER = { has_war = yes }
+		}
+	}
+
+	fire_only_once = yes
+
+	mean_time_to_happen = { days = 30 }
+
+	option = {
+		name = BRA_crisis_events.2.a
+		add_ideas = BRA_european_refugees_idea
+	}
+}
+
+# Violence Against Axis-Aligned Migrants
+country_event = {
+	id = BRA_crisis_events.3
+	title = BRA_crisis_events.3.t
+	desc = BRA_crisis_events.3.d
+	picture = GFX_report_event_SWE_internment_camp
+
+	trigger = {
+		tag = BRA
+		OR = {
+			has_war_with = GER
+			has_war_with = ITA
+			has_completed_focus = BRA_war_in_europe
+			date > 1942.1.1
+		}
+	}
+
+	fire_only_once = yes
+
+	mean_time_to_happen = { days = 20 }
+
+	option = {
+		name = BRA_crisis_events.3.a
+		add_ideas = BRA_axis_migrant_violence_idea
+	}
+}
+
+# Cangaço Strongholds Cleared (Lampião in hiding)
+country_event = {
+	id = BRA_crisis_events.4
+	title = BRA_crisis_events.4.t
+	desc = BRA_crisis_events.4.d
+	picture = GFX_report_event_generic_riot
+
+	is_triggered_only = yes
+
+	option = {
+		name = BRA_crisis_events.4.a
+		army_experience = 10
+	}
+}
+
+# Lampião Defeated (Hunt Down Lampião)
+country_event = {
+	id = BRA_crisis_events.5
+	title = BRA_crisis_events.5.t
+	desc = BRA_crisis_events.5.d
+	picture = GFX_report_event_generic_riot
+
+	is_triggered_only = yes
+
+	option = {
+		name = BRA_crisis_events.5.a
+		set_country_flag = BRA_cangaco_defeated
+		remove_ideas = BRA_cangaco_idea
+		if = {
+			limit = { has_character = BRA_lampiao }
+			retire_character = BRA_lampiao
+		}
+		custom_effect_tooltip = BRA_cangaco_mission_stopped_tt
+	}
+}

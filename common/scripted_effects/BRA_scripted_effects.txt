@@ -1,0 +1,83 @@
+BRA_anti_coffee = {
+	custom_effect_tooltip = {
+		localization_key = BRA_rural_society_intro
+		dynamic_modifier = BRA_coffee_eco
+	}
+	if = {
+		limit = { check_variable = { BRA_coffee_consumer_goods > 0.09 } }
+		add_to_variable = {
+			BRA_coffee_consumer_goods = -0.1
+			tooltip = consumer_goods_factor_tt
+		}
+	}
+	if = {
+		limit = { check_variable = { BRA_coffee_construction_speed < -0.03 } }
+		add_to_variable = {
+			BRA_coffee_construction_speed = 0.04
+			tooltip = production_speed_buildings_factor_tt
+		}
+	}
+	if = {
+		limit = { check_variable = { BRA_coffee_factory_output < -0.03 } }
+		add_to_variable = {
+			BRA_coffee_factory_output = 0.04
+			tooltip = industrial_capacity_factory_tt
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { BRA_coffee_construction_speed > -0.04 }
+			check_variable = { BRA_coffee_factory_output  > -0.04 }
+			check_variable = { BRA_coffee_consumer_goods < 0.1 }
+            check_variable = { BRA_coffee_production_growth > -0.04 }
+			check_variable = { BRA_coffee_production_cap  > -0.04 }
+		}
+		remove_dynamic_modifier = { modifier = BRA_coffee_eco }
+		clear_variable = BRA_coffee_consumer_goods
+		clear_variable = BRA_coffee_construction_speed
+		clear_variable = BRA_coffee_factory_output
+        clear_variable = BRA_coffee_production_growth
+		clear_variable = BRA_coffee_production_cap
+	}
+}
+
+
+
+
+
+
+BRA_anti_coffee2 = {
+	custom_effect_tooltip = {
+		localization_key = BRA_rural_society_intro
+		dynamic_modifier = BRA_coffee_eco
+	}
+	if = {
+		limit = { check_variable = { BRA_coffee_production_growth < -0.03 } }
+		add_to_variable = {
+			BRA_coffee_production_growth = 0.1
+			tooltip = production_factory_efficiency_gain_factor_tt
+		}
+	}
+	if = {
+		limit = { check_variable = { BRA_coffee_production_cap < -0.03 } }
+		add_to_variable = {
+			BRA_coffee_production_cap = 0.1
+			tooltip = production_factory_max_efficiency_factor_tt
+		}
+	}
+	if = {
+		limit = {
+			check_variable = { BRA_coffee_construction_speed > -0.04 }
+			check_variable = { BRA_coffee_factory_output  > -0.04 }
+			check_variable = { BRA_coffee_consumer_goods < 0.1 }
+            check_variable = { BRA_coffee_production_growth > -0.04 }
+			check_variable = { BRA_coffee_production_cap  > -0.04 }
+		}
+		remove_dynamic_modifier = { modifier = BRA_coffee_eco }
+		clear_variable = BRA_coffee_consumer_goods
+		clear_variable = BRA_coffee_construction_speed
+		clear_variable = BRA_coffee_factory_output
+        clear_variable = BRA_coffee_production_growth
+		clear_variable = BRA_coffee_production_cap
+	}
+}

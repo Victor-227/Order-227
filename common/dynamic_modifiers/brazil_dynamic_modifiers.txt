@@ -7,7 +7,17 @@ BRA_westward = {
 	state_production_speed_infrastructure_factor = BRA_westward_inf_speed
 }
 
-
+BRA_cangaceiro_state = {
+	enable = { always = yes }
+	icon = GFX_modifiers_BRA_cangaco_state
+	state_resources_factor = -0.1
+	state_production_speed_infrastructure_factor = -0.1
+	state_production_speed_buildings_factor = -0.1
+	local_manpower = -0.2
+	remove_trigger = {
+		NOT = { OWNER = { original_tag = BRA } }
+	}
+}
 
 BRA_coffee_eco = {
 	enable = { always = yes }

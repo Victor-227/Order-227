@@ -3,6 +3,17 @@ spriteTypes = {
         name = GFX_Portrait_BRA_Newton_Cavalcanti_small
         texturefile = "gfx/interface/ideas/BRA/Portrait_BRA_Newton_Cavalcanti_small.dds"
     }
+        spriteType = {
+		name = "GFX_decision_infrastructure"
+		texturefile = "gfx/interface/decisions/BRA/AUS_road.dds"
+	}
+    spriteType = {
+		name = "GFX_decision_agriculture"
+		texturefile = "gfx/interface/decisions/BRA/AUS_generic_agriculture.dds"
+	}
+
+
+    
     spriteType = {
         name = GFX_Portrait_BRA_salvador_obino_small
         texturefile = "gfx/interface/ideas/BRA/AUS_idea_army_salvador_obino.dds"

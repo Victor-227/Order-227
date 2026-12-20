@@ -1,5 +1,216 @@
 modernization_cat = {
 
+	BRA_corporative_subsidies_decision = {
+		icon = GFX_decision_gre_investment_decisions
+		allowed = {
+			original_tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			has_completed_focus = BRA_ally_brazilian_industrialists
+		}
+		modifier = {
+			civilian_factory_use = 3
+			political_power_cost = 0.15
+		}
+		cost = 40
+		days_remove = 100
+		fire_only_once = yes
+
+		remove_effect = {
+			BRA_anti_coffee = yes
+		}
+	}
+
+	
+
+	BRA_public_infrastructure_works_decision = {
+		icon = GFX_decision_infrastructure
+		allowed = {
+			original_tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			has_completed_focus = BRA_Desenvolvimento
+		}
+		modifier = {
+			civilian_factory_use = 3
+			political_power_cost = 0.15
+		}
+		cost = 40
+		days_remove = 100
+		fire_only_once = yes
+
+		remove_effect = {
+			BRA_anti_coffee = yes
+		}
+	}
+
+	BRA_modern_urban_planning_decision = {
+        icon = GFX_decision_infrastructure
+        allowed = {
+            original_tag = BRA
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_completed_focus = BRA_towards_a_modern_nation
+        }
+		modifier = {
+			civilian_factory_use = 3
+			political_power_cost = 0.15
+		}
+        cost = 40
+        days_remove = 100
+        fire_only_once = yes
+
+        remove_effect = {
+			BRA_anti_coffee = yes
+		}
+    }
+	
+	BRA_villages_to_cities_decision = {
+        icon = GFX_decision_infrastructure
+        allowed = {
+            original_tag = BRA
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+            has_completed_focus = BRA_towards_a_modern_nation
+        }
+		modifier = {
+			civilian_factory_use = 3
+			political_power_cost = 0.15
+		}
+        cost = 40
+        days_remove = 100
+        fire_only_once = yes
+
+        remove_effect = {
+			BRA_anti_coffee = yes
+		}
+    }
+
+	BRA_federal_employment_plan_decision = {
+		icon = GFX_decision_generic_merge_plant_materiel
+		allowed = {
+			original_tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			has_completed_focus = BRA_conselho_tecnico_de_economia_e_financas
+		}
+		modifier = {
+			civilian_factory_use = 3
+			political_power_cost = 0.15
+		}
+		cost = 40
+		days_remove = 100
+		fire_only_once = yes
+
+		remove_effect = {
+			BRA_anti_coffee = yes
+		}
+	}
+
+	
+	BRA_elevate_rural_brazilians_decision = {
+        icon = GFX_decision_generic_merge_plant_materiel
+        allowed = {
+            original_tag = BRA
+        }
+        visible = {
+            always = yes
+        }
+        available = {
+			has_completed_focus = BRA_adopt_developmentalism
+		}
+		modifier = {
+			civilian_factory_use = 3
+			political_power_cost = 0.15
+		}
+        cost = 40
+        days_remove = 100
+        fire_only_once = yes
+
+        remove_effect = {
+			BRA_anti_coffee2 = yes
+        }
+    }
+
+
+	BRA_new_barracks_military_villages_decision = {
+		icon = GFX_decision_SWE_set_army_budget
+		allowed = {
+			original_tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			has_completed_focus = BRA_adopt_developmentalism
+		}
+		modifier = {
+			civilian_factory_use = 3
+			political_power_cost = 0.15
+		}
+		cost = 40
+		days_remove = 100
+		fire_only_once = yes
+
+		remove_effect = {
+			BRA_anti_coffee = yes
+		}
+	}
+
+
+
+	BRA_fund_literacy_decision = {
+		icon = GFX_decision_SOV_academy_of_sciences
+		allowed = {
+			original_tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+		available = {
+			date > 1940.6.1
+			NOT = { has_dynamic_modifier = BRA_coffee_eco }
+			has_completed_focus = BRA_rural_literacy
+		}
+
+		cost = 40
+		days_remove = 200
+		fire_only_once = yes
+
+		modifier = {
+			civilian_factory_use = 4
+			political_power_cost = 0.30
+		}
+
+		remove_effect = {
+			add_research_slot = 1
+		}
+	}
+
+
+
+
+
+
+
+
+
+
 	BRA_Nordeste_Textile_Industry = {
 		icon = GFX_decision_generic_factory
 		allowed = {  
@@ -24,6 +235,7 @@ modernization_cat = {
 
 
 		remove_effect = {
+			936 = { increase_state_category = 1 }
 			936 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -32,6 +244,7 @@ modernization_cat = {
 					instant_build = yes
 				}
 			}
+			
 			
 			
 		}
@@ -46,7 +259,7 @@ modernization_cat = {
 			always = yes
 		}
 
-		cost = 30
+		cost = 40
 		days_remove = 100
 		fire_only_once = yes
 
@@ -60,6 +273,7 @@ modernization_cat = {
 
 
 		remove_effect = {
+			944 = { increase_state_category = 1 }
 			944 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -159,7 +373,7 @@ modernization_cat = {
 			always = yes
 		}
 
-		cost = 30
+		cost = 40
 		days_remove = 100
 		fire_only_once = yes
 
@@ -173,7 +387,8 @@ modernization_cat = {
 
 
 		remove_effect = {
-			502 = {
+			501 = { increase_state_category = 1 }
+			501 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = industrial_complex
@@ -286,6 +501,7 @@ modernization_cat = {
 
 
 		remove_effect = {
+			
 			500 = {
 				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
@@ -311,7 +527,7 @@ modernization_cat = {
 			always = yes
 		}
 
-		cost = 30
+		cost = 40
 		days_remove = 100
 		fire_only_once = yes
 		available = {
@@ -324,6 +540,7 @@ modernization_cat = {
 
 
 		remove_effect = {
+			496 = { increase_state_category = 1 }
 			496 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -378,50 +595,7 @@ modernization_cat = {
 			
 		}
 }
-	BRA_foreign_plants_decision = {
-		icon = GFX_decision_generic_trucks
-		allowed = {  
-			original_tag = BRA
-		}
-		available = {
-			GER = {
-		has_war = yes
-			}
-		}
-
-		cost = 60
-		days_remove = 100
-		fire_only_once = yes
-
-		available = {
-			has_completed_focus = BRA_domestic_vehicle_manufacturing
-		}
-
-		modifier = {
-			civilian_factory_use = 2
-		}
-
-
-		remove_effect = {
-			501 = {
-				add_extra_state_shared_building_slots = 1
-				add_building_construction = {
-					type = industrial_complex
-					level = 1
-					instant_build = yes
-				}
-			}
-			501 = {
-				add_extra_state_shared_building_slots = 2
-				add_building_construction = {
-					type = arms_factory
-					level = 2
-					instant_build = yes
-				}
-			}
-			
-		}
-	}
+	
 
 	
 	
@@ -478,7 +652,7 @@ modernization_cat = {
 			always = yes
 		}
 
-		cost = 30
+		cost = 40
 		days_remove = 100
 		fire_only_once = yes
 
@@ -492,6 +666,7 @@ modernization_cat = {
 
 
 		remove_effect = {
+			496 = { increase_state_category = 1 }
 			496 = {
 				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
@@ -758,38 +933,141 @@ modernization_cat = {
 			
 		}
 	}
+
 	
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 }
 
 
 
 BRA_purchase_stuff = {
+	BRA_integralist_revolt_dec = {
+		icon = GFX_decision_BRA_integralism
+
+		allowed = {
+			original_tag = BRA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			has_idea = BRA_integralist_revolt_idea
+		}
+
+		cost = 50
+		days_remove = 30
+		fire_only_once = yes
+
+		remove_effect = {
+			remove_ideas = BRA_integralist_revolt_idea
+		}
+
+		ai_will_do = {
+			factor = 100
+		}
+	}
+
+	BRA_european_refugees_dec = {
+		icon = eng_trade_unions_support
+
+		allowed = {
+			original_tag = BRA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			has_idea = BRA_european_refugees_idea
+		}
+
+		cost = 50
+		days_remove = 30
+		fire_only_once = yes
+
+		remove_effect = {
+			remove_ideas = BRA_european_refugees_idea
+		}
+
+		ai_will_do = {
+			factor = 100
+		}
+	}
+
+	BRA_axis_migrant_violence_dec = {
+		icon = GFX_decision_generic_police_action
+
+		allowed = {
+			original_tag = BRA
+		}
+
+		visible = {
+			always = yes
+		}
+
+		available = {
+			has_idea = BRA_axis_migrant_violence_idea
+		}
+
+		cost = 50
+		days_remove = 30
+		fire_only_once = yes
+
+		remove_effect = {
+			remove_ideas = BRA_axis_migrant_violence_idea
+		}
+
+		ai_will_do = {
+			factor = 100
+		}
+	}
+	BRA_foreign_plants_decision = {
+		icon = GFX_decision_generic_trucks
+		allowed = {  
+			original_tag = BRA
+		}
+		available = {
+			GER = {
+		has_war = yes
+			}
+		}
+
+		cost = 60
+		days_remove = 100
+		fire_only_once = yes
+
+		available = {
+			has_completed_focus = BRA_domestic_vehicle_manufacturing
+		}
+
+		modifier = {
+			civilian_factory_use = 2
+		}
+
+
+		remove_effect = {
+			501 = {
+				add_extra_state_shared_building_slots = 1
+				add_building_construction = {
+					type = industrial_complex
+					level = 1
+					instant_build = yes
+				}
+			}
+			501 = {
+				add_extra_state_shared_building_slots = 2
+				add_building_construction = {
+					type = arms_factory
+					level = 2
+					instant_build = yes
+				}
+			}
+			
+		}
+	}
+
 	BRA_purchase_weapons = {
 
 		icon = eng_trade_unions_support
@@ -940,6 +1218,8 @@ BRA_purchase_stuff = {
 
 		
 	}
+
+	
 }
 
 
@@ -954,3 +1234,269 @@ BRA_purchase_stuff = {
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+BRA_cangaco_category = {
+	BRA_deal_with_the_cangaceiro_decision = {
+		icon = GFX_decision_generic_prepare_civil_war
+		allowed = {
+			original_tag = BRA
+		}
+		visible = {
+			NOT = { has_country_flag = BRA_cangaco_defeated }
+		}
+		available = {
+			NOT = { has_country_flag = BRA_anti_cangaceiro_op_in_progress }
+		}
+
+		# targeted decision shown on the map
+		state_target = any_controlled_state
+		target_trigger = {
+			FROM = {
+				is_fully_controlled_by = ROOT
+				has_dynamic_modifier = {
+					modifier = BRA_cangaceiro_state
+				}
+			}
+		}
+		on_map_mode = map_and_decisions_view
+
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = BRA_decision_cost_cangaceiro
+
+		fire_only_once = no
+		days_remove = 30
+
+		complete_effect = {
+			set_country_flag = BRA_anti_cangaceiro_op_in_progress
+			add_command_power = -25
+		}
+
+		remove_effect = {
+			# ROOT = country, FROM = the targeted state
+			clr_country_flag = BRA_anti_cangaceiro_op_in_progress
+			army_experience = 10
+			FROM = {
+				remove_dynamic_modifier = {
+					modifier = BRA_cangaceiro_state
+				}
+			}
+			add_days_mission_timeout = {
+				mission = BRA_cangaceiro_mission2
+				days = 50
+			}
+			if = {
+				limit = {
+					any_owned_state = {
+						has_dynamic_modifier = {
+							modifier = BRA_cangaceiro_state
+						}
+					}
+				}
+				country_event = {
+					id = JUNO_brazil_events.151
+					hours = 1
+				}
+			}
+			else = {
+				country_event = {
+					id = BRA_crisis_events.4
+					hours = 1
+				}
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+			modifier = {
+				factor = 10
+				has_stability < 0.4
+			}
+		}
+	}
+
+	BRA_hunt_down_lampiao_dec = {
+		icon = GFX_decision_generic_assassination
+		allowed = {
+			original_tag = BRA
+		}
+		visible = {
+			NOT = { has_country_flag = BRA_cangaco_defeated }
+		}
+		available = {
+			has_completed_focus = BRA_deal_with_cangaco
+			NOT = { has_country_flag = BRA_anti_cangaceiro_op_in_progress }
+			custom_trigger_tooltip = {
+				tooltip = BRA_all_cangaco_states_cleared_tt
+				NOT = {
+					any_owned_state = {
+						has_dynamic_modifier = {
+							modifier = BRA_cangaceiro_state
+						}
+					}
+				}
+			}
+		}
+
+		custom_cost_trigger = {
+			command_power > 24.9
+		}
+		custom_cost_text = BRA_decision_cost_cangaceiro
+
+		fire_only_once = yes
+		days_remove = 30
+
+		complete_effect = {
+			set_country_flag = BRA_anti_cangaceiro_op_in_progress
+			add_command_power = -25
+		}
+
+		remove_effect = {
+			clr_country_flag = BRA_anti_cangaceiro_op_in_progress
+			country_event = {
+				id = BRA_crisis_events.5
+				hours = 1
+			}
+		}
+
+		ai_will_do = {
+			base = 100
+		}
+	}
+
+	BRA_cangaceiro_mission2 = {
+		icon = GFX_decision_revolt
+		allowed = {
+			tag = BRA
+		}
+		# was: defeated OR sway completed, which contradicted activation below
+		available = {
+			has_country_flag = BRA_cangaco_defeated
+		}
+		days_mission_timeout = 365
+		activation = {
+			has_idea = BRA_cangaco_idea
+			NOT = { has_country_flag = BRA_cangaco_defeated }
+		}
+		cancel_trigger = {
+			OR = {
+				has_country_flag = BRA_cangaco_defeated
+			}
+		}	
+		fire_only_once = no
+		is_good = no
+		timeout_effect = {
+			random_list = {
+				30 = {
+					modifier = {
+						factor = 0
+						AND = {
+							937 = { has_dynamic_modifier = { modifier = BRA_cangaceiro_state } }
+							935 = { has_dynamic_modifier = { modifier = BRA_cangaceiro_state } }
+							498 = { has_dynamic_modifier = { modifier = BRA_cangaceiro_state } }
+							936 = { has_dynamic_modifier = { modifier = BRA_cangaceiro_state } }
+							499 = { has_dynamic_modifier = { modifier = BRA_cangaceiro_state } }
+						}
+					}
+					set_country_flag = BRA_cangaceiro_spread_flag
+					event_option_tooltip = JUNO_brazil_events.150.c
+				}
+				30 = {
+					set_country_flag = BRA_cangaceiro_small_raid_flag
+					event_option_tooltip = JUNO_brazil_events.150.a
+				}
+				40 = {
+					set_country_flag = BRA_cangaceiro_big_raid_flag
+					event_option_tooltip = JUNO_brazil_events.150.b
+				}
+			}
+			country_event = {
+				id = JUNO_brazil_events.150
+				hours = 1
+			}
+		}
+	}
+}

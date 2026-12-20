@@ -412,8 +412,8 @@
  BRA_for_lusitanian_brothers:0 "For Our Lusitanian Brothers"
  BRA_for_lusitanian_brothers_desc:0 ""
 
- BRA_purchase_stuff:0 "Purchase Allied Equipment"
- BRA_purchase_stuff_desc:0 ""
+ BRA_purchase_stuff:0 "Brazil and the War in Europe"
+ BRA_purchase_stuff_desc:0 "Despite our attempts at neutrality, the conflict in Europe has far reaching economic consequences as far as here, imports from Europe have grown increasingly sparse and our vessels repeadetly have come under attack by Kriegsmarine U-Boats. With these Axis provocations, in exchange for American economic-aid, the snakes shall smoke all the way in Europe!"
 
 
 
@@ -549,8 +549,8 @@
  cangaco_category:0 "The Cangaço"
  cangaco_category_desc:0 ""
 
- modernization_cat:0 "Industrial Modernization"
- modernization_cat_desc:0 ""
+ modernization_cat:0 "The New Nation"
+ modernization_cat_desc:0 "Our country for too long has been dominated by agrarianism and land-holding oligarchs. The Coffee Crisis proved our economy cannot rely on cash-crop exports forever, in order to salvage this situation we will use our new found political control to new start a state-led industrialization process."
 
  # Industrial Modernization Decisions
  BRA_Nordeste_Textile_Industry:0 "Support Nordeste Textile Industry"
@@ -559,7 +559,7 @@
  BRA_industrias_klabin_decision:0 "Industrias Klabin do Parana de Celulose"
  BRA_industrias_klabin_decision_desc:0 ""
 
- BRA_food_processing_decision:0 "Expand Food Processing"
+ BRA_food_processing_decision:0 "Expand Food Processing Industry"
  BRA_food_processing_decision_desc:0 ""
 
  BRA_tool_and_die_decision:0 "Build Tool and Die Workshops"
@@ -658,5 +658,82 @@
  BRA_vitoria_vitoria_tt:0 "If §Y$BRA_state_arsenals$§! has been completed:\nModify §Y$BRA_cobra_modifier$§! by:\n   Special Forces Attack: §G+10.0%§!\n   Special Forces Defense: §G+10.0%§!\n\nIf §Y$BRA_tank_assembly$§! has been completed:\nModify §Y$BRA_new_paulista_tanks$§! by:\n   Breakthrough: §G+5.0%§!"
  BRA_from_plantations_to_factories_tt:0 "If §Y$BRA_organic_monarchy$§! has been completed:\nModify §Y$BRA_patria$§! by:\n   Factory Output: §G+5.0%§!\n   Construction Speed: §G+5.0%§!\n\nIf §Y$BRA_polaca$§! has been completed:\nModify §Y$BRA_estado$§! by:\n   Factory Output: §G+5.0%§!\n   Construction Speed: §G+5.0%§!"
 
+ # Crisis Events, Spirits & Decisions
+ BRA_crisis_events.1.t:0 "Integralist Revolt"
+ BRA_crisis_events.1.d:0 "Disgruntled Integralist militants have launched an armed uprising against the government in Rio de Janeiro, assaulting the Guanabara Palace and throwing the capital into turmoil."
+ BRA_crisis_events.1.a:0 "Crush the insurgents!"
 
- BRA_cada_brasileiro_tera_um_fuzil:0 "Cada Brasileiro Tera um Fuzil"
+ BRA_crisis_events.2.t:0 "European Refugees"
+ BRA_crisis_events.2.d:0 "Waves of displaced civilians fleeing war and persecution across Europe have begun arriving in Brazilian ports, straining municipal housing and sparking political debate."
+ BRA_crisis_events.2.a:0 "We must manage the influx."
+
+ BRA_crisis_events.3.t:0 "Violence Against Axis-Aligned Migrants"
+ BRA_crisis_events.3.d:0 "Tensions over the war have erupted into riots and attacks targeting German, Italian, and Japanese immigrant communities and businesses across southern Brazil."
+ BRA_crisis_events.3.a:0 "Restore order at once."
+
+ BRA_integralist_revolt_idea:0 "Integralist Revolt"
+ BRA_integralist_revolt_idea_desc:0 "Armed Integralist cells continue to destabilize the country until security forces dismantle their network."
+
+ BRA_european_refugees_idea:0 "European Refugees"
+ BRA_european_refugees_idea_desc:0 "Unchecked refugee arrivals from Europe are straining social cohesion and local administration."
+
+ BRA_axis_migrant_violence_idea:0 "Violence Against Axis-Aligned Migrants"
+ BRA_axis_migrant_violence_idea_desc:0 "Anti-Axis riots and ethnic unrest in migrant communities are eroding public stability."
+
+ BRA_integralist_revolt_dec:0 "Decree-Law No. 431"
+ BRA_integralist_revolt_dec_desc:0 ""
+
+ BRA_european_refugees_dec:0 "Enforce the Law of Quotas"
+ BRA_european_refugees_dec_desc:0 ""
+
+ BRA_axis_migrant_violence_dec:0 "Construct Internment Camps"
+ BRA_axis_migrant_violence_dec_desc:0 ""
+
+ BRA_corporative_subsidies_decision:0 "Corporative Subsidies"
+ BRA_corporative_subsidies_decision_desc:0 ""
+
+ BRA_modern_urban_planning_decision:0 "Modern Urban Planning"
+ BRA_modern_urban_planning_decision_desc:0 ""
+
+ BRA_villages_to_cities_decision:0 "From Villages to Cities"
+ BRA_villages_to_cities_decision_desc:0 ""
+
+ BRA_fund_literacy_decision:0 "National Education Crusade Fund"
+ BRA_fund_literacy_decision_desc:0 ""
+
+ BRA_public_infrastructure_works_decision:0 "Public Infrastructure Works"
+ BRA_public_infrastructure_works_decision_desc:0 ""
+
+ BRA_federal_employment_plan_decision:0 "Federal Employment Plan"
+ BRA_federal_employment_plan_decision_desc:0 ""
+
+ BRA_elevate_rural_brazilians_decision:0 "Elevate the Rural Brazilians"
+ BRA_elevate_rural_brazilians_decision_desc:0 ""
+
+ BRA_new_barracks_military_villages_decision:0 "New Barracks and Military Villages"
+ BRA_new_barracks_military_villages_decision_desc:0 ""
+
+ BRA_rural_literacy_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_fund_literacy_decision$§!"
+ BRA_ally_brazilian_industrialists_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_corporative_subsidies_decision$§!"
+ BRA_Desenvolvimento_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_public_infrastructure_works_decision$§!"
+ BRA_conselho_tecnico_de_economia_e_financas_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_federal_employment_plan_decision$§!"
+ BRA_towards_a_modern_nation_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_modern_urban_planning_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_villages_to_cities_decision$§!"
+ BRA_adopt_developmentalism_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_elevate_rural_brazilians_decision$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_new_barracks_military_villages_decision$§!"
+
+ # Cangaço Hunt Down Lampião
+ BRA_cangaco_category:0 "The Cangaço"
+ BRA_cangaco_category_desc:0 "$BRA_deal_with_the_cangaceiro_desc$"
+ BRA_deal_with_cangaco_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_hunt_down_lampiao_dec$§!"
+ BRA_hunt_down_lampiao_dec:0 "Hunt Down Lampião"
+ BRA_hunt_down_lampiao_dec_desc:0 "With the bandits driven from their northeastern strongholds and the federal security apparatus mobilized, we can launch a final flying-column operation to track down and eliminate Lampião once and for all."
+ BRA_all_cangaco_states_cleared_tt:0 "All §YCangaço§! strongholds in Brazilian states have been cleared"
+ BRA_cangaco_mission_stopped_tt:0 "Permanently stops §YCangaço§! sabotage missions and closes the §YLegacy of the Cangaço§! decision category."
+ BRA_crisis_events.4.t:0 "Cangaço Driven into Hiding"
+ BRA_crisis_events.4.d:0 "Federal and state forces have dismantled the last overt Cangaço strongholds in the Northeast, yet Lampião and his inner band remain at large in the sertão. Until he is hunted down, raids and sabotage remain an ever-present threat."
+ BRA_crisis_events.4.a:0 "Finish the job as soon as we are ready."
+ BRA_crisis_events.5.t:0 "The Fall of Lampião"
+ BRA_crisis_events.5.d:0 "Acting on intelligence gathered by federal police, an elite flying column cornered Lampião and his remaining cangaceiros at Angico. With the King of the Cangaço dead, banditry in the Northeast is broken for good."
+ BRA_crisis_events.5.a:0 "Order returns to the sertão."
+
+ BRA_deal_with_the_cangaceiro_decision:0 "Begin anti-Cangaço operation in §Y[FROM.GetName]§!"
+ BRA_cangaceiro_mission2:0 "Cangaço Planning Operation"

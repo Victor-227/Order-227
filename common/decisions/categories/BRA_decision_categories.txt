@@ -1,0 +1,46 @@
+
+
+BRA_cangaco_category = {
+    icon = GFX_decision_category_spr_political_assassination
+
+    picture = GFX_decision_cat_picture_BRA_cangaco
+
+    allowed = { original_tag = BRA }
+
+
+    visible = {
+        NOT = { has_country_flag = BRA_cangaco_defeated }
+    }
+    priority = 98
+}
+
+
+BRA_purchase_stuff= {
+	picture = GFX_decision_cat_picture_fatherland_front
+	icon = GFX_decision_category_military_operation
+	allowed = {
+			tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+	priority = 96
+}
+
+modernization_cat = {
+
+		icon = GFX_decision_category_generic_industry
+
+		picture = GFX_decision_cat_generic_mefo_bills
+		priority = {
+        base = 97
+        
+    }
+		visible_when_empty = yes
+		allowed = {
+			tag = BRA
+		}
+		visible = {
+			always = yes
+		}
+	}

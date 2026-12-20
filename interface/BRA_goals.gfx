@@ -4,6 +4,10 @@ spriteTypes = {
 		texturefile = "gfx/interface/goals/BRA/BRA_officers.dds"
 	}
 	spriteType = {
+		name = GFX_focus_BRA_barricades
+		texturefile = "gfx/interface/goals/BRA/AUS_generic_barricades.dds"
+	}
+	spriteType = {
 		name = GFX_focus_BRA_tank_and_infantry
 		texturefile = "gfx/interface/goals/BRA/AUS_tank_and_infantry.dds"
 	}
@@ -238,6 +242,10 @@ spriteTypes = {
 	}
 
 
+	spriteType = {
+		name = GFX_focus_BRA_army_tanks
+		texturefile = "gfx/interface/goals/BRA/AUS_generic_army_tanks3.dds"
+	}
 
 	spriteType = {
 		name = GFX_BRA_military_2
@@ -247,6 +255,11 @@ spriteTypes = {
 	spriteType = {
 		name = GFX_BRA_modernization
 		texturefile = "gfx/interface/goals/BRA/AUS_modernization.dds"
+	}
+
+	spriteType = {
+		name = GFX_BRA_modernization2
+		texturefile = "gfx/interface/goals/BRA/AUS_modernization2.dds"
 	}
 
 	spriteType = {
