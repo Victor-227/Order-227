@@ -42,7 +42,7 @@ ideas = {
 			picture = generic_pp_unity
 			allowed = { always = no }
 			modifier = {
-				consumer_goods_factor = -0.05
+				consumer_goods_expected_value = -0.05
 				stability_factor = 0.05
 			}
 		}
@@ -61,7 +61,7 @@ ideas = {
 			allowed = { always = no }
 			modifier = {
 				production_speed_buildings_factor = 0.05
-				consumer_goods_factor = -0.03
+				consumer_goods_expected_value = -0.03
 			}
 		}
 
@@ -70,7 +70,7 @@ ideas = {
 			allowed = { always = no }
 			modifier = {
 				production_speed_buildings_factor = -0.05
-				consumer_goods_factor = 0.05
+				consumer_goods_expected_value = 0.05
 			}
 		}
 
@@ -96,7 +96,7 @@ ideas = {
 			picture = generic_pp_unity
 			allowed = { always = no }
 			modifier = {
-				consumer_goods_factor = -0.05
+				consumer_goods_expected_value = -0.05
 				stability_factor = 0.03
 			}
 		}
@@ -105,7 +105,7 @@ ideas = {
 			picture = generic_pp_unity
 			allowed = { always = no }
 			modifier = {
-				consumer_goods_factor = 0.05
+				consumer_goods_expected_value = 0.05
 				stability_factor = -0.05
 			}
 		}
@@ -122,7 +122,7 @@ ideas = {
 			picture = generic_pp_unity
 			allowed = { always = no }
 			modifier = {
-				consumer_goods_factor = 0.05
+				consumer_goods_expected_value = 0.05
 			}
 		}
 
@@ -381,7 +381,7 @@ ideas = {
             picture = generic_pp_unity
             allowed = { always = no }
             modifier = {
-                consumer_goods_factor = 0.15
+                consumer_goods_expected_value = 0.15
                 stability_factor = -0.10
             }
         }
@@ -419,7 +419,7 @@ ideas = {
             modifier = {
                 army_infantry_attack_factor = -0.12
                 army_artillery_attack_factor = -0.12
-                consumer_goods_factor = 0.10
+                consumer_goods_expected_value = 0.10
             }
         }
 
@@ -454,7 +454,7 @@ ideas = {
             picture = generic_pp_unity
             allowed = { always = no }
             modifier = {
-                consumer_goods_factor = 0.05
+                consumer_goods_expected_value = 0.05
                 production_speed_buildings_factor = -0.03
             }
         }
@@ -508,7 +508,7 @@ ideas = {
             picture = generic_pp_unity
             allowed = { always = no }
             modifier = {
-                consumer_goods_factor = 0.04
+                consumer_goods_expected_value = 0.04
             }
         }
 

@@ -46,10 +46,10 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_develop_saf_shine"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_saf_shine.dds"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_saf_shine.dds"
+			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -62,7 +62,7 @@ SpriteTypes = {
 		}
 
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_saf_shine.dds"
+			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -1422,10 +1422,10 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_expand_the_secret_intelligence_service_focus_shine"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_expand_the_secret_intelligence_service_focus.dds"
+		texturefile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_expand_the_secret_intelligence_service_focus.dds"
+			animationmaskfile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -1438,7 +1438,7 @@ SpriteTypes = {
 		}
 
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_expand_the_secret_intelligence_service_focus.dds"
+			animationmaskfile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -1806,10 +1806,10 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_uk_canada_focus_shine"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_uk_canada_focus.dds"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_canada.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_uk_canada_focus.dds"
+			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_canada.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -1822,7 +1822,7 @@ SpriteTypes = {
 		}
 
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_uk_canada_focus.dds"
+			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_canada.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -1838,10 +1838,10 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_uk_south_africa_focus_shine"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_uk_south_africa_focus.dds"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_uk_south_africa_focus.dds"
+			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -1854,7 +1854,7 @@ SpriteTypes = {
 		}
 
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_uk_canada_focus.dds"
+			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -2190,10 +2190,10 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_UK_secret_focus_shine"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_UK_secret_focus.dds"
+		texturefile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_UK_secret_focus.dds"
+			animationmaskfile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)
@@ -2206,7 +2206,7 @@ SpriteTypes = {
 		}
 
 		animation = {
-			animationmaskfile = "gfx/interface/goals/ENG/focus_ENG_UK_secret_focus.dds"
+			animationmaskfile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 			animationtexturefile = "gfx/interface/goals/shine_overlay.dds" 	# <- the animated file
 			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
 			animationlooping = no			# yes or no ;)

@@ -227,7 +227,7 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_expand_the_secret_intelligence_service_focus"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_expand_the_secret_intelligence_service_focus.dds"
+		texturefile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 	}
 
 	SpriteType = {
@@ -287,17 +287,12 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_uk_canada_focus"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_uk_canada_focus.dds"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_canada.dds"
 	}
 
 	SpriteType = {
 		name = "GFX_focus_ENG_uk_south_africa_focus"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_uk_south_africa_focus.dds"
-	}
-
-	SpriteType = {
-		name = "GFX_focus_ENG_uk_south_africa_focus"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_uk_south_africa_focus.dds"
+		texturefile = "gfx/interface/goals/ENG/focus_ENG_develop_saf.dds"
 	}
 
 	SpriteType = {
@@ -352,17 +347,7 @@ SpriteTypes = {
 
 	SpriteType = {
 		name = "GFX_focus_ENG_UK_secret_focus"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_UK_secret_focus.dds"
-	}
-
-	SpriteType = {
-		name = "GFX_focus_ENG_UK_secret_focus"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_UK_secret_focus.dds"
-	}
-
-	SpriteType = {
-		name = "GFX_focus_ENG_UK_secret_focus"
-		texturefile = "gfx/interface/goals/ENG/focus_ENG_UK_secret_focus.dds"
+		texturefile = "gfx/interface/goals/focus_generic_secret_service_agency.dds"
 	}
 
 	### typing to remember something

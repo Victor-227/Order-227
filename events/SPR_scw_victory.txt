@@ -1,0 +1,31 @@
+add_namespace = SPR_scw_victory
+
+# Nationalist Spain victory in the Spanish Civil War
+country_event = {
+	id = SPR_scw_victory.1
+	title = SPR_scw_victory.1.t
+	desc = SPR_scw_victory.1.desc
+	picture = GFX_report_event_spain_civil_war_soldiers
+
+	fire_only_once = yes
+
+	trigger = {
+		original_tag = SPR
+		has_country_flag = SPR_nationalist_spain_flag
+		has_global_flag = nationalist_victory
+		NOT = { has_country_flag = SPR_scw_victory_reward_granted }
+	}
+
+	mean_time_to_happen = {
+		days = 1
+	}
+
+	immediate = {
+		set_country_flag = SPR_scw_victory_reward_granted
+	}
+
+	option = {
+		name = SPR_scw_victory.1.a
+		add_research_slot = 1
+	}
+}

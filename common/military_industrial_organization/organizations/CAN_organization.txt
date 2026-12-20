@@ -232,18 +232,50 @@ CAN_tankograd_organization = {
 		}
 	}
 
+	trait = {
+		token = generic_mio_trait_crew_survival_layout
+		name = generic_mio_trait_crew_survival_layout
+		icon = GFX_generic_mio_trait_icon_defense
+
+		position = { x=1 y=0 }
+		relative_position_id = generic_mio_trait_spaced_armor
+
+		all_parents = { generic_mio_trait_armor_steel_working }
+
+		mutually_exclusive = { generic_mio_trait_spaced_armor generic_mio_trait_spaced_armor1 generic_mio_trait_spaced_armor2 generic_mio_trait_sloped_side_armor }
+
+		equipment_bonus = {
+			defense = 0.05
+		}
+	}
+
+	trait = {
+		token = generic_mio_trait_sloped_side_armor
+		name = generic_mio_trait_sloped_side_armor
+		icon = GFX_generic_mio_trait_icon_breakthrough
+
+		position = { x=2 y=0 }
+		relative_position_id = generic_mio_trait_spaced_armor
+
+		all_parents = { generic_mio_trait_armor_steel_working }
+
+		mutually_exclusive = { generic_mio_trait_spaced_armor generic_mio_trait_spaced_armor1 generic_mio_trait_spaced_armor2 generic_mio_trait_crew_survival_layout }
+
+		equipment_bonus = {
+			breakthrough = 0.05
+		}
+	}
+
 	
 	trait = {
 		token = generic_mio_trait_spaced_armor1
 		name = generic_mio_trait_spaced_armor
 		icon = GFX_generic_mio_trait_icon_armor_value
-		mutually_exclusive = { generic_mio_trait_spaced_armor2 }
+		mutually_exclusive = { generic_mio_trait_spaced_armor2 generic_mio_trait_crew_survival_layout generic_mio_trait_sloped_side_armor }
 
 		position = { x=4 y=4 }
 
 		all_parents = { generic_mio_trait_spaced_armor }
-
-		mutually_exclusive = { generic_mio_trait_crew_survival_layout generic_mio_trait_sloped_side_armor }
 		
 		equipment_bonus = {
 			armor_value = 0.05
@@ -255,14 +287,11 @@ CAN_tankograd_organization = {
 		token = generic_mio_trait_spaced_armor2
 		name = generic_mio_trait_spaced_armor
 		icon = GFX_generic_mio_trait_icon_armor_value
-				mutually_exclusive = { generic_mio_trait_spaced_armor1 }
-
+		mutually_exclusive = { generic_mio_trait_spaced_armor1 generic_mio_trait_crew_survival_layout generic_mio_trait_sloped_side_armor }
 
 		position = { x=6 y=4 }
 
 		all_parents = { generic_mio_trait_spaced_armor }
-
-		mutually_exclusive = { generic_mio_trait_crew_survival_layout generic_mio_trait_sloped_side_armor }
 		
 		equipment_bonus = {
 			armor_value = 0.05
@@ -338,9 +367,6 @@ CAN_fairchild_aircraft_ltd_organization = {
 		original_TAG = CAN
 		has_dlc = "Together for Victory"
 	}
-	available = {
-		owner = { has_completed_focus = CAN_fund_fairchilds_development }
-	}
 }
 
 CAN_handley_page_organization = {
@@ -350,9 +376,6 @@ CAN_handley_page_organization = {
 	allowed = {
 		original_TAG = CAN
 		has_dlc = "Together for Victory"
-	}
-	available = {
-		owner = { has_completed_focus = CAN_cookie_carriers }
 	}
 }
 
@@ -396,16 +419,6 @@ CAN_truck_organization = {
 	allowed = {
 		original_TAG = CAN
 	}
-		equipment_type = {
-		motorized_equipment
-		mechanized_equipment
-		motorized_rocket_equipment
-	}
-	
-	research_categories = {
-		mio_cat_tech_all_motorized_mechanized
-	}
-
 		equipment_type = {
 		motorized_equipment
 		mechanized_equipment
@@ -784,7 +797,7 @@ CAN_truck_organization = {
 ######################
 
 
-generic_armored_car_organization = {
+CAN_armored_car_archetype = {
 	icon = GFX_idea_generic_tank_manufacturer_1
 
 	allowed = {
@@ -1003,8 +1016,8 @@ CAN_Defense_Industry_Limited = {
 		original_TAG = CAN
 	}
 
-		available= {
-		has_completed_focus = CAN_new_deal_2
+	available= {
+		owner = { has_completed_focus = CAN_new_deal_2 }
 	}
 
 	visible = {
@@ -1228,25 +1241,13 @@ generic_mio_trait_private_scientists_program
 		}
 		on_complete = {
 			FROM = {
-		swap_ideas = { remove_idea = CAN_DIL_Industrial add_idea = CAN_DIL_Industrial_1
-			}
-        682 = {
-						add_resource = {
-					type = steel
-					amount = 24
+				swap_ideas = {
+					remove_idea = CAN_DIL_Industrial
+					add_idea = CAN_DIL_Industrial_1
 				}
-
-				add_resource = {
-					type = chromium
-					amount = 12
-
-	add_resource = {
-			type = tungsten
-			amount = 8
-				}
-				}
-		}
-
+				add_resource = { type = steel amount = 24 state = 682 }
+				add_resource = { type = chromium amount = 12 state = 682 }
+				add_resource = { type = tungsten amount = 8 state = 682 }
 			}
 		}
 	}
@@ -1318,7 +1319,7 @@ generic_mio_trait_private_scientists_program
 		relative_position_id = Industrial_father
 		
 		all_parents = { DIL_MUTUAL }
-        mutually_exclusive = DIL_MUTUAL2
+        mutually_exclusive = { DIL_MUTUAL2 }
 		organization_modifier = {
 		
 		}
