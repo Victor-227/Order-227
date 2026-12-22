@@ -1,12 +1,14 @@
 ﻿l_english:
 
- HUN_status: "Ver0.7.5"
- HUN_status_desc: "Patch Notes: Fixed a focus"
+ HUN_status: "Ver0.7.6"
+ HUN_status_desc: "Patch Notes: Nerfed economy a little, updated Gyor Plan and Reintegrate Old Territories decisions, made so you don't just full annex a player SLO"
 
  HUN_the_regent_supreme: "The Regent Supreme"
  HUN_the_regent_supreme_desc: "W.I.P."
 
  HUN_parties_of_hungarian_life_and_renewal: "Parties of Hungarian Life and Renewal"
+
+ HUN_agrarian_reform: "Agrarian Reform"
 
  HUN_first_vienna_award: "The First Vienna Award"
  HUN_first_vienna_award_desc: "WIP"
@@ -58,6 +60,8 @@
  HUN_marine_experiments_desc: "WIP"
 
  wuw_HUN_the_szekel_command_division_tt: "Gain two §YMountaineer§! divisions"
+
+ HUN_light_infantry_divisions_doctrine_unit_tt: "Gain a veteran §YInfantry§! division"
 
  HUN_air_infantry_coordination: "Air-Infantry Coordination"
  HUN_air_infantry_coordination_desc: "WIP"

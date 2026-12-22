@@ -2574,7 +2574,7 @@ characters = {
 				}
 
 				traits = {
-					captain_of_industry 
+					financial_specialist
 				}
 
 			}
