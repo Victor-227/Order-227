@@ -1554,7 +1554,15 @@ focus_tree = {
 		search_filters = { FOCUS_FILTER_WAR_SUPPORT FOCUS_FILTER_MANPOWER }
 
 		completion_reward = {
-			add_ideas = war_economy
+			if = {
+				limit = {
+					has_idea = war_economy
+				}
+				add_political_power = 200
+			}
+			else = {
+				add_ideas = war_economy
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_ideas = HUN_arrow_cross_idea
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -2984,21 +2992,25 @@ focus_tree = {
 				}
 			}
 
-			random_state = {
+			974 = {
 				limit = {
 					is_owned_and_controlled_by = ROOT
 					is_core_of = ROOT
 					free_building_slots = {
 						building = synthetic_refinery
-						size > 2
+						size > 1
 						include_locked = yes
 					}
 				}
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 1
 				add_building_construction = {
 					type = synthetic_refinery
-					level = 2
+					level = 1
 					instant_build = yes
+				}
+				add_resource = {
+					type = rubber
+					amount = 6
 				}
 			}
 
@@ -3366,10 +3378,10 @@ focus_tree = {
 	focus = {
 		id = wuw_HUN_promote_increased_urbanization
 		icon = GFX_focus_generic_low_cost_housing
-		prerequisite = { focus = wuw_HUN_magyar_allamvasutak focus = wuw_HUN_reintigrate_the_imperial_railroads }
-		x = 1
+		prerequisite = { focus = wuw_HUN_announce_the_gyor_program }
+		x = 0
 		y = 1
-		relative_position_id = wuw_HUN_magyar_allamvasutak
+		relative_position_id = wuw_HUN_announce_the_gyor_program
 
 		search_filters = { FOCUS_FILTER_MANPOWER FOCUS_FILTER_INDUSTRY }
 
@@ -3400,13 +3412,13 @@ focus_tree = {
 					43 = {
 						free_building_slots = {
 							building = industrial_complex
-							size > 1
+							size > 2
 							include_locked = yes
 						}
 					}
 				}
 				43 = {
-					add_extra_state_shared_building_slots = 2
+					add_extra_state_shared_building_slots = 4
 					add_building_construction = {
 						type = industrial_complex
 						level = 2
@@ -3508,7 +3520,7 @@ focus_tree = {
 	focus = {
 		id = wuw_HUN_devalue_the_pengo
 		icon = GFX_focus_HUN_devalue_the_pengo
-		prerequisite = { focus = wuw_HUN_expand_the_ganz_muvek focus = wuw_HUN_promote_increased_urbanization focus = wuw_HUN_manred_weiss_steel_and_metal_works }
+		prerequisite = { focus = wuw_HUN_expand_the_ganz_muvek focus = wuw_HUN_expand_the_hungarian_academy_of_sciences focus = wuw_HUN_manred_weiss_steel_and_metal_works }
 		x = -1
 		y = 2
 		relative_position_id = wuw_HUN_reintigrate_the_imperial_railroads
@@ -4698,10 +4710,10 @@ focus_tree = {
 	focus = {
 		id = wuw_HUN_expand_the_hungarian_academy_of_sciences
 		icon = GFX_focus_generic_improve_the_administration
-		prerequisite = { focus = wuw_HUN_announce_the_gyor_program }
-		x = 0
+		prerequisite = { focus = wuw_HUN_magyar_allamvasutak focus = wuw_HUN_reintigrate_the_imperial_railroads }
+		x = 1
 		y = 1
-		relative_position_id = wuw_HUN_announce_the_gyor_program
+		relative_position_id = wuw_HUN_magyar_allamvasutak
 
 		search_filters = { FOCUS_FILTER_RESEARCH }
 
@@ -5064,10 +5076,10 @@ focus_tree = {
 	focus = {
 		id = wuw_HUN_budapest_university_of_technology_and_economics
 		icon = GFX_focus_research
-		prerequisite = { focus = wuw_HUN_expand_the_hungarian_academy_of_sciences }
+		prerequisite = { focus = wuw_HUN_promote_increased_urbanization }
 		x = 0
 		y = 1
-		relative_position_id = wuw_HUN_expand_the_hungarian_academy_of_sciences
+		relative_position_id = wuw_HUN_promote_increased_urbanization
 
 		search_filters = { FOCUS_FILTER_RESEARCH }
 

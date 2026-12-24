@@ -1,0 +1,10 @@
+on_actions = {
+    on_startup = {
+        SIA = {
+            give_resource_rights = {
+                reciever = GER
+                state = 724 #Southern Siam
+            }
+        }
+    }
+}

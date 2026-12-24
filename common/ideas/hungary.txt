@@ -1329,10 +1329,10 @@ ideas = {
 			picture = HUN_arrow_cross_idea
 
 			modifier = {
-				war_support_factor = 0.05
-				justify_war_goal_time = -0.4
+				war_support_factor = 0.10
 				mobilization_speed = 0.1
 				training_time_factor = -0.1
+				industrial_capacity_factory = 0.025
 			}
 		}
 

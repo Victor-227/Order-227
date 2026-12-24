@@ -245,6 +245,19 @@ From;To;Type;Through;start_x;start_y;stop_x;stop_y;adjacency_rule_name;Comment
 10094;13228;impassable;-1;-1;-1;-1;-1;;Gibraltar
 10094;4135;impassable;-1;-1;-1;-1;-1;;Gibraltar
 7153;4135;impassable;-1;-1;-1;-1;-1;;Gibraltar
+10113;1194;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+10113;10013;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+12087;10013;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+4199;10013;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+4199;4097;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+7215;4097;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+12100;4097;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+12100;1111;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+12100;989;impassable;-1;-1;-1;-1;-1;;Spanish Africa
+8244;5036;impassable;-1;-1;-1;-1;-1;;Equatorial Guinea
+8244;2080;impassable;-1;-1;-1;-1;-1;;Equatorial Guinea
+8244;10948;impassable;-1;-1;-1;-1;-1;;Equatorial Guinea
+8244;5139;impassable;-1;-1;-1;-1;-1;;Equatorial Guinea
 -1;-1;;-1;-1;-1;-1;-1;-1
 #Start province ID;End province ID;Adjacency type;Through province ID;Starting X position;Starting Y position;Ending X position;Ending Y position;Adjacency rule;Comment
 
