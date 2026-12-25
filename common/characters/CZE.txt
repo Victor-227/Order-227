@@ -1,0 +1,2017 @@
+﻿characters = {
+	
+	### COUNTRY LEADERS ###
+
+	CZE_milan_hodza = {
+		name = CZE_milan_hodza
+		portraits={
+			civilian={
+				large=GFX_portrait_CZE_milan_hodza
+				small=GFX_portrait_CZE_milan_hodza_small
+			}
+		}
+		country_leader={
+			ideology=conservatism
+			expire="1965.1.1.1"
+			id=-1
+			traits = {
+				CZE_disoriented_minister_of_foreign_affairs agrarian_old_guard
+			}
+		}
+	}
+
+	### POLITCAL ADVISORS ### 
+
+	## Advisors Needing High Visibility on Startdate Are Put First ##
+
+	##Shared Advisors With No Restrictions##
+	CZE_bohumil_lausman = {
+		name=CZE_bohumil_lausman
+		portraits={
+			army={
+				small=GFX_idea_CZE_bohumil_lausman
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_bohumil_lausman
+			allowed  = {
+				original_tag  = CZE
+			}
+			cost = 150
+			traits = {
+				captain_of_industry
+			}
+		}
+	}
+
+	CZE_alois_tucny = {
+		name=CZE_alois_tucny
+		portraits={
+			army={
+				small=GFX_portrait_CZE_alois_tucny_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_alois_tucny
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			cost = 150
+			traits = {
+				CZE_minister_of_posts_and_telegraphs
+			}
+			research_bonus = {
+				electronics = 0.05
+			}
+		}
+	}
+
+	CZE_rudolf_bechyne = {
+		name=CZE_rudolf_bechyne
+		portraits={
+			army={
+				small=GFX_portrait_CZE_rudolf_bechyne_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_rudolf_bechyne
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				CZE_minister_of_railways
+			}
+			research_bonus = {
+				train_tech = 0.25
+			}
+		}
+	}
+
+	##Advisors Available On Start Date That Have Possible Restrictions##
+
+	CZE_milada_horakova = {
+		name = CZE_milada_horakova
+		gender = female
+		portraits={
+			army={
+				small=GFX_idea_CZE_milada_horakova
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_milada_horakova
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			cost = 75
+			traits = {
+				womens_rights_activist
+			}
+		}
+	}
+
+	CZE_stefan_osusky={
+		instance = {
+			allowed = {
+				has_dlc = "Peace For Our Time"
+			}
+			name=CZE_stefan_osusky
+			portraits={
+				army={
+					small="GFX_idea_CZE_stefan_osusky"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = CZE_stefan_osusky
+				allowed  = {
+					original_tag  = CZE
+				}
+				available = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				cost = 75
+				traits = {
+					democratic_crusader
+				}
+				ai_will_do = {
+					factor = 0.000
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Peace For Our Time"
+				}
+			}
+			name=CZE_stefan_osusky
+			portraits={
+				army={
+					small="GFX_idea_CZE_stefan_osusky"
+				}
+			}
+			advisor={
+				slot = political_advisor
+				idea_token = CZE_stefan_osusky
+				allowed  = {
+					original_tag  = CZE
+				}
+				available  = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				traits  = {
+					democratic_reformer 
+				}
+				ai_will_do = {
+					factor = 0.000
+				}
+			}
+		}
+	}
+
+	CZE_hugo_vavrecka = {
+		name=CZE_hugo_vavrecka
+		portraits={
+			army={
+				small="GFX_idea_CZE_hugo_vavrecka"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_hugo_vavrecka
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			cost = 75
+			traits = {
+				economist
+			}
+		}
+	}
+
+	CZE_jan_antonin_bata = {
+		name=CZE_jan_antonin_bata
+		portraits={
+			army={
+				small="GFX_idea_CZE_jan_antonin_bata"
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_jan_antonin_bata
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			research_bonus = {
+				support_tech = 0.05
+				#motorized_equipment = 0.10
+			}
+			cost = 150
+			traits = {
+				CZE_corporate_emperor
+			}
+		}
+	}
+
+	CZE_dominik_cipera = {
+		name=CZE_dominik_cipera
+		portraits={
+			army={
+				small=GFX_idea_CZE_dominik_cipera
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_dominik_cipera
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			cost = 150
+			traits = {
+				CZE_corporatist_lackey
+			}
+		}
+	}
+
+	##Shared Advisors With Startdate Restrictions##
+
+	CZE_ferdinand_peroutka = {
+		name = CZE_ferdinand_peroutka
+		portraits={
+			army={
+				small=GFX_idea_CZE_ferdinand_peroutka
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_ferdinand_peroutka
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				liberal_journalist
+			}
+			ai_will_do = {
+				factor = 0.000
+			}
+		}
+	}
+
+	CZE_josef_kalfus = {
+		name=CZE_josef_kalfus
+		portraits={
+			army={
+				small=GFX_portrait_CZE_josef_kalfus_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_josef_kalfus
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = { 
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				CZE_minister_of_finance
+			}
+		}
+	}
+
+	CZE_jan_dostalek = {
+		name = CZE_jan_dostalek
+		portraits={
+			army={
+				small=GFX_idea_CZE_jan_dostalek
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_jan_dostalek
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			cost = 150
+			traits = {
+				CZE_minister_of_public_works
+			}
+			research_bonus = {
+				construction_tech = 0.10
+			}
+		}
+	}
+
+	CZE_emil_franke = {
+		name = CZE_emil_franke
+		portraits={
+			army={
+				small=GFX_idea_CZE_emil_franke
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_emil_franke
+			allowed  = {
+				original_tag  = CZE
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				AUS_minister_of_education 
+			}
+		}
+	}
+
+	CZE_jan_sramek = {
+		name=CZE_jan_sramek
+		portraits={
+			army={
+				small=GFX_portrait_CZE_jan_sramek_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_jan_sramek
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				CZE_leader_of_the_csl
+			}
+		}
+	}
+
+	CZE_stanislav_bukovsky = {
+		name=CZE_stanislav_bukovsky
+		portraits={
+			army={
+				small=GFX_portrait_CZE_stanislav_bukovsky_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_stanislav_bukovsky
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				CZE_sokol_administrator
+			}
+		}
+	}
+
+	CZE_josef_cerny = {
+		name=CZE_josef_cerny
+		portraits={
+			army={
+				small=GFX_portrait_CZE_josef_cerny_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_josef_cerny
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				minister_of_the_interior_abate 
+			}
+			research_bonus = {
+				excavation_tech = 0.10
+			}
+		}
+	}
+
+	CZE_rudolf_mlcoch = {
+		name=CZE_rudolf_mlcoch
+		portraits={
+			army={
+				small=GFX_portrait_CZE_rudolf_mlcoch_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_rudolf_mlcoch
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			research_bonus = {
+				industry = 0.05
+			}
+			traits = {
+				CZE_minister_of_industry_and_trade
+			}
+		}
+	}
+
+	#Give in to Benes Faction#
+	CZE_ludwig_czech = {
+		name=CZE_ludwig_czech
+		portraits={
+			army={
+				small=GFX_portrait_CZE_ludwig_czech_small
+			}
+		}
+		advisor = {
+			slot = political_advisor
+			idea_token = CZE_ludwig_czech
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			research_bonus = {
+				hospital_tech = 0.25
+			}
+			traits = {
+				CZE_minister_of_public_health
+				CZE_benes_lackey
+			}
+		}
+	}
+
+	CZE_karel_englis = {
+		instance = {
+			allowed = {
+				has_dlc = "Peace For Our Time"
+			}
+			name=CZE_karel_englis
+			portraits={
+				army={
+					small=GFX_idea_CZE_karel_englis
+				}
+			}
+			advisor = {
+				slot = political_advisor
+				idea_token = CZE_karel_englis
+				allowed  = {
+					original_tag  = CZE
+				}
+				available = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				traits = {
+					financial_expert
+				}
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Peace For Our Time"
+				}
+			}
+			name=CZE_karel_englis
+			portraits={
+				army={
+					small="GFX_idea_generic_political_advisor_europe_4"
+				}
+			}
+			advisor = {
+				slot = political_advisor
+				idea_token = CZE_karel_englis
+				allowed  = {
+					original_tag  = CZE
+				}
+				available = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				traits = {
+					financial_expert
+				}
+			}
+		}
+	}
+
+	#Negotiations with the Autonomous Bloc#
+	CZE_augustin_voloshyn = {
+		name = RUT_augustin_voloshyn
+		portraits = {
+			civilian = {
+				large = GFX_portrait_RUT_augustin_voloshyn
+				small = GFX_portrait_RUT_augustin_voloshyn_small
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = CZE_augustin_voloshyn
+			allowed  = {
+				original_tag  = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits  = {
+				CZE_prime_minister_of_carpathian_ukraine
+			}
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+
+	#Petition the Nobles#
+	CZE_jan_ruckl = {
+		name = CZE_jan_ruckl
+		portraits={
+			army={
+				small=GFX_portrait_CZE_jan_ruckl_small
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = CZE_jan_ruckl
+			allowed  = {
+				original_tag  = CZE
+			}
+			#cost = 75
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				#has_completed_focus = CZE_align_catholic_parties
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits  = {
+				right_industrialist economist
+			}
+		}
+	}
+
+	#Other Advisors#
+
+	###GENERALS##
+
+	CZE_jan_syrovy = {
+		name=CZE_jan_syrovy
+		portraits={
+			army={
+				large=GFX_portrait_CZE_jan_syrovy
+				small=GFX_portrait_CZE_jan_syrovy_small
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = CZE_jan_syrovy
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_chief_morale_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 0
+			}
+		}
+	}
+
+	CZE_emanuel_moravec = {
+		name=CZE_emanuel_moravec
+		portraits={
+			army={
+				large=GFX_portrait_CZE_emanuel_moravec
+				small=GFX_portrait_CZE_emanuel_moravec_small
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = CZE_emanuel_moravec
+			ledger = army
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				has_dlc = "Peace For Our Time"
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				well_renowned_military_theorist
+			}
+		}	
+	}
+
+
+	### THEORISTS ###
+
+	CZE_karel_vaclav_petrik={
+		name="Karel Václav Petrík"
+		portraits={
+			army={
+				small="GFX_idea_CZE_karel_vaclav_petrik"
+			}
+		}
+		advisor={
+			cost = 100
+			slot = theorist
+			idea_token = CZE_karel_vaclav_petrik
+			ledger = army
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			
+			traits = {
+				military_theorist
+			}
+		}		
+	}
+
+
+	### ARMY CHIEFS ###
+
+	CZE_ludvik_krejci = {
+		instance = {
+			allowed = {
+				has_dlc = "Peace For Our Time"
+			}
+			name=CZE_ludvik_krejci
+			portraits={
+				army={
+					small="GFX_idea_CZE_ludvik_krejci"
+				}
+			}
+			advisor={
+				slot = high_command
+				idea_token = CZE_ludvik_krejci
+				ledger = army
+				allowed = {
+					original_tag = CZE
+				}
+				available = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				traits = {
+					army_infantry_3
+				}
+				cost = 200
+			}
+		}
+		instance = {
+			allowed = {
+				NOT = {
+					has_dlc = "Peace For Our Time"
+				}
+			}
+			name=CZE_ludvik_krejci
+			portraits={
+				army={
+					small="GFX_idea_CZE_ludvik_krejci"
+				}
+			}
+			advisor={
+				slot = army_chief
+				idea_token = CZE_ludvik_krejci
+				allowed = {
+					original_tag = CZE
+				}
+				available = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				visible = {
+					NOT = {
+						has_country_flag = CZE_is_slovakia
+					}
+				}
+				traits = {
+					army_chief_defensive_2
+				}
+				cost = 100
+				ai_will_do = {
+					factor = 1.000
+				}
+			}
+		}
+	}
+
+	CZE_ludvik_svoboda={
+		name=CZE_ludvik_svoboda
+		portraits={
+			army={
+				small="GFX_idea_CZE_ludvik_svoboda"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = CZE_ludvik_svoboda
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_chief_morale_3
+			}
+			cost = 200
+			ai_will_do = {
+				factor = 1.000
+			}
+		}		
+	}
+
+	CZE_louis_eugene_faucher={
+		name=CZE_louis_eugene_faucher
+		portraits={
+			army={
+				small="GFX_portrait_FRA_louis_eugene_faucher_small"
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = CZE_louis_eugene_faucher
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				has_completed_focus = CZE_continue_armed_force_reform
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				original_tag = CZE
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_chief_reform_2		
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	CZE_melichar_frantisek={
+		name=CZE_melichar_frantisek
+		portraits={
+			army={
+				large=GFX_portrait_CZE_melichar_frantisek
+				small=GFX_portrait_CZE_melichar_frantisek_small
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = CZE_melichar_frantisek
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				has_completed_focus = CZE_continue_armed_force_reform
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_chief_drill_2
+			}
+			cost = 100
+		}
+	}
+
+	CZE_mikulas_dolezal = {
+		name=CZE_mikulas_dolezal
+		portraits={
+			army={
+				small=GFX_idea_CZE_mikulas_dolezal
+			}
+		}
+		advisor={
+			slot = army_chief
+			idea_token = CZE_mikulas_dolezal
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_chief_defensive_2
+			}
+			cost = 100
+		}
+	}
+
+	### MILITARY HIGH COMMAND ###
+
+	CZE_antonin_pavlik = {
+		name=CZE_antonin_pavlik
+		portraits={
+			army={
+				small=GFX_portrait_CZE_antonin_pavlik_small
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = CZE_antonin_pavlik
+			ledger = army
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_armored_2
+			}
+			cost = 100
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+	}
+
+	CZE_vladimir_prikryl = {
+		name=CZE_vladimir_prikryl
+		portraits={
+			army={
+				small=GFX_portrait_CZE_vladimir_prikryl_small
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = CZE_vladimir_prikryl
+			ledger = army
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_artillery_2
+			}
+			cost = 100
+		}
+	}
+
+	CZE_sergej_ingr = {
+		name=CZE_sergej_ingr
+		portraits={
+			army={
+				small="GFX_portrait_CZE_sergej_ingr_small"
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = CZE_sergej_ingr
+			ledger = army
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				army_concealment_1
+			}
+			cost = 50
+		}
+	}
+
+	CZE_radola_gajda = {
+		name=CZE_radola_gajda
+		portraits={
+			army={
+				large=GFX_portrait_CZE_radola_gajda
+				small=GFX_portrait_CZE_radola_gajda_military_small
+			}
+			civilian = {
+				small=GFX_portrait_CZE_radola_gajda_civilian_small
+			}			
+		}
+		country_leader={
+			ideology=fascism_ideology
+			expire="1965.1.1.1"
+			id=-1
+			traits = {
+				anti_communist
+				JAP_militarist
+			}
+		}
+	}
+
+	### SCIENTISTS ###
+
+	CZE_alexej_surin = {
+		name = CZE_alexej_surin
+		portraits = {
+			army = {
+				large = GFX_portrait_CZE_alexej_surin
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_armored_specialist scientist_trait_gifted_engineer }
+			skills = {
+				specialization_land = 3
+			}
+		}
+	}
+
+	CZE_antonin_husnik = {
+		name = CZE_antonin_husnik
+		portraits = {
+			army = {
+				large = GFX_portrait_CZE_antonin_husnik
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_aircraft_specialist }
+			skills = {
+				specialization_air = 2
+			}
+		}
+	}
+
+	CZE_georg_placzek = {
+		name = CZE_georg_placzek
+		portraits = {
+			army = {
+				large = GFX_portrait_CZE_georg_placzek
+			}
+		}
+
+		scientist = {
+			traits = { scientist_trait_nuclear_warfare_expert scientist_trait_fast_learner }
+			skills = {
+				specialization_nuclear = 2
+			}
+		}
+	}
+########################################
+
+
+##################################
+##########################
+############
+#
+#
+#
+#
+# SLOVAK CHARACTERS
+#
+#
+#
+#
+###############
+
+	### COUNTRY LEADERS ###	
+
+	SLO_jozef_tiso = {
+		name = SLO_jozef_tiso
+		portraits = {
+			civilian = {
+				large = GFX_portrait_Jozef_Tiso
+				small="GFX_idea_CZE_jozef_tiso"
+			}
+		}
+		country_leader = {
+			ideology = fascism_ideology
+			expire = "1965.1.1"
+			id = -1
+			traits  = {
+				SLO_vodca_trait 
+			}
+		}
+		country_leader = {
+			ideology = despotism
+			expire = "1965.1.1"
+			id = -1
+			traits  = {
+			}
+		}	
+	}
+
+	SLO_vojtech_tuka = { #Pfot/Mun Locked - Alt Fascist
+		name = CZE_vojtech_tuka
+		portraits = {
+			civilian = {
+				large = GFX_portrait_SLO_vojtech_tuka
+				small = GFX_portrait_SLO_vojtech_tuka_small
+			}
+		}
+		country_leader = {
+			ideology = gen_nazism
+			expire = "1965.1.1"
+			id = -1
+			traits  = {
+				SLO_head_of_the_radical_wing
+			}
+		}
+		advisor={
+			slot = political_advisor
+			idea_token = SLO_vojtech_tuka
+			allowed = {
+				original_tag = CZE
+				has_dlc = "Peace For Our Time"
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			ai_will_do = {
+				factor = 10
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits = {
+				SLO_head_of_the_radical_wing
+			}
+		}
+		field_marshal={
+			traits={ old_guard politically_connected harsh_leader militias_officer }
+			skill=1
+			attack_skill=1
+			defense_skill=1
+			planning_skill=1
+			logistics_skill=1
+			legacy_id=-1
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+		}
+	}
+
+	### POLITCAL ADVISORS ###
+
+	SLO_jaroslav_kratochvil={
+		advisor={
+			slot = political_advisor
+			idea_token = SLO_jaroslav_kratochvil
+			allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits  = {
+				war_industrialist 
+			}
+		}
+		name="Jaroslav Kratochvil"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_2"
+			}
+		}
+	}
+
+	SLO_frano_kral={
+		advisor={
+			slot = political_advisor
+			idea_token = SLO_frano_kral
+			allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits  = {
+				popular_figurehead 
+			}
+		}
+		name="Frano Kral"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_5"
+			}
+		}
+	}
+
+	SLO_stefan_tiso={
+		advisor={
+			slot = political_advisor
+			idea_token = SLO_stefan_tiso
+			allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits  = {
+				backroom_backstabber 
+			}
+		}
+		name="Stefan Tiso"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_3"
+			}
+		}
+	}
+
+	SLO_karol_sidor={
+		advisor={
+			slot = political_advisor
+			idea_token = SLO_karol_sidor
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits  = {
+				silent_workhorse 
+			}
+		}
+		name="Karol Sidor"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+	
+	
+	SLO_janko_jesensky={
+		advisor={
+			slot = political_advisor
+			idea_token = SLO_janko_jesensky
+			allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits  = {
+				compassionate_gentleman 
+			}
+		}
+		name="Janko Jesensky"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_6"
+			}
+		}
+	}
+
+	###GENERALS###
+
+	SLO_jozef_turanec={
+		instance = {
+			allowed = {
+				has_dlc = "Peace For Our Time"
+			}
+			name="Jozef Turanec"
+			portraits={
+				army={
+					large = GFX_portrait_SLO_jozef_turanec
+					small = GFX_portrait_SLO_jozef_turanec_small
+				}
+			}
+			corps_commander={
+				traits={ career_officer harsh_leader }
+				skill=3
+				attack_skill=3
+				defense_skill=3
+				planning_skill=2
+				logistics_skill=3
+				legacy_id=-1
+			}
+			advisor = {
+				slot = high_command
+				idea_token = SLO_jozef_turanec
+				ledger = army
+
+				allowed = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				traits = {
+					army_artillery_2
+				}
+
+				cost = 100
+
+				ai_will_do = {
+					factor = 1.000
+				}
+			}
+		}
+	}
+
+	SLO_stefan_jurech = { #Pfot/Mun Locked
+		name=SLO_stefan_jurech
+		portraits={
+			army={
+				large = GFX_portrait_SLO_stefan_jurech
+				small = GFX_portrait_SLO_stefan_jurech_small
+			}
+		}
+		field_marshal={
+			traits={ career_officer infantry_officer }
+			skill=2
+			attack_skill=1
+			defense_skill=1
+			planning_skill=3
+			logistics_skill=2
+			legacy_id=-1
+			visible = {
+			}
+		}
+		advisor={
+			slot = high_command
+			idea_token = SLO_stefan_jurech
+			ledger = army
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits = {
+				army_infantry_2
+			}
+			cost = 150
+		}
+	}
+
+	SLO_rudolf_viest={
+		advisor={
+			slot = army_chief
+			idea_token = SLO_rudolf_viest
+			allowed  = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				traits  = {
+					army_chief_offensive_2
+				}
+				cost = 100
+				ai_will_do  = {
+					factor  = 1.000
+				}
+		}
+		name="Rudolf Viest"
+		portraits={
+			army={
+				small="GFX_idea_CZE_rudolf_viest"
+				large=GFX_portrait_CZE_rudolf_viest #Should only show up for DLC contexts
+			}
+		}
+		corps_commander={
+			traits={ career_officer organizer }
+			skill=3
+			attack_skill=4
+			defense_skill=2
+			planning_skill=3
+			logistics_skill=1
+			legacy_id=-1
+			visible = {
+				has_dlc = "Peace For Our Time"
+				CZE = {
+					OR = {
+						exists = no
+						is_subject_of = ROOT
+					}
+				}
+				NOT = {
+					has_government = fascism
+				}
+			}
+		}
+	}
+
+	SLO_stefan_cani = {
+		name = "Štefan Čáni"
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+			traits = {
+				armor_officer
+			}
+		}
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_6"
+			}
+		}
+	}
+
+	SLO_rudolf_pilfousek = {
+		name = "Rudolf Pilfousek"
+		corps_commander = {
+			skill = 4
+			attack_skill = 4
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 2
+			traits = {
+				panzer_leader
+			}
+		}
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_5"
+			}
+		}
+	}
+
+	SLO_augustin_malar = {
+		name = "Augustín Malár"
+		corps_commander = {
+			skill = 3
+			attack_skill = 3
+			defense_skill = 1
+			planning_skill = 2
+			logistics_skill = 3
+			traits = {
+				panzer_leader combined_arms_expert
+			}
+		}
+		portraits={
+			army={
+				small="GFX_portrait_SLO_augustin_malar"
+			}
+		}
+	}
+
+	### THEORISTS ###
+
+	SLO_vojtech_daubner={
+		advisor={
+			slot = theorist
+			idea_token = SLO_vojtech_daubner
+			ledger = air 
+				allowed = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				traits = {
+					air_warfare_theorist 
+				}
+		}
+		name="Vojtech Daubner"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+
+	SLO_jozef_hora={
+		advisor={
+			slot = theorist
+			idea_token = SLO_jozef_hora
+			ledger = navy 
+				allowed = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				traits  = {
+					naval_theorist 
+				}
+		}
+		name="Jozef Hora"
+		portraits={
+			army={
+				small="GFX_idea_generic_political_advisor_europe_1"
+			}
+		}
+	}
+
+	SLO_emil_lendvay={
+		advisor={
+			slot = theorist
+			idea_token = SLO_emil_lendvay
+			ledger = army 
+				allowed = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				traits  = {
+					military_theorist 
+				}
+		}
+		name="Emil Lendvay"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_6"
+			}
+		}
+	}
+
+	### ARMY CHIEFS ###
+
+		SLO_gustav_malar={
+		advisor={
+		slot = army_chief
+		idea_token = SLO_gustav_malar
+		allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits  = {
+				army_chief_maneuver_2 
+			}
+			cost = 150
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+		name="Gustav Malar"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_3"
+			}
+		}
+	}
+
+	SLO_ferdinand_catlos={
+		advisor={
+			slot = army_chief
+			idea_token = SLO_ferdinand_catlos
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			cost = 100
+			traits  = {
+				army_chief_organizational_2 
+			}
+		}
+		field_marshal = {
+			skill = 4
+			attack_skill = 3
+			defense_skill = 2
+			planning_skill = 5
+			logistics_skill = 2
+			traits = {
+				politically_connected
+			}
+		}
+		name="Ferdinand Catlos"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+
+	### NAVY CHIEFS ###
+
+	SLO_jindrich_honzl={
+		name="Jindrich Honzl"
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_2"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = SLO_jindrich_honzl
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			traits  = {
+				navy_chief_maneuver_2 
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	SLO_julius_thorzo = {
+		name=SLO_julius_thorzo
+		portraits={
+			army={
+				small="GFX_idea_generic_navy_europe_3"
+			}
+		}
+		advisor={
+			slot = navy_chief
+			idea_token = SLO_julius_thorzo
+			allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			#cost = 150
+			traits  = {
+				navy_chief_reform_2 
+			}
+			ai_will_do  = {
+				factor  = 1.000
+			}
+		}
+	}
+
+	### AIR CHIEFS ###
+
+		SLO_frantisek_straka={
+		advisor={
+			slot = air_chief
+			idea_token = SLO_frantisek_straka
+			allowed  = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				cost = 150
+				traits  = {
+					air_chief_safety_2 
+				}
+				ai_will_do  = {
+					factor  = 1.000
+				}
+		}
+		name="Frantisek Straka"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+
+	SLO_anton_pulanick={
+		advisor={
+			slot = air_chief
+			idea_token = SLO_anton_pulanick
+			allowed  = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				traits  = {
+					air_chief_ground_support_2 
+				}
+				cost = 150
+				ai_will_do  = {
+					factor  = 1.000
+				}
+		}
+		name="Anton Pulanick"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_2"
+			}
+		}
+	}
+
+	### MILITARY HIGH COMMAND ###
+
+	SLO_jozef_snejdarek={
+		advisor={
+			slot = high_command
+			idea_token = SLO_jozef_snejdarek
+			ledger = army 
+			allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				if = {
+					limit = {
+						has_dlc = "Peace For Our Time"
+					}
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			cost = 100
+			traits  = {
+				army_entrenchment_2 
+			}
+		}
+		name=CZE_josef_shnejdarek
+		portraits={
+			army={
+				small=GFX_portrait_CZE_josef_shnejdarek_small
+			}
+		}
+	}
+
+	SLO_fritz_gejza={
+		advisor={
+			slot = high_command
+			idea_token = SLO_fritz_gejza
+			ledger = air 
+				allowed = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				cost = 100
+				traits = {
+					air_strategic_bombing_2 
+				}
+				ai_will_do  = {
+					factor  = 1.000
+				}
+		}
+		name="Fritz Gejza"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_3"
+			}
+		}
+	}
+
+	SLO_frantisek_sadek={
+		advisor={
+			slot = high_command
+			idea_token = SLO_frantisek_sadek
+			ledger = army 
+			allowed  = {
+				original_tag = CZE
+			}
+			available = {
+				has_country_flag = CZE_is_slovakia
+			}
+			visible = {
+				has_country_flag = CZE_is_slovakia
+			}
+			cost = 100
+			traits  = {
+				army_armored_2 
+			}
+			ai_will_do = {
+				factor = 1.000
+			}
+		}
+		name="Frantisek Sadek"
+		portraits={
+			army={
+				small="GFX_idea_generic_army_europe_2"
+			}
+		}
+	}
+
+	SLO_cyril_kuchta={
+		advisor={
+			slot = high_command
+			idea_token = SLO_cyril_kuchta
+			ledger  = air 
+				allowed  = {
+					original_tag = CZE
+				}
+				available = {
+					has_country_flag = CZE_is_slovakia
+				}
+				visible = {
+					has_country_flag = CZE_is_slovakia
+				}
+				cost = 150
+				traits  = {
+					air_bomber_interception_2 
+				}
+				ai_will_do  = {
+					factor  = 1.000
+				}
+		}
+		name="Cyril Kuchta"
+		portraits={
+			army={
+				small="GFX_idea_generic_air_europe_1"
+			}
+		}
+	}
+}

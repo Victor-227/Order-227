@@ -1,0 +1,217 @@
+scripted_gui = {
+
+	CZE_little_entente_ui = {
+		context_type = decision_category
+		window_name = "CZE_little_entente_ui_window"
+
+		visible = {
+			tag = CZE
+		}
+
+		effects = {
+			CZE_le_btn_cze_click = {
+				set_variable = { CZE_little_entente_selected = 1 }
+			}
+			CZE_le_badge_cze_click = {
+				set_variable = { CZE_little_entente_selected = 1 }
+			}
+
+			CZE_le_btn_yug_main_click = {
+				set_variable = { CZE_little_entente_selected = 2 }
+			}
+			CZE_le_btn_yug_south_click = {
+				set_variable = { CZE_little_entente_selected = 2 }
+			}
+			CZE_le_badge_yug_click = {
+				set_variable = { CZE_little_entente_selected = 2 }
+			}
+
+			CZE_le_btn_rom_click = {
+				set_variable = { CZE_little_entente_selected = 3 }
+			}
+			CZE_le_badge_rom_click = {
+				set_variable = { CZE_little_entente_selected = 3 }
+			}
+
+			CZE_le_btn_fra_click = {
+				set_variable = { CZE_little_entente_selected = 5 }
+			}
+			CZE_le_badge_fra_click = {
+				set_variable = { CZE_little_entente_selected = 5 }
+			}
+
+			CZE_le_btn_hun_click = {
+				set_variable = { CZE_little_entente_selected = 6 }
+			}
+			CZE_le_badge_hun_click = {
+				set_variable = { CZE_little_entente_selected = 6 }
+			}
+
+			CZE_le_btn_bul_click = {
+				set_variable = { CZE_little_entente_selected = 7 }
+			}
+			CZE_le_badge_bul_click = {
+				set_variable = { CZE_little_entente_selected = 7 }
+			}
+
+			CZE_le_btn_show_all_click = {
+				set_variable = { CZE_little_entente_selected = 4 }
+			}
+			CZE_le_btn_clear_click = {
+				set_variable = { CZE_little_entente_selected = 0 }
+			}
+		}
+
+		triggers = {
+			# Anschluss map update
+			CZE_le_map_anschluss_visible = {
+				NOT = { country_exists = AUS }
+				country_exists = GER
+				GER = {
+					OR = {
+						owns_state = 4
+						controls_state = 4
+					}
+				}
+			}
+
+			# France overlay states
+			CZE_le_map_fra_base_visible = {
+				country_exists = FRA
+				NOT = { has_war_with = FRA }
+				OR = {
+					NOT = { has_variable = CZE_little_entente_selected }
+					NOT = { check_variable = { var = CZE_little_entente_selected value = 5 compare = equals } }
+				}
+			}
+			CZE_le_map_fra_selected_visible = {
+				country_exists = FRA
+				NOT = { has_war_with = FRA }
+				has_variable = CZE_little_entente_selected
+				check_variable = { var = CZE_little_entente_selected value = 5 compare = equals }
+			}
+			CZE_le_map_fra_dimmed_visible = {
+				OR = {
+					NOT = { country_exists = FRA }
+					has_war_with = FRA
+				}
+			}
+
+			# Czechoslovakia overlay states
+			CZE_le_map_cze_base_visible = {
+				OR = {
+					NOT = { has_variable = CZE_little_entente_selected }
+					NOT = { check_variable = { var = CZE_little_entente_selected value = 1 compare = equals } }
+				}
+			}
+			CZE_le_map_cze_selected_visible = {
+				has_variable = CZE_little_entente_selected
+				check_variable = { var = CZE_little_entente_selected value = 1 compare = equals }
+			}
+
+			# Yugoslavia overlay states
+			CZE_le_map_yug_base_visible = {
+				country_exists = YUG
+				NOT = { has_war_with = YUG }
+				OR = {
+					NOT = { has_variable = CZE_little_entente_selected }
+					NOT = { check_variable = { var = CZE_little_entente_selected value = 2 compare = equals } }
+				}
+			}
+			CZE_le_map_yug_selected_visible = {
+				country_exists = YUG
+				NOT = { has_war_with = YUG }
+				has_variable = CZE_little_entente_selected
+				check_variable = { var = CZE_little_entente_selected value = 2 compare = equals }
+			}
+			CZE_le_map_yug_dimmed_visible = {
+				OR = {
+					NOT = { country_exists = YUG }
+					has_war_with = YUG
+				}
+			}
+
+			# Romania overlay states
+			CZE_le_map_rom_base_visible = {
+				country_exists = ROM
+				NOT = { has_war_with = ROM }
+				OR = {
+					NOT = { has_variable = CZE_little_entente_selected }
+					NOT = { check_variable = { var = CZE_little_entente_selected value = 3 compare = equals } }
+				}
+			}
+			CZE_le_map_rom_selected_visible = {
+				country_exists = ROM
+				NOT = { has_war_with = ROM }
+				has_variable = CZE_little_entente_selected
+				check_variable = { var = CZE_little_entente_selected value = 3 compare = equals }
+			}
+			CZE_le_map_rom_dimmed_visible = {
+				OR = {
+					NOT = { country_exists = ROM }
+					has_war_with = ROM
+				}
+			}
+
+			# Hungary (Hostile)
+			CZE_le_map_hun_base_visible = {
+				country_exists = HUN
+				NOT = { has_war_with = HUN }
+				OR = {
+					NOT = { has_variable = CZE_little_entente_selected }
+					NOT = { check_variable = { var = CZE_little_entente_selected value = 6 compare = equals } }
+				}
+			}
+			CZE_le_map_hun_selected_visible = {
+				country_exists = HUN
+				NOT = { has_war_with = HUN }
+				has_variable = CZE_little_entente_selected
+				check_variable = { var = CZE_little_entente_selected value = 6 compare = equals }
+			}
+			CZE_le_map_hun_dimmed_visible = {
+				OR = {
+					NOT = { country_exists = HUN }
+					has_war_with = HUN
+				}
+			}
+
+			# Bulgaria (Hostile)
+			CZE_le_map_bul_base_visible = {
+				country_exists = BUL
+				NOT = { has_war_with = BUL }
+				OR = {
+					NOT = { has_variable = CZE_little_entente_selected }
+					NOT = { check_variable = { var = CZE_little_entente_selected value = 7 compare = equals } }
+				}
+			}
+			CZE_le_map_bul_selected_visible = {
+				country_exists = BUL
+				NOT = { has_war_with = BUL }
+				has_variable = CZE_little_entente_selected
+				check_variable = { var = CZE_little_entente_selected value = 7 compare = equals }
+			}
+			CZE_le_map_bul_dimmed_visible = {
+				OR = {
+					NOT = { country_exists = BUL }
+					has_war_with = BUL
+				}
+			}
+
+			# Filter pill toggle
+			CZE_le_btn_show_all_visible = {
+				OR = {
+					NOT = { has_variable = CZE_little_entente_selected }
+					NOT = { check_variable = { var = CZE_little_entente_selected value = 4 compare = equals } }
+				}
+			}
+			CZE_le_btn_clear_visible = {
+				has_variable = CZE_little_entente_selected
+				check_variable = { var = CZE_little_entente_selected value = 4 compare = equals }
+			}
+		}
+
+		ai_enabled = {
+			always = no
+		}
+	}
+}

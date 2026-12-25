@@ -1,0 +1,215 @@
+defined_text = {
+	name = CZE_LE_CREDIT_DISPLAY
+	text = {
+		trigger = { has_variable = CZE_little_entente_credit }
+		localization_key = CZE_le_credit_counter_text
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_credit_counter_zero
+	}
+}
+
+defined_text = {
+	name = CZE_LE_SELECTED_LABEL
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 1 compare = equals }
+		}
+		localization_key = CZE_le_sel_label_cze
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 2 compare = equals }
+		}
+		localization_key = CZE_le_sel_label_yug
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 3 compare = equals }
+		}
+		localization_key = CZE_le_sel_label_rom
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 5 compare = equals }
+		}
+		localization_key = CZE_le_sel_label_fra
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 6 compare = equals }
+		}
+		localization_key = CZE_le_sel_label_hun
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 7 compare = equals }
+		}
+		localization_key = CZE_le_sel_label_bul
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 4 compare = equals }
+		}
+		localization_key = CZE_le_sel_label_all
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_sel_label_none
+	}
+}
+
+defined_text = {
+	name = CZE_LE_SELECTED_DESC
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 1 compare = equals }
+		}
+		localization_key = CZE_le_sel_desc_cze
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 2 compare = equals }
+		}
+		localization_key = CZE_le_sel_desc_yug
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 3 compare = equals }
+		}
+		localization_key = CZE_le_sel_desc_rom
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 5 compare = equals }
+		}
+		localization_key = CZE_le_sel_desc_fra
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 6 compare = equals }
+		}
+		localization_key = CZE_le_sel_desc_hun
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 7 compare = equals }
+		}
+		localization_key = CZE_le_sel_desc_bul
+	}
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 4 compare = equals }
+		}
+		localization_key = CZE_le_sel_desc_all
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_sel_desc_none
+	}
+}
+
+defined_text = {
+	name = CZE_LE_BADGE_FRA
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 5 compare = equals }
+		}
+		localization_key = CZE_le_badge_fra_selected
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_badge_fra_normal
+	}
+}
+
+defined_text = {
+	name = CZE_LE_BADGE_CZE
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 1 compare = equals }
+		}
+		localization_key = CZE_le_badge_cze_selected
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_badge_cze_normal
+	}
+}
+
+defined_text = {
+	name = CZE_LE_BADGE_YUG
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 2 compare = equals }
+		}
+		localization_key = CZE_le_badge_yug_selected
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_badge_yug_normal
+	}
+}
+
+defined_text = {
+	name = CZE_LE_BADGE_ROM
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 3 compare = equals }
+		}
+		localization_key = CZE_le_badge_rom_selected
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_badge_rom_normal
+	}
+}
+
+defined_text = {
+	name = CZE_LE_BADGE_HUN
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 6 compare = equals }
+		}
+		localization_key = CZE_le_badge_hun_selected
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_badge_hun_normal
+	}
+}
+
+defined_text = {
+	name = CZE_LE_BADGE_BUL
+	text = {
+		trigger = {
+			has_variable = CZE_little_entente_selected
+			check_variable = { var = CZE_little_entente_selected value = 7 compare = equals }
+		}
+		localization_key = CZE_le_badge_bul_selected
+	}
+	text = {
+		trigger = { always = yes }
+		localization_key = CZE_le_badge_bul_normal
+	}
+}

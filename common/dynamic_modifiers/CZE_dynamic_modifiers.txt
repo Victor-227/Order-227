@@ -1,0 +1,149 @@
+CZE_politics_and_economy = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_CZE_divided_nation
+    production_factory_max_efficiency_factor = CZE_politics_efficiency_cap
+    stability_factor = CZE_politics_stability
+    war_support_factor = CZE_politics_war_support
+    political_power_gain = CZE_politics_pp_gain
+    consumer_goods_expected_value = CZE_politics_cgs
+    industrial_capacity_factory = CZE_politics_factory_output
+    production_speed_arms_factory_factor = CZE_politics_mil_construction_speed
+    cic_construction_boost = CZE_politics_cic_construction_speed
+    research_speed_factor = CZE_politics_research_speed
+
+}
+
+CZE_armed_forces = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_CZE_ceskoslovenska_armada
+    experience_gain_army = CZE_army_xp_gain
+    experience_gain_army_factor = CZE_army_xp_gain_factor
+    max_planning = CZE_army_max_planning
+    army_org_factor = CZE_army_org_factor
+    org_loss_when_moving = CZE_army_org_loss_when_moving
+    army_armor_attack_factor = CZE_army_armour_attack
+    motorized_attack_factor = CZE_army_moto_attack
+    mechanized_attack_factor = CZE_army_mech_attack
+    special_forces_attack_factor = CZE_army_sf_attack
+    army_artillery_attack_factor = CZE_army_arty_attack
+    army_core_defence_factor = CZE_army_core_defence
+    army_speed_factor = CZE_army_speed
+    special_forces_cap = CZE_army_sf_cap_modifier
+    special_forces_out_of_supply_factor = CZE_army_sf_out_of_supply_factor
+    cas_damage_reduction = CZE_army_cas_damage_reduction
+
+    custom_modifier_tooltip = CZE_armed_forces_modifier_armour_research_tt
+}
+
+CZE_sudeten_germans = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_hol_caved_to_the_germans
+    remove_trigger = {
+        NOT = {
+            is_owned_by = CZE
+        }
+    }
+
+    local_factories = CZE.CZE_sudeten_local_factories
+    local_resources = CZE.CZE_sudeten_local_resources
+    local_manpower = CZE.CZE_sudeten_manpower
+    state_production_speed_arms_factory_factor = CZE.CZE_sudeten_mil_construction_speed
+    
+}
+
+CZE_slovak_majority = {
+    enable = {
+        always = yes
+    }
+    remove_trigger = {
+        has_country_flag = CZE_is_slovakia
+    }
+    icon = GFX_idea_CZE_slovak_majority
+    local_factories = CZE.CZE_slovak_local_factories
+    local_resources = CZE.CZE_slovak_local_resources
+    local_manpower = CZE.CZE_slovak_manpower
+    state_production_speed_arms_factory_factor = CZE.CZE_slovak_mil_construction_speed
+    state_production_speed_industrial_complex_factor = CZE.CZE_slovak_civ_construction_speed
+}
+
+CZE_hungarian_population = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_HUN_old_hungary_reclaimed
+    remove_trigger = {
+        NOT = {
+            is_owned_by = CZE
+        }
+    }
+    local_factories = CZE.CZE_hungarian_local_factories
+    local_resources = CZE.CZE_hungarian_local_resources
+    local_manpower = CZE.CZE_hungarian_manpower
+}
+
+CZE_ukrainian_population = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_saf_soviet_advisers
+    remove_trigger = {
+        NOT = {
+            is_owned_by = CZE
+        }
+    }
+    local_manpower = -0.25
+}
+
+CZE_polish_population = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_POL_the_peasants_strike
+    remove_trigger = {
+        NOT = {
+            is_owned_by = CZE
+        }
+    }
+    local_factories = -0.1
+    local_manpower = -0.35
+}
+
+SLO_politics_and_economy = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_SLO_politics_and_economy
+    production_factory_max_efficiency_factor = SLO_politics_efficiency_cap
+    industrial_capacity_factory = SLO_politics_factory_output
+    
+}
+
+SLO_armed_forces = {
+    enable = {
+        always = yes
+    }
+    icon = GFX_idea_SLO_armed_forces
+    experience_gain_army = SLO_army_xp_gain
+    experience_gain_army_factor = SLO_army_xp_gain_factor
+    max_planning = SLO_army_max_planning
+    army_org_factor = SLO_army_org_factor
+    org_loss_when_moving = SLO_army_org_loss_when_moving
+    army_armor_attack_factor = SLO_army_armour_attack
+    motorized_attack_factor = SLO_army_moto_attack
+    mechanized_attack_factor = SLO_army_mech_attack
+    special_forces_attack_factor = SLO_army_sf_attack
+    army_artillery_attack_factor = SLO_army_arty_attack
+    army_core_defence_factor = SLO_army_core_defence
+    army_speed_factor = SLO_army_speed
+    special_forces_cap = SLO_army_sf_cap_modifier
+    special_forces_out_of_supply_factor = SLO_army_sf_out_of_supply_factor
+    cas_damage_reduction = SLO_army_cas_damage_reduction
+    
+    custom_modifier_tooltip = CZE_armed_forces_modifier_armour_research_tt
+}

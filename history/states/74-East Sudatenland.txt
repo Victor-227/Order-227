@@ -10,7 +10,9 @@ state = {
 	state_category = rural
 	
 	history = {
-		
+		add_dynamic_modifier = {
+			modifier = CZE_sudeten_germans
+		}
 		owner = CZE
 		add_core_of = CZE
 

@@ -1,0 +1,47 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_focus_GER_the_devil_wears_a_wehrmacht_uniform
+		texturefile = "gfx/interface/goals/CZE/GER_the_devil_wears_a_wehrmacht_uniform.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_SLO_deport_undesirables
+		texturefile = "gfx/interface/goals/CZE/SLO_deport_undesirables.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_SLO_detention_camps
+		texturefile = "gfx/interface/goals/CZE/SLO_detention_camps.dds"
+	}
+
+
+	spriteType = {
+		name = GFX_focus_SLO_hit_hammer_hard_for_slovakia
+		texturefile = "gfx/interface/goals/CZE/SLO_hit_hammer_hard_for_slovakia.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_SLO_hlinka_mladez
+		texturefile = "gfx/interface/goals/CZE/SLO_hlinka_mladez.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_SLO_president_tiso
+		texturefile = "gfx/interface/goals/CZE/SLO_president_tiso.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_SLO_protection_treaty
+		texturefile = "gfx/interface/goals/CZE/SLO_protection_treaty.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_SLO_slovak_armed_forces
+		texturefile = "gfx/interface/goals/CZE/SLO_slovak_armed_forces.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_SLO_tiso_time
+		texturefile = "gfx/interface/goals/CZE/SLO_tiso_time.dds"
+	}
+}

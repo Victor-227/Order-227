@@ -1,0 +1,10 @@
+ideas = {
+	hidden_ideas = {
+		CZE_armour_research_idea = {
+			research_bonus = {
+				armor = 0.1
+				tank_modules = 0.1
+			}
+		}
+	}
+}

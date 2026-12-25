@@ -7892,6 +7892,14 @@ focus_tree = {
 		}
 
 		completion_reward = {
+			hidden_effect = {
+				CZE = {
+					country_event = {
+						id = czechia.3
+						hours = 12
+					}
+				}
+			}
 			if = {
 				limit = {
 					has_dlc = "La Resistance"
@@ -8540,6 +8548,15 @@ focus_tree = {
 		}
 
 		search_filters = { FOCUS_FILTER_ANNEXATION FOCUS_FILTER_HISTORICAL }
+
+		select_effect = {
+			CZE = {
+				country_event = {
+					id = czechia.4
+					hours = 1
+				}
+			}
+		}
 
 		completion_reward = {
 			### CLAIMS

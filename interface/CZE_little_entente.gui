@@ -1,0 +1,439 @@
+guiTypes = {
+
+	containerWindowType = {
+		name = "CZE_little_entente_ui_window"
+		position = { x = 0 y = 0 }
+		size = { width = 516 height = 414 }
+		clipping = no
+
+		background = {
+			name = "CZE_le_bg"
+			quadTextureSprite = "GFX_tiled_window_transparent"
+			alwaystransparent = yes
+		}
+
+		# ---------------- HEADER ----------------
+		instantTextBoxType = {
+			name = "CZE_le_header_title"
+			position = { x = 10 y = 6 }
+			font = "hoi_16mbs"
+			text = "CZE_le_ui_title"
+			format = left
+			maxWidth = 310
+			maxHeight = 22
+			alwaystransparent = yes
+		}
+
+		iconType = {
+			name = "CZE_le_credit_box_bg"
+			position = { x = 324 y = 3 }
+			spriteType = "GFX_CZE_le_credit_box"
+			pdx_tooltip = "CZE_le_credit_counter_tt"
+			pdx_tooltip_delayed = "CZE_le_credit_counter_tt_delayed"
+		}
+
+		instantTextBoxType = {
+			name = "CZE_le_credit_counter"
+			position = { x = 328 y = 6 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_CREDIT_DISPLAY]"
+			format = center
+			maxWidth = 176
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# ---------------- MAP BASE ----------------
+		iconType = {
+			name = "CZE_le_map_bg"
+			position = { x = 8 y = 30 }
+			spriteType = "GFX_CZE_le_map_bg"
+			alwaystransparent = yes
+		}
+
+		# ---------------- DYNAMIC ANSCHLUSS OVERLAY ----------------
+		iconType = {
+			name = "CZE_le_map_anschluss"
+			position = { x = 206 y = 140 }
+			spriteType = "GFX_CZE_le_map_anschluss"
+			alwaystransparent = yes
+		}
+
+		# ---------------- COUNTRY OVERLAYS (3 FRAMES: 1=ACTIVE, 2=SELECTED, 3=DIMMED) ----------------
+		# France
+		iconType = {
+			name = "CZE_le_map_fra_base"
+			position = { x = 17 y = 103 }
+			spriteType = "GFX_CZE_le_map_fra"
+			frame = 1
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_fra_selected"
+			position = { x = 17 y = 103 }
+			spriteType = "GFX_CZE_le_map_fra"
+			frame = 2
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_fra_dimmed"
+			position = { x = 17 y = 103 }
+			spriteType = "GFX_CZE_le_map_fra"
+			frame = 3
+			alwaystransparent = yes
+		}
+
+		# Czechoslovakia
+		iconType = {
+			name = "CZE_le_map_cze_base"
+			position = { x = 238 y = 100 }
+			spriteType = "GFX_CZE_le_map_cze"
+			frame = 1
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_cze_selected"
+			position = { x = 238 y = 100 }
+			spriteType = "GFX_CZE_le_map_cze"
+			frame = 2
+			alwaystransparent = yes
+		}
+
+		# Yugoslavia
+		iconType = {
+			name = "CZE_le_map_yug_base"
+			position = { x = 260 y = 175 }
+			spriteType = "GFX_CZE_le_map_yug"
+			frame = 1
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_yug_selected"
+			position = { x = 260 y = 175 }
+			spriteType = "GFX_CZE_le_map_yug"
+			frame = 2
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_yug_dimmed"
+			position = { x = 260 y = 175 }
+			spriteType = "GFX_CZE_le_map_yug"
+			frame = 3
+			alwaystransparent = yes
+		}
+
+		# Romania
+		iconType = {
+			name = "CZE_le_map_rom_base"
+			position = { x = 346 y = 144 }
+			spriteType = "GFX_CZE_le_map_rom"
+			frame = 1
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_rom_selected"
+			position = { x = 346 y = 144 }
+			spriteType = "GFX_CZE_le_map_rom"
+			frame = 2
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_rom_dimmed"
+			position = { x = 346 y = 144 }
+			spriteType = "GFX_CZE_le_map_rom"
+			frame = 3
+			alwaystransparent = yes
+		}
+
+		# Hungary (Hostile State)
+		iconType = {
+			name = "CZE_le_map_hun_base"
+			position = { x = 293 y = 145 }
+			spriteType = "GFX_CZE_le_map_hun"
+			frame = 1
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_hun_selected"
+			position = { x = 293 y = 145 }
+			spriteType = "GFX_CZE_le_map_hun"
+			frame = 2
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_hun_dimmed"
+			position = { x = 293 y = 145 }
+			spriteType = "GFX_CZE_le_map_hun"
+			frame = 3
+			alwaystransparent = yes
+		}
+
+		# Bulgaria (Hostile State)
+		iconType = {
+			name = "CZE_le_map_bul_base"
+			position = { x = 373 y = 218 }
+			spriteType = "GFX_CZE_le_map_bul"
+			frame = 1
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_bul_selected"
+			position = { x = 373 y = 218 }
+			spriteType = "GFX_CZE_le_map_bul"
+			frame = 2
+			alwaystransparent = yes
+		}
+		iconType = {
+			name = "CZE_le_map_bul_dimmed"
+			position = { x = 373 y = 218 }
+			spriteType = "GFX_CZE_le_map_bul"
+			frame = 3
+			alwaystransparent = yes
+		}
+
+		# ---------------- CLICKABLE TERRITORY HITBOXES (NON-OVERLAPPING) ----------------
+		buttonType = {
+			name = "CZE_le_btn_fra"
+			position = { x = 20 y = 104 }
+			spriteType = "GFX_CZE_le_hit_fra"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_fra_tt"
+			pdx_tooltip_delayed = "CZE_le_map_fra_tt_delayed"
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_cze"
+			position = { x = 243 y = 102 }
+			spriteType = "GFX_CZE_le_hit_cze"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_cze_tt"
+			pdx_tooltip_delayed = "CZE_le_map_cze_tt_delayed"
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_hun"
+			position = { x = 298 y = 150 }
+			spriteType = "GFX_CZE_le_hit_hun"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_hun_tt"
+			pdx_tooltip_delayed = "CZE_le_map_hun_tt_delayed"
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_yug_main"
+			position = { x = 266 y = 183 }
+			spriteType = "GFX_CZE_le_hit_yug_main"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_yug_tt"
+			pdx_tooltip_delayed = "CZE_le_map_yug_tt_delayed"
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_yug_south"
+			position = { x = 351 y = 227 }
+			spriteType = "GFX_CZE_le_hit_yug_south"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_yug_tt"
+			pdx_tooltip_delayed = "CZE_le_map_yug_tt_delayed"
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_rom"
+			position = { x = 375 y = 148 }
+			spriteType = "GFX_CZE_le_hit_rom"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_rom_tt"
+			pdx_tooltip_delayed = "CZE_le_map_rom_tt_delayed"
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_bul"
+			position = { x = 385 y = 227 }
+			spriteType = "GFX_CZE_le_hit_bul"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_bul_tt"
+			pdx_tooltip_delayed = "CZE_le_map_bul_tt_delayed"
+		}
+
+		# ---------------- NATION NAMEPLATE BADGES ----------------
+		# France
+		buttonType = {
+			name = "CZE_le_badge_fra"
+			position = { x = 60 y = 172 }
+			spriteType = "GFX_CZE_le_map_badge"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_fra_tt"
+			pdx_tooltip_delayed = "CZE_le_map_fra_tt_delayed"
+		}
+		instantTextBoxType = {
+			name = "CZE_le_badge_fra_label"
+			position = { x = 60 y = 174 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_BADGE_FRA]"
+			format = center
+			maxWidth = 112
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# Czechoslovakia
+		buttonType = {
+			name = "CZE_le_badge_cze"
+			position = { x = 250 y = 122 }
+			spriteType = "GFX_CZE_le_map_badge"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_cze_tt"
+			pdx_tooltip_delayed = "CZE_le_map_cze_tt_delayed"
+		}
+		instantTextBoxType = {
+			name = "CZE_le_badge_cze_label"
+			position = { x = 250 y = 124 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_BADGE_CZE]"
+			format = center
+			maxWidth = 112
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# Hungary (Hostile)
+		buttonType = {
+			name = "CZE_le_badge_hun"
+			position = { x = 298 y = 165 }
+			spriteType = "GFX_CZE_le_hostile_badge"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_hun_tt"
+			pdx_tooltip_delayed = "CZE_le_map_hun_tt_delayed"
+		}
+		instantTextBoxType = {
+			name = "CZE_le_badge_hun_label"
+			position = { x = 298 y = 166 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_BADGE_HUN]"
+			format = center
+			maxWidth = 82
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# Yugoslavia
+		buttonType = {
+			name = "CZE_le_badge_yug"
+			position = { x = 264 y = 218 }
+			spriteType = "GFX_CZE_le_map_badge"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_yug_tt"
+			pdx_tooltip_delayed = "CZE_le_map_yug_tt_delayed"
+		}
+		instantTextBoxType = {
+			name = "CZE_le_badge_yug_label"
+			position = { x = 264 y = 220 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_BADGE_YUG]"
+			format = center
+			maxWidth = 112
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# Romania
+		buttonType = {
+			name = "CZE_le_badge_rom"
+			position = { x = 382 y = 180 }
+			spriteType = "GFX_CZE_le_map_badge"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_rom_tt"
+			pdx_tooltip_delayed = "CZE_le_map_rom_tt_delayed"
+		}
+		instantTextBoxType = {
+			name = "CZE_le_badge_rom_label"
+			position = { x = 382 y = 182 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_BADGE_ROM]"
+			format = center
+			maxWidth = 112
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# Bulgaria (Hostile)
+		buttonType = {
+			name = "CZE_le_badge_bul"
+			position = { x = 382 y = 237 }
+			spriteType = "GFX_CZE_le_hostile_badge"
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_map_bul_tt"
+			pdx_tooltip_delayed = "CZE_le_map_bul_tt_delayed"
+		}
+		instantTextBoxType = {
+			name = "CZE_le_badge_bul_label"
+			position = { x = 382 y = 238 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_BADGE_BUL]"
+			format = center
+			maxWidth = 82
+			maxHeight = 20
+			alwaystransparent = yes
+		}
+
+		# ---------------- FOOTER STATUS & FILTER TOGGLE ----------------
+		instantTextBoxType = {
+			name = "CZE_le_footer_selected"
+			position = { x = 10 y = 351 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_SELECTED_LABEL]"
+			format = left
+			maxWidth = 394
+			maxHeight = 22
+			alwaystransparent = yes
+		}
+
+		instantTextBoxType = {
+			name = "CZE_le_footer_status"
+			position = { x = 10 y = 373 }
+			font = "hoi_16mbs"
+			text = "[CZE_LE_SELECTED_DESC]"
+			format = left
+			maxWidth = 394
+			maxHeight = 38
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_show_all"
+			position = { x = 408 y = 364 }
+			spriteType = "GFX_CZE_le_pill_btn"
+			buttonText = "CZE_le_btn_show_all_text"
+			buttonFont = "hoi_16mbs"
+			format = center
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_btn_show_all_tt"
+		}
+
+		buttonType = {
+			name = "CZE_le_btn_clear"
+			position = { x = 408 y = 364 }
+			spriteType = "GFX_CZE_le_pill_btn"
+			buttonText = "CZE_le_btn_clear_text"
+			buttonFont = "hoi_16mbs"
+			format = center
+			clicksound = click_default
+			oversound = ui_menu_over
+			pdx_tooltip = "CZE_le_btn_clear_tt"
+		}
+	}
+}

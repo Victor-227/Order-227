@@ -26,23 +26,23 @@ BUL_armed_forces = {
 		always = yes
 	}
 	icon = GFX_idea_bul_bulgarian_irredentism
-	weekly_manpower = BUL_army_weekly_manpower
+	weekly_manpower = BUL_army_weekly_manpower #
 	minimum_training_level = BUL_army_minimum_training
-	land_reinforce_rate = BUL_army_reinforce_rate
-	conscription_factor = BUL_army_conscription
+	land_reinforce_rate = BUL_army_reinforce_rate #
+	conscription_factor = BUL_army_conscription #
 	army_speed_factor = BUL_army_speed 
-	army_morale_factor = BUL_army_recovery_rate
-	army_org_factor = BUL_army_org
-	max_planning = BUL_army_max_planning
-	army_infantry_attack_factor = BUL_army_inf_attack
-	army_artillery_attack_factor = BUL_army_arty_attack
-	army_armor_attack_factor = BUL_army_armor_attack
+	army_morale_factor = BUL_army_recovery_rate #
+	army_org_factor = BUL_army_org #
+	max_planning = BUL_army_max_planning # 
+	army_infantry_attack_factor = BUL_army_inf_attack #
+	army_artillery_attack_factor = BUL_army_arty_attack #
+	army_armor_attack_factor = BUL_army_armor_attack #
 	army_fuel_consumption_factor = BUL_army_fuel_consumption
-	experience_gain_army_factor = BUL_army_army_xp
+	experience_gain_army_factor = BUL_army_army_xp #
 	experience_gain_factor = BUL_army_experience_gain
 	experience_loss_factor = BUL_army_experience_loss
 	special_forces_min = BUL_army_sf_cap
-	supply_consumption_factor = BUL_army_supply
+	supply_consumption_factor = BUL_army_supply #
 
 }
 
@@ -56,6 +56,7 @@ BUL_foreign_industry = {
 	political_power_gain = BUL_foreign_industry_pp
 	production_speed_buildings_factor = BUL_foreign_industry_construction
 	production_factory_start_efficiency_factor = BUL_foreign_industry_base_eff
+	production_factory_max_efficiency_factor = BUL_foreign_industry_cap
 }
 
 BUL_third_bulgarian_empire_state_modifier = {

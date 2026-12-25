@@ -1807,3 +1807,8 @@ JAP_pacific_union = {
 	color_ui = rgb { 230 184 0 }
 }
 
+CZE_SLO = {
+	color = rgb { 158  161  188 }
+	color_ui = rgb { 255 255 255 }
+}
+

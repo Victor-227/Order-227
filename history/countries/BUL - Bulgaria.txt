@@ -167,6 +167,9 @@ set_variable = {
 set_variable = {
 	var = BUL_foreign_industry_base_eff value = -0.02
 }
+set_variable = {
+	var = BUL_foreign_industry_cap value = 0.025
+}
 add_ideas = BUL_russophilia_1
 add_ideas = disarmed_nation
 BUL = {

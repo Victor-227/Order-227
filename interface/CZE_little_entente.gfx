@@ -1,0 +1,106 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_CZE_le_map_bg"
+		texturefile = "gfx/interface/decisions/CZE/CZE_little_entente_map_bg.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_anschluss"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_anschluss.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_cze"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_cze.dds"
+		noOfFrames = 3
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_yug"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_yug.dds"
+		noOfFrames = 3
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_rom"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_rom.dds"
+		noOfFrames = 3
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_fra"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_fra.dds"
+		noOfFrames = 3
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_hun"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_hun.dds"
+		noOfFrames = 3
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_bul"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_bul.dds"
+		noOfFrames = 3
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_map_badge"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_map_badge.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hostile_badge"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hostile_badge.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_credit_box"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_credit_box.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_pill_btn"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_pill_btn.dds"
+		noOfFrames = 2
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hit_fra"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hit_fra.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hit_cze"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hit_cze.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hit_hun"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hit_hun.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hit_yug_main"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hit_yug_main.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hit_yug_south"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hit_yug_south.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hit_rom"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hit_rom.dds"
+	}
+
+	spriteType = {
+		name = "GFX_CZE_le_hit_bul"
+		texturefile = "gfx/interface/decisions/CZE/CZE_le_hit_bul.dds"
+	}
+}

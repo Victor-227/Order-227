@@ -112,7 +112,7 @@
   BUL_attract_foreign_capitals_tt:0 "Unlocks decisions to bring in British, German and Russian investors. In addition to spawning a factory, each new investment will improve the Factory Output and Base Efficiency of §YForeign Industry§!, at a cost."
   BUL_foreign_industry:0 "Foreign Industry"
   BUL_foreign_industry_desc:0 "Bulgaria lacks the domestic capital to industrialize alone, and with war looming, we must act fast. By opening our markets to foreign powers, we can secure subsidies for new factories on Bulgarian soil, trading short-term economic concessions for rapid industrial growth."
-  BUL_nationalization_tt:0 "British and Russian assets will be nationalised. Adds three quarters of the Factory Output and Base Efficiency from §YForeign Industry§! to §YBulgarian Politics and Economy§!."
+  BUL_nationalization_tt:0 "British and Russian assets will be nationalised. Adds §Y65%§! of the Factory Output and Base Efficiency from §YForeign Industry§! to §YBulgarian Politics and Economy§!."
   BUL_british_investment:0 "Attract British Investment"
   BUL_soviet_investment:0 "Attract Russian Investment"
   BUL_german_investment:0 "Attract German Investment"

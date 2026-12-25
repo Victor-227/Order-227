@@ -2367,6 +2367,24 @@ country_event = {
 			}
 		}
 
+		custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
+		add_to_variable = {
+			var = CZE_politics_stability
+			value = -0.4
+			tooltip = stability_factor_tt
+		}
+		add_to_variable = {
+			var = CZE_politics_war_support
+			value = -0.4
+			tooltip = war_support_factor_tt
+		}
+		add_to_variable = {
+			var = CZE_politics_pp_gain
+			value = -0.5
+			tooltip = political_power_gain_tt
+		}
+		set_country_flag = CZE_little_entente_collapsed
+
 		GER = { 
 			country_event = {
 				id = germany.50 
@@ -2377,6 +2395,9 @@ country_event = {
 
 	option = { # Refuse anyway
 		name = germany.46.b
+		trigger = {
+			always = no
+		}
 		ai_chance = {
 			base = 10
 			modifier = {
@@ -2803,7 +2824,6 @@ country_event = {
 				add_war_support = 0.1
 			}
 		}
-		custom_effect_tooltip = GAME_OVER_TT
 	}
 }
 
@@ -2856,6 +2876,64 @@ country_event = {
 	picture = GFX_report_event_german_inspect_troops
 
 	is_triggered_only = yes
+
+	option = {
+		name = germany.55.a
+		ai_chance = {
+			factor = 100
+		}
+		trigger = {
+			CZE = {
+				NOT = {
+					has_idea = ai_nation
+				}
+			}
+		}
+		every_state = {
+			limit = {
+				OR = {
+					state = 9
+					state = 75
+				}
+			}
+			transfer_state_to = GER
+		}
+		73 = {
+			transfer_state_to = HUN
+		}
+		hidden_effect = {
+			CZE = {
+				country_event = {
+					id = czechia_check.2
+				}
+				set_cosmetic_tag = CZE_SLO
+				set_politics = {
+					ruling_party = neutrality
+					elections_allowed = no
+				}
+				set_country_flag = CZE_is_slovakia
+				remove_dynamic_modifier = {
+					modifier = CZE_politics_and_economy
+				}
+				remove_dynamic_modifier = {
+					modifier = CZE_armed_forces
+				}
+				add_dynamic_modifier = {
+					modifier = SLO_politics_and_economy
+				}
+				add_dynamic_modifier = {
+					modifier = SLO_armed_forces
+				}
+				every_owned_state = {
+					remove_dynamic_modifier = {
+						modifier = CZE_slovak_majority
+					}
+				}
+				load_focus_tree = slovak_focus
+			}
+			add_to_faction = CZE
+		}
+	}
 
 	option = {
 		name = germany.55.b
@@ -3243,7 +3321,7 @@ country_event = {
 					ratio > 0.7
 				}
 			}
-			modifier = {
+			modifier = {fate_of_czechoslovakia
 				factor = 0
 				has_game_rule = {
 					rule = ENG_ai_behavior
@@ -4317,7 +4395,7 @@ country_event = {
 					set_variable = { GER_military_air_agility_factor = 0 }
 					set_variable = { GER_military_air_ace_generation_chance_factor = 0 }
 					set_variable = { GER_military_air_nav_efficiency = 0 }
-					set_variable = { GER_military_air_cas_efficiency = 0 }
+					set_variable = { GER
 					set_variable = { GER_military_air_strategic_bomber_bombing_factor = 0 }
 					set_variable = { GER_military_air_range_factor = 0 }
 					add_dynamic_modifier = { modifier = GER_airforce_modifier }
@@ -7430,7 +7508,10 @@ country_event = {
 				add_state_core = 975
 			}
 		}
-
+_military_air_agility_factor = 0 }
+					set_variable = { GER_military_air_ace_generation_chance_factor = 0 }
+					set_variable = { GER_military_air_nav_efficiency = 0 }
+					set_variable = { GER
 		
 
 		

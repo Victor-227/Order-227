@@ -1,0 +1,235 @@
+add_namespace = czechia
+add_namespace = czechia_check
+add_namespace = czechia_guide
+country_event = {
+	id = czechia.1 #national defence act passed
+	title = czechia.1.t
+	desc = czechia.1.d
+	fire_only_once = yes
+	is_triggered_only = yes 
+	option = {
+		name = czechia.1.a
+		ai_chance = {
+			factor = 100
+		}
+		complete_national_focus = CZE_national_defence_act
+	}
+}
+
+country_event = {
+	id = czechia.2 #sudeten germany thing
+	title = czechia.2.t
+	desc = czechia.2.d
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			set_country_flag = CZE_sudeten_mission_started
+		}
+	}
+	option = {
+		name = czechia.2.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = { #anschluss
+	id = czechia.3
+	title = czechia.3.t
+	desc = czechia.3.d
+	fire_only_once = yes
+	is_triggered_only = yes
+	option = {
+		name = czechia.3.a
+		ai_chance = {
+			factor = 100
+		}
+		complete_national_focus = CZE_anschluss_response
+	}
+}
+
+country_event = { #germany reich puts troop on le border
+	id = czechia.4
+	title = czechia.4.t
+	desc = czechia.4.d
+	fire_only_once = yes
+	is_triggered_only = yes
+	immediate = {
+		hidden_effect = {
+			complete_national_focus = CZE_the_german_threat
+		}
+	}
+	option = {
+		name = czechia.4.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = { #sudetenland lost
+	id = czechia.5
+	title = czechia.5.t
+	desc = czechia.5.d
+	picture = GFX_report_event_chamberlain_announce
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = CZE_little_entente_collapsed
+		}
+	}
+
+	option = {
+		name = czechia.5.a
+		ai_chance = {
+			factor = 100
+		}
+	}
+}
+
+country_event = { #refresh decisions FOR DEBUGGING purposes and WHATNOT
+	id = czechia.6
+	title = "UNPAUSE FOR A DAY OR 2 OR A DAY AND A HALF TO GET THE MISSIONS."
+	desc = "sup. im good. how are you. im bril. Bril . yes."
+	picture = GFX_report_event_albanian_king_zog
+	fire_only_once = yes
+	is_triggered_only = yes
+
+	option = {
+		name = "ninjer thoratnight"
+	}
+}
+
+country_event = { #checking how many factories are in czechia at the start
+	id = czechia_check.1
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		set_variable = {
+			var = global.CZE_czechia_starting_factories value = 0
+		}
+		every_state = {
+			limit = {
+				OR = {
+					state = 9
+					state = 75
+					state = 69
+					state = 972
+					state = 74
+					state = 72
+				}
+			}
+			add_to_variable = { global.CZE_czechia_starting_factories = building_level@industrial_complex }
+        	add_to_variable = { global.CZE_czechia_starting_factories = building_level@arms_factory }
+        	add_to_variable = { global.CZE_czechia_starting_factories = building_level@dockyard }			
+		}
+	}
+}
+
+country_event = { #checking czech factories when slovakia declares independence
+	id = czechia_check.2
+	hidden = yes
+	is_triggered_only = yes
+	fire_only_once = yes
+	immediate = {
+		set_variable = {
+			var = global.CZE_czechia_ending_factories value = 0
+		}
+		every_state = {
+			limit = {
+				OR = {
+				state = 9
+				state = 75
+				state = 69
+				state = 972
+				state = 74
+				state = 72					
+				}
+			}
+			add_to_variable = { global.CZE_czechia_ending_factories = building_level@industrial_complex }
+        	add_to_variable = { global.CZE_czechia_ending_factories = building_level@arms_factory }
+        	add_to_variable = { global.CZE_czechia_ending_factories = building_level@dockyard }			
+		}
+		subtract_from_variable = {
+			global.CZE_czechia_ending_factories = global.CZE_czechia_starting_factories
+		}
+		multiply_variable = {
+			global.CZE_czechia_ending_factories = 0.35
+		}
+		divide_variable = {
+			global.CZE_czechia_ending_factories = 100
+		}
+		set_variable = {
+			var = SLO_output_from_czechia value = 0
+		}
+		add_to_variable = {
+			SLO_output_from_czechia = CZE_politics_factory_output
+		}
+		multiply_variable = {
+			SLO_output_from_czechia = 0.4
+		}
+
+	}
+}
+
+country_event = {
+	id = czechia_guide.1
+	title = czechia_guide.1.t
+	desc = czechia_guide.1.d
+	is_triggered_only = yes
+	option = {
+		name = "So true! GIVE ME MORE (PAGE 2 - MINORITIES)"
+		country_event = {
+			id = czechia_guide.2
+		}
+	}
+	option = {
+		name = "WOW. SUCH A WAY WITH WORDS."
+	}
+}
+
+country_event = {
+	id = czechia_guide.2
+	title = czechia_guide.2.t
+	desc = czechia_guide.2.d
+	is_triggered_only = yes
+	option = {
+		name = "Retruthing this. (PAGE 3 - Political Power, Advisors, XP, doctrine, MIOs and WHATNOT)"
+		country_event = {
+			id = czechia_guide.3
+		}
+	}
+	option = {
+		name = "help me i forgot the last part"
+		country_event = {
+			id = czechia_guide.1
+		}
+	}
+	option = {
+		name = "I just want to play Slovakia I'm not reading all of that."
+	}
+}
+
+country_event = {
+	id = czechia_guide.3
+	title = czechia_guide.3.t
+	desc = czechia_guide.3.d
+	is_triggered_only = yes
+	option = {
+		name = "the writer of our times. thank you so so much."
+	}
+	option = {
+		name = "fuck you"
+	}
+	option = {
+		name = "HELP!!!!!!!!!!"
+		country_event = {
+			id = czechia_guide.2
+		}
+	}
+}

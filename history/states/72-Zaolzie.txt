@@ -10,6 +10,9 @@ state={
 	state_category = rural
 	
 	history={
+		add_dynamic_modifier = {
+			modifier = CZE_polish_population
+		}
 		owner = CZE
 		buildings = {
 			infrastructure = 6

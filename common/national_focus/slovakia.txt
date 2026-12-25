@@ -1,0 +1,67 @@
+focus_tree = {
+	id = slovak_focus
+
+	country = {
+		factor = 0
+		modifier = {
+			add = 49
+			tag = CZE
+		}
+	}
+	default = no
+	continuous_focus_position = { x = 50 y = 1500 }
+
+	focus = {
+		id = SLO_the_new_state
+		icon = GFX_focus_GER_the_devil_wears_a_wehrmacht_uniform
+		x = 3
+		y = 0
+		cost = 3
+		completion_reward = {
+			custom_effect_tooltip = SLO_the_new_state_tt
+			add_to_variable = {
+				SLO_politics_efficiency_cap = global.CZE_czechia_ending_factories
+			}
+			add_to_variable = {
+				SLO_politics_factory_output = SLO_output_from_czechia
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_equipment_to_stockpile = {
+				type = infantry_equipment
+				amount = CZE_bought_french_guns
+				producer = FRA
+			}
+			add_equipment_to_stockpile = {
+				type = support_equipment
+				amount = CZE_bought_french_support_equipment
+				producer = FRA
+			}
+			add_equipment_to_stockpile = {
+				type = artillery_equipment
+				amount = CZE_bought_french_artillery
+				producer = FRA
+			}
+			add_equipment_to_stockpile = {
+				type = motorized_equipment
+				amount = CZE_bought_french_trucks
+				producer = FRA
+			}
+			add_equipment_to_stockpile = {
+				type = light_tank_chassis
+				amount = CZE_bought_french_tanks
+				producer = CZE
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			every_owned_state = {
+				add_extra_state_shared_building_slots = 10
+			}
+			70 = {
+				set_state_category = megalopolis
+			}
+			71 = {
+				set_state_category = town
+			}
+		}
+	}
+
+}

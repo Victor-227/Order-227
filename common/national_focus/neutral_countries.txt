@@ -12,7 +12,6 @@ focus_tree = {
 				tag = DEN 
 				tag = AUS
 				tag = NOR
-				tag = CZE
 				tag = YUG
 				tag = POR
 				tag = ALB

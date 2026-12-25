@@ -1,0 +1,49 @@
+CZE_testing = {
+	allowed = {
+		tag = CZE
+	}
+	visible_when_empty = yes
+	priority = 100
+}
+
+CZE_political_situation = {
+	icon = GFX_decision_category_CZE_divided_nation_icon
+	picture = GFX_decision_cat_picture_CZE_divided_nation
+	allowed = {
+		tag = CZE
+	}
+	visible = {
+		NOT = {
+			has_country_flag = CZE_is_slovakia
+			has_idea = ai_nation
+		}
+	}
+	visible_when_empty = yes
+	priority = 99
+
+}
+
+CZE_little_entente_cat = {
+	icon = GFX_decision_category_generic_foreign_policy
+	scripted_gui = CZE_little_entente_ui
+	allowed = {
+		tag = CZE
+	}
+	visible = {
+		NOT = {
+			has_country_flag = CZE_little_entente_collapsed
+			has_idea = ai_nation
+			has_country_flag = CZE_is_slovakia
+		}
+	}
+	visible_when_empty = yes
+	priority = 98
+}
+
+CZE_little_summary = {
+	icon = GFX_decision_category_generic_foreign_policy
+	allowed = {
+		tag = CZE
+	}
+	priority = 97
+}
