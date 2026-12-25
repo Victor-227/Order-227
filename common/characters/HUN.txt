@@ -2609,7 +2609,7 @@ characters = {
 				}
 
 				traits = {
-					financial_expert 
+					financial_specialist
 				}
 
 				ai_will_do = {

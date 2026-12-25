@@ -4345,6 +4345,108 @@ political_actions = {
 
 	}
 
+	# Armistace with Soviets only for nonaligned/Horthy path
+#	HUN_seek_armistace_with_the_soviets = {
+#		icon = GFX_decision_eng_trade_unions_support
+#
+#		fire_only_once = yes
+#
+#		allowed = {
+#			original_tag = HUN
+#		}
+#
+#		available = {
+#			has_war_with = SOV
+#			surrender_progress > 0.05
+#		}
+#
+#		visible = {
+#			has_war_with = SOV
+#		}
+#
+#		complete_effect = {
+#			activate_mission = HUN_negotiate_with_the_soviets_mission
+#		}
+#	}
+#
+#	HUN_negotiate_with_the_soviets_mission = {
+#		
+#		icon = GFX_decision_eng_trade_unions_support
+#
+#		fire_only_once = yes
+#
+#		allowed = {
+#			original_tag = HUN
+#		}
+#
+#		available = {
+#			NOT = {
+#				ROOT = { has_capitulated = yes }
+#				has_war_with = GER
+#			}
+#			has_war_with = SOV
+#		}
+#
+#		activation = {
+#			allowed = no
+#		}
+#
+#		cancel_trigger = {
+#			ROOT = { has_capitulated = yes }
+#			GER = {
+#				num_divisions_in_states = {
+#					count > 4
+#					states = { 43 154 155 973 974 }
+#				}
+#			}
+#		}
+#		
+#		days_mission_timeout = 50
+#		war_with_on_timeout = GER
+#
+#		timeout_effect = {
+#			leave_faction = yes
+#			every_enemy_country = { white_peace = ROOT }
+#			SOV = { add_to_faction = ROOT }
+#			add_to_war = { targeted_alliance = SOV enemy = GER }
+#		}
+#
+#		cancel_effect = {
+#			# Operation Panzerfaust
+#		}
+#	}
+
+	# Joins the Soviets if WUW event causes HUN to be at war with GER
+	HUN_join_the_allies_soviets = {
+		icon = GFX_decision_eng_trade_unions_support
+
+		fire_only_once = yes
+
+		allowed = {
+			original_tag = HUN
+		}
+
+		available = {
+			has_war_with = GER
+			has_war_with = SOV
+		}
+
+		visible = {
+			has_war_with = GER
+			has_war_with = SOV
+		}
+
+		complete_effect = {
+			every_enemy_country = {
+				limit = {
+					NOT = { targeted_alliance = GER }
+				}
+				white_peace = ROOT
+			}
+			SOV = { add_to_faction = ROOT }
+			add_to_war = { targeted_alliance = SOV enemy = GER }
+		}
+	}
 }
 
 

@@ -1,7 +1,7 @@
 ﻿l_english:
 
- HUN_status: "Ver0.7.7"
- HUN_status_desc: "Patch Notes: Swapped Promote Increased Urbanization and Expand the Hungarian Academy of Sciences, slight change to Invite German Investors"
+ HUN_status: "Ver0.7.8"
+ HUN_status_desc: "Fixed financial specialist, fixed buildings in North Slovenia, small balance change, added armistace with Soviets decision for nonaligned/Horthy path"
 
  HUN_the_regent_supreme: "The Regent Supreme"
  HUN_the_regent_supreme_desc: "W.I.P."
@@ -76,6 +76,14 @@
  wuw_HUN_demand_croatian_reintegration_desc: "W.I.P."
 
  wuw_HUN_enlarge_the_ganz_danubius_division_tt: "Add §G10§! §YNaval Dockyards§! in a random controlled §YCoastal State§!"
+ 
+ 
+ HUN_seek_armistace_with_the_soviets: "Seek an armistace with the Soviets"
+ 
+ HUN_negotiate_with_the_soviets_mission: "Seeking armistace with the Soviets"
+ 
+ HUN_join_the_allies_soviets: "Join the Allied Powers"
+ HUN_join_the_allies_soviets_desc: "In case Hungary is stranded without a faction"
  
  
  HUN_mio_trait_high_velocity_armament: "High Velocity Armament"
