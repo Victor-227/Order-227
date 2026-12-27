@@ -3322,7 +3322,7 @@ country_event = {
 					ratio > 0.7
 				}
 			}
-			modifier = {fate_of_czechoslovakia
+			modifier = {
 				factor = 0
 				has_game_rule = {
 					rule = ENG_ai_behavior
@@ -4396,7 +4396,7 @@ country_event = {
 					set_variable = { GER_military_air_agility_factor = 0 }
 					set_variable = { GER_military_air_ace_generation_chance_factor = 0 }
 					set_variable = { GER_military_air_nav_efficiency = 0 }
-					set_variable = { GER
+					set_variable = { GER_military_air_cas_efficiency = 0 }
 					set_variable = { GER_military_air_strategic_bomber_bombing_factor = 0 }
 					set_variable = { GER_military_air_range_factor = 0 }
 					add_dynamic_modifier = { modifier = GER_airforce_modifier }
@@ -7509,10 +7509,7 @@ country_event = {
 				add_state_core = 975
 			}
 		}
-_military_air_agility_factor = 0 }
-					set_variable = { GER_military_air_ace_generation_chance_factor = 0 }
-					set_variable = { GER_military_air_nav_efficiency = 0 }
-					set_variable = { GER
+
 		
 
 		

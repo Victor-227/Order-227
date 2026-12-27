@@ -688,9 +688,7 @@ CZE_political_situation = {
 
 	CZE_slovak_assimilation_effort = {
 		icon = GFX_decision_generic_welfare
-		allowed = {	visible = {
-		
-	}
+		allowed = {
 			tag = CZE
 		}
 		visible = {

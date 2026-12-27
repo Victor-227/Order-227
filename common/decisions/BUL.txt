@@ -730,7 +730,7 @@ BUL_german_arms_deal = {
 		remove_effect = {
 			add_equipment_to_stockpile = {
 				type = infantry_equipment
-				amount = 2500
+				amount = 700
 				producer = GER
 			}
 		}
@@ -746,7 +746,7 @@ BUL_german_arms_deal = {
 		remove_effect = {
 			add_equipment_to_stockpile = {
 				type = support_equipment
-				amount = 500
+				amount = 200
 				producer = GER
 			}
 		}		
@@ -762,7 +762,7 @@ BUL_german_arms_deal = {
 		remove_effect = {
 			add_equipment_to_stockpile = {
 				type = artillery_equipment
-				amount = 350
+				amount = 120
 				producer = GER
 			}
 		}
@@ -778,12 +778,12 @@ BUL_german_arms_deal = {
 		remove_effect = {
 			add_equipment_to_stockpile = {
 				type = anti_tank_equipment
-				amount = 120
+				amount = 80
 				producer = GER
 			}
 			add_equipment_to_stockpile = {
 				type = anti_air_equipment
-				amount = 120
+				amount = 80
 				producer = GER
 			}
 		}
@@ -799,7 +799,7 @@ BUL_german_arms_deal = {
 		remove_effect = {
 			add_equipment_to_stockpile = {
 				type = motorized_equipment
-				amount = 300
+				amount = 120
 				producer = GER
 			}
 		}		
