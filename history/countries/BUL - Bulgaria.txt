@@ -16,6 +16,12 @@ set_technology = { #VANILLA & DLC
 	fuel_silos = 1
 	basic_train = 1
 	tech_mountaineers = 1
+	additional_machine_guns_tech = 1
+	anti_tank_rifle_tech = 1
+	tank_close_support_gun_tech = 1
+	early_optics_tech = 1
+	extra_ammo_storage_tech = 1
+	smoke_launchers_tech = 1	
 }
 IF = {
 	limit = { has_dlc = "Man the Guns" }

@@ -7,4 +7,387 @@ ideas = {
 			}
 		}
 	}
+
+	country = {
+		SLO_disorganised_industry = {
+			picture = POL_disjointed_industry
+			modifier = {
+				production_factory_max_efficiency_factor = -0.5
+				production_factory_efficiency_gain_factor = -0.5
+				industrial_capacity_factory = -1
+				production_speed_buildings_factor = -0.67
+			}
+		}
+	}
+
+	industrial_theorist = {
+
+		CZE_bohumil_lausman	= {
+			name = CZE_bohumil_lausman
+			picture = GFX_idea_CZE_bohumil_lausman
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				captain_of_industry
+			}
+		}
+		CZE_dominik_cipera = {
+			name = CZE_dominik_cipera
+			picture = GFX_idea_CZE_dominik_cipera
+			allowed = {
+				original_tag = CZE
+			}
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			traits = {
+				war_industrialist
+			}
+		}
+	}
+
+	industrial_output = {
+		CZE_trinec_ironworks = {
+			
+			allowed = {
+				original_tag = CZE
+				has_dlc = "Peace For Our Time"
+			}
+			
+			traits = { generic_industrial_conglomerate }
+
+		}		
+	}
+
+	industrial_research = {
+
+		CZE_elektra = {
+
+			picture = generic_industrial_concern_1
+
+			allowed = {
+				original_tag = CZE
+			}
+
+			research_bonus = {
+				electronics = 0.15
+			}
+
+			traits = { electronics_concern }
+
+			ai_will_do = {
+				factor = 1
+			}
+
+		}
+
+		CZE_skoda_works_2 = {
+
+			picture = generic_electronics_concern_1
+
+			allowed = {
+				original_tag = CZE
+			}
+
+
+			research_bonus = {
+				industry = 0.15
+			}
+
+			traits = { industrial_concern }
+
+		}
+
+		CZE_csd = {
+
+			picture = CZE_csd
+
+			allowed = {
+				original_tag = CZE
+			}
+
+			available = {
+			}
+
+			cost = 75
+
+			research_bonus = {
+			}
+		
+			traits = { railway_company } 
+
+			modifier = {
+			}
+		}
+
+		CZE_bata_corporation = { #WARNING: IF STATS ARE CHANGED, CZE_bata_corporation_tt MUST ALSO BE CHANGED!
+			picture = generic_electronics_concern_1
+
+			allowed = {
+				original_tag = CZE
+				has_dlc = "Peace For Our Time"
+			}
+
+			traits = { consumer_goods_conglomerate }
+
+			
+			#modifier = { 
+			#	consumer_goods_factor = 0.02
+			#}
+
+			research_bonus = { 
+				support_tech = 0.05
+				armor = -0.05
+			}
+		}
+
+		CZE_zse = {
+			picture = generic_energy_concern
+
+			allowed = {
+				original_tag = CZE
+				has_dlc = "Peace For Our Time"
+			}
+			traits = { energy_supply_company_zse }
+
+			research_bonus = {
+				cat_production = 0.05
+				electronics = 0.05
+				nuclear = 0.05
+			}
+
+		}
+
+		CZE_apollo = {
+			
+			allowed = {
+				original_tag = CZE
+				has_dlc = "Peace For Our Time"
+			}
+			
+			research_bonus = {
+				industry = 0.05
+				synth_resources = 0.15
+			}
+
+			modifier = {
+				production_speed_synthetic_refinery_factor = 0.1
+				fuel_gain_factor_from_states = 0.1
+				fuel_gain_factor = 0.1
+			}
+			
+			traits = { refinery_concern }
+			
+			ai_will_do = {
+				factor = 1
+			}
+
+		}
+
+		CZE_anglo_czechoslovak_bank = {
+			picture = gre_schachtplan2
+			allowed = {
+				original_tag = CZE
+				has_dlc = "Peace For Our Time"
+			}
+
+			available = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+
+			visible = {
+				NOT = {
+					has_country_flag = CZE_is_slovakia
+				}
+			}
+			
+			research_bonus = {
+
+			}
+			traits = { commercial_bank }
+
+			targeted_modifier = {
+				tag = ENG
+				trade_cost_for_target_factor = -0.5
+			}
+			on_add = {
+				ENG = {
+					add_offsite_building = {
+						type = industrial_complex
+						level = 3
+					}
+					add_cic = 367
+				}
+			}
+			on_remove = {
+				ENG = {
+					add_offsite_building = {
+						type = industrial_complex
+						level = -3
+					}
+				}
+			}
+			
+			ai_will_do = {
+				factor = 1
+			}
+
+		}
+	}
+
+	materiel_research = {
+
+		designer = yes
+
+		SLO_zbrojnica_roth = {
+
+			picture = generic_infantry_equipment_manufacturer_3
+
+
+			allowed = {
+				original_tag = CZE
+			}
+
+			available = {
+					
+			}
+
+			research_bonus = {
+				infantry_weapons = 0.15
+			}
+
+			traits = { infantry_equipment_manufacturer }
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		SLO_povazska_bystrica = {
+			name = "SLO_povazska_bystrica_organization"
+
+			picture = HUN_mwg_raba
+
+
+			allowed = {
+				original_tag = CZE
+			}
+
+			available = {
+					
+			}
+
+			research_bonus = {
+				motorized_equipment = 0.15
+			}
+
+			traits = { motorized_equipment_manufacturer }
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+
+		SLO_svit = {
+			name = "SLO_svit_organization"
+
+			picture = generic_infantry_equipment_manufacturer_1
+
+
+			allowed = {
+				original_tag = CZE
+				has_dlc = "Peace For Our Time"
+			}
+
+			available = {
+					
+			}
+
+			research_bonus = {
+				infantry_weapons = 0.05
+				support_tech = 0.10
+			}
+
+			equipment_bonus = {
+				support_equipment = {
+					build_cost_ic = -0.03
+					reliability = 0.03
+					instant = yes
+				}
+			}
+
+			traits = { support_equipment_manufacturer }
+
+			ai_will_do = {
+				factor = 1
+			}
+		}
+		
+
+	}
+
+	tank_research = {
+
+		designer = yes
+
+		CZE_skoda_armor = {
+
+			picture = CZE_skoda_armor
+
+
+			allowed = {
+				original_tag = CZE
+			}
+
+			research_bonus = {
+				armor = 0.15
+			}
+
+			traits = { infantry_tank_manufacturer }
+
+			equipment_bonus = {
+			}
+		}	
+		
+		CZE_skoda_plzen_tank_destroyer = {
+
+			picture = CZE_skoda_plzen
+
+			allowed = {
+				has_dlc = "Peace For Our Time"
+				original_tag = CZE
+			}
+
+			research_bonus = {
+				armor = 0.15
+				artillery = 0.05
+			}
+
+			traits = { tank_destroyer_manufacturer }
+
+			equipment_bonus = {
+			}
+		}		
+	}
+
 }

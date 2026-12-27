@@ -61,6 +61,8 @@ focus_tree = {
 			71 = {
 				set_state_category = town
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			remove_ideas = SLO_disorganised_industry
 		}
 	}
 

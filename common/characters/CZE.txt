@@ -45,70 +45,7 @@
 		}
 	}
 
-	CZE_alois_tucny = {
-		name=CZE_alois_tucny
-		portraits={
-			army={
-				small=GFX_portrait_CZE_alois_tucny_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = CZE_alois_tucny
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			cost = 150
-			traits = {
-				CZE_minister_of_posts_and_telegraphs
-			}
-			research_bonus = {
-				electronics = 0.05
-			}
-		}
-	}
 
-	CZE_rudolf_bechyne = {
-		name=CZE_rudolf_bechyne
-		portraits={
-			army={
-				small=GFX_portrait_CZE_rudolf_bechyne_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = CZE_rudolf_bechyne
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			traits = {
-				CZE_minister_of_railways
-			}
-			research_bonus = {
-				train_tech = 0.25
-			}
-		}
-	}
 
 	##Advisors Available On Start Date That Have Possible Restrictions##
 
@@ -136,7 +73,7 @@
 					has_country_flag = CZE_is_slovakia
 				}
 			}
-			cost = 75
+			cost = 100
 			traits = {
 				womens_rights_activist
 			}
@@ -240,7 +177,7 @@
 					has_country_flag = CZE_is_slovakia
 				}
 			}
-			cost = 75
+			cost = 150
 			traits = {
 				economist
 			}
@@ -281,69 +218,8 @@
 		}
 	}
 
-	CZE_dominik_cipera = {
-		name=CZE_dominik_cipera
-		portraits={
-			army={
-				small=GFX_idea_CZE_dominik_cipera
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = CZE_dominik_cipera
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			cost = 150
-			traits = {
-				CZE_corporatist_lackey
-			}
-		}
-	}
-
 	##Shared Advisors With Startdate Restrictions##
 
-	CZE_ferdinand_peroutka = {
-		name = CZE_ferdinand_peroutka
-		portraits={
-			army={
-				small=GFX_idea_CZE_ferdinand_peroutka
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = CZE_ferdinand_peroutka
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			traits = {
-				liberal_journalist
-			}
-			ai_will_do = {
-				factor = 0.000
-			}
-		}
-	}
 
 	CZE_josef_kalfus = {
 		name=CZE_josef_kalfus
@@ -460,36 +336,7 @@
 				}
 			}
 			traits = {
-				CZE_leader_of_the_csl
-			}
-		}
-	}
-
-	CZE_stanislav_bukovsky = {
-		name=CZE_stanislav_bukovsky
-		portraits={
-			army={
-				small=GFX_portrait_CZE_stanislav_bukovsky_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = CZE_stanislav_bukovsky
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			traits = {
-				CZE_sokol_administrator
+				silent_workhorse
 			}
 		}
 	}
@@ -526,204 +373,6 @@
 		}
 	}
 
-	CZE_rudolf_mlcoch = {
-		name=CZE_rudolf_mlcoch
-		portraits={
-			army={
-				small=GFX_portrait_CZE_rudolf_mlcoch_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = CZE_rudolf_mlcoch
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			research_bonus = {
-				industry = 0.05
-			}
-			traits = {
-				CZE_minister_of_industry_and_trade
-			}
-		}
-	}
-
-	#Give in to Benes Faction#
-	CZE_ludwig_czech = {
-		name=CZE_ludwig_czech
-		portraits={
-			army={
-				small=GFX_portrait_CZE_ludwig_czech_small
-			}
-		}
-		advisor = {
-			slot = political_advisor
-			idea_token = CZE_ludwig_czech
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			research_bonus = {
-				hospital_tech = 0.25
-			}
-			traits = {
-				CZE_minister_of_public_health
-				CZE_benes_lackey
-			}
-		}
-	}
-
-	CZE_karel_englis = {
-		instance = {
-			allowed = {
-				has_dlc = "Peace For Our Time"
-			}
-			name=CZE_karel_englis
-			portraits={
-				army={
-					small=GFX_idea_CZE_karel_englis
-				}
-			}
-			advisor = {
-				slot = political_advisor
-				idea_token = CZE_karel_englis
-				allowed  = {
-					original_tag  = CZE
-				}
-				available = {
-					NOT = {
-						has_country_flag = CZE_is_slovakia
-					}
-				}
-				visible = {
-					NOT = {
-						has_country_flag = CZE_is_slovakia
-					}
-				}
-				traits = {
-					financial_expert
-				}
-			}
-		}
-		instance = {
-			allowed = {
-				NOT = {
-					has_dlc = "Peace For Our Time"
-				}
-			}
-			name=CZE_karel_englis
-			portraits={
-				army={
-					small="GFX_idea_generic_political_advisor_europe_4"
-				}
-			}
-			advisor = {
-				slot = political_advisor
-				idea_token = CZE_karel_englis
-				allowed  = {
-					original_tag  = CZE
-				}
-				available = {
-					NOT = {
-						has_country_flag = CZE_is_slovakia
-					}
-				}
-				visible = {
-					NOT = {
-						has_country_flag = CZE_is_slovakia
-					}
-				}
-				traits = {
-					financial_expert
-				}
-			}
-		}
-	}
-
-	#Negotiations with the Autonomous Bloc#
-	CZE_augustin_voloshyn = {
-		name = RUT_augustin_voloshyn
-		portraits = {
-			civilian = {
-				large = GFX_portrait_RUT_augustin_voloshyn
-				small = GFX_portrait_RUT_augustin_voloshyn_small
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = CZE_augustin_voloshyn
-			allowed  = {
-				original_tag  = CZE
-			}
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			traits  = {
-				CZE_prime_minister_of_carpathian_ukraine
-			}
-			ai_will_do = {
-				factor = 0
-			}
-		}
-	}
-
-	#Petition the Nobles#
-	CZE_jan_ruckl = {
-		name = CZE_jan_ruckl
-		portraits={
-			army={
-				small=GFX_portrait_CZE_jan_ruckl_small
-			}
-		}
-		advisor={
-			slot = political_advisor
-			idea_token = CZE_jan_ruckl
-			allowed  = {
-				original_tag  = CZE
-			}
-			#cost = 75
-			available = {
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			visible = {
-				#has_completed_focus = CZE_align_catholic_parties
-				NOT = {
-					has_country_flag = CZE_is_slovakia
-				}
-			}
-			traits  = {
-				right_industrialist economist
-			}
-		}
-	}
 
 	#Other Advisors#
 

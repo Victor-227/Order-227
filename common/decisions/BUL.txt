@@ -373,22 +373,22 @@ BUL_foreign_industry = {
 			custom_effect_tooltip = BUL_foreign_industry_modifier_tt
 			add_to_variable = {
 				var = BUL_foreign_industry_output
-				value = 0.012
+				value = 0.01
 				tooltip = BUL_foreign_industry_output_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_base_eff
-				value = 0.008
+				value = 0.0065
 				tooltip = BUL_foreign_industry_base_eff_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_cap
-				value = -0.006
+				value = -0.007
 				tooltip = production_factory_max_efficiency_factor_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_pp
-				value = -0.03
+				value = -0.04
 				tooltip = BUL_foreign_industry_pp_gain_tt
 			}
 			add_to_variable = {
@@ -398,7 +398,7 @@ BUL_foreign_industry = {
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_cgs
-				value = 0.009
+				value = 0.011
 				tooltip = BUL_foreign_industry_cgs_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -452,12 +452,12 @@ BUL_foreign_industry = {
 			custom_effect_tooltip = BUL_foreign_industry_modifier_tt
 			add_to_variable = {
 				var = BUL_foreign_industry_output
-				value = 0.012
+				value = 0.01
 				tooltip = BUL_foreign_industry_output_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_base_eff
-				value = 0.008
+				value = 0.0065
 				tooltip = BUL_foreign_industry_base_eff_gain_tt
 			}
 			add_to_variable = {
@@ -467,7 +467,7 @@ BUL_foreign_industry = {
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_pp
-				value = -0.03
+				value = -0.04
 				tooltip = BUL_foreign_industry_pp_gain_tt
 			}
 			add_to_variable = {
@@ -477,7 +477,7 @@ BUL_foreign_industry = {
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_cgs
-				value = 0.009
+				value = 0.011
 				tooltip = BUL_foreign_industry_cgs_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -525,12 +525,12 @@ BUL_foreign_industry = {
 			custom_effect_tooltip = BUL_foreign_industry_modifier_tt
 			add_to_variable = {
 				var = BUL_foreign_industry_output
-				value = 0.012
+				value = 0.01
 				tooltip = BUL_foreign_industry_output_gain_tt
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_base_eff
-				value = 0.008
+				value = 0.0065
 				tooltip = BUL_foreign_industry_base_eff_gain_tt
 			}
 			add_to_variable = {
@@ -540,7 +540,7 @@ BUL_foreign_industry = {
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_pp
-				value = -0.03
+				value = -0.04
 				tooltip = BUL_foreign_industry_pp_gain_tt
 			}
 			add_to_variable = {
@@ -550,7 +550,7 @@ BUL_foreign_industry = {
 			}
 			add_to_variable = {
 				var = BUL_foreign_industry_cgs
-				value = 0.009
+				value = 0.011
 				tooltip = BUL_foreign_industry_cgs_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt

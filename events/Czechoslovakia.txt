@@ -171,7 +171,7 @@ country_event = { #checking czech factories when slovakia declares independence
 			SLO_output_from_czechia = CZE_politics_factory_output
 		}
 		multiply_variable = {
-			SLO_output_from_czechia = 0.4
+			SLO_output_from_czechia = 0.2
 		}
 
 	}

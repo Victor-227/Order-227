@@ -4,7 +4,7 @@
   czechia_guide.2.t:0 "Czechoslovakia ExpLained - Minorities"
   czechia_guide.2.d:0 "Czechoslovakia is a free democratic nation that is home to many minorities. Once the National Defence Act has been passed (after the mission has timed out), the Slovaks will chimp out which activates a mission. On the 1st January 1937, the Sudeten Germans will chimp out, which also activates a mission. These missions can be delayed via. focuses or repeatable decisions. Some focuses give good rewards at a tradeoff, whereas some focuses and the repeatable decisions will constantly add to your consumer goods and drain your political power gain. Completing the focus Assimilation Efforts will unlock decisions to improve the local factories and local resource gain in states with minorities, while also spawning in factories.. Germany completing Anschluss and starting Demand Sudetenland will both remove 120 days from the Sudeten German mission, so be aware. Completing the Fourth Plan will complete both missions, which grants a good reward for Slovakia, but kills your eco. You must do this before Germany completes Demand Sudetenland!!! Failing the missions will not game-end you."
   czechia_guide.3.t:0 "Czechoslovakia Explained - Political Power, Advisors, XP, doctrine, MIOs and WHATNOT"
-  czechia_guide.3.d:0 "As Czechoslovakia, you are fortunate enough to have access to a bunch of useless advisors that were added in the Peace for Our Time DLC. All advisors that you pick while on Czechoslovakia will be REMOVED when you switch to Slovakia. You will not be refunded. Same applies to the military high command, but the generals stay. Military Industrial Organisations also stay, same with Industrial Theorists and the designers. There is no tag switch, so the your doctrine, xp and mastery will stay. For the army spirit, all bonuses from the Czechoslovak Army Tree will be carried over to the Slovak one. For the economy spirit, 40% of the output will be carried over to the Slovak one after the first focus, none of the stability or PP modifiers are transferred over. Every extra factory built in Czechia will provide a small amount of efficiency cap for Slovakia aswell"
+  czechia_guide.3.d:0 "As Czechoslovakia, you are fortunate enough to have access to a bunch of useless advisors that were added in the Peace for Our Time DLC. All advisors that you pick while on Czechoslovakia will be REMOVED when you switch to Slovakia. You will not be refunded. Same applies to the military high command, but the generals stay. Military Industrial Organisations also stay, same with Industrial Theorists and the designers. There is no tag switch, so the your doctrine, xp and mastery will stay. For the army spirit, all bonuses from the Czechoslovak Army Tree will be carried over to the Slovak one. For the economy spirit, 20% of the output will be carried over to the Slovak one after the first focus, none of the stability or PP modifiers are transferred over. Every extra factory built in Czechia will provide a small amount of efficiency cap for Slovakia aswell"
   czechia.1.t:0 "National Defence Act has been passed"
   czechia.1.d:0 "NATIONAL DEFENCE ACT..... HAS BEEN PASSED."
   czechia.1.a:0 "Wow"
@@ -39,7 +39,7 @@
   CZE_national_defence_act_debate_tt:0 "For every bloc we get support from, the reward of the focus §YNational Defence Act§! will change by (up to 3 times):\n§YMilitary Factory§! Construction Speed: §G+5%§!\nConsumer Goods: §Y+2%§!\nStability: §R-5%§!\n\nIf all 4 blocs support the act, it will also grant 6 £market_subsidy_small_texticon Credit."
   CZE_national_defence_act_debate_support_tt:0 "This bloc will §GSupport§! the §YNational Defence Act§!"
   CZE_slovak_autonomist_pressure:0 "Autonomist Pressure"
-  CZE_slovak_autonomist_pressure_reward_tt:0 "§RSlovakia gets this bonus aswell.§!"
+  CZE_slovak_autonomist_pressure_reward_tt:0 "§RThis will be fully transferred to Slovakia after it has declared independence.§!"
   CZE_autonomists_not_happy:0 "The Slovak Autonomist Pressure mission is active."
   CZE_slovak_mission_over:0 "The Slovak Autonomist Pressure mission is over."
   CZE_sudeten_german_demands:0 "Sudeten German Demands"
@@ -165,6 +165,8 @@
   CZE_fasttrack_the_act:0 "Fast Track the National Defence Act"
   CZE_fund_slovak_cultural_organisations:0 "Fund Slovak Cultural Organisations"
   CZE_security_crackdown:0 "Security Crackdown"
+  CZE_security_crackdown_cost_blocked:0 "£infantry_equipment_text_icon §R350§!  £political_power_texticon  §R20§!"
+  CZE_security_crackdown_cost:0 "£infantry_equipment_text_icon  §Y350§!           £political_power_texticon §Y20§!"
   CZE_sudeten_assimilation_effort:0 "Sudeten Assimilation Effort"
   CZE_hungarian_assimilation_effort:0 "Hungarian Assimilation Effort"
   CZE_slovak_assimilation_effort:0 "Slovak Assimilation Effort"
@@ -229,8 +231,15 @@
 
   CZE_testing_desc:0 "Starting Czech Factories (unpause for an day to run the check): [?global.CZE_czechia_starting_factories]\n\nCap Slovakia will get (0.35(czech factories at end - starting czech factories): [?global.CZE_czechia_ending_factories]"
 
+  CZE_skoda_armor:0 "Škoda-Dubnica"
+  CZE_skoda_plzen_tank_destroyer:0 "Zavody Tazkeho Strojarstva"
+  CZE_skoda_works_2:0 "Škoda-Bratislava"
+  CZE_anglo_czechoslovak_bank:0 "Anglo-Czechoslovak Bank"
+
   SLO_politics_and_economy:0 "Slovak Politics and Economy"
   SLO_armed_forces:0 "Slovak Armed Forces"
+  SLO_disorganised_industry:0 "Disorganised Industry"
+  SLO_disorganised_industry_desc:0 "The newly independent Slovak State has the task of reorganising all the Czechoslovak industry that it inherited."
 
-  SLO_the_new_state_tt:0 "Slovak workers will return home. Every extra Factory that was built in Czechia from the start of the game up until our independence will grant §G+0.35%§! Production Efficiency Cap. §R40%§! of the Factory Output from §YCzechoslovak Politics and Economy§! will be transferred to §YSlovak Politics and Economy§!.\n\nProduction Efficiency Cap from Czechia: [?global.CZE_czechia_ending_factories|+=%2]\nFactory Output from §YCzechoslovak Politics and Economy§!: [?SLO_output_from_czechia|+=%2]\n\nFormer Czechoslovak armouries will be put under the ownership of the Slovak Armed Forces.\n§RIF YOU BOUGHT LIGHT TANKS, MAKE SURE TO DESIGN A LIGHT TANK BEFORE COMPLETING THIS FOCUS!!!§!"
+  SLO_the_new_state_tt:0 "Slovak workers will return home. Every extra Factory that was built in Czechia from the start of the game up until our independence will grant §G+0.35%§! Production Efficiency Cap. §R20%§! of the Factory Output from §YCzechoslovak Politics and Economy§! will be transferred to §YSlovak Politics and Economy§!.\n\nProduction Efficiency Cap from Czechia: [?global.CZE_czechia_ending_factories|+=%2]\nFactory Output from §YCzechoslovak Politics and Economy§!: [?SLO_output_from_czechia|+=%2]\n\nFormer Czechoslovak armouries will be put under the ownership of the Slovak Armed Forces.\n§RIF YOU BOUGHT LIGHT TANKS, MAKE SURE TO DESIGN A LIGHT TANK BEFORE COMPLETING THIS FOCUS!!!§!"
 

@@ -2924,6 +2924,7 @@ country_event = {
 				add_dynamic_modifier = {
 					modifier = SLO_armed_forces
 				}
+				add_ideas = SLO_disorganised_industry
 				every_owned_state = {
 					remove_dynamic_modifier = {
 						modifier = CZE_slovak_majority
