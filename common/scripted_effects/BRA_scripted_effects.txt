@@ -7,7 +7,7 @@ BRA_anti_coffee = {
 		limit = { check_variable = { BRA_coffee_consumer_goods > 0.09 } }
 		add_to_variable = {
 			BRA_coffee_consumer_goods = -0.1
-			tooltip = consumer_goods_factor_tt
+			tooltip = consumer_goods_expected_value_tt
 		}
 	}
 	if = {

@@ -1,9 +1,39 @@
 capital = 10
 
 oob = "POL_1936"
-add_ideas = {ai_nation_that_has_war}
 recruit_character = POL_ignacy_moscicki
+
 set_research_slots = 3
+
+add_ideas= { ai_nation_that_has_war }
+
+set_variable = { POL_poverty_pp_gain = -0.15 }
+set_variable = { POL_poverty_stability_factor = -0.2}
+
+
+
+set_variable = { POL_defense_army_defence = -0.1 }
+set_variable = { POL_defense_max_planning = 0.1 }
+set_variable = { POL_defense_army_morale = -0.15 }
+set_variable = { POL_defense_entrenchment = -5 }
+set_variable = { POL_defense_doctrine = -0.15 }
+set_variable = { POL_defense_artillery_attack = -0.2 }
+set_variable = { POL_defense_artillery_defence = -0.2 }
+set_variable = { POL_defense_special_forces_cap = -0.25 }
+set_variable = { POL_defense_cp_gain = -0.1 }
+set_variable = { POL_defense_mio_funds_gain = 0.15 }
+
+
+
+set_variable = { POL_poverty_consumer_goods = 0.2 }
+set_variable = { POL_poverty_production_cap = -0.2 }
+set_variable = { POL_poverty_factory_output = -0.2 }
+set_variable = { POL_poverty_construction_speed = -0.3 }
+
+
+add_dynamic_modifier = { modifier = POL_shogunate_modifier }
+add_dynamic_modifier = { modifier = POL_poverty_modifier }
+add_dynamic_modifier = { modifier = POL_defense_modifier }
 
 set_technology = {
 	infantry_weapons = 1

@@ -412,6 +412,9 @@
  BRA_for_lusitanian_brothers:0 "For Our Lusitanian Brothers"
  BRA_for_lusitanian_brothers_desc:0 ""
 
+ BRA_lusitania_brothers:0 "For Our Lusitanian Brothers"
+ BRA_lusitania_brothers_desc:0 ""
+
  BRA_purchase_stuff:0 "Brazil and the War in Europe"
  BRA_purchase_stuff_desc:0 "Despite our attempts at neutrality, the conflict in Europe has far reaching economic consequences as far as here, imports from Europe have grown increasingly sparse and our vessels repeadetly have come under attack by Kriegsmarine U-Boats. With these Axis provocations, in exchange for American economic-aid, the snakes shall smoke all the way in Europe!"
 
@@ -577,6 +580,12 @@
  BRA_acesita_decision:0 "Found Acesita Steelworks"
  BRA_acesita_decision_desc:0 ""
 
+ BRA_vocational_training:0 "Vocational Training"
+ BRA_vocational_training_desc:0 ""
+
+ BRA_academic_training:0 "Primary Education Subisidies"
+ BRA_academic_training_desc:0 ""
+
  BRA_companhia_alcalis_decision:0 "Companhia Nacional de Álcalis"
  BRA_companhia_alcalis_decision_desc:0 ""
 
@@ -636,7 +645,7 @@
  BRA_patria:0 "Pátria-Nova"
  BRA_westward:0 "The March to the West"
 
- BRA_cobras_fumantes_idea:0 "Breaking the Gothic Line"
+ bra_cobras_fumantes_idea:0 "Breaking the Gothic Line"
 
  # Focus Decision Unlock Tooltips
  BRA_purchase_stuff_tt:0 "£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_weapons$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_arty$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_vehicles$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_support$§!\n£GFX_decision_icon_small Unlocks Decision: §Y$BRA_purchase_mech$§!"
@@ -737,3 +746,6 @@
 
  BRA_deal_with_the_cangaceiro_decision:0 "Begin anti-Cangaço operation in §Y[FROM.GetName]§!"
  BRA_cangaceiro_mission2:0 "Cangaço Planning Operation"
+
+ BRA_eurico_gaspar_dutra_idea:0 "Prime Minister Eurico Gaspar Dutra"
+ BRA_eurico_gaspar_dutra_idea_desc:0 ""

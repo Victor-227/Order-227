@@ -1,0 +1,110 @@
+spriteTypes = {
+	spriteType = {
+		name = GFX_focus_central_industrial_region
+		texturefile = "gfx/interface/goals/POL/POL_Central_Industrial_Region.dds"
+	}
+	
+	spriteType = {
+		name = GFX_focus_assess_modern_warfare
+		texturefile = "gfx/interface/goals/POL/POL_assess_moden_warfare.dds"
+	}
+	
+	spriteType = {
+		name = GFX_focus_POL_hussar_tanks
+		texturefile = "gfx/interface/goals/POL/POL_Hussar_Tanks.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_POL_uruguay
+		texturefile = "gfx/interface/goals/POL/POL_at_rifle.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_POL_army_modernization
+		texturefile = "gfx/interface/goals/POL/POL_Building_a_Modern_Polish_Army.dds"
+	}
+	
+	spriteType = {
+		name = GFX_focus_POL_new_machine_gun
+		texturefile = "gfx/interface/goals/POL/POL_machine_gun.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_POL_officers
+		texturefile = "gfx/interface/goals/POL/POL_officer.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_POL_strong_infantry
+		texturefile = "gfx/interface/goals/POL/POL_strong_infantry.dds"
+	}
+	
+	spriteType = {
+		name = GFX_focus_POL_new_polish_rifle
+		texturefile = "gfx/interface/goals/POL/POL_new_rifle.dds"
+	}
+
+	spriteType = {
+		name = GFX_focus_POL_cegielski_artillery
+		texturefile = "gfx/interface/goals/POL/POL_artillery_plant.dds"
+	}
+	
+	spriteType = {
+		name = GFX_focus_POL_new_artillery
+		texturefile = "gfx/interface/goals/POL/POL_goal_new_artillery.dds"
+	}
+
+
+	spriteType = {
+        name = "GFX_focus_POL_Five_Year_Plan"
+        texturefile = "gfx/interface/goals/POL/POL_Five_Year_Plan.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_industry_lublin"
+        texturefile = "gfx/interface/goals/POL/POL_industry_lublin.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_industry_warsaw"
+        texturefile = "gfx/interface/goals/POL/POL_industry_warsaw.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_Procession_Wawel_Cathedral"
+        texturefile = "gfx/interface/goals/POL/POL_Procession_Wawel_Cathedral.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_sanitation_right"
+        texturefile = "gfx/interface/goals/POL/POL_sanitation_right.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_even_distances"
+        texturefile = "gfx/interface/goals/POL/POL_even_distances.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_dabrowszczacy"
+        texturefile = "gfx/interface/goals/POL/POL_dabrowszczacy.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_hat"
+        texturefile = "gfx/interface/goals/POL/POL_hat.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_Defending_Polish_Nationhood"
+        texturefile = "gfx/interface/goals/POL/POL_Defending_Polish_Nationhood.dds"
+    }
+
+    spriteType = {
+        name = "GFX_focus_POL_machine"
+        texturefile = "gfx/interface/goals/POL/POL_machine.dds"
+    }
+
+
+	
+}	

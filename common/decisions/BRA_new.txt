@@ -10,6 +10,7 @@ modernization_cat = {
 		}
 		available = {
 			has_completed_focus = BRA_ally_brazilian_industrialists
+			num_of_civilian_factories_available_for_projects > 2
 		}
 		modifier = {
 			civilian_factory_use = 3
@@ -36,6 +37,7 @@ modernization_cat = {
 		}
 		available = {
 			has_completed_focus = BRA_Desenvolvimento
+			num_of_civilian_factories_available_for_projects > 2
 		}
 		modifier = {
 			civilian_factory_use = 3
@@ -60,6 +62,7 @@ modernization_cat = {
         }
         available = {
             has_completed_focus = BRA_towards_a_modern_nation
+			num_of_civilian_factories_available_for_projects > 2
         }
 		modifier = {
 			civilian_factory_use = 3
@@ -84,6 +87,7 @@ modernization_cat = {
         }
         available = {
             has_completed_focus = BRA_towards_a_modern_nation
+			num_of_civilian_factories_available_for_projects > 2
         }
 		modifier = {
 			civilian_factory_use = 3
@@ -108,6 +112,7 @@ modernization_cat = {
 		}
 		available = {
 			has_completed_focus = BRA_conselho_tecnico_de_economia_e_financas
+			num_of_civilian_factories_available_for_projects > 2
 		}
 		modifier = {
 			civilian_factory_use = 3
@@ -133,6 +138,7 @@ modernization_cat = {
         }
         available = {
 			has_completed_focus = BRA_adopt_developmentalism
+			num_of_civilian_factories_available_for_projects > 2
 		}
 		modifier = {
 			civilian_factory_use = 3
@@ -158,6 +164,7 @@ modernization_cat = {
 		}
 		available = {
 			has_completed_focus = BRA_adopt_developmentalism
+			num_of_civilian_factories_available_for_projects > 2
 		}
 		modifier = {
 			civilian_factory_use = 3
@@ -186,6 +193,7 @@ modernization_cat = {
 			date > 1940.6.1
 			NOT = { has_dynamic_modifier = BRA_coffee_eco }
 			has_completed_focus = BRA_rural_literacy
+			num_of_civilian_factories_available_for_projects > 3
 		}
 
 		cost = 40
@@ -226,6 +234,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_light_manufacturing_expansion
+			num_of_civilian_factories_available_for_projects > 2
 		}
 
 		modifier = {
@@ -265,6 +274,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_light_manufacturing_expansion
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -301,6 +311,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_light_manufacturing_expansion
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -344,6 +355,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_stimulate_the_civilian_economy
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -379,6 +391,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_stimulate_the_civilian_economy
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -407,9 +420,6 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
 
 		cost = 30
 		days_remove = 100
@@ -421,6 +431,7 @@ modernization_cat = {
 		}
 		available = {
 			has_completed_focus = BRA_metallurgy
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		remove_effect = {
@@ -446,15 +457,13 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
-
+		
 		cost = 30
 		days_remove = 100
 		fire_only_once = yes
 		available = {
 			has_completed_focus = BRA_metallurgy
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -484,15 +493,14 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 60
 		days_remove = 100
 		fire_only_once = yes
 		available = {
 			has_completed_focus = BRA_steel
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -523,15 +531,14 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 40
 		days_remove = 100
 		fire_only_once = yes
 		available = {
 			has_completed_focus = BRA_steel
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -565,9 +572,6 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
 
 		cost = 30
 		days_remove = 100
@@ -575,6 +579,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_domestic_vehicle_manufacturing
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -648,9 +653,6 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
 
 		cost = 40
 		days_remove = 100
@@ -658,6 +660,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_indigenous_arms_industry
+			num_of_civilian_factories_available_for_projects > 1
 		}
 		
 		modifier = {
@@ -685,9 +688,7 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 30
 		days_remove = 100
@@ -695,6 +696,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_domestic_aircraft_production
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -720,9 +722,7 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 30
 		days_remove = 100
@@ -730,6 +730,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_domestic_aircraft_production
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -756,9 +757,7 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 30
 		days_remove = 100
@@ -766,6 +765,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_private_arms_manufacturers
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -791,9 +791,7 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 30
 		days_remove = 100
@@ -801,10 +799,12 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_private_arms_manufacturers
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
 			civilian_factory_use = 2
+			
 		}
 
 
@@ -830,9 +830,7 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 30
 		days_remove = 100
@@ -840,6 +838,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_expand_the_munitions_factories
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -869,9 +868,7 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 30
 		days_remove = 100
@@ -879,6 +876,7 @@ modernization_cat = {
 
 		available = {
 			has_completed_focus = BRA_expand_the_munitions_factories
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {
@@ -905,15 +903,14 @@ modernization_cat = {
 		allowed = {  
 			original_tag = BRA
 		}
-		available = {
-			always = yes
-		}
+		
 
 		cost = 30
 		days_remove = 100
 		fire_only_once = yes
 		available = {
 			has_completed_focus = BRA_expand_the_munitions_factories
+			num_of_civilian_factories_available_for_projects > 1
 		}
 
 		modifier = {

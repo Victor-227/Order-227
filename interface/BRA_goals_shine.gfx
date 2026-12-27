@@ -68,7 +68,7 @@ spriteTypes = {
 
 	
 	SpriteType = {
-		name = "GFX_focus_BRA_barricades"
+		name = "GFX_focus_BRA_barricades_shine"
 		texturefile = "gfx/interface/goals/BRA/AUS_generic_barricades.dds"		
 		effectFile = "gfx/FX/buttonstate.lua"
 		animation = {
