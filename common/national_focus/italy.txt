@@ -2285,7 +2285,6 @@ focus_tree = {
 			add_to_variable = { ITA_military_industry_dm_industrial_capacity_factory = 0.075 }
 			add_to_variable = { ITA_military_industry_dm_factory_max_efficiency_factor = 0.05 }
 			add_to_variable = { ITA_military_industry_dm_line_change_production_efficiency_factor = 0.2 }
-			add_to_variable = { ITA_military_industry_dm_production_factory_start_efficiency_factor = -0.1 }
 			add_to_variable = { ITA_military_industry_dm_production_factory_efficiency_gain_factor = -0.1 }
 			custom_effect_tooltip = ITA_increase_production_military_industry_tt
 
@@ -3349,7 +3348,7 @@ focus_tree = {
 
 			add_tech_bonus = {
 				name = ITA_air_innovations_bba #fighter_bonus
-				bonus = 0.5
+				bonus = 1
 				uses = 1
 				category = light_fighter
 			}
@@ -3575,9 +3574,9 @@ focus_tree = {
 		y = 1
 		relative_position_id = ITA_citta_dell_aria
 		cost = 5
-		available = {
-			has_war_with = ENG
-		}
+	#	available = {
+	#		has_war_with = ENG
+	#	}
 
 		search_filters = {FOCUS_FILTER_AIR_XP}
 
@@ -3979,7 +3978,7 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_INDUSTRY FOCUS_FILTER_NAVY_XP}
 
 		completion_reward = {
-			navy_experience = 25
+			navy_experience = 50
 			every_owned_state = {
 				limit = {
 					OR = {
@@ -4166,7 +4165,7 @@ focus_tree = {
 						state = 162
 					}
 				}
-				add_extra_state_shared_building_slots = 12
+				add_extra_state_shared_building_slots = 2
 				add_building_construction = {
 					type = dockyard
 					level = 2
@@ -4214,7 +4213,7 @@ focus_tree = {
 				}
 				add_building_construction = {
 					type = coastal_bunker
-					level = 2
+					level = 3
 					instant_build = yes
 					province = {
 						all_provinces = yes
@@ -4242,6 +4241,7 @@ focus_tree = {
 		search_filters = {FOCUS_FILTER_NAVY_XP}
 
 		completion_reward = {
+			add_equipment_to_stockpile = { type = convoy amount = 400 producer = ITA }
 			add_to_variable = { ITA_rm_naval_doctrine_cost_factor = -0.1 }
 			add_to_variable = { ITA_rm_naval_morale_factor = 0.1 }
 			add_to_variable = { ITA_rm_strike_force_movement_org_loss = -0.05 }
@@ -4262,7 +4262,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = ITA_expand_naval_facilities
-		cost = 3
+		cost = 2
 		available = {
 			NOT = {
 				has_war_with = ENG
@@ -4592,11 +4592,16 @@ focus_tree = {
 			}
 						add_tech_bonus = {
 				name = ITA_incrociatori_leggeri
-				bonus = 1
+				bonus = 2
 				uses = 1
 				category = dd_tech
 			}
-
+						add_tech_bonus = {
+				name = ITA_incrociatori_leggeri
+				bonus = 1
+				uses = 1
+				category = bb_tech
+			}
 			#Update NS icon
 			ITA_improve_regia_marina_dm_effect = yes
 		}
@@ -4655,6 +4660,12 @@ focus_tree = {
 				uses = 1
 				category = bb_tech
 			}
+			add_tech_bonus = {
+				name = ITA_incrociatori_leggeri
+				bonus = 1
+				uses = 1
+				category = dd_tech
+			}
 			#Update NS icon
 			ITA_improve_regia_marina_dm_effect = yes
 		}
@@ -4668,7 +4679,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 3
+		cost = 1
 		available = {
 		}
 
@@ -4691,7 +4702,7 @@ focus_tree = {
 		x = 6
 		y = 1
 		relative_position_id = ITA_supermarina
-		cost = 3
+		cost = 1
 		available = {
 		}
 
@@ -4995,10 +5006,10 @@ focus_tree = {
 					is_coastal = yes
 				}
 				prioritize = { 162 158 } ##TUSCANY (Livorno) / PIEDMONT (Genova) (First ones built in Genova, others in Livorno, but Genova already receives a bunch of buildings)
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = dockyard
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -5007,7 +5018,13 @@ focus_tree = {
 				bonus = 1.5
 				uses = 1
 				category = cat_ship_medium_battery
-				category = cat_ship_heavy_battery
+				category = cat_ship_light_battery
+			}
+									add_tech_bonus = {
+				name = ITA_incrociatori_leggeri
+				bonus = 2
+				uses = 1
+				category = dd_tech
 			}
 		}
 	}
@@ -5164,10 +5181,10 @@ focus_tree = {
 					is_coastal = yes
 				}
 				prioritize = { 162 117 } ##TUSCANY (La Spezia) / CAMPANIA (Napoli) (Napoli just to split it up a little bit)
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = dockyard
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -5219,7 +5236,7 @@ focus_tree = {
 
 			add_tech_bonus = {
 				name = ITA_navi_da_battaglia
-				bonus = 1
+				bonus = 2
 				uses = 1
 				category = bb_tech
 			}
@@ -5315,10 +5332,10 @@ focus_tree = {
 					is_coastal = yes
 				}
 				prioritize = { 736 158 } ##LITORALE (Trieste) / PIEDMONT (Genova)
-				add_extra_state_shared_building_slots = 2
+				add_extra_state_shared_building_slots = 4
 				add_building_construction = {
 					type = dockyard
-					level = 2
+					level = 4
 					instant_build = yes
 				}
 			}
@@ -5359,7 +5376,7 @@ focus_tree = {
 			navy_experience = 25
 			add_tech_bonus = {
 				name = ITA_proper_carriers
-				bonus = 1.0
+				bonus = 2.0
 				uses = 2
 				category = cv_tech
 			}
@@ -5431,6 +5448,16 @@ focus_tree = {
 					}
 				}
 				add_equipment_production = {
+					equipment = {
+						type = carrier_2
+						creator = "ITA"
+						version_name = "Aquila Class"
+					}
+					requested_factories = 2
+					progress = 0.85
+					amount = 1
+				}
+								add_equipment_production = {
 					equipment = {
 						type = carrier_2
 						creator = "ITA"
@@ -6793,7 +6820,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = ITA_culto_del_duce
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -6812,7 +6839,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = ITA_culto_del_duce
-		cost = 10
+		cost = 5
 		available = {
 		}
 

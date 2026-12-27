@@ -4442,13 +4442,13 @@ focus_tree = {
 
 			add_tech_bonus = {
 				name = GER_aeronautical_research_institute
-				bonus = 0.5
+				bonus = 1
 				uses = 2
 				category = air_equipment
 			}
 			add_tech_bonus = {
 				name = GER_aeronautical_research_institute
-				bonus = 0.5
+				bonus = 0.75
 				uses = 1
 				category = cat_air_engine
 			}
@@ -5737,7 +5737,7 @@ focus_tree = {
 		x = 12
 		y = 0
 		relative_position_id = GER_expanding_the_luftwaffe
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -5775,7 +5775,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = GER_strengthen_the_kriegsmarine
-		cost = 5
+		cost = 3
 		available = {
 			OR = {
 				NOT = { has_completed_focus = GER_trade_interdiction }
@@ -5830,7 +5830,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = GER_plan_z
-		cost = 5
+		cost = 3
 		available = {
 			#NOT = { has_completed_focus = GER_high_seas_fleet }
 		}
@@ -6144,7 +6144,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = GER_expand_kriegsmarinewerft
-		cost = 5
+		cost = 3
 		available = {
 			IF = {
 				limit = {
@@ -6361,7 +6361,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = GER_expand_kriegsmarinewerft
-		cost = 5
+		cost = 3
 		available = {
 			IF = {
 				limit = {
@@ -6537,7 +6537,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = GER_construct_aircraft_carriers
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -6612,7 +6612,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = GER_strengthen_the_kriegsmarine
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -6652,7 +6652,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = GER_re_establish_the_seekriegsleitung
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -6700,7 +6700,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = GER_re_establish_the_seekriegsleitung
-		cost = 5
+		cost = 3
 		available = { #These states start out with naval bases in western France
 			14 = { #Brittany
 				state_is_fully_controlled_by_ROOT_or_subject = yes
@@ -6791,7 +6791,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = GER_marinestosstrupp
-		cost = 5
+		cost = 3
 		available = {
 			custom_trigger_tooltip = {
 				tooltip = GER_controls_an_atantic_island_tt
@@ -6929,7 +6929,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = GER_strengthen_the_kriegsmarine
-		cost = 5
+		cost = 3
 	
 		available = {
 			OR = {
@@ -6983,7 +6983,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = GER_trade_interdiction
-		cost = 5
+		cost = 3
 		available = {
 			NOT = { has_completed_focus = GER_unrestricted_convoy_raiding }
 		}
@@ -7111,7 +7111,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = GER_cruiser_warfare
-		cost = 5
+		cost = 3
 		available = {
 			NOT = { has_completed_focus = GER_unrestricted_convoy_raiding }
 		}
@@ -7188,7 +7188,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = GER_trade_interdiction
-		cost = 5
+		cost = 3
 		available = {
 			NOT = { has_completed_focus = GER_unrestricted_convoy_raiding }
 			has_war = yes
@@ -7273,7 +7273,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = GER_wolfpack_tactics
-		cost = 5
+		cost = 3
 		available = {
 			NOT = { has_completed_focus = GER_unrestricted_convoy_raiding }
 		}
@@ -7380,7 +7380,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = GER_panzerschiff_raiders
-		cost = 5
+		cost = 3
 		available = {
 		}
 
@@ -7458,7 +7458,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = GER_atlantic_naval_dominance
 
-		cost = 5
+		cost = 3
 		available = {
 		}
 
