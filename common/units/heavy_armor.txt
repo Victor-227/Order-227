@@ -32,6 +32,7 @@ sub_units = {
 		}
 		mountain = 	{
 		    attack = -0.9
+			defence = -0.80
 		}
 		jungle = {
 		    attack = -0.6
