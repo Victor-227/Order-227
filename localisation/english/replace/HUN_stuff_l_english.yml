@@ -1,7 +1,7 @@
 ﻿l_english:
 
- HUN_status: "Ver0.7.8"
- HUN_status_desc: "Fixed financial specialist, fixed buildings in North Slovenia, small balance change, added armistace with Soviets decision for nonaligned/Horthy path"
+ HUN_status: "Ver0.7.9"
+ HUN_status_desc: "Fixed reintegrate slovakia and reintegrate voyvodina, changed around some focus days"
 
  HUN_the_regent_supreme: "The Regent Supreme"
  HUN_the_regent_supreme_desc: "W.I.P."

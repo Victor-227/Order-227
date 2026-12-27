@@ -106,3 +106,5 @@ NDefines.NMilitary.FIELD_EXPERIENCE_SCALE = 0.0018
 NDefines.NMilitary.FIELD_EXPERIENCE_MAX_PER_DAY = 1.2
 NDefines.NDoctrines.BASE_MASTERY_GAIN_TARGET_MANPOWER = 30000.0
 NDefines.NDoctrines.MAX_MONTHLY_MASTERY_GAIN = 50.0
+
+NDefines.NFocus.MAX_SAVED_FOCUS_PROGRESS = 20,				-- This much progress can be saved while not having a focus selected
