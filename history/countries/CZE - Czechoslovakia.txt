@@ -8,20 +8,11 @@ if = {
 	recruit_character = CZE_milan_hodza			#start date leader for DLC
 	recruit_character = CZE_radola_gajda		#non-collaborationist fascist leader
 	recruit_character = CZE_milada_horakova		#womens rights activist
-	recruit_character = CZE_ferdinand_peroutka	#"liberal journalist"
-	recruit_character = CZE_bohumil_lausman		#cpt of industry
 	recruit_character = CZE_jan_dostalek		#advisor
 	recruit_character = CZE_emil_franke			#advisor
-	recruit_character = CZE_jan_ruckl			#csl economist
-	recruit_character = CZE_ludwig_czech		#advisor
 	recruit_character = CZE_jan_sramek			#advisor
 	recruit_character = CZE_josef_cerny			#advisor
-	recruit_character =	CZE_rudolf_mlcoch 		#advisor
 	recruit_character = CZE_josef_kalfus		#advisor
-	recruit_character =	CZE_alois_tucny			#advisor
-	recruit_character = CZE_rudolf_bechyne 		#advisor
-	recruit_character = CZE_stanislav_bukovsky	#advisor
-	recruit_character = CZE_augustin_voloshyn 	#advisor
 	recruit_character = CZE_jan_syrovy			#field marshall, country leader later historically
 	recruit_character = CZE_melichar_frantisek	#general and advisor, unlocked by focus
 	recruit_character = CZE_mikulas_dolezal		#defensive army chief - replaces Krejci so he can be high command
@@ -33,10 +24,8 @@ if = {
 	recruit_character = CZE_georg_placzek		#nuclear scientist
 	recruit_character = CZE_hugo_vavrecka		#advisor
 	recruit_character = CZE_jan_antonin_bata	#advisor
-	recruit_character = CZE_dominik_cipera		#advisor
 	recruit_character = CZE_sergej_ingr			#Army High Command
 	recruit_character = CZE_louis_eugene_faucher #Chief of Army
-	recruit_character = CZE_karel_englis
 	##### SLOVAKIA CHARACTERS
 	recruit_character = SLO_jozef_tiso
 	recruit_character = SLO_jaroslav_kratochvil
@@ -172,10 +161,10 @@ set_variable = {
 	var = CZE_politics_war_support value = 0
 }
 set_variable = {
-	var = CZE_politics_pp_gain value = 0
+	var = CZE_politics_pp_gain value = -0.3
 }
 set_variable = {
-	var = CZE_politics_cgs value = 0
+	var = CZE_politics_cgs value = 0.02
 }
 set_variable = {
 	var = CZE_politics_factory_output value = 0.05
@@ -185,7 +174,7 @@ set_variable = {
 }
 
 set_variable = {
-	var = CZE_politics_cic_construction_speed value = 0.15
+	var = CZE_politics_cic_construction_speed value = 0.1
 }
 
 set_variable = {

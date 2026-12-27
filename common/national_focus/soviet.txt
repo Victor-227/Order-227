@@ -151,7 +151,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_focus_on_factories_focus
-		icon = GFX_SOV_focus_on_factories_focus
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		prerequisite = { focus = SOV_infrastructure_effort_nsb }
 		prerequisite = { focus = SOV_heavy_industry }
 		x = 3
@@ -6217,7 +6217,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_tractor_plants
-		icon = GFX_focus_SOV_tractor_factories
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		x = 9
 		y = 0
 		cost = 5
@@ -6433,7 +6433,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_command_economy
-		icon = GFX_focus_SOV_command_economy
+		icon = GFX_SOV_war_economy_ccp_2d_sov_compatibility
 		prerequisite = { focus = ukraine focus = moscow focus = urals focus = siberia }
 		relative_position_id = SOV_tractor_plants
 		x = 0
@@ -6497,7 +6497,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_gosplan_initiative
-		icon = GFX_focus_SOV_gosplan
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		prerequisite = { focus = SOV_tractor_plants }
 		x = 0
 		y = 1
@@ -6518,7 +6518,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_focus_west
-		icon = GFX_focus_SOV_west
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		prerequisite = { focus = SOV_gosplan_initiative }
 		mutually_exclusive = { focus = SOV_focus_east }
 		x = -2
@@ -6538,7 +6538,7 @@ focus_tree = {
 
 	focus = {
 		id = ukraine 
-		icon = GFX_focus_SOV_ukraine
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		prerequisite = { focus = SOV_focus_west }
 		mutually_exclusive = { focus = moscow }
 		x = -3
@@ -6558,7 +6558,7 @@ focus_tree = {
 
 	focus = {
 		id = moscow 
-		icon = GFX_focus_SOV_moscow
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		prerequisite = { focus = SOV_focus_west }
 		mutually_exclusive = { focus = ukraine }
 		x = -1
@@ -6578,7 +6578,7 @@ focus_tree = {
 
 	focus = {
 		id = SOV_focus_east
-		icon = GFX_focus_SOV_east
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		prerequisite = { focus = SOV_gosplan_initiative }
 		mutually_exclusive = { focus = SOV_focus_west }
 		x = 2
@@ -6598,7 +6598,7 @@ focus_tree = {
 
 	focus = {
 		id = urals 
-		icon = GFX_focus_SOV_urals
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = siberia }
 		prerequisite = { focus = SOV_focus_east }
 		x = 1
@@ -6618,7 +6618,7 @@ focus_tree = {
 
 	focus = {
 		id = siberia 
-		icon = GFX_focus_SOV_siberia
+		icon = GFX_SOV_heavy_industry_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = urals }
 		prerequisite = { focus = SOV_focus_east }
 		x = 3
@@ -9401,7 +9401,7 @@ focus_tree = {
 
 	focus = {
 		id = tukhachevsky
-		icon = GFX_focus_SOV_tukhachevsky
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = rokossovsky focus = zhukov }
 		x = 53
 		y = 0
@@ -9446,7 +9446,7 @@ focus_tree = {
 
 	focus = {
 		id = tukhachevsky_1
-		icon = GFX_focus_SOV_tukhachevsky_1
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = tukhachevsky_2 }
 		prerequisite = { focus = tukhachevsky }
 		x = 52
@@ -9462,7 +9462,7 @@ focus_tree = {
 
 	focus = {
 		id = tukhachevsky_2
-		icon = GFX_focus_SOV_tukhachevsky_2
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = tukhachevsky_1 }
 		prerequisite = { focus = tukhachevsky }
 		x = 54
@@ -9479,7 +9479,7 @@ focus_tree = {
 
 	focus = {
 		id = tukhachevsky_4
-		icon = GFX_focus_SOV_tukhachevsky_4
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = tukhachevsky_1 focus = tukhachevsky_2 }
 		x = 53
 		y = 3
@@ -9487,7 +9487,7 @@ focus_tree = {
 
 	focus = {
 		id = tukhachevsky_5
-		icon = GFX_focus_SOV_tukhachevsky_5
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = tukhachevsky_4 }
 		x = 52
 		y = 4
@@ -9495,7 +9495,7 @@ focus_tree = {
 
 	focus = {
 		id = tukhachevsky_6
-		icon = GFX_focus_SOV_tukhachevsky_6
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = tukhachevsky_4 }
 		x = 54
 		y = 4
@@ -9503,7 +9503,7 @@ focus_tree = {
 
 	focus = {
 		id = tukhachevsky_7
-		icon = GFX_focus_SOV_tukhachevsky_7
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = tukhachevsky_5 }
 		prerequisite = { focus = tukhachevsky_6 }
 		x = 53
@@ -9512,7 +9512,7 @@ focus_tree = {
 
 	focus = {
 		id = rokossovsky
-		icon = GFX_focus_SOV_rokossovsky
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = tukhachevsky focus = zhukov }
 		x = 57
 		y = 0
@@ -9557,7 +9557,7 @@ focus_tree = {
 
 	focus = {
 		id = rokossovsky_1
-		icon = GFX_focus_SOV_rokossovsky_1
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = rokossovsky }
 		x = 56
 		y = 1
@@ -9565,7 +9565,7 @@ focus_tree = {
 
 	focus = {
 		id = rokossovsky_2
-		icon = GFX_focus_SOV_rokossovsky_2
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = rokossovsky }
 		x = 58
 		y = 1
@@ -9573,7 +9573,7 @@ focus_tree = {
 
 	focus = {
 		id = rokossovsky_3
-		icon = GFX_focus_SOV_rokossovsky_3
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = rokossovsky_1 focus = rokossovsky_2 }
 		x = 57
 		y = 2
@@ -9581,7 +9581,7 @@ focus_tree = {
 
 	focus = {
 		id = rokossovsky_4
-		icon = GFX_focus_SOV_rokossovsky_4
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = rokossovsky_3 }
 		x = 56
 		y = 3
@@ -9589,7 +9589,7 @@ focus_tree = {
 
 	focus = {
 		id = rokossovsky_5
-		icon = GFX_focus_SOV_rokossovsky_5
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = rokossovsky_3 }
 		x = 58
 		y = 3
@@ -9597,7 +9597,7 @@ focus_tree = {
 
 	focus = {
 		id = rokossovsky_6
-		icon = GFX_focus_SOV_rokossovsky_6
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = rokossovsky_5 }
 		x = 58
 		y = 4
@@ -9605,7 +9605,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov
-		icon = GFX_focus_SOV_zhukov
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = tukhachevsky focus = rokossovsky }
 		x = 61
 		y = 0
@@ -9641,7 +9641,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov_1
-		icon = GFX_focus_SOV_zhukov_1
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = zhukov }
 		x = 61
 		y = 1
@@ -9649,7 +9649,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov_2
-		icon = GFX_focus_SOV_zhukov_2
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = zhukov_1 }
 		x = 60
 		y = 2
@@ -9657,7 +9657,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov_3
-		icon = GFX_focus_SOV_zhukov_3
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = zhukov_1 }
 		x = 63
 		y = 2
@@ -9665,7 +9665,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov_4
-		icon = GFX_focus_SOV_zhukov_4
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = zhukov_2 }
 		x = 60
 		y = 3
@@ -9673,7 +9673,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov_5
-		icon = GFX_focus_SOV_zhukov_5
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = zhukov_6 }
 		prerequisite = { focus = zhukov_3 }
 		x = 62
@@ -9682,7 +9682,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov_6
-		icon = GFX_focus_SOV_zhukov_6
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		mutually_exclusive = { focus = zhukov_5 }
 		prerequisite = { focus = zhukov_3 }
 		x = 64
@@ -9691,7 +9691,7 @@ focus_tree = {
 
 	focus = {
 		id = zhukov_7
-		icon = GFX_focus_SOV_zhukov_7
+		icon = GFX_SOV_strengthen_the_mobilization_plan_ccp_2d_sov_compatibility
 		prerequisite = { focus = zhukov_5 focus = zhukov_6}
 		x = 63
 		y = 4

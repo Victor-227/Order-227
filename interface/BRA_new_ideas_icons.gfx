@@ -13,7 +13,11 @@ spriteTypes = {
 	}
 
 
-    
+    spriteType = {
+        name = GFX_idea_BRA_new_dutra_small
+        texturefile = "gfx/interface/ideas/BRA/BRA_eurico_dutra_military_small.dds"
+    }
+
     spriteType = {
         name = GFX_Portrait_BRA_salvador_obino_small
         texturefile = "gfx/interface/ideas/BRA/AUS_idea_army_salvador_obino.dds"

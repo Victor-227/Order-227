@@ -1,0 +1,6 @@
+spritetypes = {
+	spritetype = {
+		name = "GFX_decision_SOV_placeholder"
+		texturefile = "gfx/interface/decisions/SOV/decision_SOV_placeholder.dds"
+	}
+}

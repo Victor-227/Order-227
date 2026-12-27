@@ -1,0 +1,154 @@
+ideas = {
+	country = {
+		POL_supporting_spain = {
+		allowed = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = SPA_maquis
+			
+			modifier = {
+				send_volunteer_size = 1
+			}
+		
+		}
+    }
+
+
+
+
+    materiel_research = {
+
+		POL_fb_manufacturer = {
+
+			allowed = {
+				tag = POL
+			}
+
+            name ="lucznik"
+			picture = POL_fb
+
+			research_bonus = {
+				infantry_weapons = 0.15
+			}
+
+			traits = { infantry_equipment_manufacturer }
+            cost = 75
+			
+		}
+
+		POL_lrl = {
+
+			allowed = {
+				has_dlc = "Poland: United and Ready"
+				original_TAG = POL
+			}
+
+			picture = generic_motorized_equipment_manufacturer_3
+
+			research_bonus = {
+				motorized_equipment = 0.15
+			}
+
+			traits = { motorized_equipment_manufacturer }
+
+			modifier = {
+			}
+		}
+
+		POL_smpa = {
+
+			allowed = {
+				has_dlc = "Poland: United and Ready"
+				original_TAG = POL
+			}
+
+			picture = generic_artillery_manufacturer_1
+
+			research_bonus = {
+				artillery = 0.15
+			}
+
+			traits = { artillery_manufacturer }
+
+			modifier = {
+			}
+		}
+    }
+
+
+
+
+
+
+
+
+
+
+
+    tank_research = {
+
+		POL_pzinz = {
+
+			allowed = {
+				original_tag = POL
+				has_dlc = "Poland: United and Ready"
+			}
+
+			research_bonus = {
+				armor = 0.15
+			}
+
+			traits = { tank_manufacturer }
+
+			modifier = {
+				# heavily armored light tanks 7TP, weak vs air ,diesel powered
+			}
+		}
+	}
+
+
+
+    industrial_research = {
+
+		POL_pkp = {
+
+			allowed = {
+				original_tag = POL
+				has_dlc = "Poland: United and Ready"
+			}
+
+			picture = generic_industrial_concern_1
+
+			research_bonus = {
+				industry = 0.15
+			}
+
+			traits = { industrial_concern }
+
+			modifier = {
+			}
+		}
+
+		POL_ava = {
+
+			allowed = {
+				original_tag = POL
+				has_dlc = "Poland: United and Ready"
+			}
+
+			picture = generic_industrial_concern_2
+
+			research_bonus = {
+				electronics = 0.15
+			}
+
+			traits = { electronics_concern }
+
+			modifier = {
+			}
+		}
+	}
+}

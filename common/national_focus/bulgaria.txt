@@ -33,7 +33,7 @@ focus_tree = {
 		y = 0
 		cost = 4
 		completion_reward = {
-			add_political_power = 120
+			add_political_power = 100
 		}
 	}
 
@@ -823,7 +823,7 @@ focus_tree = {
 			custom_effect_tooltip = BUL_politics_and_economy_modifier_tt
 			add_to_variable = {
 				var = BUL_politics_factory_output
-				value = 0.075
+				value = 0.04
 				tooltip = industrial_capacity_factory_tt
 			}
 			add_to_variable = {
@@ -1442,7 +1442,7 @@ focus_tree = {
 			}
 			add_to_variable = {
 				var = BUL_politics_factory_output
-				value = 0.05
+				value = 0.03
 				tooltip = industrial_capacity_factory_tt
 			}
 			add_to_variable = {

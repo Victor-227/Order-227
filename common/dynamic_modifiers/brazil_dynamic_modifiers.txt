@@ -40,7 +40,7 @@ BRA_estado = {
 	production_speed_infrastructure_factor = BRA_estado_inf_speed
 	industrial_capacity_factory = BRA_estado_factory_output
 	production_factory_max_efficiency_factor = BRA_estado_efficiency_cap
-	consumer_goods_factor = BRA_estado_consumer_goods
+	consumer_goods_expected_value = BRA_estado_consumer_goods
 	production_factory_efficiency_gain_factor = BRA_estado_efficiency_growth
 	production_speed_buildings_factor = BRA_estado_construction_speed
 }
@@ -50,7 +50,7 @@ BRA_patria = {
 	icon = GFX_idea_bra_monarchist_uprising
 	production_speed_arms_factory_factor = BRA_patria_mil_speed
 	industrial_capacity_factory  = BRA_patria_factory_output
-	consumer_goods_factor = BRA_patria_consumer_goods
+	consumer_goods_expected_value = BRA_patria_consumer_goods
 	war_support_factor = BRA_patria_war_support
 	political_power_gain = BRA_patria_political_power_gain
 	military_industrial_organization_funds_gain = BRA_patria_mio_funds_gain
@@ -82,7 +82,7 @@ BRA_rural_society = { #NATIONAL SPIRIT
 	production_speed_buildings_factor = BRA_production_speed_buildings_factor
 	consumer_goods_expected_value = BRA_economy_consumer_goods_expected_value	
 	recruitable_population_factor = BRA_economy_recruitable_pop
-	consumer_goods_factor = BRA_economy_consumer_goods_factor
+	consumer_goods_expected_value = BRA_economy_consumer_goods_factor
 }
 
 BRA_weak_government_2 = { #NATIONAL SPIRIT
@@ -129,7 +129,7 @@ BRA_police_state_modifier = { #NATIONAL SPIRIT
 BRA_cobra_modifier = {
 	enable = { always = yes }
 
-	icon = GFX_idea_BRA_feb
+	icon = GFX_idea_ETH_peacekeeping_forces
 
 	land_mastery_gain_factor = cobra_mastery
 	max_dig_in = cobra_max_dig_in	

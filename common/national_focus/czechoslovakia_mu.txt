@@ -360,6 +360,11 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
+				var = CZE_politics_stability
+				value = -0.1
+				tooltip = stability_factor_tt
+			}
+			add_to_variable = {
 				var = CZE_politics_war_support
 				value = 0.1
 				tooltip = war_support_factor_tt
@@ -448,6 +453,20 @@ focus_tree = {
 				mission = CZE_sudeten_german_demands
 				days = -120
 			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			custom_effect_tooltip = CZE_sudeten_germans_modifier_tt
+			add_to_variable = {
+				var = CZE_sudeten_local_factories
+				value = -0.4
+				tooltip = local_factories_tt
+			}
+			add_to_variable = {
+				var = CZE_sudeten_manpower
+				value = -1
+				tooltip = conscription_factor_tt
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_war_support = 0.1
 		}
 	}
 	focus = {
@@ -472,7 +491,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_the_german_threat
 		}
-		cost = 2.429
+		cost = 2
 		completion_reward = {
 			custom_effect_tooltip = CZE_relocate_key_industries_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -527,7 +546,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_the_german_threat
 		}
-		cost = 2.429
+		cost = 2
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -567,7 +586,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_the_german_threat
 		}
-		cost = 2.429
+		cost = 2
 		completion_reward = {
 			add_stability = 0.15
 			add_war_support = 0.10
@@ -589,6 +608,7 @@ focus_tree = {
 		completion_reward = {
 			custom_effect_tooltip = CZE_continue_armed_force_reform_tt
 			army_experience = 50
+			add_political_power = -50
 		}
 	}
 
@@ -601,7 +621,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_opl_exercises
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -650,6 +670,12 @@ focus_tree = {
 				uses = 1
 				category = armor
 			}
+			add_tech_bonus = {
+				name = CZE_rapid_response_divisions
+				bonus = 0.7
+				use = 1
+				category = tank_modules
+			}
 		}
 	}
 
@@ -662,7 +688,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_opl_exercises
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -696,7 +722,7 @@ focus_tree = {
 			focus = CZE_rapid_response_divisions 
 			focus = CZE_anti_tank_development
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -731,7 +757,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_continue_armed_force_reform
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -765,7 +791,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_form_the_state_defense_guard
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_armed_forces_modifier_tt
 			add_to_variable = {
@@ -790,7 +816,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_continue_armed_force_reform
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -826,7 +852,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_expand_the_horska_divisions
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -865,7 +891,7 @@ focus_tree = {
 			focus = CZE_develop_horska_artillery
 			focus = CZE_diversify_our_specialists
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -902,7 +928,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_expand_the_horska_divisions
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -941,7 +967,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_bribery_investigations
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -980,7 +1006,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_elevate_the_vsv
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -1014,7 +1040,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_elevate_the_vsv
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -1052,7 +1078,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_continue_armed_force_reform
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -1261,7 +1287,7 @@ focus_tree = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
 				var = CZE_politics_pp_gain
-				value = 0.1
+				value = 0.15
 				tooltip = political_power_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -1381,13 +1407,8 @@ focus_tree = {
 			custom_effect_tooltip = CZE_slovak_population_modifier_tt
 			add_to_variable = {
 				var = CZE_slovak_civ_construction_speed
-				value = 0.15
+				value = 0.075
 				tooltip = production_speed_industrial_complex_factor_tt
-			}
-			add_to_variable = {
-				var = CZE_slovak_mil_construction_speed
-				value = -0.15
-				tooltip = production_speed_arms_factory_factor_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			add_stability = 0.1
@@ -1440,7 +1461,7 @@ focus_tree = {
 				tooltip = political_power_gain_tt
 			}
 			custom_effect_tooltip = generic_skip_one_line_tt
-			add_stability = 0.2
+			add_stability = 0.15
 			add_war_support = 0.1
 		}
 	}		
@@ -1683,6 +1704,9 @@ focus_tree = {
 	focus = {
 		id = CZE_revitalise_sudeten_mines
 		icon = GFX_focus_generic_mineral_prospecting
+		available = {
+			has_country_flag = CZE_sudeten_mission_started
+		}
 		relative_position_id = CZE_more_welfare_for_germans
 		x = 1
 		y = 2
@@ -1720,6 +1744,11 @@ focus_tree = {
 					type = steel
 					amount = 6
 				}
+			}
+			custom_effect_tooltip = generic_skip_one_line_tt
+			add_days_mission_timeout = {
+				mission = CZE_sudeten_german_demands
+				days = 70
 			}
 		}
 	}
@@ -1783,8 +1812,9 @@ focus_tree = {
 				has_country_flag = CZE_autonomists_not_happy
 			}
 		}
-		x = 6
-		y = 7
+		relative_position_id = CZE_further_concessions_to_sdp
+		x = 1
+		y = 1
 		prerequisite = {
 			focus = CZE_central_slovak_railway
 			focus = CZE_further_concessions_to_sdp
@@ -1794,11 +1824,11 @@ focus_tree = {
 			add_political_power = -200
 			add_days_mission_timeout = {
 				mission = CZE_sudeten_german_demands
-				days = 70
+				days = 135
 			}
 			add_days_mission_timeout = {
 				mission = CZE_slovak_autonomist_pressure
-				days = 70
+				days = 135
 			}
 			add_days_mission_timeout = {
 				mission = CZE_little_entente_cohesion
@@ -1837,6 +1867,11 @@ focus_tree = {
 				value = -0.6
 				tooltip = local_factories_tt
 			}
+			add_to_variable = {
+				var = CZE_sudeten_manpower
+				value = -0.4
+				tooltip = conscription_factor_tt
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = CZE_slovak_population_modifier_tt
 			add_to_variable = {
@@ -1844,12 +1879,22 @@ focus_tree = {
 				value = -0.6
 				tooltip = local_factories_tt
 			}
+			add_to_variable = {
+				var = CZE_slovak_manpower
+				value = -0.4
+				tooltip = conscription_factor_tt
+			}
 			custom_effect_tooltip = generic_skip_one_line_tt
 			custom_effect_tooltip = CZE_hungarian_population_modifier_tt
 			add_to_variable = {
 				var = CZE_hungarian_local_factories
 				value = -0.6
 				tooltip = local_factories_tt
+			}
+			add_to_variable = {
+				var = CZE_hungarian_manpower
+				value = -0.4
+				tooltip = conscription_factor_tt
 			}
 		}
 	}
@@ -1940,7 +1985,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_the_little_entente
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_politics_and_economy_modifier_tt
 			add_to_variable = {
@@ -1976,7 +2021,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_the_little_entente
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			army_experience = 50
 			add_political_power = 100
@@ -1999,7 +2044,7 @@ focus_tree = {
 		prerequisite = {
 			focus = CZE_joint_exercises
 		}
-		cost = 5
+		cost = 3
 		completion_reward = {
 			custom_effect_tooltip = CZE_the_bratislava_summit_tt
 			custom_effect_tooltip = generic_skip_one_line_tt
@@ -2056,5 +2101,7 @@ focus_tree = {
 			}
 		}
 	}
+
+
 
 }

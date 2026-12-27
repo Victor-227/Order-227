@@ -1,0 +1,714 @@
+spriteTypes = {
+	SpriteType = {
+		name = "GFX_focus_central_industrial_region_shine"
+		texturefile = "gfx/interface/goals/POL/POL_Central_Industrial_Region.dds"		
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_Central_Industrial_Region.dds"		
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_Central_Industrial_Region.dds"		
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	}
+
+
+	SpriteType = {
+		name = "GFX_focus_assess_modern_warfare_shine"
+		texturefile = "gfx/interface/goals/POL/POL_assess_moden_warfare.dds"	
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_assess_moden_warfare.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_assess_moden_warfare.dds"	
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	}
+
+	SpriteType = {
+		name = "GFX_focus_POL_hussar_tanks_shine"
+		texturefile = "gfx/interface/goals/POL/POL_Hussar_Tanks.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_Hussar_Tanks.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_Hussar_Tanks.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	}
+
+	SpriteType = {
+		name = "GFX_focus_POL_uruguay_shine"
+		texturefile = "gfx/interface/goals/POL/POL_at_rifle.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_at_rifle.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_at_rifle.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	}
+
+	SpriteType = {
+		name = "GFX_focus_POL_army_modernization_shine"
+		texturefile = "gfx/interface/goals/POL/POL_Building_a_Modern_Polish_Army.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_Building_a_Modern_Polish_Army.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_Building_a_Modern_Polish_Army.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	}
+
+	SpriteType = {
+		name = "GFX_focus_POL_new_machine_gun_shine"
+		texturefile = "gfx/interface/goals/POL/POL_machine_gun.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_machine_gun.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_machine_gun.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	
+}
+
+
+	SpriteType = {
+		name = "GFX_focus_POL_officers_shine"
+		texturefile = "gfx/interface/goals/POL/POL_officer.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_officer.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_officer.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	
+
+
+
+
+		
+}
+	SpriteType = {
+		name = "GFX_focus_POL_strong_infantry_shine"
+		texturefile = "gfx/interface/goals/POL/POL_strong_infantry.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_strong_infantry.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_strong_infantry.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	
+
+
+
+
+		
+}
+	SpriteType = {
+		name = "GFX_focus_POL_new_polish_rifle_shine"
+		texturefile = "gfx/interface/goals/POL/POL_new_rifle.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_new_rifle.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_new_rifle.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	
+
+
+
+
+		
+}
+
+	SpriteType = {
+		name = "GFX_focus_POL_cegielski_artillery_shine"
+		texturefile = "gfx/interface/goals/POL/POL_artillery_plant.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_artillery_plant.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_artillery_plant.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	
+}
+SpriteType = {
+		name = "GFX_focus_POL_new_artillery_shine"
+		texturefile = "gfx/interface/goals/POL/POL_goal_new_artillery.dds"
+		effectFile = "gfx/FX/buttonstate.lua"
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_goal_new_artillery.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = -90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+
+		animation = {
+			animationmaskfile = "gfx/interface/goals/POL/POL_goal_new_artillery.dds"
+			animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds" 	# <- the animated file
+			animationrotation = 90.0		# -90 clockwise 90 counterclockwise(by default)
+			animationlooping = no			# yes or no ;}
+			animationtime = 0.75				# in seconds
+			animationdelay = 0			# in seconds
+			animationblendmode = "add"       #add, multiply, overlay
+			animationtype = "scrolling"      #scrolling, rotating, pulsing
+			animationrotationoffset = { x = 0.0 y = 0.0 }
+			animationtexturescale = { x = 1.0 y = 1.0 } 
+		}
+		legacy_lazy_load = no
+		
+	
+}
+
+
+
+
+
+
+
+
+
+SpriteType = {
+        name = "GFX_focus_POL_Five_Year_Plan_shine"
+        texturefile = "gfx/interface/goals/POL/POL_Five_Year_Plan.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_Five_Year_Plan.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_Five_Year_Plan.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_industry_lublin_shine"
+        texturefile = "gfx/interface/goals/POL/POL_industry_lublin.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_industry_lublin.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_industry_lublin.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_industry_warsaw_shine"
+        texturefile = "gfx/interface/goals/POL/POL_industry_warsaw.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_industry_warsaw.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_industry_warsaw.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_Procession_Wawel_Cathedral_shine"
+        texturefile = "gfx/interface/goals/POL/POL_Procession_Wawel_Cathedral.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_Procession_Wawel_Cathedral.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_Procession_Wawel_Cathedral.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_sanitation_right_shine"
+        texturefile = "gfx/interface/goals/POL/POL_sanitation_right.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_sanitation_right.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_sanitation_right.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_even_distances_shine"
+        texturefile = "gfx/interface/goals/POL/POL_even_distances.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_even_distances.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_even_distances.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_dabrowszczacy_shine"
+        texturefile = "gfx/interface/goals/POL/POL_dabrowszczacy.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_dabrowszczacy.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_dabrowszczacy.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_hat_shine"
+        texturefile = "gfx/interface/goals/POL/POL_hat.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_hat.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_hat.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_Defending_Polish_Nationhood_shine"
+        texturefile = "gfx/interface/goals/POL/POL_Defending_Polish_Nationhood.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_Defending_Polish_Nationhood.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_Defending_Polish_Nationhood.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+    SpriteType = {
+        name = "GFX_focus_POL_machine_shine"
+        texturefile = "gfx/interface/goals/POL/POL_machine.dds"
+        effectFile = "gfx/FX/buttonstate.lua"
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_machine.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = -90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+
+        animation = {
+            animationmaskfile = "gfx/interface/goals/POL/POL_machine.dds"
+            animationtexturefile = "gfx/interface/goals/BRA/shine_overlay.dds"  # <- the animated file
+            animationrotation = 90.0       # -90 clockwise 90 counterclockwise(by default)
+            animationlooping = no           # yes or no
+            animationtime = 0.75            # in seconds
+            animationdelay = 0              # in seconds
+            animationblendmode = "add"      # add, multiply, overlay
+            animationtype = "scrolling"     # scrolling, rotating, pulsing
+            animationrotationoffset = { x = 0.0 y = 0.0 }
+            animationtexturescale = { x = 1.0 y = 1.0 }
+        }
+        legacy_lazy_load = no
+    }
+
+
+}

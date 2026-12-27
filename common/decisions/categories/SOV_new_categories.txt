@@ -1,8 +1,8 @@
 SOV_five_year_plan_dec_cat = {
 
-	icon = GFX_SOV_tractor_factories
+	icon = GFX_decision_SOV_placeholder
 
-	#picture = GFX_decision_SOV_gosplan
+	#picture = GFX_decision_SOV_placeholder
 
 	allowed = {
 		original_tag = SOV
@@ -19,9 +19,9 @@ SOV_five_year_plan_dec_cat = {
 
 SOV_gosplan_dec_cat = {
 
-	icon = GFX_SOV_tractor_factories
+	icon = GFX_decision_SOV_placeholder
 
-	picture = GFX_decision_SOV_gosplan
+	picture = GFX_decision_SOV_placeholder
 
 	allowed = {
 		original_tag = SOV
@@ -36,9 +36,9 @@ SOV_gosplan_dec_cat = {
 
 SOV_dual_factories_dec_cat = {
 
-	icon = GFX_SOV_tractor_factories
+	icon = GFX_decision_SOV_placeholder
 
-	picture = GFX_decision_SOV_dual_factories
+	picture = GFX_decision_SOV_placeholder
 
 	allowed = {
 		original_tag = SOV
@@ -53,9 +53,9 @@ SOV_dual_factories_dec_cat = {
 
 SOV_industrial_evacuation_dec_cat = {
 
-	icon = GFX_SOV_tractor_factories
+	icon = GFX_decision_SOV_placeholder
 
-	#picture = GFX_decision_SOV_gosplan
+	#picture = GFX_decision_SOV_placeholder
 
 	allowed = {
 		original_tag = SOV

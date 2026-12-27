@@ -161,7 +161,7 @@ instant_effect = {
 
 	add_equipment_to_stockpile = {
 		type = artillery_equipment_1
-		amount = 249
+		amount = 300
 		producer = ITA
 	}
 

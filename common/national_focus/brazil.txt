@@ -458,7 +458,7 @@ shortcut = {
 			}
 			add_to_variable = {
 					BRA_estado_consumer_goods = 0.03
-					tooltip = consumer_goods_factor_tt 
+					tooltip = consumer_goods_expected_value_tt 
 			}
 		}
 			
@@ -508,7 +508,7 @@ shortcut = {
 				custom_effect_tooltip = BRA_modify_estado_novo_ns_intro
 				add_to_variable = {
 					BRA_estado_consumer_goods = 0.05
-					tooltip = consumer_goods_factor_tt
+					tooltip = consumer_goods_expected_value_tt
 				}
 				
 				add_to_variable = {
@@ -806,7 +806,7 @@ shortcut = {
 		custom_effect_tooltip = BRA_patria_intro_tt
 		add_to_variable = {
 					BRA_patria_consumer_goods = -0.05
-					tooltip = consumer_goods_factor_tt
+					tooltip = consumer_goods_expected_value_tt
 				}
 				add_stability = 0.05
 	}	cost = 5
@@ -853,7 +853,7 @@ shortcut = {
 			custom_effect_tooltip = BRA_patria_intro_tt
 			add_to_variable = {
 					BRA_patria_consumer_goods = -0.1
-					tooltip = consumer_goods_factor_tt
+					tooltip = consumer_goods_expected_value_tt
 				}
 			add_to_variable = {
 					BRA_patria_mio_research = 0.1
@@ -1019,35 +1019,75 @@ shortcut = {
 		available = {
         date > 1942.01.01
     }
+	
 		completion_reward = {
-			set_party_name = {
-				ideology = democratic
-				name = BRA_convervative_party
-				long_name = BRA_democratic_party_long
-			}
-			BRA_eurico_gaspar_dutra = {
-				add_country_leader_role = {
-					country_leader = {
-						ideology = liberalism
-						expire = "1965.1.1.1"
-						traits = { war_industrialist }
+			if = {
+				limit = { has_completed_focus = BRA_estado_novo }
+				set_party_name = {
+					ideology = democratic
+					name = BRA_convervative_party
+					long_name = BRA_democratic_party_long
+				}
+				BRA_eurico_gaspar_dutra = {
+					add_country_leader_role = {
+						country_leader = {
+							ideology = liberalism
+							expire = "1965.1.1.1"
+							traits = {
+								war_industrialist
+								media_personality
+							}
+						}
+						promote_leader = yes
 					}
-					promote_leader = yes
-					add_trait = { trait = media_personality }
-				} 
 				}
 				set_politics = {
-				ruling_party = democratic
-				last_election = "1934.3.26"
-				election_frequency = 48
-				elections_allowed = no
+					ruling_party = democratic
+					last_election = "1934.3.26"
+					election_frequency = 48
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.6
+				}
 			}
-			add_popularity = {
-				ideology = democratic
-				popularity = 0.6
+			else_if = {
+				limit = { has_completed_focus = BRA_restoration }
+				set_party_name = {
+					ideology = democratic
+					name = BRA_convervative_party
+					long_name = BRA_democratic_party_long
+				}
+				BRA_pedro_henrique = {
+					add_country_leader_role = {
+						country_leader = {
+							ideology = liberalism
+							expire = "1965.1.1.1"
+							traits = {
+								BRA_politically_educated
+								BRA_emperor_trait
+							}
+						}
+						promote_leader = yes
+					}
+				}
+				set_politics = {
+					ruling_party = democratic
+					last_election = "1934.3.26"
+					election_frequency = 48
+					elections_allowed = no
+				}
+				add_popularity = {
+					ideology = democratic
+					popularity = 0.6
+				}
+				add_ideas = BRA_eurico_gaspar_dutra_idea
 			}
+			else = {
+				custom_effect_tooltip = BRA_restore_democracy_tt
 			}
-			
+		}
 		}
 	
 
@@ -3026,4 +3066,278 @@ focus = {
 
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 }

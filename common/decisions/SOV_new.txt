@@ -2,7 +2,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -322,7 +322,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_1 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -634,7 +634,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_2 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -946,7 +946,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_3 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -1258,7 +1258,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_4 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -1542,7 +1542,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_5 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -1861,7 +1861,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_6 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -2180,7 +2180,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_7 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -2499,7 +2499,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_8 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -2810,7 +2810,7 @@ SOV_five_year_plan_dec_cat = {
 
 	SOV_five_year_plan_decision_9 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -4658,7 +4658,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_ukraine = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -4732,7 +4732,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_ukraine_1 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -4779,7 +4779,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_ukraine_2 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -4828,7 +4828,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_ukraine_3 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -4876,7 +4876,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_moscow = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -4957,7 +4957,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_moscow_1 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5010,7 +5010,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_moscow_2 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5065,7 +5065,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_moscow_3 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5114,7 +5114,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_urals = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5193,7 +5193,7 @@ SOV_gosplan_dec_cat = {
 	}    
 	SOV_gosplan_urals_1 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5246,7 +5246,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_urals_2 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5296,7 +5296,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_urals_3 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5345,7 +5345,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_siberia = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5425,7 +5425,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_siberia_1 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5478,7 +5478,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_siberia_2 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5528,7 +5528,7 @@ SOV_gosplan_dec_cat = {
 
 	SOV_gosplan_siberia_3 = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV
@@ -5586,7 +5586,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_leningrad = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5637,7 +5637,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_kharkov = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5684,7 +5684,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_gorky = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5731,7 +5731,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_stalingrad = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5778,7 +5778,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_nizhny_tagil = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5825,7 +5825,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_chelyabinsk = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5886,7 +5886,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_leningrad_conversion = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -5950,7 +5950,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_kharkov_conversion = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -6014,7 +6014,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_gorky_conversion = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -6078,7 +6078,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_stalingrad_conversion = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -6142,7 +6142,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_nizhny_tagil_conversion = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -6206,7 +6206,7 @@ SOV_dual_factories_dec_cat = {
 
 	SOV_chelyabinsk_conversion = {
 
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		highlight_states = {
 			highlight_state_targets = {
@@ -6272,7 +6272,7 @@ SOV_dual_factories_dec_cat = {
 SOV_industrial_evacuation_dec_cat = {
 
 	SOV_the_question_of_industrial_evacuation = {
-		icon = GFX_SOV_tractor_factories
+		icon = GFX_decision_SOV_placeholder
 
 		allowed = {
 			original_tag = SOV

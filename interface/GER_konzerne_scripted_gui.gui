@@ -6,7 +6,7 @@ guitypes = {
 
 		buttontype = {
 			name = "konzerne_open_button"
-			quadTextureSprite = "GFX_idea_GER_konzerne"
+			quadTextureSprite = "GFX_idea_GER_wirtschaftswunder"
 			position = { x = 0 y = -25 }
 			pdx_tooltip = "konzerne_button_tt"
 			pdx_tooltip_delayed = "konzerne_button_delayed_tt"

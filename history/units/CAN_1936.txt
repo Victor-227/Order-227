@@ -35,3 +35,36 @@ units = {
 		start_experience_factor = 0.3
 	}
 }
+
+### Starting Stockpile ###
+instant_effect = {
+	add_equipment_to_stockpile = {
+		type = train_equipment_1
+		amount = 5
+		producer = CAN
+	}
+
+	add_equipment_to_stockpile = {
+		type = motorized_equipment_0
+		amount = 50
+		producer = CAN
+	}
+
+	add_equipment_to_stockpile = {
+        type = infantry_equipment_0
+        amount = 5000
+        producer = CAN
+    }
+
+    add_equipment_to_stockpile = {
+        type = support_equipment_1
+        amount = 100
+        producer = CAN
+    }
+
+    add_equipment_to_stockpile = {
+        type = artillery_equipment_1
+        amount = 300
+        producer = CAN
+    }
+}

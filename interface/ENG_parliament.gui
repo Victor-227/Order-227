@@ -12,7 +12,7 @@ guiTypes = {
 
 		buttonType = {
 			name = "parliament_open_btn"
-			quadTextureSprite = "GFX_parliament_button_icon"
+			quadTextureSprite = "GFX_idea_stiff_upper_lip"
 			position = { x = 0 y = 0 }
 			pdx_tooltip = "ENG_PARLIAMENT_BUTTON_TT"
 			pdx_tooltip_delayed = "ENG_PARLIAMENT_BUTTON_TT_DELAYED"
